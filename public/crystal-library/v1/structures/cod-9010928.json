@@ -1,0 +1,399 @@
+{
+  "aliases": [
+    "BaCO₃",
+    "Barium carbonate witherite",
+    "BaCO3"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Ba",
+      "fractional": [
+        0.25,
+        0.4162,
+        0.7556
+      ],
+      "id": "Ba",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.25,
+        0.7434,
+        -0.0711
+      ],
+      "id": "C",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.9011,
+        -0.0775
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4654,
+        0.6805,
+        -0.0788
+      ],
+      "id": "O2",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Ba",
+      "fractional": [
+        0.25,
+        0.0838,
+        0.2556
+      ],
+      "id": "Ba:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ba"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ba",
+      "fractional": [
+        0.25,
+        0.4162,
+        0.7556
+      ],
+      "id": "Ba:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ba"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ba",
+      "fractional": [
+        0.75,
+        0.5838,
+        0.2444
+      ],
+      "id": "Ba:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ba"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ba",
+      "fractional": [
+        0.75,
+        0.9162,
+        0.7444
+      ],
+      "id": "Ba:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ba"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.25,
+        0.7434,
+        0.9289
+      ],
+      "id": "C:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.25,
+        0.7566,
+        0.4289
+      ],
+      "id": "C:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.75,
+        0.2434,
+        0.5711
+      ],
+      "id": "C:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.75,
+        0.2566,
+        0.0711
+      ],
+      "id": "C:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.5989,
+        0.4225
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.9011,
+        0.9225
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.0989,
+        0.0775
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.4011,
+        0.5775
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0346,
+        0.6805,
+        0.9212
+      ],
+      "id": "O2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0346,
+        0.8195,
+        0.4212
+      ],
+      "id": "O2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4654,
+        0.6805,
+        0.9212
+      ],
+      "id": "O2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4654,
+        0.8195,
+        0.4212
+      ],
+      "id": "O2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5346,
+        0.1805,
+        0.5788
+      ],
+      "id": "O2:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5346,
+        0.3195,
+        0.0788
+      ],
+      "id": "O2:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9654,
+        0.1805,
+        0.5788
+      ],
+      "id": "O2:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9654,
+        0.3195,
+        0.0788
+      ],
+      "id": "O2:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "无机盐与水合物",
+  "cell": {
+    "a": 5.3103,
+    "alpha": 90.0,
+    "b": 8.9122,
+    "beta": 90.0,
+    "c": 6.4365,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        5.3103,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        8.9122,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        6.4365
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P m c n",
+    "spaceGroup": "P m c n",
+    "spaceGroupNumber": 62,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x+1/2,y,z",
+      "x+1/2,-y,-z",
+      "x+1/2,y+1/2,-z+1/2",
+      "-x+1/2,-y+1/2,z+1/2",
+      "x,-y+1/2,z+1/2",
+      "-x,y+1/2,-z+1/2",
+      "-x,-y,-z"
+    ],
+    "unit": "angstrom",
+    "volume": 304.61673185559
+  },
+  "conceptId": "crystal-barium-carbonate-witherite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": 298.15
+  },
+  "connections": [],
+  "counts": {
+    "Ba": 4.0,
+    "C": 4.0,
+    "O": 12.0
+  },
+  "crystalSystem": "orthorhombic",
+  "formula": "BaCO3",
+  "hydrate": "anhydrous",
+  "id": "cod-9010928",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Barium carbonate witherite",
+  "nameZh": "BaCO₃",
+  "originalComposition": "C Ba O3",
+  "phase": "代表晶型 · P m c n",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Antao, S. M.",
+      "Hassan, I."
+    ],
+    "database": "COD",
+    "doi": "10.1007/s00269-007-0172-8",
+    "inputSha256": "20c1a9a1c88b7cc65d7585eed0ebc7a1ea3535a4ac53d67c0d07b85b5fc92850",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "20c1a9a1c88b7cc65d7585eed0ebc7a1ea3535a4ac53d67c0d07b85b5fc92850",
+    "rawSha256": "20c1a9a1c88b7cc65d7585eed0ebc7a1ea3535a4ac53d67c0d07b85b5fc92850",
+    "recordId": "9010928",
+    "reportedZ": 4.0,
+    "revision": "291792",
+    "title": "\n BaCO3: high-temperature crystal structures and the Pmcn --> R3m phase\n transition at 811 C\n Sample: T = 25 C",
+    "url": "https://www.crystallography.net/cod/9010928.html",
+    "year": "2007"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    169
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

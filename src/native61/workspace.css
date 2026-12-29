@@ -1,0 +1,33 @@
+.native61 { margin:auto; max-width:960px; padding:8vh 5vw 80px; color:#183c42; line-height:1.65; overflow-wrap:anywhere }
+.native61 h1 {font-size:clamp(24px,4vw,44px);letter-spacing:.02em}
+.native61 form,.native61 article {background:white;border:1px solid #bdd6d2;padding:16px;border-radius:18px;margin:12px 0}
+.native61 form {display:flex;gap:8px;flex-wrap:wrap;box-shadow:0 12px 45px #2447530d}
+.native61 input {font:inherit;flex:1;min-width:0;padding:12px;border:1px solid #d2e2df;border-radius:10px}
+.native61 button {font:inherit;cursor:pointer;border:0;padding:9px 14px;background:#e4f2ef;color:#185c56;border-radius:10px;text-align:left;margin:4px}
+.native61 form button,.native61 button:hover {background:#14645d;color:white}
+.native61 button:disabled {opacity:.55}
+.native61 summary {cursor:pointer;font-weight:600;padding:14px 0}
+.native61 small {color:#416965}
+.native61 article h3,.native61 article p {margin:5px 0}
+
+.native61 :is(fieldset,select,textarea,input) {box-sizing:border-box;max-width:100%;min-width:0}
+.native61 fieldset {border:1px solid #bdd6d2;border-radius:14px;padding:16px;margin-block:12px}
+.native61 :is(textarea,select) {font:inherit;border:1px solid #96b9b4;border-radius:9px;padding:8px;color:#183c42;background:white}
+.native61 textarea {display:block;min-height:6em;resize:vertical;width:100%;margin-bottom:12px}
+.native61 section[aria-label="组合课件计划"] article b {display:block;margin-bottom:8px}
+.native61 select[aria-label^="选择资源"] {width:100%;margin-top:8px}
+.native61 [role="status"] {font-variant-numeric:tabular-nums;color:#14645d}
+.native61 [role="alert"] {color:#903614}
+.native61 .mc-plan-inbox {display:grid;gap:8px;margin:8px 0;padding:10px 12px;border:1px solid #d8e4de;border-radius:14px;background:#f6faf7;color:#385c51}
+.native61 .mc-plan-inbox > strong {font-size:11px}
+.native61 .mc-plan-inbox > p {margin:0;color:#6d8177;font-size:10px}
+.native61 .mc-plan-inbox > article {display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0;padding:7px 9px;border:1px solid #e0e9e3;border-radius:11px;box-shadow:none}
+.native61 .mc-plan-inbox > article > span {min-width:0;overflow:hidden;color:#456157;font-size:10px;text-overflow:ellipsis;white-space:nowrap}
+.native61 .mc-plan-inbox > article > button {flex:0 0 auto;min-height:28px;margin:0;padding:4px 8px;border:1px solid #dfe6e8;border-radius:9px;background:#fff;font-size:9px}
+.native61 .mc-plan-inbox > article > button:first-of-type {border-color:#bfd5cc;color:#315f50;background:#edf6f1}
+.native61 .mc-plan-inbox > article > button:disabled {cursor:not-allowed;opacity:.45}
+.native61 .mc-chat-current-task button:focus-visible,.native61 .mc-chat-task-dock button:focus-visible {outline:3px solid #87b6a5;outline-offset:2px}
+.native61 .mc-agent-measurement-preview [role="alert"] {padding:8px 10px;border:1px solid #ebc8b5;border-radius:11px;background:#fff8f2;color:#78432e}
+.native61 .mc-agent-measurement-preview [role="alert"] p {margin:2px 0 7px}
+.native61 .mc-chat-recovery-notice {display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0;padding:10px 14px;border:1px solid #d7e1da;border-radius:14px;background:#f5f8f5;color:#36534a;font-size:.9rem}
+.native61 .mc-chat-recovery-notice button {flex:0 0 auto;margin:0;padding:6px 10px;background:#e5eee8}

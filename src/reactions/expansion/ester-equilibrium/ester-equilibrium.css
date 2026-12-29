@@ -1,0 +1,19 @@
+.ester-equilibrium-table {
+  border-collapse: collapse;
+  margin: 0.7rem 0;
+  table-layout: fixed;
+  text-align: right;
+  width: 100%;
+}
+
+.ester-equilibrium-table th,
+.ester-equilibrium-table td {
+  border-bottom: 1px solid var(--mc-border, #405267);
+  overflow-wrap: anywhere;
+  padding: 0.4rem 0.3rem;
+}
+
+.ester-equilibrium-table th:first-child {
+  text-align: left;
+  width: 34%;
+}

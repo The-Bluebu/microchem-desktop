@@ -1,0 +1,22 @@
+.ui2-workspace .mc-stage > .ls4-launch { align-self: flex-start; margin-bottom: 8px; }
+.ls4-stage { position: sticky; top: 0; z-index: 6; background: #fafcf9; color: #21443b; border-radius: 14px; margin: 0 0 10px; padding: 9px 12px; }
+.ls4-stage header { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; padding-right: 116px; }
+.ls4-stage header span { flex: 1; min-width: 95px; font-weight: 600; font-size: 15px; }
+.ls4-stage.ls4-open { display: flex; flex-direction: column; flex: 1 1 0; min-height: 360px; padding: 14px 18px; }
+.ls4-open ~ * { display: none !important; }
+.ls4-stage p { font-size: 16px; line-height: 1.65; margin: 14px 0; }
+.ls4-model { flex: 1 1 0; height: 0; position: relative; min-height: 220px; border-radius: 12px; overflow: auto; background: #f3f7f5; }
+.ls4-model .spatial-stage, .ls4-model .reasoning-model { height: 100%; width: 100%; }
+.ls4-stage footer { margin-top: 10px; font-size: 13px; color: #486159; }
+.ls4-exercise { max-width: 560px; padding: 5%; margin: auto; }
+
+/* The native chooser stays available above the experiment. Keep its scrolling
+   independent from the scene controls while lazy 3D assets acquire height. */
+.ls4-stage[data-clip="true"] ~ .rx-workspace {
+  flex: 1 1 0;
+  min-height: 180px;
+  overflow: auto;
+  container-type: size;
+  overscroll-behavior: contain;
+}
+.ls4-stage[data-clip="true"] ~ .rx-workspace .rx-experiment-anchor + * { min-height: 100cqh; }

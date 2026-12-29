@@ -1,0 +1,261 @@
+{
+  "aliases": [
+    "Al₂O₃ 刚玉",
+    "Aluminium oxide corundum",
+    "Al2O3"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.355,
+        0.355,
+        0.355
+      ],
+      "id": "Al1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.553,
+        -0.053,
+        0.25
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.145,
+        0.145,
+        0.145
+      ],
+      "id": "Al1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Al1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.355,
+        0.355,
+        0.355
+      ],
+      "id": "Al1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Al1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.645,
+        0.645,
+        0.645
+      ],
+      "id": "Al1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Al1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.855,
+        0.855,
+        0.855
+      ],
+      "id": "Al1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Al1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.053,
+        0.75,
+        0.447
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.553,
+        0.947
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.447,
+        0.053,
+        0.75
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.553,
+        0.947,
+        0.25
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.447,
+        0.053
+      ],
+      "id": "O1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.947,
+        0.25,
+        0.553
+      ],
+      "id": "O1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "矿物与氧化物",
+  "cell": {
+    "a": 5.12,
+    "alpha": 55.28,
+    "b": 5.12,
+    "beta": 55.28,
+    "c": 5.12,
+    "convention": "source-setting",
+    "gamma": 55.28,
+    "matrix": [
+      [
+        5.12,
+        2.916180332295,
+        2.916180332295
+      ],
+      [
+        0.0,
+        4.208359807518,
+        1.527135479102
+      ],
+      [
+        0.0,
+        0.0,
+        3.921498374092
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "R -3 c:R",
+    "spaceGroup": "R -3 c:R",
+    "spaceGroupNumber": 167,
+    "symmetryOperations": [
+      "x,y,z",
+      "y,z,x",
+      "z,x,y",
+      "-x,-y,-z",
+      "-y,-z,-x",
+      "-z,-x,-y",
+      "y+1/2,x+1/2,z+1/2",
+      "z+1/2,y+1/2,x+1/2",
+      "x+1/2,z+1/2,y+1/2",
+      "-y+1/2,-x+1/2,-z+1/2",
+      "-z+1/2,-y+1/2,-x+1/2",
+      "-x+1/2,-z+1/2,-y+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 84.49574985101836
+  },
+  "conceptId": "crystal-aluminium-oxide-corundum",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Al": 4.0,
+    "O": 6.0
+  },
+  "crystalSystem": "trigonal",
+  "formula": "Al2O3",
+  "hydrate": "anhydrous",
+  "id": "cod-1010914",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Aluminium oxide corundum",
+  "nameZh": "Al₂O₃ 刚玉",
+  "originalComposition": "Al2 O3",
+  "phase": "刚玉 · R -3 c:R",
+  "prototype": "刚玉",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Pauling, L",
+      "Hendricks, S B"
+    ],
+    "database": "COD",
+    "doi": "10.1021/ja01680a027",
+    "inputSha256": "9bbd3d4f6c5a577dd403c583df4e39d7353638dcf26ba5d520074601051e915e",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "7af0671408329a1b4c3d8a1b5ffd99fd17e29ada95b16857499d53e175eeb310",
+    "rawSha256": "7af0671408329a1b4c3d8a1b5ffd99fd17e29ada95b16857499d53e175eeb310",
+    "recordId": "1010914",
+    "reportedZ": 2.0,
+    "revision": "282053",
+    "title": "Crystal Structures of Hematite and Corundum",
+    "url": "https://www.crystallography.net/cod/1010914.html",
+    "year": "1925"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    123
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

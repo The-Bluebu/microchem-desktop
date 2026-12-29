@@ -1,0 +1,305 @@
+{
+  "aliases": [
+    "FeS₂ 黄铁矿",
+    "Iron disulfide pyrite",
+    "FeS2",
+    "FeS₂ 黄铁矿"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Fe1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.38482,
+        0.38482,
+        0.38482
+      ],
+      "id": "S1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Fe1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "Fe1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "Fe1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "Fe1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.11518,
+        0.61518,
+        0.88482
+      ],
+      "id": "S1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.11518,
+        0.88482,
+        0.38482
+      ],
+      "id": "S1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.38482,
+        0.11518,
+        0.88482
+      ],
+      "id": "S1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.38482,
+        0.38482,
+        0.38482
+      ],
+      "id": "S1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.61518,
+        0.61518,
+        0.61518
+      ],
+      "id": "S1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.61518,
+        0.88482,
+        0.11518
+      ],
+      "id": "S1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.88482,
+        0.11518,
+        0.61518
+      ],
+      "id": "S1:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.88482,
+        0.38482,
+        0.11518
+      ],
+      "id": "S1:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "矿物与氧化物",
+  "cell": {
+    "a": 5.4178,
+    "alpha": 90.0,
+    "b": 5.4178,
+    "beta": 90.0,
+    "c": 5.4178,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        5.4178,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.4178,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.4178
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P a -3",
+    "spaceGroup": "P a -3",
+    "spaceGroupNumber": 205,
+    "symmetryOperations": [
+      "x,y,z",
+      "z,x,y",
+      "y,z,x",
+      "x+1/2,y,-z+1/2",
+      "z+1/2,x,-y+1/2",
+      "y+1/2,z,-x+1/2",
+      "-x+1/2,y+1/2,z",
+      "-z+1/2,x+1/2,y",
+      "-y+1/2,z+1/2,x",
+      "-x,y+1/2,-z+1/2",
+      "-z,x+1/2,-y+1/2",
+      "-y,z+1/2,-x+1/2",
+      "-x,-y,-z",
+      "-z,-x,-y",
+      "-y,-z,-x",
+      "-x+1/2,-y,z+1/2",
+      "-z+1/2,-x,y+1/2",
+      "-y+1/2,-z,x+1/2",
+      "x+1/2,-y+1/2,-z",
+      "z+1/2,-x+1/2,-y",
+      "y+1/2,-z+1/2,-x",
+      "x,-y+1/2,z+1/2",
+      "z,-x+1/2,y+1/2",
+      "y,-z+1/2,x+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 159.02628244775198
+  },
+  "conceptId": "crystal-iron-disulfide-pyrite",
+  "conditions": {
+    "cellTemperatureK": 295.0,
+    "pressureKPa": null,
+    "temperatureK": 295.0
+  },
+  "connections": [],
+  "counts": {
+    "Fe": 4.0,
+    "S": 8.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "FeS2",
+  "hydrate": "anhydrous",
+  "id": "cod-7700358",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Iron disulfide pyrite",
+  "nameZh": "FeS₂ 黄铁矿",
+  "originalComposition": "Fe S2",
+  "phase": "黄铁矿 · P a -3",
+  "prototype": "黄铁矿",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Zu\\~niga-Puelles, E",
+      "Cardoso-Gil, R",
+      "Bobnar, M.",
+      "Veremchuk, I.",
+      "Himcinschi, C.",
+      "Hennig, C.",
+      "Kortus, J.",
+      "Heide, G.",
+      "Gumeniuk, R."
+    ],
+    "database": "COD",
+    "doi": "10.1039/c9dt01902b",
+    "inputSha256": "04583c2dd3c089133abb08d32a3b8f9fed7df1746deaa1cc8935d64c8ec380bf",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "04583c2dd3c089133abb08d32a3b8f9fed7df1746deaa1cc8935d64c8ec380bf",
+    "rawSha256": "04583c2dd3c089133abb08d32a3b8f9fed7df1746deaa1cc8935d64c8ec380bf",
+    "recordId": "7700358",
+    "reportedZ": 4.0,
+    "revision": "223779",
+    "title": "\n Structural stability and thermoelectric performance of high quality\n synthetic and natural pyrites (FeS<sub>2</sub>).",
+    "url": "https://www.crystallography.net/cod/7700358.html",
+    "year": "2019"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    107,
+    18
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

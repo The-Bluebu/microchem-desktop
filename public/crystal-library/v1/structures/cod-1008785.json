@@ -1,0 +1,367 @@
+{
+  "aliases": [
+    "尿素 CO(NH₂)₂",
+    "Urea",
+    "CH4N2O"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.5,
+        0.3328
+      ],
+      "id": "C1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5976
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.1418,
+        0.6418,
+        0.183
+      ],
+      "id": "N1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.2527,
+        0.7527,
+        0.2839
+      ],
+      "id": "H1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.1389,
+        0.6389,
+        -0.0306
+      ],
+      "id": "H2",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.5,
+        0.3328
+      ],
+      "id": "C1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.5,
+        0.0,
+        0.6672
+      ],
+      "id": "C1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5976
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.0,
+        0.4024
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.1418,
+        0.6418,
+        0.183
+      ],
+      "id": "N1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "N1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.3582,
+        0.1418,
+        0.817
+      ],
+      "id": "N1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "N1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.6418,
+        0.8582,
+        0.817
+      ],
+      "id": "N1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "N1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.8582,
+        0.3582,
+        0.183
+      ],
+      "id": "N1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "N1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.2473,
+        0.2527,
+        0.7161
+      ],
+      "id": "H1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.2527,
+        0.7527,
+        0.2839
+      ],
+      "id": "H1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.7473,
+        0.2473,
+        0.2839
+      ],
+      "id": "H1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.7527,
+        0.7473,
+        0.7161
+      ],
+      "id": "H1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.1389,
+        0.6389,
+        0.9694
+      ],
+      "id": "H2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.3611,
+        0.1389,
+        0.0306
+      ],
+      "id": "H2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.6389,
+        0.8611,
+        0.0306
+      ],
+      "id": "H2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.8611,
+        0.3611,
+        0.9694
+      ],
+      "id": "H2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "分子晶体",
+  "cell": {
+    "a": 5.645,
+    "alpha": 90.0,
+    "b": 5.645,
+    "beta": 90.0,
+    "c": 4.704,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        5.645,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.645,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        4.704
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P -4 21 m",
+    "spaceGroup": "P -4 21 m",
+    "spaceGroupNumber": 113,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x+1/2,y+1/2,-z",
+      "-x,-y,z",
+      "x+1/2,-y+1/2,-z",
+      "-y,x,-z",
+      "y+1/2,x+1/2,z",
+      "y,-x,-z",
+      "-y+1/2,-x+1/2,z"
+    ],
+    "unit": "angstrom",
+    "volume": 149.89778159999997
+  },
+  "conceptId": "crystal-urea",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": 293.0
+  },
+  "connections": [],
+  "counts": {
+    "C": 2.0,
+    "H": 8.0,
+    "N": 4.0,
+    "O": 2.0
+  },
+  "crystalSystem": "tetragonal",
+  "formula": "CH4N2O",
+  "hydrate": "无水",
+  "id": "cod-1008785",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+    "展示原始三维晶体排列；分子分组尚未验证。"
+  ],
+  "nameEn": "Urea",
+  "nameZh": "尿素 CO(NH₂)₂",
+  "originalComposition": "C H4 N2 O",
+  "phase": "无水 · P -4 21 m",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Guth, H",
+      "Heger, G",
+      "Klein, S",
+      "Treutmann, W",
+      "Scheringer, C"
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "11854deefdfc9de438523c06fb7e2281ddb6a0e1690dd05d8e40a18cabadc4a0",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "11854deefdfc9de438523c06fb7e2281ddb6a0e1690dd05d8e40a18cabadc4a0",
+    "rawSha256": "11854deefdfc9de438523c06fb7e2281ddb6a0e1690dd05d8e40a18cabadc4a0",
+    "recordId": "1008785",
+    "reportedZ": 2.0,
+    "revision": "301771",
+    "title": "\nStrukturverfeinerung von Harnstoff mit Neutronenbeugungsdaten bei 60,\n123, 293 K und X-N- und X-X (1S2)-Synthesen bei etwa 100 K",
+    "url": "https://www.crystallography.net/cod/1008785.html",
+    "year": "1980"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    160
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

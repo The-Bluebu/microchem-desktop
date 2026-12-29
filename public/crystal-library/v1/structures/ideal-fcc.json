@@ -1,0 +1,133 @@
+{
+  "aliases": [
+    "面心立方（FCC）",
+    "Face-centered cubic",
+    "A"
+  ],
+  "asymmetricUnit": [],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "A",
+      "fractional": [
+        0,
+        0,
+        0
+      ],
+      "id": "a:0",
+      "occupancy": 1,
+      "sourceSiteId": "a:0"
+    },
+    {
+      "disorderGroup": null,
+      "element": "A",
+      "fractional": [
+        0,
+        0.5,
+        0.5
+      ],
+      "id": "a:1",
+      "occupancy": 1,
+      "sourceSiteId": "a:1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "A",
+      "fractional": [
+        0.5,
+        0,
+        0.5
+      ],
+      "id": "a:2",
+      "occupancy": 1,
+      "sourceSiteId": "a:2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "A",
+      "fractional": [
+        0.5,
+        0.5,
+        0
+      ],
+      "id": "a:3",
+      "occupancy": 1,
+      "sourceSiteId": "a:3"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "抽象母结构",
+  "cell": {
+    "a": 1,
+    "alpha": 90,
+    "b": 1,
+    "beta": 90,
+    "c": 1,
+    "convention": "conventional",
+    "gamma": 90,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "origin": "explicit ideal basis",
+    "setting": "F m -3 m",
+    "spaceGroup": "F m -3 m",
+    "spaceGroupNumber": 225,
+    "symmetryOperations": [],
+    "unit": "normalized",
+    "volume": 1.0
+  },
+  "conceptId": "crystal-face-centered-cubic",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "A": 4
+  },
+  "crystalSystem": "cubic",
+  "formula": "A",
+  "hydrate": "unknown",
+  "id": "ideal-fcc",
+  "limits": [
+    "归一化理想母结构，A 为抽象粒子；不是实验材料。"
+  ],
+  "nameEn": "Face-centered cubic",
+  "nameZh": "面心立方（FCC）",
+  "originalComposition": "A",
+  "phase": "FCC",
+  "prototype": "FCC",
+  "schemaVersion": "1.0.0",
+  "source": null,
+  "sourceKind": "ideal",
+  "sourceNumbers": [
+    28
+  ],
+  "validation": "ideal",
+  "z": null
+}

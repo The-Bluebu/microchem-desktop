@@ -1,0 +1,49 @@
+.rx-amphoteric {
+  --amphoteric-border: #c9dfdd;
+  display: grid;
+  gap: 12px;
+  margin-top: 10px;
+}
+.rx-amphoteric .rx-amphoteric-head h2 { font-size: 24px; color: #193a42; }
+.rx-amphoteric-head p, .rx-amphoteric-footer p { color: #42636b; }
+.rx-amphoteric-card {
+  background: #fff;
+  border: 1px solid var(--amphoteric-border);
+  border-radius: 8px;
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  min-width: 0;
+  padding: 10px 12px;
+}
+.rx-amphoteric-options label { align-items: center; display: flex; gap: 5px; flex-wrap: wrap; }
+.rx-amphoteric-options input[type='range'] { width: min(160px, 42vw); }
+.rx-amphoteric-options output { min-width: 4ch; text-align: right; font-variant-numeric: tabular-nums; }
+.rx-amphoteric-stage canvas { display: block; width: 100%; height: auto; }
+.rx-amphoteric-playbar label { align-items: center; display: flex; gap: 6px; flex: 1 1 205px; min-width: 0; }
+.rx-amphoteric-playbar input { flex: 1 1 90px; min-width: 35px; }
+.rx-amphoteric-playbar output { min-width: 4ch; text-align: right; font-variant-numeric: tabular-nums; }
+.rx-amphoteric-panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(277px, 100%), 1fr));
+  gap: 12px;
+}
+.rx-amphoteric-card dl { margin: 0; }
+.rx-amphoteric-card dl div {
+  border-top: 1px solid #e0eaea;
+  display: flex;
+  justify-content: space-between;
+  font-variant-numeric: tabular-nums;
+  gap: 6px;
+  padding: 5px 0;
+}
+.rx-amphoteric-card dd { margin: 0; font-weight: 650; text-align: right; }
+.rx-amphoteric-card .rx-amphoteric-formula { background: #edf5f5; border-radius: 4px; padding: 6px; overflow-wrap: anywhere; }
+.rx-amphoteric-card summary { cursor: pointer; font-weight: 650; }
+.rx-amphoteric-card details > p:first-of-type { margin-top: 5px; }
+.rx-amphoteric-footer ol { padding-inline-start: 22px; margin: 0; }
+.rx-amphoteric-footer li + li { margin-top: 4px; }
+@media (max-width: 650px) {
+  .rx-amphoteric-stage { padding-inline: 5px; }
+  .rx-amphoteric-stage .rx-actions { padding-inline: 4px; }
+}

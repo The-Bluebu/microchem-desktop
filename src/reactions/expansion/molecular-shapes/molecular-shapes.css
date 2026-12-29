@@ -1,0 +1,30 @@
+.rx-molecular-shapes .rx-molecule-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(0, 1.8fr) minmax(13rem, 1fr);
+}
+
+.rx-molecule-viewport {
+  min-width: 0;
+  width: 100%;
+  height: clamp(17rem, 38vh, 25rem);
+  position: relative;
+  overflow: hidden;
+  border-radius: .6rem;
+  border: 1px solid #c2d7d1;
+  background: #edf4f1;
+}
+
+.rx-molecule-viewport[aria-hidden='true'] { display: none; }
+.rx-molecular-shapes .rx-molecule-camera { margin-top: .5rem; }
+.rx-molecular-shapes .rx-molecule-lesson { border-top: 1px solid #c2d7d1; padding-top: .8rem; }
+.rx-molecular-shapes .rx-molecule-lesson p { margin: .6rem 0; }
+.rx-molecule-results { max-width: 100%; overflow-x: auto; margin: .5rem 0; }
+.rx-molecule-results table { border-collapse: collapse; text-align: left; width: 100%; }
+.rx-molecule-results caption { text-align: left; padding: .5rem 0; }
+.rx-molecule-results th, .rx-molecule-results td { padding: .5rem .6rem; border-bottom: 1px solid #d4e0dd; vertical-align: top; }
+.rx-molecule-results thead th { background: #edf4f1; }
+
+@media (max-width: 680px) {
+  .rx-molecular-shapes .rx-molecule-grid { grid-template-columns: minmax(0, 1fr); }
+}

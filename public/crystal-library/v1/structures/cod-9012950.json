@@ -1,0 +1,164 @@
+{
+  "aliases": [
+    "Co 六方最密堆积",
+    "Cobalt",
+    "Co"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Co",
+      "fractional": [
+        0.33333,
+        0.66667,
+        0.25
+      ],
+      "id": "Co",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Co",
+      "fractional": [
+        0.33333,
+        0.66667,
+        0.25
+      ],
+      "id": "Co:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Co"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Co",
+      "fractional": [
+        0.66667,
+        0.33334,
+        0.75
+      ],
+      "id": "Co:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Co"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "金属晶体",
+  "cell": {
+    "a": 2.5054,
+    "alpha": 90.0,
+    "b": 2.5054,
+    "beta": 90.0,
+    "c": 4.0893,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        2.5054,
+        -1.2527,
+        0.0
+      ],
+      [
+        0.0,
+        2.169740046642,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        4.0893
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 63/m m c",
+    "spaceGroup": "P 63/m m c",
+    "spaceGroupNumber": 194,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,-x+y,z+1/2",
+      "x,x-y,-z+1/2",
+      "-x+y,-x,-z+1/2",
+      "x-y,x,z+1/2",
+      "-y,-x,z",
+      "y,x,-z",
+      "y,-x+y,-z",
+      "-y,x-y,z",
+      "x-y,-y,z+1/2",
+      "-x+y,y,-z+1/2",
+      "x,y,-z+1/2",
+      "-x,-y,z+1/2",
+      "x,x-y,z",
+      "-x,-x+y,-z",
+      "x-y,x,-z",
+      "-x+y,-x,z",
+      "y,x,z+1/2",
+      "-y,-x,-z+1/2",
+      "-y,x-y,-z+1/2",
+      "y,-x+y,z+1/2",
+      "-x+y,y,z",
+      "x-y,-y,-z",
+      "-x,-y,-z"
+    ],
+    "unit": "angstrom",
+    "volume": 22.229707608880798
+  },
+  "conceptId": "crystal-cobalt",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": 291.15
+  },
+  "connections": [],
+  "counts": {
+    "Co": 2.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "Co",
+  "hydrate": "anhydrous",
+  "id": "cod-9012950",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Cobalt",
+  "nameZh": "Co 六方最密堆积",
+  "originalComposition": "Co",
+  "phase": "HCP · P 63/m m c",
+  "prototype": "HCP",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Owen, E. A.",
+      "Madoc Jones, D."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "153e3db15b8dbfc1ec576fc12cabbbe3ed34ea21ce51e09012ed87a0afe61794",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "153e3db15b8dbfc1ec576fc12cabbbe3ed34ea21ce51e09012ed87a0afe61794",
+    "rawSha256": "153e3db15b8dbfc1ec576fc12cabbbe3ed34ea21ce51e09012ed87a0afe61794",
+    "recordId": "9012950",
+    "reportedZ": 2.0,
+    "revision": "291877",
+    "title": "\n Effect of grain size on the crystal structure of cobalt\n Sample: at T = 18 C\n Note: quenched from above 450 C",
+    "url": "https://www.crystallography.net/cod/9012950.html",
+    "year": "1954"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    204
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

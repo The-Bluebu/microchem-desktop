@@ -1,0 +1,18 @@
+.carbon-boundary-ledger {
+  max-width: 100%;
+  overflow: auto;
+}
+
+.carbon-boundary-ledger table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .88rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.carbon-boundary-ledger :is(th, td) {
+  padding: .38rem .5rem;
+  border-block-end: 1px solid var(--chart-border);
+  text-align: start;
+  white-space: nowrap;
+}

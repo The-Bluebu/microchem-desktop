@@ -1,0 +1,167 @@
+{
+  "aliases": [
+    "α-Ti 六方最密堆积",
+    "Titanium alpha",
+    "Ti"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Ti",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.25
+      ],
+      "id": "Ti1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Ti",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.25
+      ],
+      "id": "Ti1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ti1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ti",
+      "fractional": [
+        0.6666,
+        0.3333,
+        0.75
+      ],
+      "id": "Ti1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ti1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "金属晶体",
+  "cell": {
+    "a": 2.9064,
+    "alpha": 90.0,
+    "b": 2.9064,
+    "beta": 90.0,
+    "c": 4.6667,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        2.9064,
+        -1.4532,
+        0.0
+      ],
+      [
+        0.0,
+        2.517016233559,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        4.6667
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 63/m m c",
+    "spaceGroup": "P 63/m m c",
+    "spaceGroupNumber": 194,
+    "symmetryOperations": [
+      "x,y,z",
+      "x-y,x,z+1/2",
+      "-y,x-y,z",
+      "-x,-y,z+1/2",
+      "-x+y,-x,z",
+      "y,-x+y,z+1/2",
+      "-y,-x,-z+1/2",
+      "x-y,-y,-z",
+      "x,x-y,-z+1/2",
+      "y,x,-z",
+      "-x+y,y,-z+1/2",
+      "-x,-x+y,-z",
+      "-x,-y,-z",
+      "-x+y,-x,-z-1/2",
+      "y,-x+y,-z",
+      "x,y,-z-1/2",
+      "x-y,x,-z",
+      "-y,x-y,-z-1/2",
+      "y,x,z-1/2",
+      "-x+y,y,z",
+      "-x,-x+y,z-1/2",
+      "-y,-x,z",
+      "x-y,-y,z-1/2",
+      "x,x-y,z"
+    ],
+    "unit": "angstrom",
+    "volume": 34.139038427541394
+  },
+  "conceptId": "crystal-titanium-alpha",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Ti": 2.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "Ti",
+  "hydrate": "anhydrous",
+  "id": "cod-1532765",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Titanium alpha",
+  "nameZh": "α-Ti 六方最密堆积",
+  "originalComposition": "Ti",
+  "phase": "HCP · P 63/m m c",
+  "prototype": "HCP",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Novoselova, T.",
+      "Malinov, S.",
+      "Sha, W.",
+      "Zhecheva, A."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "44036bc7c4b1dfd317676de9f9870d662c799b0fab44af5cfbfa037620ebc650",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "44036bc7c4b1dfd317676de9f9870d662c799b0fab44af5cfbfa037620ebc650",
+    "rawSha256": "44036bc7c4b1dfd317676de9f9870d662c799b0fab44af5cfbfa037620ebc650",
+    "recordId": "1532765",
+    "reportedZ": 2.0,
+    "revision": "211196",
+    "title": "\n High-temperature synchrotron X-ray diffraction study of phases in a gamma\n Ti Al alloy",
+    "url": "https://www.crystallography.net/cod/1532765.html",
+    "year": "2004"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    203
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

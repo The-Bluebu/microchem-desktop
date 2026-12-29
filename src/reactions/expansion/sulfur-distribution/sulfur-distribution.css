@@ -1,0 +1,36 @@
+.sulfur-partition-lanes {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.sulfur-partition-lanes h3 {
+  margin-bottom: 0.25rem;
+}
+
+.sulfur-partition-bar {
+  display: flex;
+  min-height: 1rem;
+  overflow: hidden;
+  border-radius: 0.25rem;
+  outline: 1px solid #718b83;
+}
+
+.sulfur-partition-bar span {
+  background: var(--sulfur-phase);
+}
+
+.sulfur-partition-reading {
+  border-inline-start: 0.25rem solid var(--sulfur-phase);
+}
+
+.sulfur-partition-lanes [data-species="0"],
+.sulfur-partition-reading[data-species="0"] { --sulfur-phase: #08766d; }
+
+.sulfur-partition-lanes [data-species="1"],
+.sulfur-partition-reading[data-species="1"] { --sulfur-phase: #405988; }
+
+.sulfur-partition-lanes [data-species="2"],
+.sulfur-partition-reading[data-species="2"] { --sulfur-phase: #a4442b; }
+
+.sulfur-partition-lanes [data-species="3"],
+.sulfur-partition-reading[data-species="3"] { --sulfur-phase: #764b87; }

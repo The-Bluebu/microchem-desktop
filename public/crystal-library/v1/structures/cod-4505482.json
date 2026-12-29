@@ -1,0 +1,322 @@
+{
+  "aliases": [
+    "LiCoO₂",
+    "Lithium cobalt oxide",
+    "LiCoO2"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Li1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Co",
+      "fractional": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "id": "Co1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.0,
+        0.2397
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Li1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.666666667
+      ],
+      "id": "Li1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.333333333
+      ],
+      "id": "Li1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Co",
+      "fractional": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "id": "Co1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Co1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Co",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.166666667
+      ],
+      "id": "Co1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Co1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Co",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.833333333
+      ],
+      "id": "Co1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Co1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.0,
+        0.2397
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.0,
+        0.7603
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.426966667
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.906366667
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.093633333
+      ],
+      "id": "O1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.573033333
+      ],
+      "id": "O1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "功能材料",
+  "cell": {
+    "a": 2.815,
+    "alpha": 90.0,
+    "b": 2.815,
+    "beta": 90.0,
+    "c": 14.0516,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        2.815,
+        -1.4075,
+        0.0
+      ],
+      [
+        0.0,
+        2.437861511653,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        14.0516
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "R -3 m:H",
+    "spaceGroup": "R -3 m:H",
+    "spaceGroupNumber": 166,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y,x-y,z",
+      "-x+y,-x,z",
+      "y,x,-z",
+      "x-y,-y,-z",
+      "-x,-x+y,-z",
+      "x+2/3,y+1/3,z+1/3",
+      "-y+2/3,x-y+1/3,z+1/3",
+      "-x+y+2/3,-x+1/3,z+1/3",
+      "y+2/3,x+1/3,-z+1/3",
+      "x-y+2/3,-y+1/3,-z+1/3",
+      "-x+2/3,-x+y+1/3,-z+1/3",
+      "x+1/3,y+2/3,z+2/3",
+      "-y+1/3,x-y+2/3,z+2/3",
+      "-x+y+1/3,-x+2/3,z+2/3",
+      "y+1/3,x+2/3,-z+2/3",
+      "x-y+1/3,-y+2/3,-z+2/3",
+      "-x+1/3,-x+y+2/3,-z+2/3",
+      "-x,-y,-z",
+      "y,-x+y,-z",
+      "x-y,x,-z",
+      "-y,-x,z",
+      "-x+y,y,z",
+      "x,x-y,z",
+      "-x+2/3,-y+1/3,-z+1/3",
+      "y+2/3,-x+y+1/3,-z+1/3",
+      "x-y+2/3,x+1/3,-z+1/3",
+      "-y+2/3,-x+1/3,z+1/3",
+      "-x+y+2/3,y+1/3,z+1/3",
+      "x+2/3,x-y+1/3,z+1/3",
+      "-x+1/3,-y+2/3,-z+2/3",
+      "y+1/3,-x+y+2/3,-z+2/3",
+      "x-y+1/3,x+2/3,-z+2/3",
+      "-y+1/3,-x+2/3,z+2/3",
+      "-x+y+1/3,y+2/3,z+2/3",
+      "x+1/3,x-y+2/3,z+2/3"
+    ],
+    "unit": "angstrom",
+    "volume": 96.43023131026611
+  },
+  "conceptId": "crystal-lithium-cobalt-oxide",
+  "conditions": {
+    "cellTemperatureK": 298.0,
+    "pressureKPa": null,
+    "temperatureK": 298.0
+  },
+  "connections": [],
+  "counts": {
+    "Co": 3.0,
+    "Li": 3.0,
+    "O": 6.0
+  },
+  "crystalSystem": "trigonal",
+  "formula": "LiCoO2",
+  "hydrate": "anhydrous",
+  "id": "cod-4505482",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Lithium cobalt oxide",
+  "nameZh": "LiCoO₂",
+  "originalComposition": "Co Li O2",
+  "phase": "代表晶型 · R -3 m:H",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Lin, Qiyin",
+      "Li, Qing&#x2019;an",
+      "Gray, Kenneth E.",
+      "Mitchell, John F."
+    ],
+    "database": "COD",
+    "doi": "10.1021/cg201238n",
+    "inputSha256": "7a92d8ebb48ece49d3fb01d6dd934e241b7c37c6f76384cc1d74fe3fb0efbb36",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "7a92d8ebb48ece49d3fb01d6dd934e241b7c37c6f76384cc1d74fe3fb0efbb36",
+    "rawSha256": "7a92d8ebb48ece49d3fb01d6dd934e241b7c37c6f76384cc1d74fe3fb0efbb36",
+    "recordId": "4505482",
+    "reportedZ": 3.0,
+    "revision": "179589",
+    "title": "\n Vapor Growth and Chemical Delithiation of Stoichiometric LiCoO2Crystals",
+    "url": "https://www.crystallography.net/cod/4505482.html",
+    "year": "2012"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    143
+  ],
+  "validation": "validated",
+  "z": 3.0
+}

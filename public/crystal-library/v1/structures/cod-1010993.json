@@ -1,0 +1,225 @@
+{
+  "aliases": [
+    "MoS₂",
+    "Molybdenum disulfide molybdenite",
+    "MoS2"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Mo",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.25
+      ],
+      "id": "Mo1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.621
+      ],
+      "id": "S1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Mo",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.25
+      ],
+      "id": "Mo1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mo1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mo",
+      "fractional": [
+        0.6667,
+        0.3333,
+        0.75
+      ],
+      "id": "Mo1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mo1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.621
+      ],
+      "id": "S1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.879
+      ],
+      "id": "S1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.6667,
+        0.3333,
+        0.121
+      ],
+      "id": "S1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.6667,
+        0.3333,
+        0.379
+      ],
+      "id": "S1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "矿物与氧化物",
+  "cell": {
+    "a": 3.15,
+    "alpha": 90.0,
+    "b": 3.15,
+    "beta": 90.0,
+    "c": 12.3,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        3.15,
+        -1.575,
+        0.0
+      ],
+      [
+        0.0,
+        2.727980021921,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        12.3
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 63/m m c",
+    "spaceGroup": "P 63/m m c",
+    "spaceGroupNumber": 194,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y,x-y,z",
+      "-x+y,-x,z",
+      "-y,-x,z",
+      "-x+y,y,z",
+      "x,x-y,z",
+      "-x,-y,-z",
+      "y,-x+y,-z",
+      "x-y,x,-z",
+      "y,x,-z",
+      "x-y,-y,-z",
+      "-x,-x+y,-z",
+      "-x,-y,z+1/2",
+      "y,-x+y,z+1/2",
+      "x-y,x,z+1/2",
+      "y,x,z+1/2",
+      "x-y,-y,z+1/2",
+      "-x,-x+y,z+1/2",
+      "x,y,-z+1/2",
+      "-y,x-y,-z+1/2",
+      "-x+y,-x,-z+1/2",
+      "-y,-x,-z+1/2",
+      "-x+y,y,-z+1/2",
+      "x,x-y,-z+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 105.69558594932846
+  },
+  "conceptId": "crystal-molybdenum-disulfide-molybdenite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Mo": 2.0,
+    "S": 4.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "MoS2",
+  "hydrate": "anhydrous",
+  "id": "cod-1010993",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Molybdenum disulfide molybdenite",
+  "nameZh": "MoS₂",
+  "originalComposition": "Mo S2",
+  "phase": "代表晶型 · P 63/m m c",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Dickinson, R G",
+      "Pauling, L"
+    ],
+    "database": "COD",
+    "doi": "10.1021/ja01659a020",
+    "inputSha256": "75029015f57c789ecad38e92397662034fbc725c4a86474c2d22b53f7a9da48b",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "75029015f57c789ecad38e92397662034fbc725c4a86474c2d22b53f7a9da48b",
+    "rawSha256": "75029015f57c789ecad38e92397662034fbc725c4a86474c2d22b53f7a9da48b",
+    "recordId": "1010993",
+    "reportedZ": 2.0,
+    "revision": "130149",
+    "title": "The Crystal Structure of Molybdenite",
+    "url": "https://www.crystallography.net/cod/1010993.html",
+    "year": "1923"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    109
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

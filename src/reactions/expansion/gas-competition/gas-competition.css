@@ -1,0 +1,26 @@
+.gas-competition-workbench .chemistry-chart-choices button[aria-pressed="true"]:not(:disabled) {
+  color: #fff;
+  background: var(--chart-accent);
+  border-color: var(--chart-accent);
+}
+
+.gas-competition-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.gas-competition-table th,
+.gas-competition-table td {
+  padding: .42rem .55rem;
+  border-bottom: 1px solid var(--chart-border);
+}
+
+.gas-competition-table thead th {
+  background: color-mix(in srgb, var(--chart-accent) 8%, var(--chart-paper));
+}
+
+.gas-competition-table tbody th {
+  font-weight: 500;
+}

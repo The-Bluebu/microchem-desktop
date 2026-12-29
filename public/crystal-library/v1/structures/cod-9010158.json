@@ -1,0 +1,330 @@
+{
+  "aliases": [
+    "6H-SiC",
+    "Silicon carbide moissanite 6H",
+    "SiC"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Si1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.33333,
+        0.66667,
+        0.1664
+      ],
+      "id": "Si2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.66667,
+        0.33333,
+        0.3329
+      ],
+      "id": "Si3",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.33333,
+        0.66667,
+        0.0412
+      ],
+      "id": "C1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.66667,
+        0.33333,
+        0.208
+      ],
+      "id": "C2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.0,
+        0.3746
+      ],
+      "id": "C3",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Si1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "id": "Si1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.33333,
+        0.66667,
+        0.1664
+      ],
+      "id": "Si2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.66667,
+        0.33334,
+        0.6664
+      ],
+      "id": "Si2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.33333,
+        0.66666,
+        0.8329
+      ],
+      "id": "Si3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.66667,
+        0.33333,
+        0.3329
+      ],
+      "id": "Si3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.33333,
+        0.66667,
+        0.0412
+      ],
+      "id": "C1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.66667,
+        0.33334,
+        0.5412
+      ],
+      "id": "C1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.33333,
+        0.66666,
+        0.708
+      ],
+      "id": "C2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.66667,
+        0.33333,
+        0.208
+      ],
+      "id": "C2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.0,
+        0.3746
+      ],
+      "id": "C3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.0,
+        0.8746
+      ],
+      "id": "C3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 3.081,
+    "alpha": 90.0,
+    "b": 3.081,
+    "beta": 90.0,
+    "c": 15.1248,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        3.081,
+        -1.5405,
+        0.0
+      ],
+      [
+        0.0,
+        2.66822426906,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        15.1248
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 63 m c",
+    "spaceGroup": "P 63 m c",
+    "spaceGroupNumber": 186,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,-x+y,z+1/2",
+      "x-y,x,z+1/2",
+      "-y,-x,z",
+      "-y,x-y,z",
+      "x-y,-y,z+1/2",
+      "-x,-y,z+1/2",
+      "x,x-y,z",
+      "-x+y,-x,z",
+      "y,x,z+1/2",
+      "y,-x+y,z+1/2",
+      "-x+y,y,z"
+    ],
+    "unit": "angstrom",
+    "volume": 124.33794030642834
+  },
+  "conceptId": "crystal-silicon-carbide-moissanite-6h",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "C": 6.0,
+    "Si": 6.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "SiC",
+  "hydrate": "anhydrous",
+  "id": "cod-9010158",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Silicon carbide moissanite 6H",
+  "nameZh": "6H-SiC",
+  "originalComposition": "C Si",
+  "phase": "6H · P 63 m c",
+  "prototype": "6H",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Capitani, G. C.",
+      "Di Pierro, S.",
+      "Tempesta, G."
+    ],
+    "database": "COD",
+    "doi": "10.2138/am.2007.2346",
+    "inputSha256": "c674f9e3dfe06b65e68144b5c0c3fa05483e6e4998b4479298d8a5398aded5b5",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "c674f9e3dfe06b65e68144b5c0c3fa05483e6e4998b4479298d8a5398aded5b5",
+    "rawSha256": "c674f9e3dfe06b65e68144b5c0c3fa05483e6e4998b4479298d8a5398aded5b5",
+    "recordId": "9010158",
+    "reportedZ": 6.0,
+    "revision": "303136",
+    "title": "\n The 6H-SiC structure model: Further refinement from SCXRD data from a\n terrestrial moissanite",
+    "url": "https://www.crystallography.net/cod/9010158.html",
+    "year": "2007"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    81
+  ],
+  "validation": "validated",
+  "z": 6.0
+}

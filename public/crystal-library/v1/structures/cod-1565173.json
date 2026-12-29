@@ -1,0 +1,400 @@
+{
+  "aliases": [
+    "NH₄NO₃",
+    "Ammonium nitrate",
+    "NH4NO3"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.75,
+        0.7647
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.25,
+        0.75,
+        0.5074
+      ],
+      "id": "N1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.5638,
+        0.3838
+      ],
+      "id": "O2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.25,
+        0.25,
+        -0.084
+      ],
+      "id": "N2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.139,
+        0.25,
+        0.023
+      ],
+      "id": "H1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.25,
+        0.381,
+        -0.183
+      ],
+      "id": "H2",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.75,
+        0.7647
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.25,
+        0.2353
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.25,
+        0.75,
+        0.5074
+      ],
+      "id": "N1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "N1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.75,
+        0.25,
+        0.4926
+      ],
+      "id": "N1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "N1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.5638,
+        0.3838
+      ],
+      "id": "O2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.9362,
+        0.3838
+      ],
+      "id": "O2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.0638,
+        0.6162
+      ],
+      "id": "O2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.4362,
+        0.6162
+      ],
+      "id": "O2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.25,
+        0.25,
+        0.916
+      ],
+      "id": "N2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "N2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.75,
+        0.75,
+        0.084
+      ],
+      "id": "N2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "N2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.139,
+        0.25,
+        0.023
+      ],
+      "id": "H1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.361,
+        0.25,
+        0.023
+      ],
+      "id": "H1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.639,
+        0.75,
+        0.977
+      ],
+      "id": "H1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.861,
+        0.75,
+        0.977
+      ],
+      "id": "H1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.25,
+        0.119,
+        0.817
+      ],
+      "id": "H2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.25,
+        0.381,
+        0.817
+      ],
+      "id": "H2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.75,
+        0.619,
+        0.183
+      ],
+      "id": "H2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.75,
+        0.881,
+        0.183
+      ],
+      "id": "H2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "离子晶体",
+  "cell": {
+    "a": 5.446,
+    "alpha": 90.0,
+    "b": 5.7605,
+    "beta": 90.0,
+    "c": 4.9406,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        5.446,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.7605,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        4.9406
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P m m n:2",
+    "spaceGroup": "P m m n:2",
+    "spaceGroupNumber": 59,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x+1/2,-y+1/2,z",
+      "-x,y+1/2,-z",
+      "x+1/2,-y,-z",
+      "-x,-y,-z",
+      "x-1/2,y-1/2,-z",
+      "x,-y-1/2,z",
+      "-x-1/2,y,z"
+    ],
+    "unit": "angstrom",
+    "volume": 154.9949370298
+  },
+  "conceptId": "crystal-ammonium-nitrate",
+  "conditions": {
+    "cellTemperatureK": 296.0,
+    "pressureKPa": null,
+    "temperatureK": 296.0
+  },
+  "connections": [],
+  "counts": {
+    "H": 8.0,
+    "N": 4.0,
+    "O": 6.0
+  },
+  "crystalSystem": "orthorhombic",
+  "formula": "NH4NO3",
+  "hydrate": "anhydrous",
+  "id": "cod-1565173",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Ammonium nitrate",
+  "nameZh": "NH₄NO₃",
+  "originalComposition": "H4 N2 O3",
+  "phase": "代表晶型 · P m m n:2",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Nesterova, Oksana V.",
+      "Kuznetsov, Maxim L.",
+      "Pombeiro, Armando J. L.",
+      "Shul'pin, Georgiy B.",
+      "Nesterov, Dmytro S."
+    ],
+    "database": "COD",
+    "doi": "10.1039/D1CY01991K",
+    "inputSha256": "5d691c9b610d2b23f38cfe44a8a1a9f39dce95c16dbcd9a1461864a0b37328f0",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "5d691c9b610d2b23f38cfe44a8a1a9f39dce95c16dbcd9a1461864a0b37328f0",
+    "rawSha256": "5d691c9b610d2b23f38cfe44a8a1a9f39dce95c16dbcd9a1461864a0b37328f0",
+    "recordId": "1565173",
+    "reportedZ": 2.0,
+    "revision": "272555",
+    "title": "\n Homogeneous oxidation of C--H bonds with m-CPBA catalysed by a Co/Fe\n system: mechanistic insights from the point of view of the oxidant",
+    "url": "https://www.crystallography.net/cod/1565173.html",
+    "year": "2022"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    61
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

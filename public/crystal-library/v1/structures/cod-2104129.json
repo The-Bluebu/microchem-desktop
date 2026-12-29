@@ -1,0 +1,536 @@
+{
+  "aliases": [
+    "LaNiO₃",
+    "Lanthanum nickelate",
+    "LaNiO3"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "La",
+      "fractional": [
+        0.0,
+        0.0,
+        0.25
+      ],
+      "id": "La",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ni",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Ni",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5501,
+        0.0,
+        0.25
+      ],
+      "id": "O",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "La",
+      "fractional": [
+        0.0,
+        0.0,
+        0.25
+      ],
+      "id": "La:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "La"
+    },
+    {
+      "disorderGroup": null,
+      "element": "La",
+      "fractional": [
+        0.0,
+        0.0,
+        0.75
+      ],
+      "id": "La:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "La"
+    },
+    {
+      "disorderGroup": null,
+      "element": "La",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.416666667
+      ],
+      "id": "La:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "La"
+    },
+    {
+      "disorderGroup": null,
+      "element": "La",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.916666667
+      ],
+      "id": "La:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "La"
+    },
+    {
+      "disorderGroup": null,
+      "element": "La",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.083333333
+      ],
+      "id": "La:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "La"
+    },
+    {
+      "disorderGroup": null,
+      "element": "La",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.583333333
+      ],
+      "id": "La:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "La"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ni",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Ni:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ni"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ni",
+      "fractional": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "id": "Ni:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ni"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ni",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.166666667
+      ],
+      "id": "Ni:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ni"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ni",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.666666667
+      ],
+      "id": "Ni:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ni"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ni",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.333333333
+      ],
+      "id": "Ni:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ni"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ni",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.833333333
+      ],
+      "id": "Ni:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ni"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.4499,
+        0.75
+      ],
+      "id": "O:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.5501,
+        0.25
+      ],
+      "id": "O:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.116566667,
+        0.333333333,
+        0.083333333
+      ],
+      "id": "O:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.116566667,
+        0.783233333,
+        0.583333333
+      ],
+      "id": "O:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.216766667,
+        0.333333333,
+        0.583333333
+      ],
+      "id": "O:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.216766667,
+        0.883433333,
+        0.083333333
+      ],
+      "id": "O:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.333333333,
+        0.116566667,
+        0.416666667
+      ],
+      "id": "O:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.333333333,
+        0.216766667,
+        0.916666667
+      ],
+      "id": "O:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4499,
+        0.0,
+        0.75
+      ],
+      "id": "O:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4499,
+        0.4499,
+        0.25
+      ],
+      "id": "O:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5501,
+        0.0,
+        0.25
+      ],
+      "id": "O:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5501,
+        0.5501,
+        0.75
+      ],
+      "id": "O:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.666666667,
+        0.783233333,
+        0.083333333
+      ],
+      "id": "O:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.666666667,
+        0.883433333,
+        0.583333333
+      ],
+      "id": "O:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.783233333,
+        0.116566667,
+        0.916666667
+      ],
+      "id": "O:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.783233333,
+        0.666666667,
+        0.416666667
+      ],
+      "id": "O:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.883433333,
+        0.216766667,
+        0.416666667
+      ],
+      "id": "O:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.883433333,
+        0.666666667,
+        0.916666667
+      ],
+      "id": "O:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "功能材料",
+  "cell": {
+    "a": 5.4561,
+    "alpha": 90.0,
+    "b": 5.4561,
+    "beta": 90.0,
+    "c": 13.1432,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        5.4561,
+        -2.72805,
+        0.0
+      ],
+      [
+        0.0,
+        4.725121205588,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        13.1432
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "R -3 c:H",
+    "spaceGroup": "R -3 c:H",
+    "spaceGroupNumber": 167,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y,x-y,z",
+      "-x+y,-x,z",
+      "y,x,-z+1/2",
+      "-x,-x+y,-z+1/2",
+      "x-y,-y,-z+1/2",
+      "-x,-y,-z",
+      "y,-x+y,-z",
+      "x-y,x,-z",
+      "-y,-x,z-1/2",
+      "x,x-y,z-1/2",
+      "-x+y,y,z-1/2",
+      "x+2/3,y+1/3,z+1/3",
+      "-y+2/3,x-y+1/3,z+1/3",
+      "-x+y+2/3,-x+1/3,z+1/3",
+      "y+2/3,x+1/3,-z+5/6",
+      "-x+2/3,-x+y+1/3,-z+5/6",
+      "x-y+2/3,-y+1/3,-z+5/6",
+      "-x+2/3,-y+1/3,-z+1/3",
+      "y+2/3,-x+y+1/3,-z+1/3",
+      "x-y+2/3,x+1/3,-z+1/3",
+      "-y+2/3,-x+1/3,z-1/6",
+      "x+2/3,x-y+1/3,z-1/6",
+      "-x+y+2/3,y+1/3,z-1/6",
+      "x+1/3,y+2/3,z+2/3",
+      "-y+1/3,x-y+2/3,z+2/3",
+      "-x+y+1/3,-x+2/3,z+2/3",
+      "y+1/3,x+2/3,-z+7/6",
+      "-x+1/3,-x+y+2/3,-z+7/6",
+      "x-y+1/3,-y+2/3,-z+7/6",
+      "-x+1/3,-y+2/3,-z+2/3",
+      "y+1/3,-x+y+2/3,-z+2/3",
+      "x-y+1/3,x+2/3,-z+2/3",
+      "-y+1/3,-x+2/3,z+1/6",
+      "x+1/3,x-y+2/3,z+1/6",
+      "-x+y+1/3,y+2/3,z+1/6"
+    ],
+    "unit": "angstrom",
+    "volume": 338.8413406090974
+  },
+  "conceptId": "crystal-lanthanum-nickelate",
+  "conditions": {
+    "cellTemperatureK": 298.0,
+    "pressureKPa": null,
+    "temperatureK": 298.0
+  },
+  "connections": [],
+  "counts": {
+    "La": 6.0,
+    "Ni": 6.0,
+    "O": 18.0
+  },
+  "crystalSystem": "trigonal",
+  "formula": "LaNiO3",
+  "hydrate": "anhydrous",
+  "id": "cod-2104129",
+  "limits": [
+    "来源报告 Z=2 与展开计数不一致，已保留原值；可用 Z 设为未知，不用于统计。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Lanthanum nickelate",
+  "nameZh": "LaNiO₃",
+  "originalComposition": "La Ni O3",
+  "phase": "代表晶型 · R -3 c:H",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Yang, J."
+    ],
+    "database": "COD",
+    "doi": "10.1107/S0108768108005739",
+    "inputSha256": "e38c0a79ba6fd418d333702959006eb04cba5a163e50be34e38a31addfabe52a",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "e38c0a79ba6fd418d333702959006eb04cba5a163e50be34e38a31addfabe52a",
+    "rawSha256": "e38c0a79ba6fd418d333702959006eb04cba5a163e50be34e38a31addfabe52a",
+    "recordId": "2104129",
+    "reportedZ": 2.0,
+    "revision": "176435",
+    "title": "\n Structural analysis of perovskite LaCr~1{-~<i>x</i>}Ni~<i>x~</i>O~3~\n by Rietveld refinement of X-ray powder diffraction data",
+    "url": "https://www.crystallography.net/cod/2104129.html",
+    "year": "2008"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    141
+  ],
+  "validation": "limited",
+  "z": null
+}

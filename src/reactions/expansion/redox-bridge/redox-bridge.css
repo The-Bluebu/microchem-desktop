@@ -1,0 +1,167 @@
+.redox-bridge-controls label:first-child {
+  grid-column: 1 / -1;
+}
+
+.redox-bridge select {
+  box-sizing: border-box;
+  min-width: 0;
+  width: 100%;
+  padding: .38rem .45rem;
+  border: 1px solid #aebfb5;
+  border-radius: .35rem;
+  background: #fff;
+  color: var(--chart-ink);
+  font: inherit;
+}
+
+.redox-bridge-controls input[type="range"] {
+  width: 100%;
+  accent-color: var(--chart-accent);
+}
+
+.redox-bridge-card {
+  display: grid;
+  align-content: start;
+  gap: .45rem;
+  min-width: 0;
+  padding: .65rem;
+  border: 1px solid var(--chart-border);
+  border-radius: .55rem;
+  background: #fff;
+}
+
+.redox-bridge-card[data-current="true"] {
+  border-color: var(--chart-accent);
+  box-shadow: inset .2rem 0 var(--chart-accent);
+}
+
+.redox-bridge-lines {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: .55rem;
+}
+
+.redox-bridge-line {
+  --bridge-tone: #8a432a;
+  min-width: 0;
+  padding: .6rem;
+  border: 1px solid var(--chart-border);
+  border-radius: .45rem;
+  background: #faf8f4;
+}
+
+.redox-bridge-line[data-mode="reduction"] {
+  --bridge-tone: #225f82;
+  background: #f1f7fa;
+}
+
+.redox-bridge-line h3,
+.redox-bridge-line strong,
+.redox-bridge-arrow {
+  color: var(--bridge-tone);
+}
+
+.redox-bridge-line p {
+  color: var(--chart-secondary);
+  font-size: .85rem;
+}
+
+.redox-bridge-line-flow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: .25rem;
+  margin: .32rem 0;
+  text-align: center;
+}
+
+.redox-bridge-line-flow div {
+  display: grid;
+  overflow-wrap: anywhere;
+}
+
+.redox-bridge-arrow {
+  font-size: 1.35rem;
+}
+
+.redox-bridge-equations {
+  display: grid;
+  gap: .25rem;
+  margin: 0;
+}
+
+.redox-bridge-equations div {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: .55rem;
+  overflow-wrap: anywhere;
+}
+
+.redox-bridge-equations dt {
+  color: var(--chart-secondary);
+}
+
+.redox-bridge-equations dd {
+  min-width: 0;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.redox-bridge .chemistry-chart-layout[hidden] {
+  display: none;
+}
+
+.redox-bridge-practice, .redox-bridge-inputs {
+  display: grid;
+  gap: .65rem;
+}
+
+.redox-bridge-inputs {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+}
+
+.redox-bridge-inputs label {
+  display: grid;
+  gap: .25rem;
+  min-width: 0;
+}
+
+.redox-bridge-inputs textarea {
+  box-sizing: border-box;
+  min-width: 0;
+  width: 100%;
+  padding: .38rem .45rem;
+  border: 1px solid #aebfb5;
+  border-radius: .35rem;
+  background: #fff;
+  color: var(--chart-ink);
+  font: inherit;
+  resize: vertical;
+}
+
+.redox-bridge-inputs textarea:focus-visible {
+  outline: 2px solid var(--chart-accent);
+  outline-offset: 2px;
+}
+
+.redox-bridge-table {
+  overflow-x: auto;
+}
+
+.redox-bridge-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  text-align: start;
+}
+
+.redox-bridge-table caption {
+  font-weight: 700;
+  text-align: start;
+}
+
+.redox-bridge-table th, .redox-bridge-table td {
+  padding: .3rem;
+  border-bottom: 1px solid var(--chart-border);
+  text-align: start;
+}

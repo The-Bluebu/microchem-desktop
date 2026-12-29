@@ -1,0 +1,45 @@
+.polarity-diagrams {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 0.75rem;
+}
+
+.polarity-diagrams figure {
+  min-width: 0;
+  margin: 0;
+  padding: 0.65rem;
+  border: 1px solid #bdcbd5;
+  border-radius: 0.65rem;
+  background: #f8fafc;
+  color: #25394d;
+}
+
+.polarity-diagrams figcaption {
+  font-weight: 600;
+}
+
+.polarity-diagrams canvas {
+  display: block;
+  width: 100%;
+  height: clamp(170px, 24vw, 252px);
+}
+
+.polarity-predictions {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.polarity-evidence {
+  border-inline-start: 3px solid #3b7c8e;
+  padding-inline-start: 0.8rem;
+}
+
+.polarity-components {
+  width: 100%;
+  text-align: start;
+}
+
+.polarity-components :is(th, td) {
+  padding: 0.35rem;
+  text-align: start;
+}

@@ -1,0 +1,321 @@
+{
+  "aliases": [
+    "AlSb 锑化铝",
+    "Aluminium antimonide",
+    "AlSb"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "id": "Al1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Sb",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Sb1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.25,
+        0.25,
+        0.75
+      ],
+      "id": "Al1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Al1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.25,
+        0.75,
+        0.25
+      ],
+      "id": "Al1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Al1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.75,
+        0.25,
+        0.25
+      ],
+      "id": "Al1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Al1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "id": "Al1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Al1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Sb",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Sb1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Sb1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Sb",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "Sb1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Sb1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Sb",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "Sb1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Sb1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Sb",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "Sb1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Sb1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 6.126,
+    "alpha": 90.0,
+    "b": 6.126,
+    "beta": 90.0,
+    "c": 6.126,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        6.126,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        6.126,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        6.126
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "F -4 3 m",
+    "spaceGroup": "F -4 3 m",
+    "spaceGroupNumber": 216,
+    "symmetryOperations": [
+      "x,y,z",
+      "y,z,x",
+      "z,x,y",
+      "x,z,y",
+      "y,x,z",
+      "z,y,x",
+      "x,-y,-z",
+      "y,-z,-x",
+      "z,-x,-y",
+      "x,-z,-y",
+      "y,-x,-z",
+      "z,-y,-x",
+      "-x,y,-z",
+      "-y,z,-x",
+      "-z,x,-y",
+      "-x,z,-y",
+      "-y,x,-z",
+      "-z,y,-x",
+      "-x,-y,z",
+      "-y,-z,x",
+      "-z,-x,y",
+      "-x,-z,y",
+      "-y,-x,z",
+      "-z,-y,x",
+      "x,y+1/2,z+1/2",
+      "x+1/2,y,z+1/2",
+      "x+1/2,y+1/2,z",
+      "y,z+1/2,x+1/2",
+      "y+1/2,z,x+1/2",
+      "y+1/2,z+1/2,x",
+      "z,x+1/2,y+1/2",
+      "z+1/2,x,y+1/2",
+      "z+1/2,x+1/2,y",
+      "x,z+1/2,y+1/2",
+      "x+1/2,z,y+1/2",
+      "x+1/2,z+1/2,y",
+      "y,x+1/2,z+1/2",
+      "y+1/2,x,z+1/2",
+      "y+1/2,x+1/2,z",
+      "z,y+1/2,x+1/2",
+      "z+1/2,y,x+1/2",
+      "z+1/2,y+1/2,x",
+      "x,-y+1/2,-z+1/2",
+      "x+1/2,-y,-z+1/2",
+      "x+1/2,-y+1/2,-z",
+      "y,-z+1/2,-x+1/2",
+      "y+1/2,-z,-x+1/2",
+      "y+1/2,-z+1/2,-x",
+      "z,-x+1/2,-y+1/2",
+      "z+1/2,-x,-y+1/2",
+      "z+1/2,-x+1/2,-y",
+      "x,-z+1/2,-y+1/2",
+      "x+1/2,-z,-y+1/2",
+      "x+1/2,-z+1/2,-y",
+      "y,-x+1/2,-z+1/2",
+      "y+1/2,-x,-z+1/2",
+      "y+1/2,-x+1/2,-z",
+      "z,-y+1/2,-x+1/2",
+      "z+1/2,-y,-x+1/2",
+      "z+1/2,-y+1/2,-x",
+      "-x,y+1/2,-z+1/2",
+      "-x+1/2,y,-z+1/2",
+      "-x+1/2,y+1/2,-z",
+      "-y,z+1/2,-x+1/2",
+      "-y+1/2,z,-x+1/2",
+      "-y+1/2,z+1/2,-x",
+      "-z,x+1/2,-y+1/2",
+      "-z+1/2,x,-y+1/2",
+      "-z+1/2,x+1/2,-y",
+      "-x,z+1/2,-y+1/2",
+      "-x+1/2,z,-y+1/2",
+      "-x+1/2,z+1/2,-y",
+      "-y,x+1/2,-z+1/2",
+      "-y+1/2,x,-z+1/2",
+      "-y+1/2,x+1/2,-z",
+      "-z,y+1/2,-x+1/2",
+      "-z+1/2,y,-x+1/2",
+      "-z+1/2,y+1/2,-x",
+      "-x,-y+1/2,z+1/2",
+      "-x+1/2,-y,z+1/2",
+      "-x+1/2,-y+1/2,z",
+      "-y,-z+1/2,x+1/2",
+      "-y+1/2,-z,x+1/2",
+      "-y+1/2,-z+1/2,x",
+      "-z,-x+1/2,y+1/2",
+      "-z+1/2,-x,y+1/2",
+      "-z+1/2,-x+1/2,y",
+      "-x,-z+1/2,y+1/2",
+      "-x+1/2,-z,y+1/2",
+      "-x+1/2,-z+1/2,y",
+      "-y,-x+1/2,z+1/2",
+      "-y+1/2,-x,z+1/2",
+      "-y+1/2,-x+1/2,z",
+      "-z,-y+1/2,x+1/2",
+      "-z+1/2,-y,x+1/2",
+      "-z+1/2,-y+1/2,x"
+    ],
+    "unit": "angstrom",
+    "volume": 229.89576837600006
+  },
+  "conceptId": "crystal-aluminium-antimonide",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Al": 4.0,
+    "Sb": 4.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "AlSb",
+  "hydrate": "anhydrous",
+  "id": "cod-1010152",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Aluminium antimonide",
+  "nameZh": "AlSb 锑化铝",
+  "originalComposition": "Al Sb",
+  "phase": "闪锌矿型 · F -4 3 m",
+  "prototype": "闪锌矿型",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Owen, E A",
+      "Preston, G D"
+    ],
+    "database": "COD",
+    "doi": "10.1088/1478-7814/36/1/339",
+    "inputSha256": "f4f9a1635c21005d0a20b61802a68cd5ff0a5c2371c13345ba22a1b6b79c7aa5",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "f4f9a1635c21005d0a20b61802a68cd5ff0a5c2371c13345ba22a1b6b79c7aa5",
+    "rawSha256": "f4f9a1635c21005d0a20b61802a68cd5ff0a5c2371c13345ba22a1b6b79c7aa5",
+    "recordId": "1010152",
+    "reportedZ": 4.0,
+    "revision": "130149",
+    "title": "\nThe Atomic Structure of Two Intermetallic Compounds",
+    "url": "https://www.crystallography.net/cod/1010152.html",
+    "year": "1924"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    90
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

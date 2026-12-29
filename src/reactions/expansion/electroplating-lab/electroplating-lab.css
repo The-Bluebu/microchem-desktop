@@ -1,0 +1,33 @@
+.chemistry-chart.electroplating-lab button:not(:disabled)[aria-pressed="true"] {
+  color: #fff;
+  background: var(--chart-accent);
+  border-color: var(--chart-accent);
+}
+
+.plating-ledger-wrap {
+  overflow-x: auto;
+}
+
+.plating-ledger {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.plating-ledger :is(th, td) {
+  padding: .55rem .62rem;
+  text-align: right;
+  border-bottom: 1px solid #dce7df;
+}
+
+.plating-ledger th:first-child {
+  text-align: left;
+}
+
+.plating-ledger thead {
+  background: #eff6ef;
+}
+
+.plating-ledger tbody th {
+  font-weight: 500;
+}

@@ -1,0 +1,324 @@
+{
+  "aliases": [
+    "Si₃N₄",
+    "Silicon nitride",
+    "Si3N4"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.768477,
+        0.174557,
+        0.25
+      ],
+      "id": "Si",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.0305,
+        0.33024,
+        0.25
+      ],
+      "id": "N1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.66666,
+        0.33333,
+        0.25
+      ],
+      "id": "N2",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.174557,
+        0.40608,
+        0.75
+      ],
+      "id": "Si:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.231523,
+        0.825443,
+        0.75
+      ],
+      "id": "Si:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.40608,
+        0.231523,
+        0.25
+      ],
+      "id": "Si:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.59392,
+        0.768477,
+        0.75
+      ],
+      "id": "Si:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.768477,
+        0.174557,
+        0.25
+      ],
+      "id": "Si:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.825443,
+        0.59392,
+        0.25
+      ],
+      "id": "Si:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.0305,
+        0.33024,
+        0.25
+      ],
+      "id": "N1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "N1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.29974,
+        0.9695,
+        0.25
+      ],
+      "id": "N1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "N1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.33024,
+        0.29974,
+        0.75
+      ],
+      "id": "N1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "N1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.66976,
+        0.70026,
+        0.25
+      ],
+      "id": "N1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "N1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.70026,
+        0.0305,
+        0.75
+      ],
+      "id": "N1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "N1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.9695,
+        0.66976,
+        0.75
+      ],
+      "id": "N1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "N1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.33334,
+        0.66667,
+        0.75
+      ],
+      "id": "N2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "N2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.66666,
+        0.33333,
+        0.25
+      ],
+      "id": "N2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "N2"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 7.6044,
+    "alpha": 90.0,
+    "b": 7.6044,
+    "beta": 90.0,
+    "c": 2.9063,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        7.6044,
+        -3.8022,
+        0.0
+      ],
+      [
+        0.0,
+        6.585603580538,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        2.9063
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 63/m",
+    "spaceGroup": "P 63/m",
+    "spaceGroupNumber": 176,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,-y,z+1/2",
+      "-y,x-y,z",
+      "y,-x+y,z+1/2",
+      "-x+y,-x,z",
+      "x-y,x,z+1/2",
+      "-x,-y,-z",
+      "x,y,-z+1/2",
+      "y,-x+y,-z",
+      "-y,x-y,-z+1/2",
+      "x-y,x,-z",
+      "-x+y,-x,-z+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 145.5462364691211
+  },
+  "conceptId": "crystal-silicon-nitride",
+  "conditions": {
+    "cellTemperatureK": 295.0,
+    "pressureKPa": null,
+    "temperatureK": 295.0
+  },
+  "connections": [],
+  "counts": {
+    "N": 8.0,
+    "Si": 6.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "Si3N4",
+  "hydrate": "anhydrous",
+  "id": "cod-2102550",
+  "limits": [
+    "来源报告 Z=1.5 与展开计数不一致，已保留原值；可用 Z 设为未知，不用于统计。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Silicon nitride",
+  "nameZh": "Si₃N₄",
+  "originalComposition": "N4 Si3",
+  "phase": "代表晶型 · P 63/m",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "du Boulay, D.",
+      "Ishizawa, N.",
+      "Atake, T.",
+      "Streltsov, V.",
+      "Furuya, K.",
+      "Munakata, F."
+    ],
+    "database": "COD",
+    "doi": "10.1107/S010876810401393X",
+    "inputSha256": "fca30839fbe00b3c632305ad9705c41cc20fe596e525bc013d41c227299726c1",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "fca30839fbe00b3c632305ad9705c41cc20fe596e525bc013d41c227299726c1",
+    "rawSha256": "fca30839fbe00b3c632305ad9705c41cc20fe596e525bc013d41c227299726c1",
+    "recordId": "2102550",
+    "reportedZ": 1.5,
+    "revision": "201912",
+    "title": "\n Synchrotron X-ray and <i>ab initio</i> studies of \\b-Si~3~N~4~",
+    "url": "https://www.crystallography.net/cod/2102550.html",
+    "year": "2004"
+  },
+  "sourceKind": "computed",
+  "sourceNumbers": [
+    102
+  ],
+  "validation": "limited",
+  "z": null
+}

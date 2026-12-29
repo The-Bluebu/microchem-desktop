@@ -1,0 +1,274 @@
+{
+  "aliases": [
+    "LaCoO₃",
+    "Lanthanum cobaltite",
+    "LaCoO3"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "La",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "La1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1978,
+        0.3021,
+        0.75
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Co",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Co1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "La",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "La1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "La1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "La",
+      "fractional": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "id": "La1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "La1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1978,
+        0.3021,
+        0.75
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.8022,
+        0.6979
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3021,
+        0.75,
+        0.1978
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6979,
+        0.25,
+        0.8022
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.1978,
+        0.3021
+      ],
+      "id": "O1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8022,
+        0.6979,
+        0.25
+      ],
+      "id": "O1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Co",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Co1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Co1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Co",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Co1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Co1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "功能材料",
+  "cell": {
+    "a": 5.3416,
+    "alpha": 60.99,
+    "b": 5.3416,
+    "beta": 60.99,
+    "c": 5.3416,
+    "convention": "source-setting",
+    "gamma": 60.99,
+    "matrix": [
+      [
+        5.3416,
+        2.590474422959,
+        2.590474422959
+      ],
+      [
+        0.0,
+        4.671416575729,
+        1.525601565637
+      ],
+      [
+        0.0,
+        0.0,
+        4.415277192536
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "R -3 c:R",
+    "spaceGroup": "R -3 c:R",
+    "spaceGroupNumber": 167,
+    "symmetryOperations": [
+      "x,y,z",
+      "z,x,y",
+      "y,z,x",
+      "-y+1/2,-x+1/2,-z+1/2",
+      "-z+1/2,-y+1/2,-x+1/2",
+      "-x+1/2,-z+1/2,-y+1/2",
+      "-x,-y,-z",
+      "-z,-x,-y",
+      "-y,-z,-x",
+      "y-1/2,x-1/2,z-1/2",
+      "z-1/2,y-1/2,x-1/2",
+      "x-1/2,z-1/2,y-1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 110.17369995838857
+  },
+  "conceptId": "crystal-lanthanum-cobaltite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Co": 2.0,
+    "La": 2.0,
+    "O": 6.0
+  },
+  "crystalSystem": "trigonal",
+  "formula": "LaCoO3",
+  "hydrate": "anhydrous",
+  "id": "cod-1530874",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Lanthanum cobaltite",
+  "nameZh": "LaCoO₃",
+  "originalComposition": "Co La O3",
+  "phase": "代表晶型 · R -3 c:R",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Thornton, G.",
+      "Tofield, B.C.",
+      "Hewat, A.W."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "b28b19535f3c826eb3032d23374ed1dd4e8afba8dca28a07633d5464552eba6b",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "b28b19535f3c826eb3032d23374ed1dd4e8afba8dca28a07633d5464552eba6b",
+    "rawSha256": "b28b19535f3c826eb3032d23374ed1dd4e8afba8dca28a07633d5464552eba6b",
+    "recordId": "1530874",
+    "reportedZ": 2.0,
+    "revision": "176429",
+    "title": "\n A neutron diffraction study of La Co O3 in the temperature range 4.2 < T\n < 1248 K",
+    "url": "https://www.crystallography.net/cod/1530874.html",
+    "year": "1986"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    140
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

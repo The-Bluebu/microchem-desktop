@@ -1,0 +1,517 @@
+{
+  "aliases": [
+    "Mg₂SiO₄",
+    "Magnesium silicate forsterite",
+    "Mg2SiO4"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Mg1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.9915,
+        0.2774,
+        0.25
+      ],
+      "id": "Mg2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.4262,
+        0.094,
+        0.25
+      ],
+      "id": "Si",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7657,
+        0.0913,
+        0.25
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2215,
+        0.4474,
+        0.25
+      ],
+      "id": "O2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2777,
+        0.1628,
+        0.0331
+      ],
+      "id": "O3",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Mg1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "id": "Mg1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "Mg1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Mg1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.0085,
+        0.7226,
+        0.75
+      ],
+      "id": "Mg2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.4915,
+        0.2226,
+        0.75
+      ],
+      "id": "Mg2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.5085,
+        0.7774,
+        0.25
+      ],
+      "id": "Mg2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.9915,
+        0.2774,
+        0.25
+      ],
+      "id": "Mg2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.0738,
+        0.594,
+        0.25
+      ],
+      "id": "Si:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.4262,
+        0.094,
+        0.25
+      ],
+      "id": "Si:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.5738,
+        0.906,
+        0.75
+      ],
+      "id": "Si:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.9262,
+        0.406,
+        0.75
+      ],
+      "id": "Si:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2343,
+        0.9087,
+        0.75
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2657,
+        0.4087,
+        0.75
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7343,
+        0.5913,
+        0.25
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7657,
+        0.0913,
+        0.25
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2215,
+        0.4474,
+        0.25
+      ],
+      "id": "O2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2785,
+        0.9474,
+        0.25
+      ],
+      "id": "O2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7215,
+        0.0526,
+        0.75
+      ],
+      "id": "O2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7785,
+        0.5526,
+        0.75
+      ],
+      "id": "O2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2223,
+        0.6628,
+        0.0331
+      ],
+      "id": "O3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2223,
+        0.6628,
+        0.4669
+      ],
+      "id": "O3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2777,
+        0.1628,
+        0.0331
+      ],
+      "id": "O3:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2777,
+        0.1628,
+        0.4669
+      ],
+      "id": "O3:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7223,
+        0.8372,
+        0.5331
+      ],
+      "id": "O3:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7223,
+        0.8372,
+        0.9669
+      ],
+      "id": "O3:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7777,
+        0.3372,
+        0.5331
+      ],
+      "id": "O3:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7777,
+        0.3372,
+        0.9669
+      ],
+      "id": "O3:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "矿物与氧化物",
+  "cell": {
+    "a": 4.756,
+    "alpha": 90.0,
+    "b": 10.207,
+    "beta": 90.0,
+    "c": 5.98,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        4.756,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        10.207,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.98
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P b n m",
+    "spaceGroup": "P b n m",
+    "spaceGroupNumber": 62,
+    "symmetryOperations": [
+      "x,y,z",
+      "x,y,-z+1/2",
+      "-x,-y,z+1/2",
+      "x+1/2,-y+1/2,z+1/2",
+      "-x+1/2,y+1/2,-z+1/2",
+      "-x+1/2,y+1/2,z",
+      "x+1/2,-y+1/2,-z",
+      "-x,-y,-z"
+    ],
+    "unit": "angstrom",
+    "volume": 290.2960621600001
+  },
+  "conceptId": "crystal-magnesium-silicate-forsterite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": 298.15
+  },
+  "connections": [],
+  "counts": {
+    "Mg": 8.0,
+    "O": 16.0,
+    "Si": 4.0
+  },
+  "crystalSystem": "orthorhombic",
+  "formula": "Mg2SiO4",
+  "hydrate": "anhydrous",
+  "id": "cod-9000319",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Magnesium silicate forsterite",
+  "nameZh": "Mg₂SiO₄",
+  "originalComposition": "Mg2 O4 Si",
+  "phase": "代表晶型 · P b n m",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Smyth, J. R.",
+      "Hazen, R. M."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "550b8c89c617267d39e7cb6a07fe6f55cd2343453c1c45ec77738bf6fd25d9cd",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "550b8c89c617267d39e7cb6a07fe6f55cd2343453c1c45ec77738bf6fd25d9cd",
+    "rawSha256": "550b8c89c617267d39e7cb6a07fe6f55cd2343453c1c45ec77738bf6fd25d9cd",
+    "recordId": "9000319",
+    "reportedZ": 4.0,
+    "revision": "303136",
+    "title": "\n The crystal structures of forsterite and hortonolite at several temperatures\n up to 900 C\n T = 25 C",
+    "url": "https://www.crystallography.net/cod/9000319.html",
+    "year": "1973"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    132
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

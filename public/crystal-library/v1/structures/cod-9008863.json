@@ -1,0 +1,188 @@
+{
+  "aliases": [
+    "CdSe 硒化镉",
+    "Cadmium selenide",
+    "CdSe"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Cd",
+      "fractional": [
+        0.33333,
+        0.66667,
+        0.0
+      ],
+      "id": "Cd",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Se",
+      "fractional": [
+        0.33333,
+        0.66667,
+        0.385
+      ],
+      "id": "Se",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Cd",
+      "fractional": [
+        0.33333,
+        0.66667,
+        0.0
+      ],
+      "id": "Cd:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cd"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cd",
+      "fractional": [
+        0.66667,
+        0.33334,
+        0.5
+      ],
+      "id": "Cd:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cd"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Se",
+      "fractional": [
+        0.33333,
+        0.66667,
+        0.385
+      ],
+      "id": "Se:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Se"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Se",
+      "fractional": [
+        0.66667,
+        0.33334,
+        0.885
+      ],
+      "id": "Se:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Se"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 4.3,
+    "alpha": 90.0,
+    "b": 4.3,
+    "beta": 90.0,
+    "c": 7.02,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        4.3,
+        -2.15,
+        0.0
+      ],
+      [
+        0.0,
+        3.723909236273,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        7.02
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 63 m c",
+    "spaceGroup": "P 63 m c",
+    "spaceGroupNumber": 186,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,-x+y,z+1/2",
+      "x-y,x,z+1/2",
+      "-y,-x,z",
+      "-y,x-y,z",
+      "x-y,-y,z+1/2",
+      "-x,-y,z+1/2",
+      "x,x-y,z",
+      "-x+y,-x,z",
+      "y,x,z+1/2",
+      "y,-x+y,z+1/2",
+      "-x+y,y,z"
+    ],
+    "unit": "angstrom",
+    "volume": 112.40992420613938
+  },
+  "conceptId": "crystal-cadmium-selenide",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Cd": 2.0,
+    "Se": 2.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "CdSe",
+  "hydrate": "anhydrous",
+  "id": "cod-9008863",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Cadmium selenide",
+  "nameZh": "CdSe 硒化镉",
+  "originalComposition": "Cd Se",
+  "phase": "代表晶型 · P 63 m c",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Wyckoff, R. W. G."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "95ae5d0ef683e0408a21e5e6ab7e69931e69dd212b727ca5ab01766afb88ee39",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "95ae5d0ef683e0408a21e5e6ab7e69931e69dd212b727ca5ab01766afb88ee39",
+    "rawSha256": "95ae5d0ef683e0408a21e5e6ab7e69931e69dd212b727ca5ab01766afb88ee39",
+    "recordId": "9008863",
+    "reportedZ": 2.0,
+    "revision": "291735",
+    "title": "\n Second edition. Interscience Publishers, New York, New York\n Note: wurtzite structure",
+    "url": "https://www.crystallography.net/cod/9008863.html",
+    "year": "1963"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    99
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

@@ -1,0 +1,368 @@
+{
+  "aliases": [
+    "CaSO₄",
+    "Calcium sulfate anhydrite",
+    "CaSO4"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "id": "Ca1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "S1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.445,
+        0.145,
+        0.362
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.0,
+        0.5,
+        0.666666667
+      ],
+      "id": "Ca1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "id": "Ca1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.5,
+        0.5,
+        0.333333333
+      ],
+      "id": "Ca1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.0,
+        0.5,
+        0.166666667
+      ],
+      "id": "S1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "S1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.5,
+        0.5,
+        0.833333333
+      ],
+      "id": "S1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.145,
+        0.445,
+        0.304666667
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.145,
+        0.7,
+        0.028666667
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3,
+        0.445,
+        0.695333333
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3,
+        0.855,
+        0.638
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.445,
+        0.145,
+        0.362
+      ],
+      "id": "O1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.445,
+        0.3,
+        0.971333333
+      ],
+      "id": "O1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.555,
+        0.7,
+        0.971333333
+      ],
+      "id": "O1:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.555,
+        0.855,
+        0.362
+      ],
+      "id": "O1:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7,
+        0.145,
+        0.638
+      ],
+      "id": "O1:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7,
+        0.555,
+        0.695333333
+      ],
+      "id": "O1:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.855,
+        0.3,
+        0.028666667
+      ],
+      "id": "O1:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.855,
+        0.555,
+        0.304666667
+      ],
+      "id": "O1:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "离子晶体",
+  "cell": {
+    "a": 6.99,
+    "alpha": 90.0,
+    "b": 6.99,
+    "beta": 90.0,
+    "c": 6.34,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        6.99,
+        -3.495,
+        0.0
+      ],
+      [
+        0.0,
+        6.053517572453,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        6.34
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 62 2 2",
+    "spaceGroup": "P 62 2 2",
+    "spaceGroupNumber": 180,
+    "symmetryOperations": [
+      "x,y,z",
+      "x-y,x,z+1/3",
+      "-y,x-y,z+2/3",
+      "-x,-y,z",
+      "-x+y,-x,z+1/3",
+      "y,-x+y,z+2/3",
+      "-y,-x,-z+2/3",
+      "x-y,-y,-z",
+      "x,x-y,-z+1/3",
+      "y,x,-z+2/3",
+      "-x+y,y,-z",
+      "-x,-x+y,-z+1/3"
+    ],
+    "unit": "angstrom",
+    "volume": 268.2713168513807
+  },
+  "conceptId": "crystal-calcium-sulfate-anhydrite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Ca": 3.0,
+    "O": 12.0,
+    "S": 3.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "CaSO4",
+  "hydrate": "无水",
+  "id": "cod-1537315",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Calcium sulfate anhydrite",
+  "nameZh": "CaSO₄",
+  "originalComposition": "Ca O4 S",
+  "phase": "无水 · P 62 2 2",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Floerke, O.W."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "3ae3eb56113a8348b69988dae4a3da39215c3bca7e580bd57abc1ea26d27868d",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "0de958c3e1f35c02acfdb561129079327a8986c557909c541cf500dea01c6dd6",
+    "rawSha256": "0de958c3e1f35c02acfdb561129079327a8986c557909c541cf500dea01c6dd6",
+    "recordId": "1537315",
+    "reportedZ": 3.0,
+    "revision": "176429",
+    "title": "\r\n Kristallographische und roentgenometrische Untersuchungen im System Ca S\r\n O4 - Ca S O4 (H2 O)2",
+    "url": "https://www.crystallography.net/cod/1537315.html",
+    "year": "1952"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    66
+  ],
+  "validation": "validated",
+  "z": 3.0
+}

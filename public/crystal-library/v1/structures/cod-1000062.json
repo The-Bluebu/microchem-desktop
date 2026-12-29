@@ -1,0 +1,217 @@
+{
+  "aliases": [
+    "SnO₂",
+    "Tin dioxide cassiterite",
+    "SnO2"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Sn",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Sn1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3071,
+        0.3071,
+        0.0
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Sn",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Sn1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Sn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Sn",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Sn1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Sn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1929,
+        0.8071,
+        0.5
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3071,
+        0.3071,
+        0.0
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6929,
+        0.6929,
+        0.0
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8071,
+        0.1929,
+        0.5
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "矿物与氧化物",
+  "cell": {
+    "a": 4.738,
+    "alpha": 90.0,
+    "b": 4.738,
+    "beta": 90.0,
+    "c": 3.1865,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        4.738,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.738,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        3.1865
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 42/m n m",
+    "spaceGroup": "P 42/m n m",
+    "spaceGroupNumber": 136,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,-y,z",
+      "x+1/2,-y+1/2,z+1/2",
+      "-x+1/2,y+1/2,z+1/2",
+      "-x,-y,-z",
+      "x,y,-z",
+      "-x+1/2,y+1/2,-z+1/2",
+      "x+1/2,-y+1/2,-z+1/2",
+      "y,x,z",
+      "-y,-x,z",
+      "-y+1/2,x+1/2,z+1/2",
+      "y+1/2,-x+1/2,z+1/2",
+      "-y,-x,-z",
+      "y,x,-z",
+      "y+1/2,-x+1/2,-z+1/2",
+      "-y+1/2,x+1/2,-z+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 71.53260410600002
+  },
+  "conceptId": "crystal-tin-dioxide-cassiterite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "O": 4.0,
+    "Sn": 2.0
+  },
+  "crystalSystem": "tetragonal",
+  "formula": "SnO2",
+  "hydrate": "anhydrous",
+  "id": "cod-1000062",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Tin dioxide cassiterite",
+  "nameZh": "SnO₂",
+  "originalComposition": "O2 Sn",
+  "phase": "金红石型 · P 42/m n m",
+  "prototype": "金红石型",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Baur, W H",
+      "Khan, A A"
+    ],
+    "database": "COD",
+    "doi": "10.1107/S0567740871005466",
+    "inputSha256": "eb42412664d44c175f1bdbd9229719d4e207755107e2abe7180c6cd42a96f16d",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "eb42412664d44c175f1bdbd9229719d4e207755107e2abe7180c6cd42a96f16d",
+    "rawSha256": "eb42412664d44c175f1bdbd9229719d4e207755107e2abe7180c6cd42a96f16d",
+    "recordId": "1000062",
+    "reportedZ": 2.0,
+    "revision": "130149",
+    "title": "\nRutile-Type Compounds. VI. Si O2, Ge O2 and a Comparison with other\nRutile-Type Structures",
+    "url": "https://www.crystallography.net/cod/1000062.html",
+    "year": "1971"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    114
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

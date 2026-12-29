@@ -1,0 +1,321 @@
+{
+  "aliases": [
+    "CuCl",
+    "Copper chloride nantokite",
+    "CuCl"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Cu",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Cu1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cl",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "Cl1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Cu",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Cu1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cu1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cu",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "Cu1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cu1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cu",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "Cu1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cu1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cu",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "Cu1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cu1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cl",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "Cl1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cl1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cl",
+      "fractional": [
+        0.25,
+        0.75,
+        0.75
+      ],
+      "id": "Cl1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cl1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cl",
+      "fractional": [
+        0.75,
+        0.25,
+        0.75
+      ],
+      "id": "Cl1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cl1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cl",
+      "fractional": [
+        0.75,
+        0.75,
+        0.25
+      ],
+      "id": "Cl1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cl1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "离子晶体",
+  "cell": {
+    "a": 5.501,
+    "alpha": 90.0,
+    "b": 5.501,
+    "beta": 90.0,
+    "c": 5.501,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        5.501,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.501,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.501
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "F -4 3 m",
+    "spaceGroup": "F -4 3 m",
+    "spaceGroupNumber": 216,
+    "symmetryOperations": [
+      "x,y,z",
+      "y,z,x",
+      "z,x,y",
+      "x,z,y",
+      "y,x,z",
+      "z,y,x",
+      "x,-y,-z",
+      "y,-z,-x",
+      "z,-x,-y",
+      "x,-z,-y",
+      "y,-x,-z",
+      "z,-y,-x",
+      "-x,y,-z",
+      "-y,z,-x",
+      "-z,x,-y",
+      "-x,z,-y",
+      "-y,x,-z",
+      "-z,y,-x",
+      "-x,-y,z",
+      "-y,-z,x",
+      "-z,-x,y",
+      "-x,-z,y",
+      "-y,-x,z",
+      "-z,-y,x",
+      "x,y+1/2,z+1/2",
+      "x+1/2,y,z+1/2",
+      "x+1/2,y+1/2,z",
+      "y,z+1/2,x+1/2",
+      "y+1/2,z,x+1/2",
+      "y+1/2,z+1/2,x",
+      "z,x+1/2,y+1/2",
+      "z+1/2,x,y+1/2",
+      "z+1/2,x+1/2,y",
+      "x,z+1/2,y+1/2",
+      "x+1/2,z,y+1/2",
+      "x+1/2,z+1/2,y",
+      "y,x+1/2,z+1/2",
+      "y+1/2,x,z+1/2",
+      "y+1/2,x+1/2,z",
+      "z,y+1/2,x+1/2",
+      "z+1/2,y,x+1/2",
+      "z+1/2,y+1/2,x",
+      "x,-y+1/2,-z+1/2",
+      "x+1/2,-y,-z+1/2",
+      "x+1/2,-y+1/2,-z",
+      "y,-z+1/2,-x+1/2",
+      "y+1/2,-z,-x+1/2",
+      "y+1/2,-z+1/2,-x",
+      "z,-x+1/2,-y+1/2",
+      "z+1/2,-x,-y+1/2",
+      "z+1/2,-x+1/2,-y",
+      "x,-z+1/2,-y+1/2",
+      "x+1/2,-z,-y+1/2",
+      "x+1/2,-z+1/2,-y",
+      "y,-x+1/2,-z+1/2",
+      "y+1/2,-x,-z+1/2",
+      "y+1/2,-x+1/2,-z",
+      "z,-y+1/2,-x+1/2",
+      "z+1/2,-y,-x+1/2",
+      "z+1/2,-y+1/2,-x",
+      "-x,y+1/2,-z+1/2",
+      "-x+1/2,y,-z+1/2",
+      "-x+1/2,y+1/2,-z",
+      "-y,z+1/2,-x+1/2",
+      "-y+1/2,z,-x+1/2",
+      "-y+1/2,z+1/2,-x",
+      "-z,x+1/2,-y+1/2",
+      "-z+1/2,x,-y+1/2",
+      "-z+1/2,x+1/2,-y",
+      "-x,z+1/2,-y+1/2",
+      "-x+1/2,z,-y+1/2",
+      "-x+1/2,z+1/2,-y",
+      "-y,x+1/2,-z+1/2",
+      "-y+1/2,x,-z+1/2",
+      "-y+1/2,x+1/2,-z",
+      "-z,y+1/2,-x+1/2",
+      "-z+1/2,y,-x+1/2",
+      "-z+1/2,y+1/2,-x",
+      "-x,-y+1/2,z+1/2",
+      "-x+1/2,-y,z+1/2",
+      "-x+1/2,-y+1/2,z",
+      "-y,-z+1/2,x+1/2",
+      "-y+1/2,-z,x+1/2",
+      "-y+1/2,-z+1/2,x",
+      "-z,-x+1/2,y+1/2",
+      "-z+1/2,-x,y+1/2",
+      "-z+1/2,-x+1/2,y",
+      "-x,-z+1/2,y+1/2",
+      "-x+1/2,-z,y+1/2",
+      "-x+1/2,-z+1/2,y",
+      "-y,-x+1/2,z+1/2",
+      "-y+1/2,-x,z+1/2",
+      "-y+1/2,-x+1/2,z",
+      "-z,-y+1/2,x+1/2",
+      "-z+1/2,-y,x+1/2",
+      "-z+1/2,-y+1/2,x"
+    ],
+    "unit": "angstrom",
+    "volume": 166.46576650100002
+  },
+  "conceptId": "crystal-copper-chloride-nantokite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Cl": 4.0,
+    "Cu": 4.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "CuCl",
+  "hydrate": "anhydrous",
+  "id": "cod-1010991",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Copper chloride nantokite",
+  "nameZh": "CuCl",
+  "originalComposition": "Cl Cu",
+  "phase": "代表晶型 · F -4 3 m",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Wyckoff, R W G",
+      "Posnjak, E"
+    ],
+    "database": "COD",
+    "doi": "10.1021/ja01422a005",
+    "inputSha256": "b4120e95609233a0afdae04e5ebfb8086af0d224344414082e1d0c9690c32300",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "b4120e95609233a0afdae04e5ebfb8086af0d224344414082e1d0c9690c32300",
+    "rawSha256": "b4120e95609233a0afdae04e5ebfb8086af0d224344414082e1d0c9690c32300",
+    "recordId": "1010991",
+    "reportedZ": 4.0,
+    "revision": "130149",
+    "title": "\nThe Crystal Structures of the Cuprous Halides",
+    "url": "https://www.crystallography.net/cod/1010991.html",
+    "year": "1922"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    56
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

@@ -1,0 +1,250 @@
+{
+  "aliases": [
+    "SrTiO₃",
+    "Strontium titanate",
+    "SrTiO3"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Sr",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "sr",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ti",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "ti",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "id": "o",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Sr",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "sr:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "sr"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ti",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "ti:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "ti"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "id": "o:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "o"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "id": "o:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "o"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "id": "o:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "o"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "功能材料",
+  "cell": {
+    "a": 3.899,
+    "alpha": 90.0,
+    "b": 3.899,
+    "beta": 90.0,
+    "c": 3.899,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        3.899,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.899,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        3.899
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P m -3 m",
+    "spaceGroup": "P m -3 m",
+    "spaceGroupNumber": 221,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y,x,z",
+      "-x,-y,z",
+      "y,-x,z",
+      "x,-z,y",
+      "x,-y,-z",
+      "x,z,-y",
+      "z,y,-x",
+      "-x,y,-z",
+      "-z,y,x",
+      "z,x,y",
+      "y,z,x",
+      "-y,-z,x",
+      "z,-x,-y",
+      "-y,z,-x",
+      "-z,-x,y",
+      "-z,x,-y",
+      "y,-z,-x",
+      "y,x,-z",
+      "-y,-x,-z",
+      "-x,z,y",
+      "-x,-z,-y",
+      "z,-y,x",
+      "-z,-y,-x",
+      "-x,-y,-z",
+      "y,-x,-z",
+      "x,y,-z",
+      "-y,x,-z",
+      "-x,z,-y",
+      "-x,y,z",
+      "-x,-z,y",
+      "-z,-y,x",
+      "x,-y,z",
+      "z,-y,-x",
+      "-z,-x,-y",
+      "-y,-z,-x",
+      "y,z,-x",
+      "-z,x,y",
+      "y,-z,x",
+      "z,x,-y",
+      "z,-x,y",
+      "-y,z,x",
+      "-y,-x,z",
+      "y,x,z",
+      "x,-z,-y",
+      "x,z,y",
+      "-z,y,-x",
+      "z,y,x"
+    ],
+    "unit": "angstrom",
+    "volume": 59.273381699000005
+  },
+  "conceptId": "crystal-strontium-titanate",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "O": 3.0,
+    "Sr": 1.0,
+    "Ti": 1.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "SrTiO3",
+  "hydrate": "anhydrous",
+  "id": "cod-1512124",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Strontium titanate",
+  "nameZh": "SrTiO₃",
+  "originalComposition": "O3 Sr Ti",
+  "phase": "代表晶型 · P m -3 m",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Natheer B. Mahmood",
+      "Emad K. Al-Shakarchi",
+      "Brahim Elouadi"
+    ],
+    "database": "COD",
+    "doi": "10.4236/jmp.2011.211175",
+    "inputSha256": "1a762c0a4a086400492551f65b9fe36dd905fe75f56184d1665a816dcf66a7bc",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "1a762c0a4a086400492551f65b9fe36dd905fe75f56184d1665a816dcf66a7bc",
+    "rawSha256": "1a762c0a4a086400492551f65b9fe36dd905fe75f56184d1665a816dcf66a7bc",
+    "recordId": "1512124",
+    "reportedZ": 1.0,
+    "revision": "176432",
+    "title": "\n Three Techniques Used to Produce BaTiO3 Fine Powder",
+    "url": "https://www.crystallography.net/cod/1512124.html",
+    "year": "2011"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    135
+  ],
+  "validation": "validated",
+  "z": 1.0
+}

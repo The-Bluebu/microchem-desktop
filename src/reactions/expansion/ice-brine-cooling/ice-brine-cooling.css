@@ -1,0 +1,24 @@
+.rx-ice-brine [data-mass=ice] { background-color: #b7d6ed; }
+.rx-ice-brine [data-mass=water] { background-color: #4aab9a; }
+.rx-ice-brine [data-mass=salt] { background-color: #d6994d; }
+
+.rx-ice-brine-bar {
+  display: flex;
+  block-size: 1.25rem;
+  overflow: hidden;
+  border: 1px solid #264757;
+  border-radius: 0.35rem;
+}
+
+.rx-ice-brine-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block: 1rem;
+}
+
+.rx-ice-brine-legend span {
+  color: #102b34;
+  padding: 0.2rem 0.45rem;
+  border-radius: 0.25rem;
+}

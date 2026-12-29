@@ -1,0 +1,5 @@
+{
+  "name": "microchem-desktop-6", "version": "6.0.0-v3.preview.19", "private": true,
+  "productName": "微观化学反应工作台",
+  "description": "微观化学反应工作台 · 离线桌面版", "author": "Microchem Project", "main": "main.cjs", "dependencies": {}
+}

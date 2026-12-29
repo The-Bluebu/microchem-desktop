@@ -1,0 +1,80 @@
+.indicator-workbench {
+  margin: 14px auto;
+  width: min(1530px, calc(100% - 30px));
+}
+
+.indicator-workbench .chemistry-chart-controls input[type="range"] {
+  width: 100%;
+  min-width: 0;
+  accent-color: var(--chart-accent);
+}
+
+.indicator-workbench .chemistry-chart-header p {
+  color: var(--chart-secondary);
+}
+
+.indicator-canvas {
+  height: clamp(14rem, 30vh, 22rem);
+}
+
+.indicator-readouts {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+}
+
+.indicator-colour-readout {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+}
+
+.indicator-colour {
+  width: 1.35rem;
+  height: 1.35rem;
+  flex: 0 0 auto;
+  background: color-mix(in srgb, var(--indicator-base) var(--indicator-base-weight), var(--indicator-acid));
+  display: inline-block;
+  border: 1px solid #899b90;
+  border-radius: .28rem;
+}
+
+.indicator-bounds {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--chart-ink);
+  font-size: .88rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.indicator-bounds caption {
+  text-align: start;
+  font-weight: 700;
+}
+
+.indicator-bounds :is(th, td) {
+  text-align: center;
+  padding: .32rem;
+  border-bottom: 1px solid var(--chart-border);
+}
+
+.indicator-bounds th:first-child {
+  text-align: start;
+}
+
+.indicator-bounds small {
+  color: var(--chart-secondary);
+}
+
+.indicator-sources {
+  padding-inline-start: 1.3rem;
+}
+
+
+.indicator-prediction {
+  border-block: 1px solid var(--chart-border);
+  padding: .8rem 0;
+}
+
+.indicator-prediction select {
+  max-width: 100%;
+  margin-inline-start: .6rem;
+}

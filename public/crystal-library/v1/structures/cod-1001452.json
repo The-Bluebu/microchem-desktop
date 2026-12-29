@@ -1,0 +1,369 @@
+{
+  "aliases": [
+    "YBa₂Cu₃O₇",
+    "Yttrium barium copper oxide",
+    "YBa2Cu3O7"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Ba",
+      "fractional": [
+        0.5,
+        0.5,
+        0.1826
+      ],
+      "id": "Ba1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Y",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Y1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cu",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Cu1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cu",
+      "fractional": [
+        0.0,
+        0.0,
+        0.3542
+      ],
+      "id": "Cu2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.0,
+        0.1595
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.0,
+        0.3773
+      ],
+      "id": "O2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.5,
+        0.3769
+      ],
+      "id": "O3",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "id": "O4",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Ba",
+      "fractional": [
+        0.5,
+        0.5,
+        0.1826
+      ],
+      "id": "Ba1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ba1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ba",
+      "fractional": [
+        0.5,
+        0.5,
+        0.8174
+      ],
+      "id": "Ba1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ba1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Y",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Y1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Y1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cu",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Cu1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cu1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cu",
+      "fractional": [
+        0.0,
+        0.0,
+        0.3542
+      ],
+      "id": "Cu2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cu2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cu",
+      "fractional": [
+        0.0,
+        0.0,
+        0.6458
+      ],
+      "id": "Cu2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cu2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.0,
+        0.1595
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.0,
+        0.8405
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.0,
+        0.3773
+      ],
+      "id": "O2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.0,
+        0.6227
+      ],
+      "id": "O2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.5,
+        0.3769
+      ],
+      "id": "O3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.5,
+        0.6231
+      ],
+      "id": "O3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "id": "O4:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "功能材料",
+  "cell": {
+    "a": 3.8128,
+    "alpha": 90.0,
+    "b": 3.8806,
+    "beta": 90.0,
+    "c": 11.6303,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        3.8128,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.8806,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        11.6303
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P m m m",
+    "spaceGroup": "P m m m",
+    "spaceGroupNumber": 47,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,-y,z",
+      "x,-y,-z",
+      "-x,y,-z",
+      "-x,-y,-z",
+      "x,y,-z",
+      "-x,y,z",
+      "x,-y,z"
+    ],
+    "unit": "angstrom",
+    "volume": 172.081356823904
+  },
+  "conceptId": "crystal-yttrium-barium-copper-oxide",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Ba": 2.0,
+    "Cu": 3.0,
+    "O": 7.0,
+    "Y": 1.0
+  },
+  "crystalSystem": "orthorhombic",
+  "formula": "YBa2Cu3O7",
+  "hydrate": "anhydrous",
+  "id": "cod-1001452",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Yttrium barium copper oxide",
+  "nameZh": "YBa₂Cu₃O₇",
+  "originalComposition": "Ba2 Cu3 O7 Y",
+  "phase": "标称 O7 · P m m m",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Capponi, J J",
+      "Chaillout, C",
+      "Hewat, A W",
+      "Lejay, P",
+      "Marezio, M",
+      "Nguyen, N",
+      "Raveau, B",
+      "Soubeyroux, J L",
+      "Tholence, J L",
+      "Tournier, R"
+    ],
+    "database": "COD",
+    "doi": "10.1209/0295-5075/3/12/009",
+    "inputSha256": "0abce24c87cfbf84518750a57626b4f66a8c9d6091924649f946eb7ca059828a",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "0abce24c87cfbf84518750a57626b4f66a8c9d6091924649f946eb7ca059828a",
+    "rawSha256": "0abce24c87cfbf84518750a57626b4f66a8c9d6091924649f946eb7ca059828a",
+    "recordId": "1001452",
+    "reportedZ": 1.0,
+    "revision": "130149",
+    "title": "\nStructure of the 100 K Superconductor Ba~2~ Y Cu~3~ O~7~ between (5-\n300)K by Neutron Powder Diffraction",
+    "url": "https://www.crystallography.net/cod/1001452.html",
+    "year": "1987"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    151
+  ],
+  "validation": "validated",
+  "z": 1.0
+}

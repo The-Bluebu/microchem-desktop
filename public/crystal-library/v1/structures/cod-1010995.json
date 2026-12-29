@@ -1,0 +1,322 @@
+{
+  "aliases": [
+    "3C-SiC",
+    "Silicon carbide moissanite 3C",
+    "SiC",
+    "3C-SiC"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Si1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "C1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Si1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "Si1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "Si1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "Si1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "C1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.25,
+        0.75,
+        0.75
+      ],
+      "id": "C1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.75,
+        0.25,
+        0.75
+      ],
+      "id": "C1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.75,
+        0.75,
+        0.25
+      ],
+      "id": "C1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 4.348,
+    "alpha": 90.0,
+    "b": 4.348,
+    "beta": 90.0,
+    "c": 4.348,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        4.348,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.348,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        4.348
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "F -4 3 m",
+    "spaceGroup": "F -4 3 m",
+    "spaceGroupNumber": 216,
+    "symmetryOperations": [
+      "x,y,z",
+      "y,z,x",
+      "z,x,y",
+      "x,z,y",
+      "y,x,z",
+      "z,y,x",
+      "x,-y,-z",
+      "y,-z,-x",
+      "z,-x,-y",
+      "x,-z,-y",
+      "y,-x,-z",
+      "z,-y,-x",
+      "-x,y,-z",
+      "-y,z,-x",
+      "-z,x,-y",
+      "-x,z,-y",
+      "-y,x,-z",
+      "-z,y,-x",
+      "-x,-y,z",
+      "-y,-z,x",
+      "-z,-x,y",
+      "-x,-z,y",
+      "-y,-x,z",
+      "-z,-y,x",
+      "x,y+1/2,z+1/2",
+      "x+1/2,y,z+1/2",
+      "x+1/2,y+1/2,z",
+      "y,z+1/2,x+1/2",
+      "y+1/2,z,x+1/2",
+      "y+1/2,z+1/2,x",
+      "z,x+1/2,y+1/2",
+      "z+1/2,x,y+1/2",
+      "z+1/2,x+1/2,y",
+      "x,z+1/2,y+1/2",
+      "x+1/2,z,y+1/2",
+      "x+1/2,z+1/2,y",
+      "y,x+1/2,z+1/2",
+      "y+1/2,x,z+1/2",
+      "y+1/2,x+1/2,z",
+      "z,y+1/2,x+1/2",
+      "z+1/2,y,x+1/2",
+      "z+1/2,y+1/2,x",
+      "x,-y+1/2,-z+1/2",
+      "x+1/2,-y,-z+1/2",
+      "x+1/2,-y+1/2,-z",
+      "y,-z+1/2,-x+1/2",
+      "y+1/2,-z,-x+1/2",
+      "y+1/2,-z+1/2,-x",
+      "z,-x+1/2,-y+1/2",
+      "z+1/2,-x,-y+1/2",
+      "z+1/2,-x+1/2,-y",
+      "x,-z+1/2,-y+1/2",
+      "x+1/2,-z,-y+1/2",
+      "x+1/2,-z+1/2,-y",
+      "y,-x+1/2,-z+1/2",
+      "y+1/2,-x,-z+1/2",
+      "y+1/2,-x+1/2,-z",
+      "z,-y+1/2,-x+1/2",
+      "z+1/2,-y,-x+1/2",
+      "z+1/2,-y+1/2,-x",
+      "-x,y+1/2,-z+1/2",
+      "-x+1/2,y,-z+1/2",
+      "-x+1/2,y+1/2,-z",
+      "-y,z+1/2,-x+1/2",
+      "-y+1/2,z,-x+1/2",
+      "-y+1/2,z+1/2,-x",
+      "-z,x+1/2,-y+1/2",
+      "-z+1/2,x,-y+1/2",
+      "-z+1/2,x+1/2,-y",
+      "-x,z+1/2,-y+1/2",
+      "-x+1/2,z,-y+1/2",
+      "-x+1/2,z+1/2,-y",
+      "-y,x+1/2,-z+1/2",
+      "-y+1/2,x,-z+1/2",
+      "-y+1/2,x+1/2,-z",
+      "-z,y+1/2,-x+1/2",
+      "-z+1/2,y,-x+1/2",
+      "-z+1/2,y+1/2,-x",
+      "-x,-y+1/2,z+1/2",
+      "-x+1/2,-y,z+1/2",
+      "-x+1/2,-y+1/2,z",
+      "-y,-z+1/2,x+1/2",
+      "-y+1/2,-z,x+1/2",
+      "-y+1/2,-z+1/2,x",
+      "-z,-x+1/2,y+1/2",
+      "-z+1/2,-x,y+1/2",
+      "-z+1/2,-x+1/2,y",
+      "-x,-z+1/2,y+1/2",
+      "-x+1/2,-z,y+1/2",
+      "-x+1/2,-z+1/2,y",
+      "-y,-x+1/2,z+1/2",
+      "-y+1/2,-x,z+1/2",
+      "-y+1/2,-x+1/2,z",
+      "-z,-y+1/2,x+1/2",
+      "-z+1/2,-y,x+1/2",
+      "-z+1/2,-y+1/2,x"
+    ],
+    "unit": "angstrom",
+    "volume": 82.19939219199999
+  },
+  "conceptId": "crystal-silicon-carbide-moissanite-3c",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "C": 4.0,
+    "Si": 4.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "SiC",
+  "hydrate": "anhydrous",
+  "id": "cod-1010995",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Silicon carbide moissanite 3C",
+  "nameZh": "3C-SiC",
+  "originalComposition": "C Si",
+  "phase": "3C · F -4 3 m",
+  "prototype": "3C",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Braekken, H"
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "1195a05d5e885caef3062d418103dbd50b4eedef4d0b05f5b1591652358a4048",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "e78734a1f0880a23fc0bc7ffe72c760934b4c961d54cac2a9874591f9268486e",
+    "rawSha256": "e78734a1f0880a23fc0bc7ffe72c760934b4c961d54cac2a9874591f9268486e",
+    "recordId": "1010995",
+    "reportedZ": 4.0,
+    "revision": "278158",
+    "title": "\r\nZur Kristallstruktur des kubischen Karborunds",
+    "url": "https://www.crystallography.net/cod/1010995.html",
+    "year": "1930"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    79,
+    12
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

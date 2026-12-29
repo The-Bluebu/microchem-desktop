@@ -1,0 +1,57 @@
+.electrolyte-workbench { display: grid; gap: 12px; color: #244850; }
+.electrolyte-head, .electrolyte-buttons, .electrolyte-controls, .electrolyte-playbar {
+  align-items: center; display: flex; flex-wrap: wrap; gap: 8px 12px;
+}
+.electrolyte-head { justify-content: space-between; }
+.electrolyte-workbench .electrolyte-head h2 { font-size: 24px; color: #193a42; }
+.electrolyte-head p, .electrolyte-footer p { color: #49666c; }
+.electrolyte-controls, .electrolyte-stage, .electrolyte-equations, .electrolyte-readout, .electrolyte-footer > div {
+  background: #fff; border: 1px solid #cddfdd; border-radius: 8px; padding: 10px 12px;
+}
+
+.electrolyte-controls label {
+  align-items: center; color: #2c5059; display: flex; flex-wrap: wrap; font-weight: 600; gap: 4px 8px;
+}
+.electrolyte-controls select { min-width: 100px; }
+.electrolyte-sample {
+  align-items: center; display: flex; flex: 1; flex-wrap: wrap; gap: 3px 14px;
+  justify-content: flex-end; font-variant-numeric: tabular-nums;
+}
+
+.electrolyte-stage { display: grid; gap: 7px; }
+.electrolyte-stage canvas { background: #fff; display: block; height: auto; width: 100%; }
+.electrolyte-playbar label {
+  align-items: center; display: flex; flex: 1 1 240px; gap: 6px; min-width: 0;
+}
+.electrolyte-playbar input { flex: 1 1 100px; min-width: 45px; }
+.electrolyte-playbar output { min-width: 4ch; font-variant-numeric: tabular-nums; }
+
+.electrolyte-equations { overflow-wrap: anywhere; }
+.electrolyte-equations span { color: #385e62; }
+.electrolyte-equations b {
+  background: #e9f4f4; border-radius: 4px; color: #15585e; display: inline-block; min-width: 20px; text-align: center;
+}
+
+.electrolyte-readouts, .electrolyte-footer {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 12px;
+}
+.electrolyte-readout[data-sample='hcl'] h3 { color: #175d8e; }
+.electrolyte-readout[data-sample='acetic'] h3 { color: #9c471e; }
+.electrolyte-indicators {
+  display: flex; gap: 12px; flex-wrap: wrap; font-variant-numeric: tabular-nums; margin: 9px 0 7px;
+}
+.electrolyte-indicators > div { align-items: center; display: flex; gap: 8px; padding: 3px 7px; background: #edf5f5; border-radius: 5px; }
+.electrolyte-indicators dd { font-size: 17px; font-weight: 650; margin: 0; }
+.electrolyte-species { border-collapse: collapse; width: 100%; table-layout: fixed; }
+.electrolyte-species th, .electrolyte-species td { background: transparent; border-bottom: 1px solid #e5edec; color: inherit; padding: 4px; text-align: left; }
+.electrolyte-species td, .electrolyte-species thead th:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+.electrolyte-footer > div { display: grid; gap: 6px; align-content: start; }
+.electrolyte-footer ul, .electrolyte-footer ol { margin: 2px 0 4px; padding-left: 22px; }
+.electrolyte-footer li + li { margin-top: 4px; }
+.electrolyte-footer summary { cursor: pointer; font-weight: 650; }
+
+@media (max-width: 650px) {
+  .electrolyte-sample { justify-content: flex-start; min-width: 100%; }
+  .electrolyte-stage { padding-inline: 5px; }
+  .electrolyte-stage .electrolyte-buttons, .electrolyte-playbar { padding-inline: 4px; }
+}

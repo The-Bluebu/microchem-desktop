@@ -1,0 +1,250 @@
+{
+  "aliases": [
+    "Cu₂O",
+    "Copper oxide cuprite",
+    "Cu2O",
+    "Cu₂O 氧化亚铜"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cu",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "Cu1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cu",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "Cu1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cu1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cu",
+      "fractional": [
+        0.25,
+        0.75,
+        0.75
+      ],
+      "id": "Cu1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cu1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cu",
+      "fractional": [
+        0.75,
+        0.25,
+        0.75
+      ],
+      "id": "Cu1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cu1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cu",
+      "fractional": [
+        0.75,
+        0.75,
+        0.25
+      ],
+      "id": "Cu1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cu1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "矿物与氧化物",
+  "cell": {
+    "a": 4.252,
+    "alpha": 90.0,
+    "b": 4.252,
+    "beta": 90.0,
+    "c": 4.252,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        4.252,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.252,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        4.252
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P n -3 m:1",
+    "spaceGroup": "P n -3 m:1",
+    "spaceGroupNumber": 224,
+    "symmetryOperations": [
+      "x,y,z",
+      "x,z,y",
+      "y,z,x",
+      "z,y,x",
+      "z,x,y",
+      "y,x,z",
+      "x,-y,-z",
+      "x,-z,-y",
+      "y,-z,-x",
+      "z,-y,-x",
+      "z,-x,-y",
+      "y,-x,-z",
+      "-x,y,-z",
+      "-x,z,-y",
+      "-y,z,-x",
+      "-z,y,-x",
+      "-z,x,-y",
+      "-y,x,-z",
+      "-x,-y,z",
+      "-x,-z,y",
+      "-y,-z,x",
+      "-z,-y,x",
+      "-z,-x,y",
+      "-y,-x,z",
+      "-x+1/2,-y+1/2,-z+1/2",
+      "-x+1/2,-z+1/2,-y+1/2",
+      "-y+1/2,-z+1/2,-x+1/2",
+      "-z+1/2,-y+1/2,-x+1/2",
+      "-z+1/2,-x+1/2,-y+1/2",
+      "-y+1/2,-x+1/2,-z+1/2",
+      "-x+1/2,y+1/2,z+1/2",
+      "-x+1/2,z+1/2,y+1/2",
+      "-y+1/2,z+1/2,x+1/2",
+      "-z+1/2,y+1/2,x+1/2",
+      "-z+1/2,x+1/2,y+1/2",
+      "-y+1/2,x+1/2,z+1/2",
+      "x+1/2,-y+1/2,z+1/2",
+      "x+1/2,-z+1/2,y+1/2",
+      "y+1/2,-z+1/2,x+1/2",
+      "z+1/2,-y+1/2,x+1/2",
+      "z+1/2,-x+1/2,y+1/2",
+      "y+1/2,-x+1/2,z+1/2",
+      "x+1/2,y+1/2,-z+1/2",
+      "x+1/2,z+1/2,-y+1/2",
+      "y+1/2,z+1/2,-x+1/2",
+      "z+1/2,y+1/2,-x+1/2",
+      "z+1/2,x+1/2,-y+1/2",
+      "y+1/2,x+1/2,-z+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 76.87405100799998
+  },
+  "conceptId": "crystal-copper-oxide-cuprite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Cu": 4.0,
+    "O": 2.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "Cu2O",
+  "hydrate": "anhydrous",
+  "id": "cod-1000063",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Copper oxide cuprite",
+  "nameZh": "Cu₂O",
+  "originalComposition": "Cu2 O",
+  "phase": "赤铜矿型 · P n -3 m:1",
+  "prototype": "赤铜矿型",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Neuburger, M C"
+    ],
+    "database": "COD",
+    "doi": "10.1007/BF01390765",
+    "inputSha256": "bcfb82c40b33a2f36866b20b966b1248066ee0d6ac60bfb6cc23eed969a21ef5",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "bcfb82c40b33a2f36866b20b966b1248066ee0d6ac60bfb6cc23eed969a21ef5",
+    "rawSha256": "bcfb82c40b33a2f36866b20b966b1248066ee0d6ac60bfb6cc23eed969a21ef5",
+    "recordId": "1000063",
+    "reportedZ": 2.0,
+    "revision": "202026",
+    "title": "\nPraezisionsmessung der Gitterkonstante von Cuprooxyd Cu2 O",
+    "url": "https://www.crystallography.net/cod/1000063.html",
+    "year": "1930"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    116,
+    17
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

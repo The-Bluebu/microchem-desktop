@@ -1,0 +1,600 @@
+{
+  "aliases": [
+    "SiO₂ 方石英",
+    "Silicon dioxide cristobalite",
+    "SiO2"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.37981,
+        0.17423,
+        0.24666
+      ],
+      "id": "Si1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.08514,
+        0.08514,
+        0.0
+      ],
+      "id": "Si2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3712,
+        0.0539,
+        0.4016
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3833,
+        0.3782,
+        0.2942
+      ],
+      "id": "O2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2056,
+        0.1393,
+        0.1426
+      ],
+      "id": "O3",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.12019,
+        0.67423,
+        0.00334
+      ],
+      "id": "Si1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.17423,
+        0.37981,
+        0.75334
+      ],
+      "id": "Si1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.32577,
+        0.87981,
+        0.49666
+      ],
+      "id": "Si1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.37981,
+        0.17423,
+        0.24666
+      ],
+      "id": "Si1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.62019,
+        0.82577,
+        0.74666
+      ],
+      "id": "Si1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.67423,
+        0.12019,
+        0.99666
+      ],
+      "id": "Si1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.82577,
+        0.62019,
+        0.25334
+      ],
+      "id": "Si1:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.87981,
+        0.32577,
+        0.50334
+      ],
+      "id": "Si1:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.08514,
+        0.08514,
+        0.0
+      ],
+      "id": "Si2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.41486,
+        0.58514,
+        0.25
+      ],
+      "id": "Si2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.58514,
+        0.41486,
+        0.75
+      ],
+      "id": "Si2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.91486,
+        0.91486,
+        0.5
+      ],
+      "id": "Si2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0539,
+        0.3712,
+        0.5984
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1288,
+        0.5539,
+        0.8484
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3712,
+        0.0539,
+        0.4016
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4461,
+        0.8712,
+        0.6516
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5539,
+        0.1288,
+        0.1516
+      ],
+      "id": "O1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6288,
+        0.9461,
+        0.9016
+      ],
+      "id": "O1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8712,
+        0.4461,
+        0.3484
+      ],
+      "id": "O1:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9461,
+        0.6288,
+        0.0984
+      ],
+      "id": "O1:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1167,
+        0.8782,
+        0.9558
+      ],
+      "id": "O2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1218,
+        0.8833,
+        0.5442
+      ],
+      "id": "O2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3782,
+        0.3833,
+        0.7058
+      ],
+      "id": "O2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3833,
+        0.3782,
+        0.2942
+      ],
+      "id": "O2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6167,
+        0.6218,
+        0.7942
+      ],
+      "id": "O2:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6218,
+        0.6167,
+        0.2058
+      ],
+      "id": "O2:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8782,
+        0.1167,
+        0.0442
+      ],
+      "id": "O2:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8833,
+        0.1218,
+        0.4558
+      ],
+      "id": "O2:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1393,
+        0.2056,
+        0.8574
+      ],
+      "id": "O3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2056,
+        0.1393,
+        0.1426
+      ],
+      "id": "O3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2944,
+        0.6393,
+        0.1074
+      ],
+      "id": "O3:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3607,
+        0.7056,
+        0.3926
+      ],
+      "id": "O3:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6393,
+        0.2944,
+        0.8926
+      ],
+      "id": "O3:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7056,
+        0.3607,
+        0.6074
+      ],
+      "id": "O3:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7944,
+        0.8607,
+        0.6426
+      ],
+      "id": "O3:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8607,
+        0.7944,
+        0.3574
+      ],
+      "id": "O3:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 7.46237,
+    "alpha": 90.0,
+    "b": 7.46237,
+    "beta": 90.0,
+    "c": 8.59612,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        7.46237,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        7.46237,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        8.59612
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 41 21 2",
+    "spaceGroup": "P 41 21 2",
+    "spaceGroupNumber": 92,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,-y,z+1/2",
+      "-y+1/2,x+1/2,z+1/4",
+      "y+1/2,-x+1/2,z+3/4",
+      "-x+1/2,y+1/2,-z+1/4",
+      "x+1/2,-y+1/2,-z+3/4",
+      "y,x,-z",
+      "-y,-x,-z+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 478.69184231719447
+  },
+  "conceptId": "crystal-silicon-dioxide-cristobalite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": 100.0,
+    "temperatureK": 298.0
+  },
+  "connections": [],
+  "counts": {
+    "O": 24.0,
+    "Si": 12.0
+  },
+  "crystalSystem": "tetragonal",
+  "formula": "SiO2",
+  "hydrate": "anhydrous",
+  "id": "cod-3000625",
+  "limits": [
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Silicon dioxide cristobalite",
+  "nameZh": "SiO₂ 方石英",
+  "originalComposition": "O2 Si",
+  "phase": "方石英 · P 41 21 2",
+  "prototype": "方石英",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Kanzaki, M.",
+      "Xue, X."
+    ],
+    "database": "COD",
+    "doi": "10.2109/jcersj2.25143",
+    "inputSha256": "694340e161358949c3d41956b592352b6b41d8c04232765e93c9c0a2e04d66e1",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "694340e161358949c3d41956b592352b6b41d8c04232765e93c9c0a2e04d66e1",
+    "rawSha256": "694340e161358949c3d41956b592352b6b41d8c04232765e93c9c0a2e04d66e1",
+    "recordId": "3000625",
+    "reportedZ": 12.0,
+    "revision": "305601",
+    "title": "\n Structural and spectroscopic characterization of keatite (SiO2)",
+    "url": "https://www.crystallography.net/cod/3000625.html",
+    "year": "2026"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    78
+  ],
+  "validation": "validated",
+  "z": 12.0
+}

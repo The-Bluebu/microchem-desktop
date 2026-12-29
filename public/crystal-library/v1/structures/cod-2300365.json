@@ -1,0 +1,245 @@
+{
+  "aliases": [
+    "GeO₂",
+    "Germanium dioxide",
+    "GeO2"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.45124,
+        0.0,
+        0.3333
+      ],
+      "id": "Ge1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3974,
+        0.3022,
+        0.24285
+      ],
+      "id": "O",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.0,
+        0.45124,
+        0.666633333
+      ],
+      "id": "Ge1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.45124,
+        0.0,
+        0.3333
+      ],
+      "id": "Ge1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.54876,
+        0.54876,
+        0.999966667
+      ],
+      "id": "Ge1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0952,
+        0.6978,
+        0.423816667
+      ],
+      "id": "O:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3022,
+        0.3974,
+        0.75715
+      ],
+      "id": "O:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3974,
+        0.3022,
+        0.24285
+      ],
+      "id": "O:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6026,
+        0.9048,
+        0.090483333
+      ],
+      "id": "O:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6978,
+        0.0952,
+        0.576183333
+      ],
+      "id": "O:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9048,
+        0.6026,
+        0.909516667
+      ],
+      "id": "O:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "矿物与氧化物",
+  "cell": {
+    "a": 4.989,
+    "alpha": 90.0,
+    "b": 4.989,
+    "beta": 90.0,
+    "c": 5.6527,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        4.989,
+        -2.4945,
+        0.0
+      ],
+      [
+        0.0,
+        4.320600739481,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.6527
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 31 2 1",
+    "spaceGroup": "P 31 2 1",
+    "spaceGroupNumber": 152,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y,x-y,z+1/3",
+      "-x+y,-x,z+2/3",
+      "y,x,-z",
+      "x-y,-y,-z+2/3",
+      "-x,-x+y,-z+1/3"
+    ],
+    "unit": "angstrom",
+    "volume": 121.84664534250827
+  },
+  "conceptId": "crystal-germanium-dioxide",
+  "conditions": {
+    "cellTemperatureK": 298.0,
+    "pressureKPa": null,
+    "temperatureK": 298.0
+  },
+  "connections": [],
+  "counts": {
+    "Ge": 3.0,
+    "O": 6.0
+  },
+  "crystalSystem": "trigonal",
+  "formula": "GeO2",
+  "hydrate": "anhydrous",
+  "id": "cod-2300365",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Germanium dioxide",
+  "nameZh": "GeO₂",
+  "originalComposition": "Ge O2",
+  "phase": "代表晶型 · P 31 2 1",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Lignie, Adrien",
+      "Granier, Dominique",
+      "Armand, Pascale",
+      "Haines, Julien",
+      "Papet, Philippe"
+    ],
+    "database": "COD",
+    "doi": "10.1107/S0021889812003081",
+    "inputSha256": "1496fb14feb59c0bb7e5a9c1803496234c2eb97b1cbeadadbc02426e9c018b3a",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "1496fb14feb59c0bb7e5a9c1803496234c2eb97b1cbeadadbc02426e9c018b3a",
+    "rawSha256": "1496fb14feb59c0bb7e5a9c1803496234c2eb97b1cbeadadbc02426e9c018b3a",
+    "recordId": "2300365",
+    "reportedZ": 3.0,
+    "revision": "176809",
+    "title": "\n Modulation of quartz-like GeO~2~ structure by Si substitution: an X-ray\n diffraction study of Ge~1{-~<i>x</i>}Si<i>~x~</i>O~2~ (0 {\\/leq} <i>x</i>\n < 0.2) flux-grown single crystals",
+    "url": "https://www.crystallography.net/cod/2300365.html",
+    "year": "2012"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    115
+  ],
+  "validation": "validated",
+  "z": 3.0
+}

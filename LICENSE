@@ -1,0 +1,37 @@
+Microchem 非商业源码许可 1.0
+Microchem Noncommercial Source License 1.0
+SPDX-License-Identifier: LicenseRef-Microchem-NC-1.0
+
+Copyright © 2026 Bluebu 及相应贡献者 / Bluebu and respective contributors
+
+1. 范围
+本许可仅适用于本版本中权利人有权许可的 Microchem 原创代码、程序和随附材料。第三方依赖、字体、数据和科研素材适用各自条款，详见 NOTICE.md。历史版本保留原许可。本文不限制法律赋予使用者且不得排除的权利。
+
+2. 免费非商业授权
+在遵守本许可的条件下，权利人授予全球、非独占、免许可费的权利，允许任何人无需申请，为非商业目的使用、运行、复制、研究、修改、制作衍生作品、展示及免费再分发原件或修改版，包括源码和可执行文件。教师和学生可以免费用于非商业课堂教学、备课、学习与研究。教师领取正常工资本身不使教学构成商业使用。使用者直接向独立 API 服务商支付调用费本身不构成商业使用。
+
+3. 商业使用须另获授权
+商业使用指主要为商业利益或经济回报而使用本作品。未经相应权利人另行书面授权，不得出售、出租、收费分发本作品或修改版，不得将其集成到商业软件、收费平台、付费课程或有偿服务中，也不得用于商业产品开发或以免费提供为名进行商业推广。免费提供软件本身不豁免商业用途。权利人保留未明确授予的权利，包括自行商业化及另行提供商业许可的权利。此项保留不转让其他贡献者的权利。
+
+4. 再分发
+再分发须随附本许可全文，保留版权、来源和第三方通知，清楚标明修改内容及日期。原作品及其中受本许可约束的部分须继续按本许可提供。不得暗示原作者认可修改版。此许可不授予商标权。违反条件时，本许可授予违规者的权利自动终止。
+
+5. 免责声明
+在法律允许的最大范围内，本作品按现状提供，不保证准确性、适用性或不侵权。权利人及贡献者不承担因使用或无法使用本作品而产生的损失责任。教学和研究结论须独立核验。中英文不一致时以中文为准。
+
+English translation
+
+1. Scope
+This license covers only the original Microchem code, binaries and materials in this version that the licensors have authority to license. Third-party dependencies, fonts, data and scientific assets retain their own terms. See NOTICE.md. Earlier releases retain their licenses. Mandatory statutory rights are unaffected.
+
+2. Free noncommercial grant
+Subject to these terms, the licensors grant everyone a worldwide, nonexclusive, royalty-free right, without prior application, to use, run, copy, study, modify, adapt, display and redistribute at no charge the original or modified work in source or binary form for noncommercial purposes. This includes noncommercial classroom teaching, lesson preparation, study and research. A teacher's ordinary salary or an independent API provider's usage charges alone do not make a use commercial.
+
+3. Commercial use requires separate permission
+Commercial use means use primarily directed toward commercial advantage or monetary compensation. Without separate written permission from the relevant rights holders, you may not sell, rent or distribute the work or adaptations for a fee, integrate them into commercial software, paid platforms, paid courses or paid services, or use them for commercial product development or promotion, even if the software itself is provided free of charge. Rights holders reserve all ungranted rights, including commercialization and separate commercial licensing. This reservation does not transfer any contributor's rights.
+
+4. Redistribution
+Include this license in full, retain copyright, attribution and third-party notices, and clearly identify changes and their dates. Keep the original work and portions governed by this license under these terms. Do not imply endorsement. No trademark rights are granted. A breach automatically terminates the violator's rights under this license.
+
+5. Disclaimer
+To the maximum extent permitted by law, the work is provided as is, without warranties of accuracy, fitness or noninfringement. Rights holders and contributors are not liable for losses arising from use or inability to use the work. Verify teaching and research conclusions independently. The Chinese text controls in case of discrepancies.

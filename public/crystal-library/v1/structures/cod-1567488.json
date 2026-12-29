@@ -1,0 +1,400 @@
+{
+  "aliases": [
+    "CaTiO₃",
+    "Calcium titanate perovskite",
+    "CaTiO3",
+    "CaTiO₃ 钙钛矿"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        -0.0078,
+        0.0357,
+        0.25
+      ],
+      "id": "Ca",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ti",
+      "fractional": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "id": "Ti",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0736,
+        0.4828,
+        0.25
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7113,
+        0.2893,
+        0.0375
+      ],
+      "id": "O2",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.0078,
+        0.9643,
+        0.75
+      ],
+      "id": "Ca:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.4922,
+        0.4643,
+        0.75
+      ],
+      "id": "Ca:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.5078,
+        0.5357,
+        0.25
+      ],
+      "id": "Ca:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.9922,
+        0.0357,
+        0.25
+      ],
+      "id": "Ca:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ti",
+      "fractional": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "id": "Ti:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ti"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ti",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "Ti:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ti"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ti",
+      "fractional": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "id": "Ti:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ti"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ti",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "Ti:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ti"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0736,
+        0.4828,
+        0.25
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4264,
+        0.9828,
+        0.25
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5736,
+        0.0172,
+        0.75
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9264,
+        0.5172,
+        0.75
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2113,
+        0.2107,
+        0.5375
+      ],
+      "id": "O2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2113,
+        0.2107,
+        0.9625
+      ],
+      "id": "O2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2887,
+        0.7107,
+        0.5375
+      ],
+      "id": "O2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2887,
+        0.7107,
+        0.9625
+      ],
+      "id": "O2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7113,
+        0.2893,
+        0.0375
+      ],
+      "id": "O2:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7113,
+        0.2893,
+        0.4625
+      ],
+      "id": "O2:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7887,
+        0.7893,
+        0.0375
+      ],
+      "id": "O2:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7887,
+        0.7893,
+        0.4625
+      ],
+      "id": "O2:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "功能材料",
+  "cell": {
+    "a": 5.3789,
+    "alpha": 90.0,
+    "b": 5.4361,
+    "beta": 90.0,
+    "c": 7.6388,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        5.3789,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.4361,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        7.6388
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P b n m",
+    "spaceGroup": "P b n m",
+    "spaceGroupNumber": 62,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,-y,-z",
+      "x+1/2,-y+1/2,-z",
+      "-x+1/2,y+1/2,z",
+      "-x,-y,z+1/2",
+      "x,y,-z+1/2",
+      "-x+1/2,y+1/2,-z+1/2",
+      "x+1/2,-y+1/2,z+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 223.36033224965198
+  },
+  "conceptId": "crystal-calcium-titanate-perovskite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": 100.0,
+    "temperatureK": 298.0
+  },
+  "connections": [],
+  "counts": {
+    "Ca": 4.0,
+    "O": 12.0,
+    "Ti": 4.0
+  },
+  "crystalSystem": "orthorhombic",
+  "formula": "CaTiO3",
+  "hydrate": "anhydrous",
+  "id": "cod-1567488",
+  "limits": [
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Calcium titanate perovskite",
+  "nameZh": "CaTiO₃",
+  "originalComposition": "Ca O3 Ti",
+  "phase": "代表晶型 · P b n m",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Ali, R.",
+      "Yashima, M."
+    ],
+    "database": "COD",
+    "doi": "10.1016/j.jssc.2005.06.027",
+    "inputSha256": "fc2989a1410f5c1b7771a06bd529ff92c4454be87aab395cbfa220a44b66bd31",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "fc2989a1410f5c1b7771a06bd529ff92c4454be87aab395cbfa220a44b66bd31",
+    "rawSha256": "fc2989a1410f5c1b7771a06bd529ff92c4454be87aab395cbfa220a44b66bd31",
+    "recordId": "1567488",
+    "reportedZ": 4.0,
+    "revision": "277276",
+    "title": "\n Space group and crystal structure of the perovskite CaTiO3 from 296 to\n 1720 K : ortho phase at 296 K",
+    "url": "https://www.crystallography.net/cod/1567488.html",
+    "year": "2005"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    133,
+    20
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

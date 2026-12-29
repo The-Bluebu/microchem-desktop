@@ -1,0 +1,188 @@
+{
+  "aliases": [
+    "AgI",
+    "Silver iodide",
+    "AgI"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Ag",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.0
+      ],
+      "id": "Ag1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.375
+      ],
+      "id": "I1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Ag",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.0
+      ],
+      "id": "Ag1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ag1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ag",
+      "fractional": [
+        0.6667,
+        0.3333,
+        0.5
+      ],
+      "id": "Ag1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ag1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.375
+      ],
+      "id": "I1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "I1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.6667,
+        0.3333,
+        0.875
+      ],
+      "id": "I1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "I1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "离子晶体",
+  "cell": {
+    "a": 4.58,
+    "alpha": 90.0,
+    "b": 4.58,
+    "beta": 90.0,
+    "c": 7.51,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        4.58,
+        -2.29,
+        0.0
+      ],
+      [
+        0.0,
+        3.966396349333,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        7.51
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 63 m c",
+    "spaceGroup": "P 63 m c",
+    "spaceGroupNumber": 186,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y,x-y,z",
+      "-x+y,-x,z",
+      "-y,-x,z",
+      "-x+y,y,z",
+      "x,x-y,z",
+      "-x,-y,z+1/2",
+      "y,-x+y,z+1/2",
+      "x-y,x,z+1/2",
+      "y,x,z+1/2",
+      "x-y,-y,z+1/2",
+      "-x,-x+y,z+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 136.42737555237872
+  },
+  "conceptId": "crystal-silver-iodide",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Ag": 2.0,
+    "I": 2.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "AgI",
+  "hydrate": "anhydrous",
+  "id": "cod-1011050",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Silver iodide",
+  "nameZh": "AgI",
+  "originalComposition": "Ag I",
+  "phase": "代表晶型 · P 63 m c",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Aminoff, G"
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "ef4306b17c6bccf1e24a430ee5cea2f65a6a14b322f8936476850b8846f9ebef",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "ef4306b17c6bccf1e24a430ee5cea2f65a6a14b322f8936476850b8846f9ebef",
+    "rawSha256": "ef4306b17c6bccf1e24a430ee5cea2f65a6a14b322f8936476850b8846f9ebef",
+    "recordId": "1011050",
+    "reportedZ": 2.0,
+    "revision": "130149",
+    "title": "Ueber die Kristallstruktur von Ag I.",
+    "url": "https://www.crystallography.net/cod/1011050.html",
+    "year": "1922"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    57
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

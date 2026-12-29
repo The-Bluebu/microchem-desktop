@@ -1,0 +1,224 @@
+{
+  "aliases": [
+    "WS₂",
+    "Tungsten disulfide",
+    "WS2"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "W",
+      "fractional": [
+        0.333333,
+        0.666667,
+        0.25
+      ],
+      "id": "W",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.333333,
+        0.666667,
+        0.62
+      ],
+      "id": "S",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "W",
+      "fractional": [
+        0.333333,
+        0.666667,
+        0.25
+      ],
+      "id": "W:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "W"
+    },
+    {
+      "disorderGroup": null,
+      "element": "W",
+      "fractional": [
+        0.666666,
+        0.333333,
+        0.75
+      ],
+      "id": "W:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "W"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.333333,
+        0.666667,
+        0.62
+      ],
+      "id": "S:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "S"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.333333,
+        0.666667,
+        0.88
+      ],
+      "id": "S:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "S"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.666666,
+        0.333333,
+        0.12
+      ],
+      "id": "S:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "S"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.666666,
+        0.333333,
+        0.38
+      ],
+      "id": "S:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "S"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "矿物与氧化物",
+  "cell": {
+    "a": 3.18,
+    "alpha": 90.0,
+    "b": 3.18,
+    "beta": 90.0,
+    "c": 12.5,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        3.18,
+        -1.59,
+        0.0
+      ],
+      [
+        0.0,
+        2.753960784035,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        12.5
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 63/m m c",
+    "spaceGroup": "P 63/m m c",
+    "spaceGroupNumber": 194,
+    "symmetryOperations": [
+      "x,y,z",
+      "x-y,x,z+1/2",
+      "y,-x+y,z+1/2",
+      "-y,x-y,z",
+      "-x+y,-x,z",
+      "x-y,-y,-z",
+      "-x,-x+y,-z",
+      "-x,-y,z+1/2",
+      "y,x,-z",
+      "-y,-x,-z+1/2",
+      "-x+y,y,-z+1/2",
+      "x,x-y,-z+1/2",
+      "-x,-y,-z",
+      "-x+y,-x,-z+1/2",
+      "-y,x-y,-z+1/2",
+      "y,-x+y,-z",
+      "x-y,x,-z",
+      "-x+y,y,z",
+      "x,x-y,z",
+      "x,y,-z+1/2",
+      "-y,-x,z",
+      "y,x,z+1/2",
+      "x-y,-y,z+1/2",
+      "-x,-x+y,z+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 109.469941165372
+  },
+  "conceptId": "crystal-tungsten-disulfide",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "S": 4.0,
+    "W": 2.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "WS2",
+  "hydrate": "anhydrous",
+  "id": "cod-5910003",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Tungsten disulfide",
+  "nameZh": "WS₂",
+  "originalComposition": "S2 W",
+  "phase": "代表晶型 · P 63/m m c",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Wyckoff, R. W. G."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "1cd8ae4cd7d59691f6204e418543707e998de30352e7afed008a63d6f503c7d9",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "1cd8ae4cd7d59691f6204e418543707e998de30352e7afed008a63d6f503c7d9",
+    "rawSha256": "1cd8ae4cd7d59691f6204e418543707e998de30352e7afed008a63d6f503c7d9",
+    "recordId": "5910003",
+    "reportedZ": null,
+    "revision": "177123",
+    "title": "\nPages 233 & 239 from the second edition of Structure of Crystals by Wyckoff\nR W G. Published by The Chemical Catalog Company, INC, New York in 1931.",
+    "url": "https://www.crystallography.net/cod/5910003.html",
+    "year": "1931"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    110
+  ],
+  "validation": "validated",
+  "z": null
+}

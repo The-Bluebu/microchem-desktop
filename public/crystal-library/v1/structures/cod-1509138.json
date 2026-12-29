@@ -1,0 +1,176 @@
+{
+  "aliases": [
+    "Po 简单立方（SC）",
+    "Polonium alpha",
+    "Po"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Po",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Po",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Po",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Po:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Po"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "金属晶体",
+  "cell": {
+    "a": 3.345,
+    "alpha": 90.0,
+    "b": 3.345,
+    "beta": 90.0,
+    "c": 3.345,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        3.345,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.345,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        3.345
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P m -3 m",
+    "spaceGroup": "P m -3 m",
+    "spaceGroupNumber": 221,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y,x,z",
+      "-x,-y,z",
+      "y,-x,z",
+      "x,-z,y",
+      "x,-y,-z",
+      "x,z,-y",
+      "z,y,-x",
+      "-x,y,-z",
+      "-z,y,x",
+      "z,x,y",
+      "y,z,x",
+      "-y,-z,x",
+      "z,-x,-y",
+      "-y,z,-x",
+      "-z,-x,y",
+      "-z,x,-y",
+      "y,-z,-x",
+      "y,x,-z",
+      "-y,-x,-z",
+      "-x,z,y",
+      "-x,-z,-y",
+      "z,-y,x",
+      "-z,-y,-x",
+      "-x,-y,-z",
+      "y,-x,-z",
+      "x,y,-z",
+      "-y,x,-z",
+      "-x,z,-y",
+      "-x,y,z",
+      "-x,-z,y",
+      "-z,-y,x",
+      "x,-y,z",
+      "z,-y,-x",
+      "-z,-x,-y",
+      "-y,-z,-x",
+      "y,z,-x",
+      "-z,x,y",
+      "y,-z,x",
+      "z,x,-y",
+      "z,-x,y",
+      "-y,z,x",
+      "-y,-x,z",
+      "y,x,z",
+      "x,-z,-y",
+      "x,z,y",
+      "-z,y,-x",
+      "z,y,x"
+    ],
+    "unit": "angstrom",
+    "volume": 37.427288625
+  },
+  "conceptId": "crystal-polonium-alpha",
+  "conditions": {
+    "cellTemperatureK": 283.0,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Po": 1.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "Po",
+  "hydrate": "anhydrous",
+  "id": "cod-1509138",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Polonium alpha",
+  "nameZh": "Po 简单立方（SC）",
+  "originalComposition": "Po",
+  "phase": "SC · P m -3 m",
+  "prototype": "SC",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "William H. Beamer",
+      "Charles R. Maxwell"
+    ],
+    "database": "COD",
+    "doi": "10.1063/1.1747155",
+    "inputSha256": "65b83badeb1febea1b76a6dc5cb8653e611c1736436a584df5d6161537752c9e",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "65b83badeb1febea1b76a6dc5cb8653e611c1736436a584df5d6161537752c9e",
+    "rawSha256": "65b83badeb1febea1b76a6dc5cb8653e611c1736436a584df5d6161537752c9e",
+    "recordId": "1509138",
+    "reportedZ": 1.0,
+    "revision": "201203",
+    "title": "\n Physical Properties of Polonium. II. X-Ray Studies and Crystal Structure",
+    "url": "https://www.crystallography.net/cod/1509138.html",
+    "year": "1949"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    185
+  ],
+  "validation": "validated",
+  "z": 1.0
+}

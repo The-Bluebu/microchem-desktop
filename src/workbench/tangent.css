@@ -1,0 +1,5 @@
+/* Scoped display surface; existing feedback controls, fonts and navigation are reused. */
+.packing-stage .tangent-canvas{display:block;border-radius:8px;background:#f8faf9;touch-action:pan-y;cursor:grab;width:100%;}
+.packing-stage .tangent-canvas:active{cursor:grabbing;touch-action:pan-y}
+.packing-stage .layer-legend{flex-wrap:wrap}.packing-stage .layer-legend span{display:inline-flex;align-items:center;gap:4px}
+.packing-stage .packing-svg:active{touch-action:pan-y}

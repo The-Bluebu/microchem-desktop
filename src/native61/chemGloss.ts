@@ -1,0 +1,17 @@
+export const chemGloss: Record<string, string[]> = {
+  电化学: ['electrochemistry', '电化学原理'],
+  缓冲溶液: ['buffer solution', '缓冲液', '缓冲体系'],
+  晶体堆积: ['crystal packing', '堆积方式'],
+  面心立方: ['FCC', 'face-centered cubic', '面心立方晶格'],
+  体心立方: ['BCC', 'body-centered cubic', '体心立方晶格'],
+  六方最密堆积: ['HCP', 'hexagonal close-packed', '六方最密堆积结构'],
+  氧化还原反应: ['redox reaction', 'oxidation-reduction'],
+  理想气体状态方程: ['ideal gas law', 'pV = nRT'],
+  勒夏特列原理: ['Le Chatelier principle', '平衡移动原理'],
+  溶度积: ['solubility product', 'Ksp', 'K_sp'],
+  酸碱中和: ['acid-base neutralization', '中和反应'],
+  原电池: ['galvanic cell', 'voltaic cell', '原电池装置'],
+  电解池: ['electrolytic cell', '电解装置'],
+  反应速率: ['reaction rate', '化学反应速率'],
+  配位化合物: ['coordination compound', '配合物', '络合物'],
+};

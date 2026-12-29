@@ -1,0 +1,39 @@
+.iron-redox-cycle select {
+  width: 100%;
+  min-width: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.iron-redox-cycle .iron-stage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: .65rem;
+}
+
+.iron-redox-cycle .iron-stage {
+  display: grid;
+  align-content: start;
+  gap: .45rem;
+  min-width: 0;
+  border: 1px solid var(--chart-border);
+  border-radius: .5rem;
+  padding: .6rem;
+  overflow-wrap: anywhere;
+}
+
+.iron-redox-cycle table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.iron-redox-cycle :is(th, td) {
+  border-bottom: 1px solid var(--chart-border);
+  padding: .35rem .28rem;
+}
+
+.iron-redox-cycle th {
+  font-weight: 600;
+}

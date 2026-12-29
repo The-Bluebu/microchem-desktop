@@ -1,0 +1,3418 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-03",
+  "sources": [
+    {
+      "id": "js-2021-paper",
+      "title": "2021年江苏普通高中学业水平选择性考试化学试卷公开副本",
+      "url": "https://www.jszs.com/uploads/file/202312/05/1701770311468215.pdf",
+      "kind": "third-party-annotated-paper-copy",
+      "access": "pdf-read",
+      "pdfPages": 21
+    },
+    {
+      "id": "js-2022-paper",
+      "title": "2022年江苏普通高中学业水平选择性考试化学试卷公开副本",
+      "url": "https://gaokao.eol.cn/shiti/hx/202208/W020220819559340809401.pdf",
+      "kind": "third-party-paper-copy",
+      "access": "pdf-read",
+      "pdfPages": 11
+    },
+    {
+      "id": "js-2022-transcript",
+      "title": "2022年江苏化学卷网页转录",
+      "url": "https://zy.21cnjy.com/12825715",
+      "kind": "third-party-transcript",
+      "access": "web-read"
+    },
+    {
+      "id": "js-2023-paper",
+      "title": "2023年江苏普通高中学业水平选择性考试化学试卷公开副本",
+      "url": "https://www.jszs.com/uploads/file/202312/05/1701770432229120.pdf",
+      "kind": "third-party-paper-copy",
+      "access": "pdf-read",
+      "pdfPages": 11
+    },
+    {
+      "id": "js-2023-transcript",
+      "title": "2023年江苏化学卷网页转录",
+      "url": "https://zy.21cnjy.com/17062600",
+      "kind": "third-party-transcript",
+      "access": "web-read"
+    },
+    {
+      "id": "js-2024-paper",
+      "title": "2024年江苏普通高中学业水平选择性考试化学试卷公开副本",
+      "url": "https://www.jszs.com/uploads/file/202409/25/1727253941610993.pdf",
+      "kind": "third-party-paper-copy",
+      "access": "pdf-read",
+      "pdfPages": 14
+    },
+    {
+      "id": "js-2024-transcript",
+      "title": "2024年江苏化学卷网页转录",
+      "url": "https://zy.21cnjy.com/20647884",
+      "kind": "third-party-transcript",
+      "access": "web-read"
+    },
+    {
+      "id": "js-2025-paper",
+      "title": "2025年江苏普通高中学业水平选择性考试化学试卷公开副本",
+      "url": "https://img.gaokaozhitongche.com/resource/pdf/paper/202510/20251031062530_f9Iv02.pdf",
+      "kind": "third-party-scan",
+      "access": "pdf-read",
+      "pdfPages": 15
+    },
+    {
+      "id": "js-2025-transcript",
+      "title": "2025年江苏化学卷网页转录",
+      "url": "https://zy.21cnjy.com/24900041",
+      "kind": "third-party-transcript",
+      "access": "web-read"
+    },
+    {
+      "id": "js-2026-paper",
+      "title": "2026年江苏普通高中学业水平选择性考试化学试题公开扫描页",
+      "url": "https://app.gaokaozhitongche.com/newsexam/pc/5gzoJ72D",
+      "kind": "third-party-scan",
+      "access": "images-read",
+      "imageCount": 11,
+      "pageUrls": [
+        "https://img.gaokaozhitongche.com/uploads/img/2026/0921/1789976710856558.png",
+        "https://img.gaokaozhitongche.com/uploads/img/2026/0921/1789976710366648.png",
+        "https://img.gaokaozhitongche.com/uploads/img/2026/0921/1789976711565330.png",
+        "https://img.gaokaozhitongche.com/uploads/img/2026/0921/1789976711278089.png",
+        "https://img.gaokaozhitongche.com/uploads/img/2026/0921/1789976712655956.png",
+        "https://img.gaokaozhitongche.com/uploads/img/2026/0921/1789976712285583.png",
+        "https://img.gaokaozhitongche.com/uploads/img/2026/0921/1789976713598479.png",
+        "https://img.gaokaozhitongche.com/uploads/img/2026/0921/1789976713747138.png",
+        "https://img.gaokaozhitongche.com/uploads/img/2026/0921/1789976714247432.png",
+        "https://img.gaokaozhitongche.com/uploads/img/2026/0921/1789976714274750.png",
+        "https://img.gaokaozhitongche.com/uploads/img/2026/0921/1789976715357178.png"
+      ]
+    },
+    {
+      "id": "js-2026-transcript",
+      "title": "2026年江苏化学卷网页转录",
+      "url": "https://zy.21cnjy.com/26345381",
+      "kind": "third-party-transcript",
+      "access": "web-read"
+    },
+    {
+      "id": "js-2026-ocr",
+      "title": "2026年江苏卷图片资源页的识别文本",
+      "url": "https://zy.21cnjy.com/26318442",
+      "kind": "third-party-ocr",
+      "access": "web-read"
+    },
+    {
+      "id": "js-2021-policy",
+      "title": "江苏省教育考试院考试安排及试卷结构信息",
+      "url": "https://www.jseea.cn/webfile/index/index_zcwj/2021-03-05/22223.html",
+      "kind": "official-policy",
+      "access": "web-read"
+    },
+    {
+      "id": "js-2022-policy",
+      "title": "江苏省教育考试院关于选择性考试试卷结构的通知",
+      "url": "https://www.jseea.cn/webfile/index/index_zcwj/2022-11-24/7001427998851207168.html",
+      "kind": "official-policy",
+      "access": "web-read"
+    },
+    {
+      "id": "nanjing-yancheng-2026-march",
+      "title": "南京、盐城 2026 届高三 3 月一模化学",
+      "url": "https://app.gaokaozhitongche.com/newsexam/pc/YMO3GeQM",
+      "kind": "third-party-regional-scan",
+      "access": "sample-images-read"
+    },
+    {
+      "id": "suxichangzhen-2026-march",
+      "title": "苏锡常镇 2026 届高三一模化学",
+      "url": "https://app.gaokaozhitongche.com/newsexam/pc/PMjB6kKM",
+      "kind": "third-party-regional-scan",
+      "access": "sample-images-read"
+    }
+  ],
+  "papers": [
+    {
+      "year": 2021,
+      "status": "annotated-pdf-acquired",
+      "expectedQuestionCount": 18,
+      "items": [
+        {
+          "number": 1,
+          "title": "氧化还原反应中的守恒",
+          "topicIds": [
+            "redox",
+            "matter"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2021-paper",
+              "locator": "第1题",
+              "pdfPage": 1
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 2,
+          "title": "含氯物质转化与化学键",
+          "topicIds": [
+            "elements",
+            "redox",
+            "bonding"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2021-paper",
+              "locator": "第2题",
+              "pdfPage": 1
+            }
+          ],
+          "relatedEquations": [
+            {
+              "equation": "Cl₂ + 2NaOH → NaCl + NaClO + H₂O",
+              "kind": "verified-paper-reaction",
+              "evidence": {
+                "sourceId": "js-2021-paper",
+                "locator": "第2题",
+                "pdfPage": 1
+              }
+            }
+          ],
+          "relatedReactionTopicIds": [
+            "elements",
+            "redox"
+          ],
+          "equationReviewState": "paper-equation-checked"
+        },
+        {
+          "number": 3,
+          "title": "废铜制硫酸铜晶体的实验流程",
+          "topicIds": [
+            "inquiry",
+            "industrial-process",
+            "redox"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2021-paper",
+              "locator": "第3题",
+              "pdfPage": 2
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "industrial-process",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 4,
+          "title": "材料性质、用途与微观解释",
+          "topicIds": [
+            "elements",
+            "bonding"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2021-paper",
+              "locator": "第4题",
+              "pdfPage": 2
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "elements"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 5,
+          "title": "主族元素推断与周期律",
+          "topicIds": [
+            "periodicity",
+            "bonding"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2021-paper",
+              "locator": "第5题",
+              "pdfPage": 3
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 6,
+          "title": "含氮粒子的构型、氢键与配位",
+          "topicIds": [
+            "structure",
+            "bonding"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2021-paper",
+              "locator": "第6题",
+              "pdfPage": 3
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 7,
+          "title": "氮及其化合物的条件转化",
+          "topicIds": [
+            "elements",
+            "redox",
+            "industrial-process"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2021-paper",
+              "locator": "第7题",
+              "pdfPage": 4
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "elements",
+            "industrial-process",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 8,
+          "title": "氮氧化物反应的焓、熵、平衡与催化",
+          "topicIds": [
+            "thermochemistry",
+            "equilibrium",
+            "kinetics"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2021-paper",
+              "locator": "第8题",
+              "pdfPage": 5
+            }
+          ],
+          "relatedEquations": [
+            {
+              "equation": "2NO(g) + O₂(g) ⇌ 2NO₂(g)",
+              "kind": "verified-paper-reaction",
+              "evidence": {
+                "sourceId": "js-2021-paper",
+                "locator": "第8题",
+                "pdfPage": 5
+              }
+            }
+          ],
+          "relatedReactionTopicIds": [
+            "equilibrium",
+            "kinetics",
+            "thermochemistry"
+          ],
+          "equationReviewState": "paper-equation-checked"
+        },
+        {
+          "number": 9,
+          "title": "碘的分离与回收证据",
+          "topicIds": [
+            "inquiry",
+            "redox",
+            "industrial-process"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2021-paper",
+              "locator": "第9题",
+              "pdfPage": 5
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "industrial-process",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 10,
+          "title": "有机药物中间体的结构和反应",
+          "topicIds": [
+            "organic-isomers",
+            "organic-reactions"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2021-paper",
+              "locator": "第10题",
+              "pdfPage": 6
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "organic-reactions"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 11,
+          "title": "碳酸盐和碳酸氢盐的溶液性质",
+          "topicIds": [
+            "inquiry",
+            "aqueous-equilibrium"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2021-paper",
+              "locator": "第11题",
+              "pdfPage": 7
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "aqueous-equilibrium"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 12,
+          "title": "分步水转化的电极和电子计量",
+          "topicIds": [
+            "electrochemistry",
+            "redox"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2021-paper",
+              "locator": "第12题",
+              "pdfPage": 8
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "electrochemistry",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 13,
+          "title": "钙盐沉淀转化和条件判断",
+          "topicIds": [
+            "precipitation",
+            "aqueous-equilibrium"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2021-paper",
+              "locator": "第13题",
+              "pdfPage": 9
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "aqueous-equilibrium",
+            "precipitation"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 14,
+          "title": "氨转化的催化、路径和产物选择性",
+          "topicIds": [
+            "kinetics",
+            "thermochemistry",
+            "equilibrium"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2021-paper",
+              "locator": "第14题",
+              "pdfPage": 10
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "equilibrium",
+            "kinetics",
+            "thermochemistry"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 15,
+          "title": "锌灰回收及含铁锌材料制备",
+          "topicIds": [
+            "industrial-process",
+            "redox",
+            "inquiry",
+            "titration"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2021-paper",
+              "locator": "第15题",
+              "pdfPage": 10
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "industrial-process",
+            "redox",
+            "titration"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 16,
+          "title": "天然产物的有机合成路线",
+          "topicIds": [
+            "organic-isomers",
+            "organic-reactions"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2021-paper",
+              "locator": "第16题",
+              "pdfPage": 12
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "organic-reactions"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 17,
+          "title": "锰矿转化与电池原料提纯",
+          "topicIds": [
+            "industrial-process",
+            "precipitation",
+            "redox"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2021-paper",
+              "locator": "第17题",
+              "pdfPage": 15
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "industrial-process",
+            "precipitation",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 18,
+          "title": "多步骤甲烷制氢的热化学、平衡与物料",
+          "topicIds": [
+            "industrial-process",
+            "thermochemistry",
+            "equilibrium",
+            "kinetics"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2021-paper",
+              "locator": "第18题",
+              "pdfPage": 17
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "equilibrium",
+            "industrial-process",
+            "kinetics",
+            "thermochemistry"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        }
+      ],
+      "issuingAgencyOriginalPublication": "not-located",
+      "independentTeacherReview": "pending",
+      "missingQuestionNumbers": []
+    },
+    {
+      "year": 2022,
+      "status": "pdf-acquired",
+      "expectedQuestionCount": 17,
+      "items": [
+        {
+          "number": 1,
+          "title": "蛋白质与化学技术成果",
+          "topicIds": [
+            "polymer",
+            "organic"
+          ],
+          "reviewState": "pdf-image-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2022-paper",
+              "locator": "第1题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2022-transcript",
+              "locator": "第1题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "organic"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 2,
+          "title": "反应物与产物中的键及结构符号",
+          "topicIds": [
+            "bonding",
+            "structure",
+            "redox"
+          ],
+          "reviewState": "pdf-image-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2022-paper",
+              "locator": "第2题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2022-transcript",
+              "locator": "第2题"
+            }
+          ],
+          "relatedEquations": [
+            {
+              "equation": "Na₂O₂ + 2H₂O → H₂O₂ + 2NaOH",
+              "kind": "verified-paper-reaction",
+              "evidence": {
+                "sourceId": "js-2022-paper",
+                "locator": "第2题",
+                "pdfPage": 1
+              }
+            }
+          ],
+          "relatedReactionTopicIds": [
+            "redox"
+          ],
+          "equationReviewState": "paper-equation-checked"
+        },
+        {
+          "number": 3,
+          "title": "熔融体系电解铝及元素性质",
+          "topicIds": [
+            "electrochemistry",
+            "elements",
+            "periodicity"
+          ],
+          "reviewState": "pdf-image-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2022-paper",
+              "locator": "第3题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2022-transcript",
+              "locator": "第3题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "electrochemistry",
+            "elements"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 4,
+          "title": "物质酸性的检验及装置功能",
+          "topicIds": [
+            "inquiry",
+            "aqueous-equilibrium"
+          ],
+          "reviewState": "pdf-image-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2022-paper",
+              "locator": "第4题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2022-transcript",
+              "locator": "第4题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "aqueous-equilibrium"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 5,
+          "title": "主族元素键合和结构的周期性",
+          "topicIds": [
+            "periodicity",
+            "structure",
+            "bonding"
+          ],
+          "reviewState": "pdf-image-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2022-paper",
+              "locator": "第5题",
+              "pdfPage": 2
+            },
+            {
+              "sourceId": "js-2022-transcript",
+              "locator": "第5题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 6,
+          "title": "典型反应的符号和守恒",
+          "topicIds": [
+            "ion-reactions",
+            "thermochemistry",
+            "electrochemistry"
+          ],
+          "reviewState": "pdf-image-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2022-paper",
+              "locator": "第6题",
+              "pdfPage": 2
+            },
+            {
+              "sourceId": "js-2022-transcript",
+              "locator": "第6题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "electrochemistry",
+            "ion-reactions",
+            "thermochemistry"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 7,
+          "title": "材料性质与实际用途",
+          "topicIds": [
+            "elements",
+            "bonding"
+          ],
+          "reviewState": "pdf-image-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2022-paper",
+              "locator": "第7题",
+              "pdfPage": 2
+            },
+            {
+              "sourceId": "js-2022-transcript",
+              "locator": "第7题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "elements"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 8,
+          "title": "含氮物质的转化",
+          "topicIds": [
+            "elements",
+            "redox"
+          ],
+          "reviewState": "pdf-image-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2022-paper",
+              "locator": "第8题",
+              "pdfPage": 2
+            },
+            {
+              "sourceId": "js-2022-transcript",
+              "locator": "第8题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "elements",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 9,
+          "title": "有机反应中间体和产物结构",
+          "topicIds": [
+            "organic-isomers",
+            "organic-reactions"
+          ],
+          "reviewState": "pdf-image-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2022-paper",
+              "locator": "第9题",
+              "pdfPage": 2
+            },
+            {
+              "sourceId": "js-2022-transcript",
+              "locator": "第9题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "organic-reactions"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 10,
+          "title": "尿素衍生的催化尾气净化与计量",
+          "topicIds": [
+            "redox",
+            "matter",
+            "kinetics"
+          ],
+          "reviewState": "pdf-image-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2022-paper",
+              "locator": "第10题",
+              "pdfPage": 3
+            },
+            {
+              "sourceId": "js-2022-transcript",
+              "locator": "第10题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "kinetics",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 11,
+          "title": "验证无机体系变化的实验方案",
+          "topicIds": [
+            "inquiry",
+            "elements"
+          ],
+          "reviewState": "pdf-image-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2022-paper",
+              "locator": "第11题",
+              "pdfPage": 3
+            },
+            {
+              "sourceId": "js-2022-transcript",
+              "locator": "第11题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "elements"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 12,
+          "title": "烟气捕集的水溶液平衡",
+          "topicIds": [
+            "aqueous-equilibrium",
+            "industrial-process"
+          ],
+          "reviewState": "pdf-image-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2022-paper",
+              "locator": "第12题",
+              "pdfPage": 3
+            },
+            {
+              "sourceId": "js-2022-transcript",
+              "locator": "第12题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "aqueous-equilibrium",
+            "industrial-process"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 13,
+          "title": "乙醇与水重整的竞争反应",
+          "topicIds": [
+            "equilibrium",
+            "kinetics",
+            "thermochemistry"
+          ],
+          "reviewState": "pdf-image-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2022-paper",
+              "locator": "第13题",
+              "pdfPage": 4
+            },
+            {
+              "sourceId": "js-2022-transcript",
+              "locator": "第13题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "equilibrium",
+            "kinetics",
+            "thermochemistry"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 14,
+          "title": "硫铁化合物的结构、氧化还原及转化",
+          "topicIds": [
+            "crystal",
+            "redox",
+            "elements"
+          ],
+          "reviewState": "pdf-image-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2022-paper",
+              "locator": "第14题",
+              "pdfPage": 5
+            },
+            {
+              "sourceId": "js-2022-transcript",
+              "locator": "第14题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "elements",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 15,
+          "title": "药用多肽修饰剂的有机路线",
+          "topicIds": [
+            "organic-isomers",
+            "organic-reactions",
+            "polymer"
+          ],
+          "reviewState": "pdf-image-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2022-paper",
+              "locator": "第15题",
+              "pdfPage": 6
+            },
+            {
+              "sourceId": "js-2022-transcript",
+              "locator": "第15题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "organic-reactions"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 16,
+          "title": "铈废渣回收、除杂和转化",
+          "topicIds": [
+            "industrial-process",
+            "precipitation",
+            "inquiry"
+          ],
+          "reviewState": "pdf-image-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2022-paper",
+              "locator": "第16题",
+              "pdfPage": 6
+            },
+            {
+              "sourceId": "js-2022-transcript",
+              "locator": "第16题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "industrial-process",
+            "precipitation"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 17,
+          "title": "清洁制氢的电极、循环和催化机理",
+          "topicIds": [
+            "electrochemistry",
+            "redox",
+            "kinetics",
+            "industrial-process"
+          ],
+          "reviewState": "pdf-image-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2022-paper",
+              "locator": "第17题",
+              "pdfPage": 8
+            },
+            {
+              "sourceId": "js-2022-transcript",
+              "locator": "第17题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "electrochemistry",
+            "industrial-process",
+            "kinetics",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        }
+      ],
+      "issuingAgencyOriginalPublication": "not-located",
+      "independentTeacherReview": "pending",
+      "missingQuestionNumbers": []
+    },
+    {
+      "year": 2023,
+      "status": "scan-acquired",
+      "expectedQuestionCount": 17,
+      "items": [
+        {
+          "number": 1,
+          "title": "低碳技术及碳资源转化",
+          "topicIds": [
+            "industrial-process",
+            "elements"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2023-paper",
+              "locator": "第1题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2023-transcript",
+              "locator": "第1题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "elements",
+            "industrial-process"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 2,
+          "title": "含氮粒子电子式及水分子极性",
+          "topicIds": [
+            "structure",
+            "bonding"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2023-paper",
+              "locator": "第2题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2023-transcript",
+              "locator": "第2题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 3,
+          "title": "实验装置、气体性质和安全判断",
+          "topicIds": [
+            "inquiry",
+            "elements"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2023-paper",
+              "locator": "第3题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2023-transcript",
+              "locator": "第3题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "elements"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 4,
+          "title": "典型元素性质和周期趋势",
+          "topicIds": [
+            "periodicity",
+            "elements"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2023-paper",
+              "locator": "第4题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2023-transcript",
+              "locator": "第4题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "elements"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 5,
+          "title": "粒子组成、同位素及空间构型",
+          "topicIds": [
+            "orbitals",
+            "structure",
+            "bonding"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2023-paper",
+              "locator": "第5题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2023-transcript",
+              "locator": "第5题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 6,
+          "title": "热化学、离子和电极反应的符号表示",
+          "topicIds": [
+            "ion-reactions",
+            "electrochemistry",
+            "thermochemistry"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2023-paper",
+              "locator": "第6题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2023-transcript",
+              "locator": "第6题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "electrochemistry",
+            "ion-reactions",
+            "thermochemistry"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 7,
+          "title": "材料属性、用途与氢能",
+          "topicIds": [
+            "elements",
+            "bonding"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2023-paper",
+              "locator": "第7题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2023-transcript",
+              "locator": "第7题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "elements"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 8,
+          "title": "氮、铜化合物转化与氧化还原",
+          "topicIds": [
+            "elements",
+            "redox"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2023-paper",
+              "locator": "第8题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2023-transcript",
+              "locator": "第8题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "elements",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 9,
+          "title": "有机中间体的官能团、结构和反应",
+          "topicIds": [
+            "organic",
+            "organic-isomers",
+            "organic-reactions"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2023-paper",
+              "locator": "第9题",
+              "pdfPage": 2
+            },
+            {
+              "sourceId": "js-2023-transcript",
+              "locator": "第9题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "organic",
+            "organic-reactions"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 10,
+          "title": "气相催化反应及有关计量",
+          "topicIds": [
+            "kinetics",
+            "redox",
+            "equilibrium"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2023-paper",
+              "locator": "第10题",
+              "pdfPage": 2
+            },
+            {
+              "sourceId": "js-2023-transcript",
+              "locator": "第10题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "equilibrium",
+            "kinetics",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 11,
+          "title": "硫酸亚铁溶液实验与证据",
+          "topicIds": [
+            "inquiry",
+            "redox",
+            "aqueous-equilibrium"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2023-paper",
+              "locator": "第11题",
+              "pdfPage": 2
+            },
+            {
+              "sourceId": "js-2023-transcript",
+              "locator": "第11题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "aqueous-equilibrium",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 12,
+          "title": "锰与镁的选择性沉淀",
+          "topicIds": [
+            "precipitation",
+            "aqueous-equilibrium"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2023-paper",
+              "locator": "第12题",
+              "pdfPage": 2
+            },
+            {
+              "sourceId": "js-2023-transcript",
+              "locator": "第12题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "aqueous-equilibrium",
+            "precipitation"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 13,
+          "title": "二氧化碳甲烷化竞争平衡",
+          "topicIds": [
+            "equilibrium",
+            "kinetics",
+            "thermochemistry"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2023-paper",
+              "locator": "第13题",
+              "pdfPage": 2
+            },
+            {
+              "sourceId": "js-2023-transcript",
+              "locator": "第13题"
+            }
+          ],
+          "relatedEquations": [
+            {
+              "equation": "CO₂(g) + 4H₂(g) ⇌ CH₄(g) + 2H₂O(g)",
+              "kind": "verified-paper-reaction",
+              "evidence": {
+                "sourceId": "js-2023-paper",
+                "locator": "第13题 题干 主反应",
+                "pdfPage": 2
+              }
+            }
+          ],
+          "relatedReactionTopicIds": [
+            "equilibrium",
+            "kinetics",
+            "thermochemistry"
+          ],
+          "equationReviewState": "paper-equation-checked"
+        },
+        {
+          "number": 14,
+          "title": "含钒催化剂循环回收及除杂",
+          "topicIds": [
+            "industrial-process",
+            "precipitation",
+            "redox"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2023-paper",
+              "locator": "第14题",
+              "pdfPage": 3
+            },
+            {
+              "sourceId": "js-2023-transcript",
+              "locator": "第14题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "industrial-process",
+            "precipitation",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 15,
+          "title": "有机目标产物的合成及结构推断",
+          "topicIds": [
+            "organic-isomers",
+            "organic-reactions"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2023-paper",
+              "locator": "第15题",
+              "pdfPage": 3
+            },
+            {
+              "sourceId": "js-2023-transcript",
+              "locator": "第15题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "organic-reactions"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 16,
+          "title": "镁盐结晶与脱硫的实验考察",
+          "topicIds": [
+            "inquiry",
+            "industrial-process",
+            "aqueous-equilibrium",
+            "kinetics"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2023-paper",
+              "locator": "第16题",
+              "pdfPage": 4
+            },
+            {
+              "sourceId": "js-2023-transcript",
+              "locator": "第16题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "aqueous-equilibrium",
+            "industrial-process",
+            "kinetics"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 17,
+          "title": "碳资源捕集与电合成尿素",
+          "topicIds": [
+            "electrochemistry",
+            "industrial-process",
+            "matter"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2023-paper",
+              "locator": "第17题",
+              "pdfPage": 4
+            },
+            {
+              "sourceId": "js-2023-transcript",
+              "locator": "第17题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "electrochemistry",
+            "industrial-process"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        }
+      ],
+      "issuingAgencyOriginalPublication": "not-located",
+      "independentTeacherReview": "pending",
+      "missingQuestionNumbers": []
+    },
+    {
+      "year": 2024,
+      "status": "pdf-acquired",
+      "expectedQuestionCount": 17,
+      "items": [
+        {
+          "number": 1,
+          "title": "月壤元素的周期表定位",
+          "topicIds": [
+            "periodicity"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2024-paper",
+              "locator": "第1题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2024-transcript",
+              "locator": "第1题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 2,
+          "title": "铅硫化物转化在壁画修复中的应用",
+          "topicIds": [
+            "redox",
+            "bonding",
+            "elements"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2024-paper",
+              "locator": "第2题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2024-transcript",
+              "locator": "第2题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "elements",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 3,
+          "title": "铁钉镀锌与电解装置",
+          "topicIds": [
+            "electrochemistry",
+            "inquiry"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2024-paper",
+              "locator": "第3题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2024-transcript",
+              "locator": "第3题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "electrochemistry"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 4,
+          "title": "明矾的结构和净水原理",
+          "topicIds": [
+            "aqueous-equilibrium",
+            "bonding",
+            "structure"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2024-paper",
+              "locator": "第4题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2024-transcript",
+              "locator": "第4题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "aqueous-equilibrium"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 5,
+          "title": "催化剂、反应路径和速率",
+          "topicIds": [
+            "kinetics",
+            "reaction-basics"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2024-paper",
+              "locator": "第5题",
+              "pdfPage": 2
+            },
+            {
+              "sourceId": "js-2024-transcript",
+              "locator": "第5题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "kinetics",
+            "reaction-basics"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 6,
+          "title": "化学反应方程式与离子电荷",
+          "topicIds": [
+            "ion-reactions",
+            "redox",
+            "thermochemistry"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2024-paper",
+              "locator": "第6题",
+              "pdfPage": 2
+            },
+            {
+              "sourceId": "js-2024-transcript",
+              "locator": "第6题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "ion-reactions",
+            "redox",
+            "thermochemistry"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 7,
+          "title": "反应描述与结构证据",
+          "topicIds": [
+            "structure",
+            "kinetics",
+            "bonding"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2024-paper",
+              "locator": "第7题",
+              "pdfPage": 2
+            },
+            {
+              "sourceId": "js-2024-transcript",
+              "locator": "第7题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "kinetics"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 8,
+          "title": "锌锰电池材料与电荷迁移",
+          "topicIds": [
+            "electrochemistry",
+            "redox"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2024-paper",
+              "locator": "第8题",
+              "pdfPage": 2
+            },
+            {
+              "sourceId": "js-2024-transcript",
+              "locator": "第8题"
+            }
+          ],
+          "relatedEquations": [
+            {
+              "equation": "Zn + 2MnO₂ + H₂O → ZnO + 2MnOOH",
+              "kind": "verified-paper-reaction",
+              "evidence": {
+                "sourceId": "js-2024-paper",
+                "locator": "第8题",
+                "pdfPage": 2
+              }
+            }
+          ],
+          "relatedReactionTopicIds": [
+            "electrochemistry",
+            "redox"
+          ],
+          "equationReviewState": "paper-equation-checked"
+        },
+        {
+          "number": 9,
+          "title": "有机药物中间体的结构和反应",
+          "topicIds": [
+            "organic-isomers",
+            "organic-reactions"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2024-paper",
+              "locator": "第9题",
+              "pdfPage": 3
+            },
+            {
+              "sourceId": "js-2024-transcript",
+              "locator": "第9题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "organic-reactions"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 10,
+          "title": "材料制备过程中的物质转化",
+          "topicIds": [
+            "industrial-process",
+            "elements",
+            "redox"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2024-paper",
+              "locator": "第10题",
+              "pdfPage": 3
+            },
+            {
+              "sourceId": "js-2024-transcript",
+              "locator": "第10题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "elements",
+            "industrial-process",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 11,
+          "title": "通过对照和溶液现象判断实验结论",
+          "topicIds": [
+            "inquiry",
+            "aqueous-equilibrium",
+            "precipitation"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2024-paper",
+              "locator": "第11题",
+              "pdfPage": 3
+            },
+            {
+              "sourceId": "js-2024-transcript",
+              "locator": "第11题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "aqueous-equilibrium",
+            "precipitation"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 12,
+          "title": "二氧化硫水溶液体系的实验和平衡",
+          "topicIds": [
+            "inquiry",
+            "aqueous-equilibrium",
+            "ion-reactions"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2024-paper",
+              "locator": "第12题",
+              "pdfPage": 4
+            },
+            {
+              "sourceId": "js-2024-transcript",
+              "locator": "第12题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "aqueous-equilibrium",
+            "ion-reactions"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 13,
+          "title": "二氧化碳加氢制甲醇的多反应平衡",
+          "topicIds": [
+            "equilibrium",
+            "kinetics",
+            "thermochemistry"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2024-paper",
+              "locator": "第13题",
+              "pdfPage": 4
+            },
+            {
+              "sourceId": "js-2024-transcript",
+              "locator": "第13题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "equilibrium",
+            "kinetics",
+            "thermochemistry"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 14,
+          "title": "钕铁硼回收、晶胞和材料制备",
+          "topicIds": [
+            "industrial-process",
+            "crystal",
+            "precipitation"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2024-paper",
+              "locator": "第14题",
+              "pdfPage": 5
+            },
+            {
+              "sourceId": "js-2024-transcript",
+              "locator": "第14题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "industrial-process",
+            "precipitation"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 15,
+          "title": "松柏基化合物的有机合成路线",
+          "topicIds": [
+            "organic-isomers",
+            "organic-reactions"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2024-paper",
+              "locator": "第15题",
+              "pdfPage": 6
+            },
+            {
+              "sourceId": "js-2024-transcript",
+              "locator": "第15题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "organic-reactions"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 16,
+          "title": "银盐循环和含氯废水实验",
+          "topicIds": [
+            "inquiry",
+            "precipitation",
+            "industrial-process",
+            "redox"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2024-paper",
+              "locator": "第16题",
+              "pdfPage": 7
+            },
+            {
+              "sourceId": "js-2024-transcript",
+              "locator": "第16题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "industrial-process",
+            "precipitation",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 17,
+          "title": "氢产业链的制氢、储氢和用氢",
+          "topicIds": [
+            "electrochemistry",
+            "kinetics",
+            "equilibrium",
+            "industrial-process"
+          ],
+          "reviewState": "pdf-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2024-paper",
+              "locator": "第17题",
+              "pdfPage": 8
+            },
+            {
+              "sourceId": "js-2024-transcript",
+              "locator": "第17题"
+            }
+          ],
+          "relatedEquations": [
+            {
+              "equation": "N₂ + 3H₂ ⇌ 2NH₃",
+              "kind": "verified-paper-reaction",
+              "evidence": {
+                "sourceId": "js-2024-paper",
+                "locator": "第17题 小题（2）",
+                "pdfPage": 8
+              }
+            }
+          ],
+          "relatedReactionTopicIds": [
+            "electrochemistry",
+            "equilibrium",
+            "industrial-process",
+            "kinetics"
+          ],
+          "equationReviewState": "paper-equation-checked"
+        }
+      ],
+      "issuingAgencyOriginalPublication": "not-located",
+      "independentTeacherReview": "pending",
+      "missingQuestionNumbers": []
+    },
+    {
+      "year": 2025,
+      "status": "scan-acquired",
+      "expectedQuestionCount": 17,
+      "items": [
+        {
+          "number": 1,
+          "title": "氮资源及合成氨背景",
+          "topicIds": [
+            "elements",
+            "industrial-process"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2025-paper",
+              "locator": "第1题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2025-transcript",
+              "locator": "第1题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "elements",
+            "industrial-process"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 2,
+          "title": "锂核素与粒子电子结构",
+          "topicIds": [
+            "periodicity",
+            "orbitals"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2025-paper",
+              "locator": "第2题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2025-transcript",
+              "locator": "第2题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 3,
+          "title": "草酸滴定中的实验操作和计量",
+          "topicIds": [
+            "titration",
+            "inquiry",
+            "matter"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2025-paper",
+              "locator": "第3题",
+              "pdfPage": 1
+            },
+            {
+              "sourceId": "js-2025-transcript",
+              "locator": "第3题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "titration"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 4,
+          "title": "冠醚结构、识别与周期性",
+          "topicIds": [
+            "structure",
+            "organic",
+            "periodicity"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2025-paper",
+              "locator": "第4题",
+              "pdfPage": 2
+            },
+            {
+              "sourceId": "js-2025-transcript",
+              "locator": "第4题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "organic"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 5,
+          "title": "分子结构、氢键和生命大分子",
+          "topicIds": [
+            "structure",
+            "bonding",
+            "polymer"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2025-paper",
+              "locator": "第5题",
+              "pdfPage": 2
+            },
+            {
+              "sourceId": "js-2025-transcript",
+              "locator": "第5题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 6,
+          "title": "离子、热化学和聚合反应的表示",
+          "topicIds": [
+            "ion-reactions",
+            "redox",
+            "thermochemistry",
+            "polymer"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2025-paper",
+              "locator": "第6题",
+              "pdfPage": 2
+            },
+            {
+              "sourceId": "js-2025-transcript",
+              "locator": "第6题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "ion-reactions",
+            "redox",
+            "thermochemistry"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 7,
+          "title": "物质分离的实验依据",
+          "topicIds": [
+            "inquiry",
+            "industrial-process"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2025-paper",
+              "locator": "第7题",
+              "pdfPage": 3
+            },
+            {
+              "sourceId": "js-2025-transcript",
+              "locator": "第7题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "industrial-process"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 8,
+          "title": "光催化水转化和电荷迁移",
+          "topicIds": [
+            "electrochemistry",
+            "redox",
+            "kinetics"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2025-paper",
+              "locator": "第8题",
+              "pdfPage": 3
+            },
+            {
+              "sourceId": "js-2025-transcript",
+              "locator": "第8题"
+            }
+          ],
+          "relatedEquations": [
+            {
+              "equation": "2H₂O → 2H₂ + O₂",
+              "kind": "verified-paper-reaction",
+              "evidence": {
+                "sourceId": "js-2025-paper",
+                "locator": "第8题",
+                "pdfPage": 3
+              }
+            }
+          ],
+          "relatedReactionTopicIds": [
+            "electrochemistry",
+            "kinetics",
+            "redox"
+          ],
+          "equationReviewState": "paper-equation-checked"
+        },
+        {
+          "number": 9,
+          "title": "多环有机物结构及反应",
+          "topicIds": [
+            "organic-isomers",
+            "organic-reactions"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2025-paper",
+              "locator": "第9题",
+              "pdfPage": 3
+            },
+            {
+              "sourceId": "js-2025-transcript",
+              "locator": "第9题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "organic-reactions"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 10,
+          "title": "碳氮资源的电催化耦合",
+          "topicIds": [
+            "electrochemistry",
+            "redox",
+            "structure"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2025-paper",
+              "locator": "第10题",
+              "pdfPage": 4
+            },
+            {
+              "sourceId": "js-2025-transcript",
+              "locator": "第10题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "electrochemistry",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 11,
+          "title": "铜氨配合与实验现象",
+          "topicIds": [
+            "inquiry",
+            "structure",
+            "aqueous-equilibrium"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2025-paper",
+              "locator": "第11题",
+              "pdfPage": 4
+            },
+            {
+              "sourceId": "js-2025-transcript",
+              "locator": "第11题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "aqueous-equilibrium"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 12,
+          "title": "矿物浸取与水溶液平衡",
+          "topicIds": [
+            "aqueous-equilibrium",
+            "industrial-process",
+            "precipitation"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2025-paper",
+              "locator": "第12题",
+              "pdfPage": 5
+            },
+            {
+              "sourceId": "js-2025-transcript",
+              "locator": "第12题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "aqueous-equilibrium",
+            "industrial-process",
+            "precipitation"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 13,
+          "title": "甘油重整、竞争反应和转化图",
+          "topicIds": [
+            "equilibrium",
+            "thermochemistry",
+            "kinetics"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2025-paper",
+              "locator": "第13题",
+              "pdfPage": 5
+            },
+            {
+              "sourceId": "js-2025-transcript",
+              "locator": "第13题"
+            }
+          ],
+          "relatedEquations": [
+            {
+              "equation": "CO(g) + H₂O(g) ⇌ CO₂(g) + H₂(g)",
+              "kind": "verified-paper-reaction",
+              "evidence": {
+                "sourceId": "js-2025-paper",
+                "locator": "第13题 题干 反应Ⅱ",
+                "pdfPage": 5
+              }
+            }
+          ],
+          "relatedReactionTopicIds": [
+            "equilibrium",
+            "kinetics",
+            "thermochemistry"
+          ],
+          "equationReviewState": "paper-equation-checked"
+        },
+        {
+          "number": 14,
+          "title": "硫化锌材料分离及晶体模型",
+          "topicIds": [
+            "industrial-process",
+            "crystal",
+            "precipitation",
+            "redox"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2025-paper",
+              "locator": "第14题",
+              "pdfPage": 6
+            },
+            {
+              "sourceId": "js-2025-transcript",
+              "locator": "第14题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "industrial-process",
+            "precipitation",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 15,
+          "title": "多环有机路线与异构体识别",
+          "topicIds": [
+            "organic-isomers",
+            "organic-reactions"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2025-paper",
+              "locator": "第15题",
+              "pdfPage": 7
+            },
+            {
+              "sourceId": "js-2025-transcript",
+              "locator": "第15题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "organic-reactions"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 16,
+          "title": "海洋出水铁质文物腐蚀、脱盐与证据",
+          "topicIds": [
+            "electrochemistry",
+            "inquiry",
+            "precipitation",
+            "redox"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2025-paper",
+              "locator": "第16题",
+              "pdfPage": 8
+            },
+            {
+              "sourceId": "js-2025-transcript",
+              "locator": "第16题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "electrochemistry",
+            "precipitation",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 17,
+          "title": "合成气转化与铁铈载氧体的制氢循环",
+          "topicIds": [
+            "industrial-process",
+            "thermochemistry",
+            "kinetics",
+            "equilibrium",
+            "redox"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2025-paper",
+              "locator": "第17题",
+              "pdfPage": 9
+            },
+            {
+              "sourceId": "js-2025-transcript",
+              "locator": "第17题"
+            }
+          ],
+          "relatedEquations": [
+            {
+              "equation": "CO(g) + 2H₂(g) ⇌ CH₃OH(g)",
+              "kind": "verified-paper-reaction",
+              "evidence": {
+                "sourceId": "js-2025-paper",
+                "locator": "第17题 小题（1）图文",
+                "pdfPage": 9
+              }
+            }
+          ],
+          "relatedReactionTopicIds": [
+            "equilibrium",
+            "industrial-process",
+            "kinetics",
+            "redox",
+            "thermochemistry"
+          ],
+          "equationReviewState": "paper-equation-checked"
+        }
+      ],
+      "issuingAgencyOriginalPublication": "not-located",
+      "independentTeacherReview": "pending",
+      "missingQuestionNumbers": []
+    },
+    {
+      "year": 2026,
+      "status": "scan-acquired",
+      "expectedQuestionCount": 17,
+      "items": [
+        {
+          "number": 1,
+          "title": "燃料电池能量转化",
+          "topicIds": [
+            "electrochemistry",
+            "reaction-basics"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2026-paper",
+              "locator": "第1题",
+              "imagePage": 1
+            },
+            {
+              "sourceId": "js-2026-transcript",
+              "locator": "第1题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "electrochemistry",
+            "reaction-basics"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 2,
+          "title": "锅炉水处理反应与粒子结构",
+          "topicIds": [
+            "bonding",
+            "structure",
+            "elements"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2026-paper",
+              "locator": "第2题",
+              "imagePage": 1
+            },
+            {
+              "sourceId": "js-2026-transcript",
+              "locator": "第2题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "elements"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 3,
+          "title": "青蒿素分离的实验过程",
+          "topicIds": [
+            "inquiry",
+            "industrial-process"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2026-paper",
+              "locator": "第3题",
+              "imagePage": 1
+            },
+            {
+              "sourceId": "js-2026-transcript",
+              "locator": "第3题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "industrial-process"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 4,
+          "title": "锡的周期性质与轨道排布",
+          "topicIds": [
+            "periodicity",
+            "orbitals"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2026-paper",
+              "locator": "第4题",
+              "imagePage": 1
+            },
+            {
+              "sourceId": "js-2026-transcript",
+              "locator": "第4题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 5,
+          "title": "营养分子的构型和化学性质",
+          "topicIds": [
+            "structure",
+            "organic",
+            "polymer"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2026-paper",
+              "locator": "第5题",
+              "imagePage": 2
+            },
+            {
+              "sourceId": "js-2026-transcript",
+              "locator": "第5题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "organic"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 6,
+          "title": "营养背景中的反应符号和热化学",
+          "topicIds": [
+            "ion-reactions",
+            "redox",
+            "thermochemistry"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2026-paper",
+              "locator": "第6题",
+              "imagePage": 2
+            },
+            {
+              "sourceId": "js-2026-transcript",
+              "locator": "第6题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "ion-reactions",
+            "redox",
+            "thermochemistry"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 7,
+          "title": "铁、锌等元素粒子的电子结构与转化",
+          "topicIds": [
+            "orbitals",
+            "redox",
+            "elements"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2026-paper",
+              "locator": "第7题",
+              "imagePage": 2
+            },
+            {
+              "sourceId": "js-2026-transcript",
+              "locator": "第7题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "elements",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 8,
+          "title": "镁锰干电池的结构与电位过程",
+          "topicIds": [
+            "electrochemistry",
+            "redox"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2026-paper",
+              "locator": "第8题",
+              "imagePage": 3
+            },
+            {
+              "sourceId": "js-2026-transcript",
+              "locator": "第8题"
+            }
+          ],
+          "relatedEquations": [
+            {
+              "equation": "Mg + 2MnO₂ + H₂O → Mn₂O₃ + Mg(OH)₂",
+              "kind": "verified-paper-reaction",
+              "evidence": {
+                "sourceId": "js-2026-paper",
+                "locator": "第8题",
+                "imagePage": 3
+              }
+            }
+          ],
+          "relatedReactionTopicIds": [
+            "electrochemistry",
+            "redox"
+          ],
+          "equationReviewState": "paper-equation-checked"
+        },
+        {
+          "number": 9,
+          "title": "铜盐体系的反应证据和物种变换",
+          "topicIds": [
+            "inquiry",
+            "redox",
+            "aqueous-equilibrium",
+            "structure"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2026-paper",
+              "locator": "第9题",
+              "imagePage": 3
+            },
+            {
+              "sourceId": "js-2026-transcript",
+              "locator": "第9题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "aqueous-equilibrium",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 10,
+          "title": "高铁酸盐转化与污染物治理",
+          "topicIds": [
+            "redox",
+            "industrial-process",
+            "aqueous-equilibrium"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2026-paper",
+              "locator": "第10题",
+              "imagePage": 4
+            },
+            {
+              "sourceId": "js-2026-transcript",
+              "locator": "第10题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "aqueous-equilibrium",
+            "industrial-process",
+            "redox"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 11,
+          "title": "有机中间体的官能团、反应与空间结构",
+          "topicIds": [
+            "organic-isomers",
+            "organic-reactions"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2026-paper",
+              "locator": "第11题",
+              "imagePage": 4
+            },
+            {
+              "sourceId": "js-2026-transcript",
+              "locator": "第11题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "organic-reactions"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 12,
+          "title": "铁磷溶液中物种分布和沉淀转化",
+          "topicIds": [
+            "aqueous-equilibrium",
+            "precipitation",
+            "ion-reactions"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2026-paper",
+              "locator": "第12题",
+              "imagePage": 4
+            },
+            {
+              "sourceId": "js-2026-transcript",
+              "locator": "第12题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "aqueous-equilibrium",
+            "ion-reactions",
+            "precipitation"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 13,
+          "title": "二氧化碳制乙烯的平衡及实际转化",
+          "topicIds": [
+            "equilibrium",
+            "kinetics",
+            "thermochemistry"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2026-paper",
+              "locator": "第13题",
+              "imagePage": 5
+            },
+            {
+              "sourceId": "js-2026-transcript",
+              "locator": "第13题"
+            }
+          ],
+          "relatedEquations": [
+            {
+              "equation": "2CO₂(g) + 6H₂(g) ⇌ C₂H₄(g) + 4H₂O(g)",
+              "kind": "verified-paper-reaction",
+              "evidence": {
+                "sourceId": "js-2026-paper",
+                "locator": "第13题 题干 反应Ⅰ",
+                "imagePage": 5
+              }
+            }
+          ],
+          "relatedReactionTopicIds": [
+            "equilibrium",
+            "kinetics",
+            "thermochemistry"
+          ],
+          "equationReviewState": "paper-equation-checked"
+        },
+        {
+          "number": 14,
+          "title": "黑云母分离与铷回收流程",
+          "topicIds": [
+            "industrial-process",
+            "precipitation",
+            "inquiry",
+            "matter"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2026-paper",
+              "locator": "第14题",
+              "imagePage": 6
+            },
+            {
+              "sourceId": "js-2026-transcript",
+              "locator": "第14题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "industrial-process",
+            "precipitation"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 15,
+          "title": "有机合成、官能团转化和结构推断",
+          "topicIds": [
+            "organic-isomers",
+            "organic-reactions"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2026-paper",
+              "locator": "第15题",
+              "imagePage": 7
+            },
+            {
+              "sourceId": "js-2026-transcript",
+              "locator": "第15题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "organic-reactions"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 16,
+          "title": "卤水精制的滴定和离子膜电解",
+          "topicIds": [
+            "inquiry",
+            "titration",
+            "electrochemistry",
+            "precipitation"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2026-paper",
+              "locator": "第16题",
+              "imagePage": 8
+            },
+            {
+              "sourceId": "js-2026-transcript",
+              "locator": "第16题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "electrochemistry",
+            "precipitation",
+            "titration"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        },
+        {
+          "number": 17,
+          "title": "碳循环、二氧化碳捕集与转化及多孔材料",
+          "topicIds": [
+            "industrial-process",
+            "electrochemistry",
+            "crystal",
+            "structure",
+            "kinetics"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "js-2026-paper",
+              "locator": "第17题",
+              "imagePage": 10
+            },
+            {
+              "sourceId": "js-2026-transcript",
+              "locator": "第17题"
+            }
+          ],
+          "relatedEquations": [],
+          "relatedReactionTopicIds": [
+            "electrochemistry",
+            "industrial-process",
+            "kinetics"
+          ],
+          "equationReviewState": "no-equation-transcribed"
+        }
+      ],
+      "issuingAgencyOriginalPublication": "not-located",
+      "independentTeacherReview": "pending",
+      "missingQuestionNumbers": []
+    }
+  ],
+  "coverage": {
+    "paperYearDenominator": 6,
+    "questionDenominator": 103,
+    "acquiredPaperCopyYears": 6,
+    "classifiedQuestions": 103,
+    "questionKey": [
+      "year",
+      "number"
+    ],
+    "rule": "大题按题号计一次，小问不另作分母。同一题同一标签计一次，同一标签在同一年出现至少一次时计一年。各标签可以重叠，地区联考不纳入分母。",
+    "scope": "公开试题副本的编辑分类，不代表官方考频或未来预测。",
+    "topics": [
+      {
+        "topicId": "aqueous-equilibrium",
+        "paperYearCount": 6,
+        "questionCount": 15,
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "bonding",
+        "paperYearCount": 6,
+        "questionCount": 15,
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "crystal",
+        "paperYearCount": 4,
+        "questionCount": 4,
+        "years": [
+          2022,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "electrochemistry",
+        "paperYearCount": 6,
+        "questionCount": 16,
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "elements",
+        "paperYearCount": 6,
+        "questionCount": 18,
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "equilibrium",
+        "paperYearCount": 6,
+        "questionCount": 11,
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "industrial-process",
+        "paperYearCount": 6,
+        "questionCount": 26,
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "inquiry",
+        "paperYearCount": 6,
+        "questionCount": 22,
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "ion-reactions",
+        "paperYearCount": 5,
+        "questionCount": 7,
+        "years": [
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "kinetics",
+        "paperYearCount": 6,
+        "questionCount": 18,
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "matter",
+        "paperYearCount": 5,
+        "questionCount": 5,
+        "years": [
+          2021,
+          2022,
+          2023,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "orbitals",
+        "paperYearCount": 3,
+        "questionCount": 4,
+        "years": [
+          2023,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "organic",
+        "paperYearCount": 4,
+        "questionCount": 4,
+        "years": [
+          2022,
+          2023,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "organic-isomers",
+        "paperYearCount": 6,
+        "questionCount": 12,
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "organic-reactions",
+        "paperYearCount": 6,
+        "questionCount": 12,
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "periodicity",
+        "paperYearCount": 6,
+        "questionCount": 8,
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "polymer",
+        "paperYearCount": 3,
+        "questionCount": 5,
+        "years": [
+          2022,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "precipitation",
+        "paperYearCount": 6,
+        "questionCount": 14,
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "reaction-basics",
+        "paperYearCount": 2,
+        "questionCount": 2,
+        "years": [
+          2024,
+          2026
+        ]
+      },
+      {
+        "topicId": "redox",
+        "paperYearCount": 6,
+        "questionCount": 33,
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "structure",
+        "paperYearCount": 6,
+        "questionCount": 15,
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "thermochemistry",
+        "paperYearCount": 6,
+        "questionCount": 14,
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      {
+        "topicId": "titration",
+        "paperYearCount": 3,
+        "questionCount": 3,
+        "years": [
+          2021,
+          2025,
+          2026
+        ]
+      }
+    ]
+  },
+  "regionalSamples": [
+    {
+      "id": "nanjing-yancheng-2026-march",
+      "title": "南京、盐城 2026 届高三 3 月一模化学",
+      "year": 2026,
+      "status": "selected-samples",
+      "includedInProvincialDenominator": false,
+      "items": [
+        {
+          "number": 14,
+          "title": "赤泥中钪的分离、固体结构与证据图",
+          "topicIds": [
+            "industrial-process",
+            "crystal",
+            "precipitation"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "nanjing-yancheng-2026-march",
+              "locator": "第14题",
+              "imagePage": 4,
+              "url": "https://img.gaokaozhitongche.com/resource/paper/2026032703/rSjGWTqp_004m.png"
+            }
+          ],
+          "relatedEquations": []
+        },
+        {
+          "number": 15,
+          "title": "生物碱中间体的反应和结构推断",
+          "topicIds": [
+            "organic-isomers",
+            "organic-reactions"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "nanjing-yancheng-2026-march",
+              "locator": "第15题",
+              "imagePage": 4,
+              "url": "https://img.gaokaozhitongche.com/resource/paper/2026032703/rSjGWTqp_004m.png"
+            }
+          ],
+          "relatedEquations": []
+        },
+        {
+          "number": 16,
+          "title": "含铬物种转化、滴定和环境治理证据",
+          "topicIds": [
+            "aqueous-equilibrium",
+            "redox",
+            "titration",
+            "inquiry"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "nanjing-yancheng-2026-march",
+              "locator": "第16题",
+              "imagePage": 5,
+              "url": "https://img.gaokaozhitongche.com/resource/paper/2026032703/xEs5DYFU_005m.png"
+            }
+          ],
+          "relatedEquations": []
+        }
+      ]
+    },
+    {
+      "id": "suxichangzhen-2026-march",
+      "title": "苏锡常镇 2026 届高三一模化学",
+      "year": 2026,
+      "status": "selected-samples",
+      "includedInProvincialDenominator": false,
+      "items": [
+        {
+          "number": 14,
+          "title": "钪矿物的浸出、分离和资源回收",
+          "topicIds": [
+            "industrial-process",
+            "precipitation",
+            "matter"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "suxichangzhen-2026-march",
+              "locator": "第14题",
+              "imagePage": 4,
+              "url": "https://img.gaokaozhitongche.com/resource/paper/2026032006/IVHh8cJW_004m.png"
+            }
+          ],
+          "relatedEquations": []
+        },
+        {
+          "number": 15,
+          "title": "有机目标产物路线及异构体",
+          "topicIds": [
+            "organic-isomers",
+            "organic-reactions"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "suxichangzhen-2026-march",
+              "locator": "第15题",
+              "imagePage": 4,
+              "url": "https://img.gaokaozhitongche.com/resource/paper/2026032006/IVHh8cJW_004m.png"
+            }
+          ],
+          "relatedEquations": []
+        },
+        {
+          "number": 16,
+          "title": "含银工艺、络合和沉淀证据",
+          "topicIds": [
+            "industrial-process",
+            "structure",
+            "precipitation",
+            "inquiry"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "suxichangzhen-2026-march",
+              "locator": "第16题",
+              "imagePage": 5,
+              "url": "https://img.gaokaozhitongche.com/resource/paper/2026032006/xDMqjDB4_005m.png"
+            }
+          ],
+          "relatedEquations": []
+        },
+        {
+          "number": 17,
+          "title": "载氧体、晶体结构及化学链燃烧能量图",
+          "topicIds": [
+            "thermochemistry",
+            "kinetics",
+            "redox",
+            "crystal"
+          ],
+          "reviewState": "scan-topic-reviewed",
+          "evidence": [
+            {
+              "sourceId": "suxichangzhen-2026-march",
+              "locator": "第17题",
+              "imagePage": 6,
+              "url": "https://img.gaokaozhitongche.com/uploads/img/2026/0320/1773987902874520.png"
+            }
+          ],
+          "relatedEquations": []
+        }
+      ]
+    }
+  ]
+}

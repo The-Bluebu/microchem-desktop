@@ -1,0 +1,202 @@
+{
+  "aliases": [
+    "六方 BN（h-BN）",
+    "Boron nitride hexagonal",
+    "BN",
+    "六方 BN（h-BN）"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "B",
+      "fractional": [
+        0.33333,
+        0.66667,
+        0.25
+      ],
+      "id": "B",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.33333,
+        0.66667,
+        0.75
+      ],
+      "id": "N",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "B",
+      "fractional": [
+        0.33333,
+        0.66667,
+        0.25
+      ],
+      "id": "B:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "B"
+    },
+    {
+      "disorderGroup": null,
+      "element": "B",
+      "fractional": [
+        0.66667,
+        0.33334,
+        0.75
+      ],
+      "id": "B:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "B"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.33333,
+        0.66667,
+        0.75
+      ],
+      "id": "N:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "N"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.66667,
+        0.33334,
+        0.25
+      ],
+      "id": "N:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "N"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 2.50399,
+    "alpha": 90.0,
+    "b": 2.50399,
+    "beta": 90.0,
+    "c": 6.6612,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        2.50399,
+        -1.251995,
+        0.0
+      ],
+      [
+        0.0,
+        2.168518950822,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        6.6612
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 63/m m c",
+    "spaceGroup": "P 63/m m c",
+    "spaceGroupNumber": 194,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,-x+y,z+1/2",
+      "x,x-y,-z+1/2",
+      "-x+y,-x,-z+1/2",
+      "x-y,x,z+1/2",
+      "-y,-x,z",
+      "y,x,-z",
+      "y,-x+y,-z",
+      "-y,x-y,z",
+      "x-y,-y,z+1/2",
+      "-x+y,y,-z+1/2",
+      "x,y,-z+1/2",
+      "-x,-y,z+1/2",
+      "x,x-y,z",
+      "-x,-x+y,-z",
+      "x-y,x,-z",
+      "-x+y,-x,z",
+      "y,x,z+1/2",
+      "-y,-x,-z+1/2",
+      "-y,x-y,-z+1/2",
+      "y,-x+y,z+1/2",
+      "-x+y,y,z",
+      "x-y,-y,-z",
+      "-x,-y,-z"
+    ],
+    "unit": "angstrom",
+    "volume": 36.16998139239856
+  },
+  "conceptId": "crystal-boron-nitride-hexagonal",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "B": 2.0,
+    "N": 2.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "BN",
+  "hydrate": "anhydrous",
+  "id": "cod-9008997",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Boron nitride hexagonal",
+  "nameZh": "六方 BN（h-BN）",
+  "originalComposition": "B N",
+  "phase": "h-BN · P 63/m m c",
+  "prototype": "h-BN",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Wyckoff, R. W. G."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "a2af9f093b8c00a3033b2c53492c8d5705c26a046dae1452785ef22af09d5dde",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "a2af9f093b8c00a3033b2c53492c8d5705c26a046dae1452785ef22af09d5dde",
+    "rawSha256": "a2af9f093b8c00a3033b2c53492c8d5705c26a046dae1452785ef22af09d5dde",
+    "recordId": "9008997",
+    "reportedZ": 2.0,
+    "revision": "291735",
+    "title": "\n Second edition. Interscience Publishers, New York, New York",
+    "url": "https://www.crystallography.net/cod/9008997.html",
+    "year": "1963"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    83,
+    14
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

@@ -1,0 +1,155 @@
+{
+  "aliases": [
+    "石墨 C",
+    "Carbon graphite",
+    "C",
+    "石墨 C"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.164,
+        0.164,
+        0.164
+      ],
+      "id": "C1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.164,
+        0.164,
+        0.164
+      ],
+      "id": "C1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.836,
+        0.836,
+        0.836
+      ],
+      "id": "C1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 3.635,
+    "alpha": 39.49,
+    "b": 3.635,
+    "beta": 39.49,
+    "c": 3.635,
+    "convention": "source-setting",
+    "gamma": 39.49,
+    "matrix": [
+      [
+        3.635,
+        2.805258863205,
+        2.805258863205
+      ],
+      [
+        0.0,
+        2.311654755885,
+        1.006914493712
+      ],
+      [
+        0.0,
+        0.0,
+        2.080834186753
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "R -3 m:R",
+    "spaceGroup": "R -3 m:R",
+    "spaceGroupNumber": 166,
+    "symmetryOperations": [
+      "x,y,z",
+      "y,x,z",
+      "y,z,x",
+      "x,z,y",
+      "z,x,y",
+      "z,y,x",
+      "-x,-y,-z",
+      "-y,-x,-z",
+      "-y,-z,-x",
+      "-x,-z,-y",
+      "-z,-x,-y",
+      "-z,-y,-x"
+    ],
+    "unit": "angstrom",
+    "volume": 17.484968836999695
+  },
+  "conceptId": "crystal-carbon-graphite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "C": 2.0
+  },
+  "crystalSystem": "trigonal",
+  "formula": "C",
+  "hydrate": "anhydrous",
+  "id": "cod-1200018",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Carbon graphite",
+  "nameZh": "石墨 C",
+  "originalComposition": "C",
+  "phase": "石墨 3R · R -3 m:R",
+  "prototype": "石墨",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Lipson, H.",
+      "Stokes, A. R."
+    ],
+    "database": "COD",
+    "doi": "10.1098/rspa.1942.0063",
+    "inputSha256": "24a882edaf616217e9d7cb4d1510a03133dd923e7efb8451aee87e70105a01c7",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "d895e0abe3ab39dca5d61945bf4c15d37b341dbf43e6280373e112264dbb0ebc",
+    "rawSha256": "d895e0abe3ab39dca5d61945bf4c15d37b341dbf43e6280373e112264dbb0ebc",
+    "recordId": "1200018",
+    "reportedZ": 2.0,
+    "revision": "303120",
+    "title": "\r\n The Structure of Graphite",
+    "url": "https://www.crystallography.net/cod/1200018.html",
+    "year": "1942"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    73,
+    8
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

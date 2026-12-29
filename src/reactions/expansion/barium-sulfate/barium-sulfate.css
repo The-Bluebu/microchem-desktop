@@ -1,0 +1,24 @@
+.barium-workbench input[type="range"] {
+  width: 100%;
+  min-width: 0;
+  margin-inline: 0;
+  accent-color: var(--chart-accent);
+}
+
+.barium-results,
+.barium-teaching {
+  display: grid;
+  gap: .55rem;
+  min-width: 0;
+  border: 1px solid var(--chart-border);
+  border-radius: .45rem;
+  padding: .7rem;
+}
+
+.barium-results dd { font-size: .88rem; }
+.barium-teaching { font-size: .88rem; }
+.barium-teaching button { justify-self: start; }
+.barium-teaching ul { margin-block: 0; padding-inline-start: 1.35rem; }
+
+.barium-workbench details p { margin-block: .4rem; }
+.barium-workbench a { color: var(--chart-accent); }

@@ -1,0 +1,223 @@
+{
+  "aliases": [
+    "PbTiO₃",
+    "Lead titanate",
+    "PbTiO3"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Pb",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Pb",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ti",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5382
+      ],
+      "id": "Ti",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.5,
+        0.113
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.0,
+        0.615
+      ],
+      "id": "O2",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Pb",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Pb:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Pb"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ti",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5382
+      ],
+      "id": "Ti:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ti"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.5,
+        0.113
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.5,
+        0.615
+      ],
+      "id": "O2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.0,
+        0.615
+      ],
+      "id": "O2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "功能材料",
+  "cell": {
+    "a": 3.8992,
+    "alpha": 90.0,
+    "b": 3.8992,
+    "beta": 90.0,
+    "c": 4.1499,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        3.8992,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.8992,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        4.1499
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 4 m m",
+    "spaceGroup": "P 4 m m",
+    "spaceGroupNumber": 99,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,-y,z",
+      "-y,x,z",
+      "y,-x,z",
+      "x,-y,z",
+      "-x,y,z",
+      "-y,-x,z",
+      "y,x,z"
+    ],
+    "unit": "angstrom",
+    "volume": 63.094086279936
+  },
+  "conceptId": "crystal-lead-titanate",
+  "conditions": {
+    "cellTemperatureK": 298.0,
+    "pressureKPa": null,
+    "temperatureK": 298.0
+  },
+  "connections": [],
+  "counts": {
+    "O": 3.0,
+    "Pb": 1.0,
+    "Ti": 1.0
+  },
+  "crystalSystem": "tetragonal",
+  "formula": "PbTiO3",
+  "hydrate": "anhydrous",
+  "id": "cod-2107521",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Lead titanate",
+  "nameZh": "PbTiO₃",
+  "originalComposition": "O3 Pb Ti",
+  "phase": "代表晶型 · P 4 m m",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Yoshiasa, Akira",
+      "Nakatani, Tomotaka",
+      "Nakatsuka, Akihiko",
+      "Okube, Maki",
+      "Sugiyama, Kazumasa",
+      "Mashimo, Tsutomu"
+    ],
+    "database": "COD",
+    "doi": "10.1107/S2052520616005114",
+    "inputSha256": "a72c33abaa6dc522eae9f62f7235b337eaf1386f382b8dbeccd36fb7c3522218",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "a72c33abaa6dc522eae9f62f7235b337eaf1386f382b8dbeccd36fb7c3522218",
+    "rawSha256": "a72c33abaa6dc522eae9f62f7235b337eaf1386f382b8dbeccd36fb7c3522218",
+    "recordId": "2107521",
+    "reportedZ": 1.0,
+    "revision": "183115",
+    "title": "\n High-temperature single-crystal X-ray diffraction study of tetragonal and\n cubic perovskite-type PbTiO~3~ phases",
+    "url": "https://www.crystallography.net/cod/2107521.html",
+    "year": "2016"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    137
+  ],
+  "validation": "validated",
+  "z": 1.0
+}

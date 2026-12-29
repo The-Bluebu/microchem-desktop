@@ -1,0 +1,320 @@
+{
+  "aliases": [
+    "GaSb 锑化镓",
+    "Gallium antimonide",
+    "GaSb"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Ga",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Ga",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Sb",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "Sb",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Ga",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Ga:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ga"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ga",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "Ga:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ga"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ga",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "Ga:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ga"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ga",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "Ga:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ga"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Sb",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "Sb:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Sb"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Sb",
+      "fractional": [
+        0.25,
+        0.75,
+        0.75
+      ],
+      "id": "Sb:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Sb"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Sb",
+      "fractional": [
+        0.75,
+        0.25,
+        0.75
+      ],
+      "id": "Sb:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Sb"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Sb",
+      "fractional": [
+        0.75,
+        0.75,
+        0.25
+      ],
+      "id": "Sb:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Sb"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 6.118,
+    "alpha": 90.0,
+    "b": 6.118,
+    "beta": 90.0,
+    "c": 6.118,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        6.118,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        6.118,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        6.118
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "F -4 3 m",
+    "spaceGroup": "F -4 3 m",
+    "spaceGroupNumber": 216,
+    "symmetryOperations": [
+      "x,y,z",
+      "x,y+1/2,z+1/2",
+      "x+1/2,y,z+1/2",
+      "x+1/2,y+1/2,z",
+      "-z,x,-y",
+      "-z,x+1/2,-y+1/2",
+      "-z+1/2,x,-y+1/2",
+      "-z+1/2,x+1/2,-y",
+      "-y,z,-x",
+      "-y,z+1/2,-x+1/2",
+      "-y+1/2,z,-x+1/2",
+      "-y+1/2,z+1/2,-x",
+      "-x,y,-z",
+      "-x,y+1/2,-z+1/2",
+      "-x+1/2,y,-z+1/2",
+      "-x+1/2,y+1/2,-z",
+      "x,-z,-y",
+      "x,-z+1/2,-y+1/2",
+      "x+1/2,-z,-y+1/2",
+      "x+1/2,-z+1/2,-y",
+      "z,-y,-x",
+      "z,-y+1/2,-x+1/2",
+      "z+1/2,-y,-x+1/2",
+      "z+1/2,-y+1/2,-x",
+      "y,-x,-z",
+      "y,-x+1/2,-z+1/2",
+      "y+1/2,-x,-z+1/2",
+      "y+1/2,-x+1/2,-z",
+      "x,z,y",
+      "x,z+1/2,y+1/2",
+      "x+1/2,z,y+1/2",
+      "x+1/2,z+1/2,y",
+      "z,y,x",
+      "z,y+1/2,x+1/2",
+      "z+1/2,y,x+1/2",
+      "z+1/2,y+1/2,x",
+      "y,x,z",
+      "y,x+1/2,z+1/2",
+      "y+1/2,x,z+1/2",
+      "y+1/2,x+1/2,z",
+      "-z,-x,y",
+      "-z,-x+1/2,y+1/2",
+      "-z+1/2,-x,y+1/2",
+      "-z+1/2,-x+1/2,y",
+      "-y,-z,x",
+      "-y,-z+1/2,x+1/2",
+      "-y+1/2,-z,x+1/2",
+      "-y+1/2,-z+1/2,x",
+      "-x,-y,z",
+      "-x,-y+1/2,z+1/2",
+      "-x+1/2,-y,z+1/2",
+      "-x+1/2,-y+1/2,z",
+      "z,-x,-y",
+      "z,-x+1/2,-y+1/2",
+      "z+1/2,-x,-y+1/2",
+      "z+1/2,-x+1/2,-y",
+      "y,-z,-x",
+      "y,-z+1/2,-x+1/2",
+      "y+1/2,-z,-x+1/2",
+      "y+1/2,-z+1/2,-x",
+      "x,-y,-z",
+      "x,-y+1/2,-z+1/2",
+      "x+1/2,-y,-z+1/2",
+      "x+1/2,-y+1/2,-z",
+      "-x,z,-y",
+      "-x,z+1/2,-y+1/2",
+      "-x+1/2,z,-y+1/2",
+      "-x+1/2,z+1/2,-y",
+      "-z,y,-x",
+      "-z,y+1/2,-x+1/2",
+      "-z+1/2,y,-x+1/2",
+      "-z+1/2,y+1/2,-x",
+      "-y,x,-z",
+      "-y,x+1/2,-z+1/2",
+      "-y+1/2,x,-z+1/2",
+      "-y+1/2,x+1/2,-z",
+      "-x,-z,y",
+      "-x,-z+1/2,y+1/2",
+      "-x+1/2,-z,y+1/2",
+      "-x+1/2,-z+1/2,y",
+      "-z,-y,x",
+      "-z,-y+1/2,x+1/2",
+      "-z+1/2,-y,x+1/2",
+      "-z+1/2,-y+1/2,x",
+      "-y,-x,z",
+      "-y,-x+1/2,z+1/2",
+      "-y+1/2,-x,z+1/2",
+      "-y+1/2,-x+1/2,z",
+      "z,x,y",
+      "z,x+1/2,y+1/2",
+      "z+1/2,x,y+1/2",
+      "z+1/2,x+1/2,y",
+      "y,z,x",
+      "y,z+1/2,x+1/2",
+      "y+1/2,z,x+1/2",
+      "y+1/2,z+1/2,x"
+    ],
+    "unit": "angstrom",
+    "volume": 228.99627503200006
+  },
+  "conceptId": "crystal-gallium-antimonide",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Ga": 4.0,
+    "Sb": 4.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "GaSb",
+  "hydrate": "anhydrous",
+  "id": "cod-9008847",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Gallium antimonide",
+  "nameZh": "GaSb 锑化镓",
+  "originalComposition": "Ga Sb",
+  "phase": "闪锌矿型 · F -4 3 m",
+  "prototype": "闪锌矿型",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Wyckoff, R. W. G."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "79492d343c6979466cdf24d6205acc8c5993f7eec0dc8db411bb77dcaa4bc848",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "79492d343c6979466cdf24d6205acc8c5993f7eec0dc8db411bb77dcaa4bc848",
+    "rawSha256": "79492d343c6979466cdf24d6205acc8c5993f7eec0dc8db411bb77dcaa4bc848",
+    "recordId": "9008847",
+    "reportedZ": 4.0,
+    "revision": "291735",
+    "title": "\n Second edition. Interscience Publishers, New York, New York\n Note: ZnS structure, sphalerite structure",
+    "url": "https://www.crystallography.net/cod/9008847.html",
+    "year": "1963"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    93
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

@@ -1,0 +1,33 @@
+.rx-silver-ledger dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+}
+.rx-silver-ledger dl div {
+  padding: 5px 6px;
+  border-left: 2px solid #5f789a;
+  background: #e7edf3;
+  font-size: .81rem;
+}
+.rx-silver-ledger dl div:nth-child(n + 3) {
+  border-color: #36857d;
+  background: #e3efed;
+}
+.rx-silver-ledger dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.rx-silver-ledger table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+  font-size: .76rem;
+  font-variant-numeric: tabular-nums;
+}
+.rx-silver-ledger th, .rx-silver-ledger td {
+  padding: 3px;
+  border-bottom: 1px solid #c7dadb;
+}
+.rx-silver-ledger th:first-child {
+  text-align: left;
+}

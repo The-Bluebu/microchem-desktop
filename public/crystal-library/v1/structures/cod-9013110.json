@@ -1,0 +1,529 @@
+{
+  "aliases": [
+    "P₄ 白磷晶体",
+    "White phosphorus",
+    "P4"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.67802,
+        0.3937,
+        0.00247
+      ],
+      "id": "P1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.52922,
+        0.88513,
+        0.17722
+      ],
+      "id": "P2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.18938,
+        0.92202,
+        0.05123
+      ],
+      "id": "P3",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.55505,
+        0.84909,
+        0.3736
+      ],
+      "id": "P4",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.02641,
+        0.34671,
+        0.3149
+      ],
+      "id": "P5",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.87186,
+        0.35722,
+        0.01126
+      ],
+      "id": "P6",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.67157,
+        0.53535,
+        0.30808
+      ],
+      "id": "P7",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.4775,
+        0.58127,
+        0.31956
+      ],
+      "id": "P8",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.13526,
+        0.55621,
+        0.37416
+      ],
+      "id": "P9",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.81346,
+        0.05347,
+        0.14518
+      ],
+      "id": "P10",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.14244,
+        0.15713,
+        0.49419
+      ],
+      "id": "P11",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.22608,
+        0.20514,
+        0.31893
+      ],
+      "id": "P12",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.32198,
+        0.6063,
+        0.99753
+      ],
+      "id": "P1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "P1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.67802,
+        0.3937,
+        0.00247
+      ],
+      "id": "P1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "P1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.47078,
+        0.11487,
+        0.82278
+      ],
+      "id": "P2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "P2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.52922,
+        0.88513,
+        0.17722
+      ],
+      "id": "P2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "P2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.18938,
+        0.92202,
+        0.05123
+      ],
+      "id": "P3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "P3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.81062,
+        0.07798,
+        0.94877
+      ],
+      "id": "P3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "P3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.44495,
+        0.15091,
+        0.6264
+      ],
+      "id": "P4:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "P4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.55505,
+        0.84909,
+        0.3736
+      ],
+      "id": "P4:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "P4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.02641,
+        0.34671,
+        0.3149
+      ],
+      "id": "P5:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "P5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.97359,
+        0.65329,
+        0.6851
+      ],
+      "id": "P5:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "P5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.12814,
+        0.64278,
+        0.98874
+      ],
+      "id": "P6:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "P6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.87186,
+        0.35722,
+        0.01126
+      ],
+      "id": "P6:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "P6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.32843,
+        0.46465,
+        0.69192
+      ],
+      "id": "P7:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "P7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.67157,
+        0.53535,
+        0.30808
+      ],
+      "id": "P7:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "P7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.4775,
+        0.58127,
+        0.31956
+      ],
+      "id": "P8:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "P8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.5225,
+        0.41873,
+        0.68044
+      ],
+      "id": "P8:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "P8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.13526,
+        0.55621,
+        0.37416
+      ],
+      "id": "P9:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "P9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.86474,
+        0.44379,
+        0.62584
+      ],
+      "id": "P9:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "P9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.18654,
+        0.94653,
+        0.85482
+      ],
+      "id": "P10:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "P10"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.81346,
+        0.05347,
+        0.14518
+      ],
+      "id": "P10:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "P10"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.14244,
+        0.15713,
+        0.49419
+      ],
+      "id": "P11:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "P11"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.85756,
+        0.84287,
+        0.50581
+      ],
+      "id": "P11:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "P11"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.22608,
+        0.20514,
+        0.31893
+      ],
+      "id": "P12:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "P12"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.77392,
+        0.79486,
+        0.68107
+      ],
+      "id": "P12:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "P12"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "分子晶体",
+  "cell": {
+    "a": 11.45,
+    "alpha": 71.84,
+    "b": 5.503,
+    "beta": 90.37,
+    "c": 11.261,
+    "convention": "source-setting",
+    "gamma": 71.56,
+    "matrix": [
+      [
+        11.45,
+        1.740661636376,
+        -0.072719859584
+      ],
+      [
+        0.0,
+        5.220450753302,
+        3.723940605011
+      ],
+      [
+        0.0,
+        0.0,
+        10.627186795779
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P -1",
+    "spaceGroup": "P -1",
+    "spaceGroupNumber": 2,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,-y,-z"
+    ],
+    "unit": "angstrom",
+    "volume": 635.2311758395851
+  },
+  "conceptId": "crystal-white-phosphorus",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": 158.15
+  },
+  "connections": [],
+  "counts": {
+    "P": 24.0
+  },
+  "crystalSystem": "triclinic",
+  "formula": "P4",
+  "hydrate": "anhydrous",
+  "id": "cod-9013110",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+    "展示原始三维晶体排列；分子分组尚未验证。"
+  ],
+  "nameEn": "White phosphorus",
+  "nameZh": "P₄ 白磷晶体",
+  "originalComposition": "P4",
+  "phase": "P4 · P -1",
+  "prototype": "P4",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Simon, A.",
+      "Borrmann, H.",
+      "Craubner, H."
+    ],
+    "database": "COD",
+    "doi": "10.1080/03086648708080631",
+    "inputSha256": "11478596bd3cefea8afba548d30bfc14f79e5b03eb1d996a132daaaabdd32325",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "11478596bd3cefea8afba548d30bfc14f79e5b03eb1d996a132daaaabdd32325",
+    "rawSha256": "11478596bd3cefea8afba548d30bfc14f79e5b03eb1d996a132daaaabdd32325",
+    "recordId": "9013110",
+    "reportedZ": 6.0,
+    "revision": "301881",
+    "title": "\n Crystal structure of ordered white phosphorus (\\b-P)\n Sample: at T = 158.15 K\n Note: beta phase; transforms from alpha phase at T = 196.75 K",
+    "url": "https://www.crystallography.net/cod/9013110.html",
+    "year": "1987"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    156
+  ],
+  "validation": "validated",
+  "z": 6.0
+}

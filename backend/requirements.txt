@@ -1,0 +1,8 @@
+fastapi==0.141.1
+gemmi==0.7.3
+httpx==0.28.1
+pydantic==2.13.5
+pytest==8.4.2
+pytest-asyncio==0.26.0
+rdkit==2025.9.6
+uvicorn[standard]==0.52.4

@@ -1,0 +1,524 @@
+{
+  "aliases": [
+    "Cr₂O₃",
+    "Chromium oxide eskolaite",
+    "Cr2O3"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.0,
+        0.0,
+        0.3518
+      ],
+      "id": "Cr",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3194,
+        0.0,
+        0.25
+      ],
+      "id": "O",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.0,
+        0.0,
+        0.1482
+      ],
+      "id": "Cr:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.0,
+        0.0,
+        0.3518
+      ],
+      "id": "Cr:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.0,
+        0.0,
+        0.6482
+      ],
+      "id": "Cr:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.0,
+        0.0,
+        0.8518
+      ],
+      "id": "Cr:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.018466667
+      ],
+      "id": "Cr:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.314866667
+      ],
+      "id": "Cr:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.518466667
+      ],
+      "id": "Cr:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.814866667
+      ],
+      "id": "Cr:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.185133333
+      ],
+      "id": "Cr:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.481533333
+      ],
+      "id": "Cr:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.685133333
+      ],
+      "id": "Cr:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.981533333
+      ],
+      "id": "Cr:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.3194,
+        0.25
+      ],
+      "id": "O:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.6806,
+        0.75
+      ],
+      "id": "O:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.013933333,
+        0.347266667,
+        0.916666667
+      ],
+      "id": "O:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.013933333,
+        0.666666667,
+        0.416666667
+      ],
+      "id": "O:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3194,
+        0.0,
+        0.25
+      ],
+      "id": "O:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3194,
+        0.3194,
+        0.75
+      ],
+      "id": "O:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.333333333,
+        0.347266667,
+        0.416666667
+      ],
+      "id": "O:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.333333333,
+        0.986066667,
+        0.916666667
+      ],
+      "id": "O:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.347266667,
+        0.013933333,
+        0.583333333
+      ],
+      "id": "O:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.347266667,
+        0.333333333,
+        0.083333333
+      ],
+      "id": "O:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.652733333,
+        0.666666667,
+        0.916666667
+      ],
+      "id": "O:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.652733333,
+        0.986066667,
+        0.416666667
+      ],
+      "id": "O:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.666666667,
+        0.013933333,
+        0.083333333
+      ],
+      "id": "O:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.666666667,
+        0.652733333,
+        0.583333333
+      ],
+      "id": "O:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6806,
+        0.0,
+        0.75
+      ],
+      "id": "O:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6806,
+        0.6806,
+        0.25
+      ],
+      "id": "O:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.986066667,
+        0.333333333,
+        0.583333333
+      ],
+      "id": "O:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.986066667,
+        0.652733333,
+        0.083333333
+      ],
+      "id": "O:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "矿物与氧化物",
+  "cell": {
+    "a": 4.958,
+    "alpha": 90.0,
+    "b": 4.958,
+    "beta": 90.0,
+    "c": 13.59,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        4.958,
+        -2.479,
+        0.0
+      ],
+      [
+        0.0,
+        4.293753951963,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        13.59
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "R -3 c:H",
+    "spaceGroup": "R -3 c:H",
+    "spaceGroupNumber": 167,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y,x-y,z",
+      "-x+y,-x,z",
+      "y,x,-z+1/2",
+      "-x,-x+y,-z+1/2",
+      "x-y,-y,-z+1/2",
+      "-x,-y,-z",
+      "y,-x+y,-z",
+      "x-y,x,-z",
+      "-y,-x,z-1/2",
+      "x,x-y,z-1/2",
+      "-x+y,y,z-1/2",
+      "x+2/3,y+1/3,z+1/3",
+      "-y+2/3,x-y+1/3,z+1/3",
+      "-x+y+2/3,-x+1/3,z+1/3",
+      "y+2/3,x+1/3,-z+5/6",
+      "-x+2/3,-x+y+1/3,-z+5/6",
+      "x-y+2/3,-y+1/3,-z+5/6",
+      "-x+2/3,-y+1/3,-z+1/3",
+      "y+2/3,-x+y+1/3,-z+1/3",
+      "x-y+2/3,x+1/3,-z+1/3",
+      "-y+2/3,-x+1/3,z-1/6",
+      "x+2/3,x-y+1/3,z-1/6",
+      "-x+y+2/3,y+1/3,z-1/6",
+      "x+1/3,y+2/3,z+2/3",
+      "-y+1/3,x-y+2/3,z+2/3",
+      "-x+y+1/3,-x+2/3,z+2/3",
+      "y+1/3,x+2/3,-z+7/6",
+      "-x+1/3,-x+y+2/3,-z+7/6",
+      "x-y+1/3,-y+2/3,-z+7/6",
+      "-x+1/3,-y+2/3,-z+2/3",
+      "y+1/3,-x+y+2/3,-z+2/3",
+      "x-y+1/3,x+2/3,-z+2/3",
+      "-y+1/3,-x+2/3,z+1/6",
+      "x+1/3,x-y+2/3,z+1/6",
+      "-x+y+1/3,y+2/3,z+1/6"
+    ],
+    "unit": "angstrom",
+    "volume": 289.30979215520114
+  },
+  "conceptId": "crystal-chromium-oxide-eskolaite",
+  "conditions": {
+    "cellTemperatureK": 298.0,
+    "pressureKPa": null,
+    "temperatureK": 298.0
+  },
+  "connections": [],
+  "counts": {
+    "Cr": 12.0,
+    "O": 18.0
+  },
+  "crystalSystem": "trigonal",
+  "formula": "Cr2O3",
+  "hydrate": "anhydrous",
+  "id": "cod-2104122",
+  "limits": [
+    "来源报告 Z=2 与展开计数不一致，已保留原值；可用 Z 设为未知，不用于统计。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Chromium oxide eskolaite",
+  "nameZh": "Cr₂O₃",
+  "originalComposition": "Cr2 O3",
+  "phase": "刚玉型 · R -3 c:H",
+  "prototype": "刚玉型",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Yang, J."
+    ],
+    "database": "COD",
+    "doi": "10.1107/S0108768108005739",
+    "inputSha256": "b3d6125bd66b4cce982f3138b4e0a421d9dc64e22a18918703df6d26c3482ab0",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "b3d6125bd66b4cce982f3138b4e0a421d9dc64e22a18918703df6d26c3482ab0",
+    "rawSha256": "b3d6125bd66b4cce982f3138b4e0a421d9dc64e22a18918703df6d26c3482ab0",
+    "recordId": "2104122",
+    "reportedZ": 2.0,
+    "revision": "202022",
+    "title": "\n Structural analysis of perovskite LaCr~1{-~<i>x</i>}Ni~<i>x~</i>O~3~\n by Rietveld refinement of X-ray powder diffraction data",
+    "url": "https://www.crystallography.net/cod/2104122.html",
+    "year": "2008"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    124
+  ],
+  "validation": "limited",
+  "z": null
+}

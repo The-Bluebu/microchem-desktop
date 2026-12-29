@@ -1,0 +1,14 @@
+element-closest-polyfill 1.0.7 · ISC
+Source: https://github.com/idmadj/element-closest-polyfill/tree/3163c54cfe6789bf4eadcffe73689476eeb0dd83
+Package: https://registry.npmjs.org/element-closest-polyfill/1.0.7
+Copyright (c) the respective authors and contributors.
+Source credits from index.js history: idmadj (2019, 2021), jcestibariz (2020).
+The upstream package and source tree at this revision declare ISC in package.json
+and supply no separate copyright notice or license file. The attribution above
+is supplied by the distributor, not quoted from upstream.
+ISC terms below reference https://spdx.org/licenses/ISC.html with the author
+designation used for this package.
+
+Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHORS DISCLAIM ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.

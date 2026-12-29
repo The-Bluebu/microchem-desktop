@@ -1,0 +1,110 @@
+{
+  "aliases": [
+    "六方最密堆积（HCP）",
+    "Hexagonal close packing",
+    "A"
+  ],
+  "asymmetricUnit": [],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "A",
+      "fractional": [
+        0,
+        0,
+        0
+      ],
+      "id": "a:0",
+      "occupancy": 1,
+      "sourceSiteId": "a:0"
+    },
+    {
+      "disorderGroup": null,
+      "element": "A",
+      "fractional": [
+        0.6666666666666666,
+        0.3333333333333333,
+        0.5
+      ],
+      "id": "a:1",
+      "occupancy": 1,
+      "sourceSiteId": "a:1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "抽象母结构",
+  "cell": {
+    "a": 1,
+    "alpha": 90,
+    "b": 1,
+    "beta": 90,
+    "c": 1.632993161855452,
+    "convention": "primitive",
+    "gamma": 120,
+    "matrix": [
+      [
+        1.0,
+        -0.4999999999999998,
+        0.0
+      ],
+      [
+        0.0,
+        0.8660254037844387,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.632993161855452
+      ]
+    ],
+    "origin": "explicit ideal basis",
+    "setting": "P 63/m m c",
+    "spaceGroup": "P 63/m m c",
+    "spaceGroupNumber": 194,
+    "symmetryOperations": [],
+    "unit": "normalized",
+    "volume": 1.4142135623730954
+  },
+  "conceptId": "crystal-hexagonal-close-packing",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "A": 2
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "A",
+  "hydrate": "unknown",
+  "id": "ideal-hcp",
+  "limits": [
+    "归一化理想母结构，A 为抽象粒子；不是实验材料。",
+    "HCP 使用两位点六方平行六面体，不按六棱柱计数。"
+  ],
+  "nameEn": "Hexagonal close packing",
+  "nameZh": "六方最密堆积（HCP）",
+  "originalComposition": "A",
+  "phase": "HCP",
+  "prototype": "HCP",
+  "schemaVersion": "1.0.0",
+  "source": null,
+  "sourceKind": "ideal",
+  "sourceNumbers": [
+    29
+  ],
+  "validation": "ideal",
+  "z": null
+}

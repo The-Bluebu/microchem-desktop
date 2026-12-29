@@ -1,0 +1,522 @@
+{
+  "aliases": [
+    "BiFeO₃",
+    "Bismuth ferrite",
+    "BiFeO3",
+    "BiFeO₃ 铁酸铋"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Bi",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "BI",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.0,
+        0.0,
+        0.22021
+      ],
+      "id": "FE",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4469,
+        0.0181,
+        0.95183
+      ],
+      "id": "O1",
+      "occupancy": 1.00001
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Bi",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "BI:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "BI"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Bi",
+      "fractional": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "id": "BI:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "BI"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Bi",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.166666667
+      ],
+      "id": "BI:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "BI"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Bi",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.666666667
+      ],
+      "id": "BI:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "BI"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Bi",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.333333333
+      ],
+      "id": "BI:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "BI"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Bi",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.833333333
+      ],
+      "id": "BI:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "BI"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.0,
+        0.0,
+        0.22021
+      ],
+      "id": "FE:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "FE"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.0,
+        0.0,
+        0.72021
+      ],
+      "id": "FE:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "FE"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.386876667
+      ],
+      "id": "FE:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "FE"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.886876667
+      ],
+      "id": "FE:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "FE"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.053543333
+      ],
+      "id": "FE:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "FE"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.553543333
+      ],
+      "id": "FE:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "FE"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.113566667,
+        0.351433333,
+        0.285163333
+      ],
+      "id": "O1:0",
+      "occupancy": 1.00001,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.113566667,
+        0.762133333,
+        0.785163333
+      ],
+      "id": "O1:1",
+      "occupancy": 1.00001,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.237866667,
+        0.351433333,
+        0.785163333
+      ],
+      "id": "O1:2",
+      "occupancy": 1.00001,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.237866667,
+        0.886433333,
+        0.285163333
+      ],
+      "id": "O1:3",
+      "occupancy": 1.00001,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.315233333,
+        0.095466667,
+        0.618496667
+      ],
+      "id": "O1:4",
+      "occupancy": 1.00001,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.315233333,
+        0.219766667,
+        0.118496667
+      ],
+      "id": "O1:5",
+      "occupancy": 1.00001,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4469,
+        0.0181,
+        0.95183
+      ],
+      "id": "O1:6",
+      "occupancy": 1.00001,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4469,
+        0.4288,
+        0.45183
+      ],
+      "id": "O1:7",
+      "occupancy": 1.00001,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5712,
+        0.0181,
+        0.45183
+      ],
+      "id": "O1:8",
+      "occupancy": 1.00001,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5712,
+        0.5531,
+        0.95183
+      ],
+      "id": "O1:9",
+      "occupancy": 1.00001,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.648566667,
+        0.762133333,
+        0.285163333
+      ],
+      "id": "O1:10",
+      "occupancy": 1.00001,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.648566667,
+        0.886433333,
+        0.785163333
+      ],
+      "id": "O1:11",
+      "occupancy": 1.00001,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.780233333,
+        0.095466667,
+        0.118496667
+      ],
+      "id": "O1:12",
+      "occupancy": 1.00001,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.780233333,
+        0.684766667,
+        0.618496667
+      ],
+      "id": "O1:13",
+      "occupancy": 1.00001,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.904533333,
+        0.219766667,
+        0.618496667
+      ],
+      "id": "O1:14",
+      "occupancy": 1.00001,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.904533333,
+        0.684766667,
+        0.118496667
+      ],
+      "id": "O1:15",
+      "occupancy": 1.00001,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9819,
+        0.4288,
+        0.95183
+      ],
+      "id": "O1:16",
+      "occupancy": 1.00001,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9819,
+        0.5531,
+        0.45183
+      ],
+      "id": "O1:17",
+      "occupancy": 1.00001,
+      "sourceSiteId": "O1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "功能材料",
+  "cell": {
+    "a": 5.57882,
+    "alpha": 90.0,
+    "b": 5.57882,
+    "beta": 90.0,
+    "c": 13.86932,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        5.57882,
+        -2.78941,
+        0.0
+      ],
+      [
+        0.0,
+        4.831399843141,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        13.86932
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "R 3 c:H",
+    "spaceGroup": "R 3 c:H",
+    "spaceGroupNumber": 161,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y,x-y,z",
+      "-x+y,-x,z",
+      "-y,-x,z+1/2",
+      "-x+y,y,z+1/2",
+      "x,x-y,z+1/2",
+      "x+2/3,y+1/3,z+1/3",
+      "-y+2/3,x-y+1/3,z+1/3",
+      "-x+y+2/3,-x+1/3,z+1/3",
+      "-y+2/3,-x+1/3,z+5/6",
+      "-x+y+2/3,y+1/3,z+5/6",
+      "x+2/3,x-y+1/3,z+5/6",
+      "x+1/3,y+2/3,z+2/3",
+      "-y+1/3,x-y+2/3,z+2/3",
+      "-x+y+1/3,-x+2/3,z+2/3",
+      "-y+1/3,-x+2/3,z+1/6",
+      "-x+y+1/3,y+2/3,z+1/6",
+      "x+1/3,x-y+2/3,z+1/6"
+    ],
+    "unit": "angstrom",
+    "volume": 373.8268563244152
+  },
+  "conceptId": "crystal-bismuth-ferrite",
+  "conditions": {
+    "cellTemperatureK": 298.0,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Bi": 6.0,
+    "Fe": 6.0,
+    "O": 18.00018
+  },
+  "crystalSystem": "trigonal",
+  "formula": "BiFeO3",
+  "hydrate": "anhydrous",
+  "id": "cod-2102909",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Bismuth ferrite",
+  "nameZh": "BiFeO₃",
+  "originalComposition": "Bi Fe O3",
+  "phase": "代表晶型 · R 3 c:H",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Palewicz, Andrzej",
+      "Przenioslo, Radoslaw",
+      "Sosnowska, Izabela",
+      "Hewat, Alan"
+    ],
+    "database": "COD",
+    "doi": "10.1107/S0108768107023956",
+    "inputSha256": "4a4edc9f67be28220d78aff7fa02efe5105ed00648ca75f16b98d4769a930dbf",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "4a4edc9f67be28220d78aff7fa02efe5105ed00648ca75f16b98d4769a930dbf",
+    "rawSha256": "4a4edc9f67be28220d78aff7fa02efe5105ed00648ca75f16b98d4769a930dbf",
+    "recordId": "2102909",
+    "reportedZ": 6.0,
+    "revision": "199610",
+    "title": "\n Atomic displacements in BiFeO~3~ as a function of temperature: neutron\n diffraction study",
+    "url": "https://www.crystallography.net/cod/2102909.html",
+    "year": "2007"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    136,
+    21
+  ],
+  "validation": "validated",
+  "z": 6.0
+}

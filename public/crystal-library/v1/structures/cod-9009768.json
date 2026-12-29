@@ -1,0 +1,1005 @@
+{
+  "aliases": [
+    "Fe₃O₄",
+    "Iron oxide magnetite",
+    "Fe3O4"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.875,
+        0.875,
+        0.875
+      ],
+      "id": "Fe1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Fe2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2542,
+        0.2542,
+        0.2542
+      ],
+      "id": "O",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "id": "Fe1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.125,
+        0.625,
+        0.625
+      ],
+      "id": "Fe1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.375,
+        0.375,
+        0.875
+      ],
+      "id": "Fe1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.375,
+        0.875,
+        0.375
+      ],
+      "id": "Fe1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.625,
+        0.125,
+        0.625
+      ],
+      "id": "Fe1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.625,
+        0.625,
+        0.125
+      ],
+      "id": "Fe1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.875,
+        0.375,
+        0.375
+      ],
+      "id": "Fe1:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.875,
+        0.875,
+        0.875
+      ],
+      "id": "Fe1:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "id": "Fe2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.0,
+        0.25,
+        0.75
+      ],
+      "id": "Fe2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "id": "Fe2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.0,
+        0.75,
+        0.25
+      ],
+      "id": "Fe2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.25,
+        0.0,
+        0.75
+      ],
+      "id": "Fe2:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.25,
+        0.25,
+        0.5
+      ],
+      "id": "Fe2:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "id": "Fe2:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.25,
+        0.75,
+        0.0
+      ],
+      "id": "Fe2:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "id": "Fe2:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.5,
+        0.25,
+        0.25
+      ],
+      "id": "Fe2:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Fe2:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.5,
+        0.75,
+        0.75
+      ],
+      "id": "Fe2:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.75,
+        0.0,
+        0.25
+      ],
+      "id": "Fe2:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.75,
+        0.25,
+        0.0
+      ],
+      "id": "Fe2:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.75,
+        0.5,
+        0.75
+      ],
+      "id": "Fe2:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.75,
+        0.75,
+        0.5
+      ],
+      "id": "Fe2:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0042,
+        0.0042,
+        0.7458
+      ],
+      "id": "O:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0042,
+        0.2458,
+        0.5042
+      ],
+      "id": "O:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0042,
+        0.5042,
+        0.2458
+      ],
+      "id": "O:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0042,
+        0.7458,
+        0.0042
+      ],
+      "id": "O:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2458,
+        0.0042,
+        0.5042
+      ],
+      "id": "O:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2458,
+        0.2458,
+        0.7458
+      ],
+      "id": "O:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2458,
+        0.5042,
+        0.0042
+      ],
+      "id": "O:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2458,
+        0.7458,
+        0.2458
+      ],
+      "id": "O:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2542,
+        0.2542,
+        0.2542
+      ],
+      "id": "O:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2542,
+        0.4958,
+        0.4958
+      ],
+      "id": "O:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2542,
+        0.7542,
+        0.7542
+      ],
+      "id": "O:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2542,
+        0.9958,
+        0.9958
+      ],
+      "id": "O:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4958,
+        0.2542,
+        0.4958
+      ],
+      "id": "O:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4958,
+        0.4958,
+        0.2542
+      ],
+      "id": "O:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4958,
+        0.7542,
+        0.9958
+      ],
+      "id": "O:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4958,
+        0.9958,
+        0.7542
+      ],
+      "id": "O:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5042,
+        0.0042,
+        0.2458
+      ],
+      "id": "O:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5042,
+        0.2458,
+        0.0042
+      ],
+      "id": "O:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5042,
+        0.5042,
+        0.7458
+      ],
+      "id": "O:18",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5042,
+        0.7458,
+        0.5042
+      ],
+      "id": "O:19",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7458,
+        0.0042,
+        0.0042
+      ],
+      "id": "O:20",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7458,
+        0.2458,
+        0.2458
+      ],
+      "id": "O:21",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7458,
+        0.5042,
+        0.5042
+      ],
+      "id": "O:22",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7458,
+        0.7458,
+        0.7458
+      ],
+      "id": "O:23",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7542,
+        0.2542,
+        0.7542
+      ],
+      "id": "O:24",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7542,
+        0.4958,
+        0.9958
+      ],
+      "id": "O:25",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7542,
+        0.7542,
+        0.2542
+      ],
+      "id": "O:26",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7542,
+        0.9958,
+        0.4958
+      ],
+      "id": "O:27",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9958,
+        0.2542,
+        0.9958
+      ],
+      "id": "O:28",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9958,
+        0.4958,
+        0.7542
+      ],
+      "id": "O:29",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9958,
+        0.7542,
+        0.4958
+      ],
+      "id": "O:30",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9958,
+        0.9958,
+        0.2542
+      ],
+      "id": "O:31",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "矿物与氧化物",
+  "cell": {
+    "a": 8.4045,
+    "alpha": 90.0,
+    "b": 8.4045,
+    "beta": 90.0,
+    "c": 8.4045,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        8.4045,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        8.4045,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        8.4045
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "F d -3 m:2",
+    "spaceGroup": "F d -3 m:2",
+    "spaceGroupNumber": 227,
+    "symmetryOperations": [
+      "x,y,z",
+      "x,y+1/2,z+1/2",
+      "x+1/2,y,z+1/2",
+      "x+1/2,y+1/2,z",
+      "z+3/4,-x+1/2,y+1/4",
+      "z+3/4,-x,y+3/4",
+      "z+1/4,-x+1/2,y+3/4",
+      "z+1/4,-x,y+1/4",
+      "-y+3/4,z+1/2,-x+1/4",
+      "-y+3/4,z,-x+3/4",
+      "-y+1/4,z+1/2,-x+3/4",
+      "-y+1/4,z,-x+1/4",
+      "x+3/4,-y+1/2,z+1/4",
+      "x+3/4,-y,z+3/4",
+      "x+1/4,-y+1/2,z+3/4",
+      "x+1/4,-y,z+1/4",
+      "-z+3/4,x+1/2,-y+1/4",
+      "-z+3/4,x,-y+3/4",
+      "-z+1/4,x+1/2,-y+3/4",
+      "-z+1/4,x,-y+1/4",
+      "y+3/4,-z+1/2,x+1/4",
+      "y+3/4,-z,x+3/4",
+      "y+1/4,-z+1/2,x+3/4",
+      "y+1/4,-z,x+1/4",
+      "-x+3/4,y+1/2,-z+1/4",
+      "-x+3/4,y,-z+3/4",
+      "-x+1/4,y+1/2,-z+3/4",
+      "-x+1/4,y,-z+1/4",
+      "x+1/2,-z+3/4,-y+1/4",
+      "x+1/2,-z+1/4,-y+3/4",
+      "x,-z+3/4,-y+3/4",
+      "x,-z+1/4,-y+1/4",
+      "-z+1/2,y+3/4,x+1/4",
+      "-z+1/2,y+1/4,x+3/4",
+      "-z,y+3/4,x+3/4",
+      "-z,y+1/4,x+1/4",
+      "y+1/2,-x+3/4,-z+1/4",
+      "y+1/2,-x+1/4,-z+3/4",
+      "y,-x+3/4,-z+3/4",
+      "y,-x+1/4,-z+1/4",
+      "-x+1/2,z+3/4,y+1/4",
+      "-x+1/2,z+1/4,y+3/4",
+      "-x,z+3/4,y+3/4",
+      "-x,z+1/4,y+1/4",
+      "z+1/2,-y+3/4,-x+1/4",
+      "z+1/2,-y+1/4,-x+3/4",
+      "z,-y+3/4,-x+3/4",
+      "z,-y+1/4,-x+1/4",
+      "-y+1/2,x+3/4,z+1/4",
+      "-y+1/2,x+1/4,z+3/4",
+      "-y,x+3/4,z+3/4",
+      "-y,x+1/4,z+1/4",
+      "x,z+1/2,y+1/2",
+      "x,z,y",
+      "x+1/2,z+1/2,y",
+      "x+1/2,z,y+1/2",
+      "-z,-y+1/2,-x+1/2",
+      "-z,-y,-x",
+      "-z+1/2,-y+1/2,-x",
+      "-z+1/2,-y,-x+1/2",
+      "y,x+1/2,z+1/2",
+      "y,x,z",
+      "y+1/2,x+1/2,z",
+      "y+1/2,x,z+1/2",
+      "-x,-z+1/2,-y+1/2",
+      "-x,-z,-y",
+      "-x+1/2,-z+1/2,-y",
+      "-x+1/2,-z,-y+1/2",
+      "z,y+1/2,x+1/2",
+      "z,y,x",
+      "z+1/2,y+1/2,x",
+      "z+1/2,y,x+1/2",
+      "-y,-x+1/2,-z+1/2",
+      "-y,-x,-z",
+      "-y+1/2,-x+1/2,-z",
+      "-y+1/2,-x,-z+1/2",
+      "z+3/4,x+1/4,-y+1/2",
+      "z+3/4,x+3/4,-y",
+      "z+1/4,x+1/4,-y",
+      "z+1/4,x+3/4,-y+1/2",
+      "-y+3/4,-z+1/4,x+1/2",
+      "-y+3/4,-z+3/4,x",
+      "-y+1/4,-z+1/4,x",
+      "-y+1/4,-z+3/4,x+1/2",
+      "x+3/4,y+1/4,-z+1/2",
+      "x+3/4,y+3/4,-z",
+      "x+1/4,y+1/4,-z",
+      "x+1/4,y+3/4,-z+1/2",
+      "-z+3/4,-x+1/4,y+1/2",
+      "-z+3/4,-x+3/4,y",
+      "-z+1/4,-x+1/4,y",
+      "-z+1/4,-x+3/4,y+1/2",
+      "y+3/4,z+1/4,-x+1/2",
+      "y+3/4,z+3/4,-x",
+      "y+1/4,z+1/4,-x",
+      "y+1/4,z+3/4,-x+1/2",
+      "-x+3/4,-y+1/4,z+1/2",
+      "-x+3/4,-y+3/4,z",
+      "-x+1/4,-y+1/4,z",
+      "-x+1/4,-y+3/4,z+1/2",
+      "-z,x+3/4,y+3/4",
+      "-z,x+1/4,y+1/4",
+      "-z+1/2,x+3/4,y+1/4",
+      "-z+1/2,x+1/4,y+3/4",
+      "y,-z+3/4,-x+3/4",
+      "y,-z+1/4,-x+1/4",
+      "y+1/2,-z+3/4,-x+1/4",
+      "y+1/2,-z+1/4,-x+3/4",
+      "-x,y+3/4,z+3/4",
+      "-x,y+1/4,z+1/4",
+      "-x+1/2,y+3/4,z+1/4",
+      "-x+1/2,y+1/4,z+3/4",
+      "z,-x+3/4,-y+3/4",
+      "z,-x+1/4,-y+1/4",
+      "z+1/2,-x+3/4,-y+1/4",
+      "z+1/2,-x+1/4,-y+3/4",
+      "-y,z+3/4,x+3/4",
+      "-y,z+1/4,x+1/4",
+      "-y+1/2,z+3/4,x+1/4",
+      "-y+1/2,z+1/4,x+3/4",
+      "x,-y+3/4,-z+3/4",
+      "x,-y+1/4,-z+1/4",
+      "x+1/2,-y+3/4,-z+1/4",
+      "x+1/2,-y+1/4,-z+3/4",
+      "-x+1/4,z+1/2,-y+3/4",
+      "-x+1/4,z,-y+1/4",
+      "-x+3/4,z+1/2,-y+1/4",
+      "-x+3/4,z,-y+3/4",
+      "z+1/4,-y+1/2,x+3/4",
+      "z+1/4,-y,x+1/4",
+      "z+3/4,-y+1/2,x+1/4",
+      "z+3/4,-y,x+3/4",
+      "-y+1/4,x+1/2,-z+3/4",
+      "-y+1/4,x,-z+1/4",
+      "-y+3/4,x+1/2,-z+1/4",
+      "-y+3/4,x,-z+3/4",
+      "x+1/4,-z+1/2,y+3/4",
+      "x+1/4,-z,y+1/4",
+      "x+3/4,-z+1/2,y+1/4",
+      "x+3/4,-z,y+3/4",
+      "-z+1/4,y+1/2,-x+3/4",
+      "-z+1/4,y,-x+1/4",
+      "-z+3/4,y+1/2,-x+1/4",
+      "-z+3/4,y,-x+3/4",
+      "y+1/4,-x+1/2,z+3/4",
+      "y+1/4,-x,z+1/4",
+      "y+3/4,-x+1/2,z+1/4",
+      "y+3/4,-x,z+3/4",
+      "-x+3/4,-z+3/4,y",
+      "-x+3/4,-z+1/4,y+1/2",
+      "-x+1/4,-z+3/4,y+1/2",
+      "-x+1/4,-z+1/4,y",
+      "z+3/4,y+3/4,-x",
+      "z+3/4,y+1/4,-x+1/2",
+      "z+1/4,y+3/4,-x+1/2",
+      "z+1/4,y+1/4,-x",
+      "-y+3/4,-x+3/4,z",
+      "-y+3/4,-x+1/4,z+1/2",
+      "-y+1/4,-x+3/4,z+1/2",
+      "-y+1/4,-x+1/4,z",
+      "x+3/4,z+3/4,-y",
+      "x+3/4,z+1/4,-y+1/2",
+      "x+1/4,z+3/4,-y+1/2",
+      "x+1/4,z+1/4,-y",
+      "-z+3/4,-y+3/4,x",
+      "-z+3/4,-y+1/4,x+1/2",
+      "-z+1/4,-y+3/4,x+1/2",
+      "-z+1/4,-y+1/4,x",
+      "y+3/4,x+3/4,-z",
+      "y+3/4,x+1/4,-z+1/2",
+      "y+1/4,x+3/4,-z+1/2",
+      "y+1/4,x+1/4,-z",
+      "-z,-x,-y",
+      "-z,-x+1/2,-y+1/2",
+      "-z+1/2,-x,-y+1/2",
+      "-z+1/2,-x+1/2,-y",
+      "y,z,x",
+      "y,z+1/2,x+1/2",
+      "y+1/2,z,x+1/2",
+      "y+1/2,z+1/2,x",
+      "-x,-y,-z",
+      "-x,-y+1/2,-z+1/2",
+      "-x+1/2,-y,-z+1/2",
+      "-x+1/2,-y+1/2,-z",
+      "z,x,y",
+      "z,x+1/2,y+1/2",
+      "z+1/2,x,y+1/2",
+      "z+1/2,x+1/2,y",
+      "-y,-z,-x",
+      "-y,-z+1/2,-x+1/2",
+      "-y+1/2,-z,-x+1/2",
+      "-y+1/2,-z+1/2,-x"
+    ],
+    "unit": "angstrom",
+    "volume": 593.6570703911251
+  },
+  "conceptId": "crystal-iron-oxide-magnetite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": 298.0
+  },
+  "connections": [],
+  "counts": {
+    "Fe": 24.0,
+    "O": 32.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "Fe3O4",
+  "hydrate": "anhydrous",
+  "id": "cod-9009768",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Iron oxide magnetite",
+  "nameZh": "Fe₃O₄",
+  "originalComposition": "Fe3 O4",
+  "phase": "磁铁矿 · F d -3 m:2",
+  "prototype": "磁铁矿",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Fjellvag, H.",
+      "Gronvold, F.",
+      "Stolen, S.",
+      "Hauback, B. C."
+    ],
+    "database": "COD",
+    "doi": "10.1006/jssc.1996.0206",
+    "inputSha256": "10687786e08b54bc34b11b910f6994ca63d2996d3237d850945dac3d8aced201",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "10687786e08b54bc34b11b910f6994ca63d2996d3237d850945dac3d8aced201",
+    "rawSha256": "10687786e08b54bc34b11b910f6994ca63d2996d3237d850945dac3d8aced201",
+    "recordId": "9009768",
+    "reportedZ": 8.0,
+    "revision": "291735",
+    "title": "\n On the crystallographic and magnetic structures of\n nearly stoichiometric iron monoxide\n Sample: T = 298 K",
+    "url": "https://www.crystallography.net/cod/9009768.html",
+    "year": "1996"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    117
+  ],
+  "validation": "validated",
+  "z": 8.0
+}

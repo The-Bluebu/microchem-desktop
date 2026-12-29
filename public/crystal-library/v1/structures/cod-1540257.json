@@ -1,0 +1,324 @@
+{
+  "aliases": [
+    "AlAs 砷化铝",
+    "Aluminium arsenide",
+    "AlAs"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Al1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "As",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "As1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Al1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Al1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "Al1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Al1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "Al1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Al1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "Al1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Al1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "As",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "As1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "As1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "As",
+      "fractional": [
+        0.25,
+        0.75,
+        0.75
+      ],
+      "id": "As1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "As1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "As",
+      "fractional": [
+        0.75,
+        0.25,
+        0.75
+      ],
+      "id": "As1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "As1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "As",
+      "fractional": [
+        0.75,
+        0.75,
+        0.25
+      ],
+      "id": "As1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "As1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 5.6608,
+    "alpha": 90.0,
+    "b": 5.6608,
+    "beta": 90.0,
+    "c": 5.6608,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        5.6608,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.6608,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.6608
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "F -4 3 m",
+    "spaceGroup": "F -4 3 m",
+    "spaceGroupNumber": 216,
+    "symmetryOperations": [
+      "x,y,z",
+      "y,-x,-z",
+      "-x,-y,z",
+      "-y,x,-z",
+      "x,-y,-z",
+      "-y,-x,z",
+      "-x,y,-z",
+      "y,x,z",
+      "z,x,y",
+      "x,-z,-y",
+      "-z,-x,y",
+      "-x,z,-y",
+      "z,-x,-y",
+      "-x,-z,y",
+      "-z,x,-y",
+      "x,z,y",
+      "y,z,x",
+      "y,-z,-x",
+      "-z,-y,x",
+      "-y,z,-x",
+      "z,y,x",
+      "-y,-z,x",
+      "-z,y,-x",
+      "z,-y,-x",
+      "x,y+1/2,z+1/2",
+      "y,-x+1/2,-z+1/2",
+      "-x,-y+1/2,z+1/2",
+      "-y,x+1/2,-z+1/2",
+      "x,-y+1/2,-z+1/2",
+      "-y,-x+1/2,z+1/2",
+      "-x,y+1/2,-z+1/2",
+      "y,x+1/2,z+1/2",
+      "z,x+1/2,y+1/2",
+      "x,-z+1/2,-y+1/2",
+      "-z,-x+1/2,y+1/2",
+      "-x,z+1/2,-y+1/2",
+      "z,-x+1/2,-y+1/2",
+      "-x,-z+1/2,y+1/2",
+      "-z,x+1/2,-y+1/2",
+      "x,z+1/2,y+1/2",
+      "y,z+1/2,x+1/2",
+      "y,-z+1/2,-x+1/2",
+      "-z,-y+1/2,x+1/2",
+      "-y,z+1/2,-x+1/2",
+      "z,y+1/2,x+1/2",
+      "-y,-z+1/2,x+1/2",
+      "-z,y+1/2,-x+1/2",
+      "z,-y+1/2,-x+1/2",
+      "x+1/2,y,z+1/2",
+      "y+1/2,-x,-z+1/2",
+      "-x+1/2,-y,z+1/2",
+      "-y+1/2,x,-z+1/2",
+      "x+1/2,-y,-z+1/2",
+      "-y+1/2,-x,z+1/2",
+      "-x+1/2,y,-z+1/2",
+      "y+1/2,x,z+1/2",
+      "z+1/2,x,y+1/2",
+      "x+1/2,-z,-y+1/2",
+      "-z+1/2,-x,y+1/2",
+      "-x+1/2,z,-y+1/2",
+      "z+1/2,-x,-y+1/2",
+      "-x+1/2,-z,y+1/2",
+      "-z+1/2,x,-y+1/2",
+      "x+1/2,z,y+1/2",
+      "y+1/2,z,x+1/2",
+      "y+1/2,-z,-x+1/2",
+      "-z+1/2,-y,x+1/2",
+      "-y+1/2,z,-x+1/2",
+      "z+1/2,y,x+1/2",
+      "-y+1/2,-z,x+1/2",
+      "-z+1/2,y,-x+1/2",
+      "z+1/2,-y,-x+1/2",
+      "x+1/2,y+1/2,z",
+      "y+1/2,-x+1/2,-z",
+      "-x+1/2,-y+1/2,z",
+      "-y+1/2,x+1/2,-z",
+      "x+1/2,-y+1/2,-z",
+      "-y+1/2,-x+1/2,z",
+      "-x+1/2,y+1/2,-z",
+      "y+1/2,x+1/2,z",
+      "z+1/2,x+1/2,y",
+      "x+1/2,-z+1/2,-y",
+      "-z+1/2,-x+1/2,y",
+      "-x+1/2,z+1/2,-y",
+      "z+1/2,-x+1/2,-y",
+      "-x+1/2,-z+1/2,y",
+      "-z+1/2,x+1/2,-y",
+      "x+1/2,z+1/2,y",
+      "y+1/2,z+1/2,x",
+      "y+1/2,-z+1/2,-x",
+      "-z+1/2,-y+1/2,x",
+      "-y+1/2,z+1/2,-x",
+      "z+1/2,y+1/2,x",
+      "-y+1/2,-z+1/2,x",
+      "-z+1/2,y+1/2,-x",
+      "z+1/2,-y+1/2,-x"
+    ],
+    "unit": "angstrom",
+    "volume": 181.398392307712
+  },
+  "conceptId": "crystal-aluminium-arsenide",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Al": 4.0,
+    "As": 4.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "AlAs",
+  "hydrate": "anhydrous",
+  "id": "cod-1540257",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Aluminium arsenide",
+  "nameZh": "AlAs 砷化铝",
+  "originalComposition": "Al As",
+  "phase": "闪锌矿型 · F -4 3 m",
+  "prototype": "闪锌矿型",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Leszczynski, M.",
+      "Ciepielewska, A.",
+      "Micovic, M.",
+      "Mendonca, C.A.C.",
+      "Ciepielewski, P."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "931fc2815de3a92a9d18b9a0ecd68d7ecd7d5334c38922a72984314e0a1a1327",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "931fc2815de3a92a9d18b9a0ecd68d7ecd7d5334c38922a72984314e0a1a1327",
+    "rawSha256": "931fc2815de3a92a9d18b9a0ecd68d7ecd7d5334c38922a72984314e0a1a1327",
+    "recordId": "1540257",
+    "reportedZ": 4.0,
+    "revision": "211196",
+    "title": "\n Lattice constant of Al As",
+    "url": "https://www.crystallography.net/cod/1540257.html",
+    "year": "1992"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    89
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

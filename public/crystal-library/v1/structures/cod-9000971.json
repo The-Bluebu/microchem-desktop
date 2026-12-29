@@ -1,0 +1,536 @@
+{
+  "aliases": [
+    "MgCO₃ 菱镁矿",
+    "Magnesium carbonate magnesite",
+    "MgCO3"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Mg",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.0,
+        0.25
+      ],
+      "id": "C",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2778,
+        0.0,
+        0.25
+      ],
+      "id": "O",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Mg:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "id": "Mg:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.166666667
+      ],
+      "id": "Mg:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.666666667
+      ],
+      "id": "Mg:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.333333333
+      ],
+      "id": "Mg:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.833333333
+      ],
+      "id": "Mg:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.0,
+        0.25
+      ],
+      "id": "C:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.0,
+        0.75
+      ],
+      "id": "C:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.416666667
+      ],
+      "id": "C:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.916666667
+      ],
+      "id": "C:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.083333333
+      ],
+      "id": "C:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.583333333
+      ],
+      "id": "C:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.2778,
+        0.25
+      ],
+      "id": "O:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.7222,
+        0.75
+      ],
+      "id": "O:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.055533333,
+        0.388866667,
+        0.916666667
+      ],
+      "id": "O:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.055533333,
+        0.666666667,
+        0.416666667
+      ],
+      "id": "O:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2778,
+        0.0,
+        0.25
+      ],
+      "id": "O:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2778,
+        0.2778,
+        0.75
+      ],
+      "id": "O:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.333333333,
+        0.388866667,
+        0.416666667
+      ],
+      "id": "O:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.333333333,
+        0.944466667,
+        0.916666667
+      ],
+      "id": "O:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.388866667,
+        0.055533333,
+        0.583333333
+      ],
+      "id": "O:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.388866667,
+        0.333333333,
+        0.083333333
+      ],
+      "id": "O:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.611133333,
+        0.666666667,
+        0.916666667
+      ],
+      "id": "O:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.611133333,
+        0.944466667,
+        0.416666667
+      ],
+      "id": "O:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.666666667,
+        0.055533333,
+        0.083333333
+      ],
+      "id": "O:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.666666667,
+        0.611133333,
+        0.583333333
+      ],
+      "id": "O:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7222,
+        0.0,
+        0.75
+      ],
+      "id": "O:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7222,
+        0.7222,
+        0.25
+      ],
+      "id": "O:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.944466667,
+        0.333333333,
+        0.583333333
+      ],
+      "id": "O:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.944466667,
+        0.611133333,
+        0.083333333
+      ],
+      "id": "O:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "无机盐与水合物",
+  "cell": {
+    "a": 4.635,
+    "alpha": 90.0,
+    "b": 4.635,
+    "beta": 90.0,
+    "c": 15.019,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        4.635,
+        -2.3175,
+        0.0
+      ],
+      [
+        0.0,
+        4.014027746541,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        15.019
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "R -3 c:H",
+    "spaceGroup": "R -3 c:H",
+    "spaceGroupNumber": 167,
+    "symmetryOperations": [
+      "x,y,z",
+      "x+2/3,y+1/3,z+1/3",
+      "x+1/3,y+2/3,z+2/3",
+      "x,x-y,z+1/2",
+      "x+2/3,x-y+1/3,z+5/6",
+      "x+1/3,x-y+2/3,z+1/6",
+      "y,x,-z+1/2",
+      "y+2/3,x+1/3,-z+5/6",
+      "y+1/3,x+2/3,-z+1/6",
+      "-x+y,y,z+1/2",
+      "-x+y+2/3,y+1/3,z+5/6",
+      "-x+y+1/3,y+2/3,z+1/6",
+      "-x,-x+y,-z+1/2",
+      "-x+2/3,-x+y+1/3,-z+5/6",
+      "-x+1/3,-x+y+2/3,-z+1/6",
+      "-y,-x,z+1/2",
+      "-y+2/3,-x+1/3,z+5/6",
+      "-y+1/3,-x+2/3,z+1/6",
+      "x-y,-y,-z+1/2",
+      "x-y+2/3,-y+1/3,-z+5/6",
+      "x-y+1/3,-y+2/3,-z+1/6",
+      "y,-x+y,-z",
+      "y+2/3,-x+y+1/3,-z+1/3",
+      "y+1/3,-x+y+2/3,-z+2/3",
+      "-x+y,-x,z",
+      "-x+y+2/3,-x+1/3,z+1/3",
+      "-x+y+1/3,-x+2/3,z+2/3",
+      "-x,-y,-z",
+      "-x+2/3,-y+1/3,-z+1/3",
+      "-x+1/3,-y+2/3,-z+2/3",
+      "-y,x-y,z",
+      "-y+2/3,x-y+1/3,z+1/3",
+      "-y+1/3,x-y+2/3,z+2/3",
+      "x-y,x,-z",
+      "x-y+2/3,x+1/3,-z+1/3",
+      "x-y+1/3,x+2/3,-z+2/3"
+    ],
+    "unit": "angstrom",
+    "volume": 279.42877443175337
+  },
+  "conceptId": "crystal-magnesium-carbonate-magnesite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": 297.15
+  },
+  "connections": [],
+  "counts": {
+    "C": 6.0,
+    "Mg": 6.0,
+    "O": 18.0
+  },
+  "crystalSystem": "trigonal",
+  "formula": "MgCO3",
+  "hydrate": "anhydrous",
+  "id": "cod-9000971",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Magnesium carbonate magnesite",
+  "nameZh": "MgCO₃ 菱镁矿",
+  "originalComposition": "C Mg O3",
+  "phase": "菱镁矿 · R -3 c:H",
+  "prototype": "菱镁矿",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Markgraf, S. A.",
+      "Reeder, R. J."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "80c6bbbeb78e9e3b3205463d9c6c63e1a1e92551572775a0aca512b4b01bd0df",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "80c6bbbeb78e9e3b3205463d9c6c63e1a1e92551572775a0aca512b4b01bd0df",
+    "rawSha256": "80c6bbbeb78e9e3b3205463d9c6c63e1a1e92551572775a0aca512b4b01bd0df",
+    "recordId": "9000971",
+    "reportedZ": 6.0,
+    "revision": "291269",
+    "title": "\n High-temperature structure refinements of calcite and magnesite\n Sample: T = 24 C",
+    "url": "https://www.crystallography.net/cod/9000971.html",
+    "year": "1985"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    168
+  ],
+  "validation": "validated",
+  "z": 6.0
+}

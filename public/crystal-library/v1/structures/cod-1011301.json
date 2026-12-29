@@ -1,0 +1,320 @@
+{
+  "aliases": [
+    "AlP 磷化铝",
+    "Aluminium phosphide",
+    "AlP"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Al1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "P1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Al1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Al1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "Al1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Al1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "Al1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Al1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "Al1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Al1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "P1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "P1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.25,
+        0.75,
+        0.75
+      ],
+      "id": "P1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "P1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.75,
+        0.25,
+        0.75
+      ],
+      "id": "P1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "P1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.75,
+        0.75,
+        0.25
+      ],
+      "id": "P1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "P1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 5.42,
+    "alpha": 90.0,
+    "b": 5.42,
+    "beta": 90.0,
+    "c": 5.42,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        5.42,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.42,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.42
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "F -4 3 m",
+    "spaceGroup": "F -4 3 m",
+    "spaceGroupNumber": 216,
+    "symmetryOperations": [
+      "x,y,z",
+      "y,z,x",
+      "z,x,y",
+      "x,z,y",
+      "y,x,z",
+      "z,y,x",
+      "x,-y,-z",
+      "y,-z,-x",
+      "z,-x,-y",
+      "x,-z,-y",
+      "y,-x,-z",
+      "z,-y,-x",
+      "-x,y,-z",
+      "-y,z,-x",
+      "-z,x,-y",
+      "-x,z,-y",
+      "-y,x,-z",
+      "-z,y,-x",
+      "-x,-y,z",
+      "-y,-z,x",
+      "-z,-x,y",
+      "-x,-z,y",
+      "-y,-x,z",
+      "-z,-y,x",
+      "x,y+1/2,z+1/2",
+      "x+1/2,y,z+1/2",
+      "x+1/2,y+1/2,z",
+      "y,z+1/2,x+1/2",
+      "y+1/2,z,x+1/2",
+      "y+1/2,z+1/2,x",
+      "z,x+1/2,y+1/2",
+      "z+1/2,x,y+1/2",
+      "z+1/2,x+1/2,y",
+      "x,z+1/2,y+1/2",
+      "x+1/2,z,y+1/2",
+      "x+1/2,z+1/2,y",
+      "y,x+1/2,z+1/2",
+      "y+1/2,x,z+1/2",
+      "y+1/2,x+1/2,z",
+      "z,y+1/2,x+1/2",
+      "z+1/2,y,x+1/2",
+      "z+1/2,y+1/2,x",
+      "x,-y+1/2,-z+1/2",
+      "x+1/2,-y,-z+1/2",
+      "x+1/2,-y+1/2,-z",
+      "y,-z+1/2,-x+1/2",
+      "y+1/2,-z,-x+1/2",
+      "y+1/2,-z+1/2,-x",
+      "z,-x+1/2,-y+1/2",
+      "z+1/2,-x,-y+1/2",
+      "z+1/2,-x+1/2,-y",
+      "x,-z+1/2,-y+1/2",
+      "x+1/2,-z,-y+1/2",
+      "x+1/2,-z+1/2,-y",
+      "y,-x+1/2,-z+1/2",
+      "y+1/2,-x,-z+1/2",
+      "y+1/2,-x+1/2,-z",
+      "z,-y+1/2,-x+1/2",
+      "z+1/2,-y,-x+1/2",
+      "z+1/2,-y+1/2,-x",
+      "-x,y+1/2,-z+1/2",
+      "-x+1/2,y,-z+1/2",
+      "-x+1/2,y+1/2,-z",
+      "-y,z+1/2,-x+1/2",
+      "-y+1/2,z,-x+1/2",
+      "-y+1/2,z+1/2,-x",
+      "-z,x+1/2,-y+1/2",
+      "-z+1/2,x,-y+1/2",
+      "-z+1/2,x+1/2,-y",
+      "-x,z+1/2,-y+1/2",
+      "-x+1/2,z,-y+1/2",
+      "-x+1/2,z+1/2,-y",
+      "-y,x+1/2,-z+1/2",
+      "-y+1/2,x,-z+1/2",
+      "-y+1/2,x+1/2,-z",
+      "-z,y+1/2,-x+1/2",
+      "-z+1/2,y,-x+1/2",
+      "-z+1/2,y+1/2,-x",
+      "-x,-y+1/2,z+1/2",
+      "-x+1/2,-y,z+1/2",
+      "-x+1/2,-y+1/2,z",
+      "-y,-z+1/2,x+1/2",
+      "-y+1/2,-z,x+1/2",
+      "-y+1/2,-z+1/2,x",
+      "-z,-x+1/2,y+1/2",
+      "-z+1/2,-x,y+1/2",
+      "-z+1/2,-x+1/2,y",
+      "-x,-z+1/2,y+1/2",
+      "-x+1/2,-z,y+1/2",
+      "-x+1/2,-z+1/2,y",
+      "-y,-x+1/2,z+1/2",
+      "-y+1/2,-x,z+1/2",
+      "-y+1/2,-x+1/2,z",
+      "-z,-y+1/2,x+1/2",
+      "-z+1/2,-y,x+1/2",
+      "-z+1/2,-y+1/2,x"
+    ],
+    "unit": "angstrom",
+    "volume": 159.220088
+  },
+  "conceptId": "crystal-aluminium-phosphide",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Al": 4.0,
+    "P": 4.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "AlP",
+  "hydrate": "anhydrous",
+  "id": "cod-1011301",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Aluminium phosphide",
+  "nameZh": "AlP 磷化铝",
+  "originalComposition": "Al P",
+  "phase": "闪锌矿型 · F -4 3 m",
+  "prototype": "闪锌矿型",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Passerini, L"
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "14947a7c9e629559ea5c8e57a203a0bf28b691d313b75a9fb8976217eee58a6e",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "14947a7c9e629559ea5c8e57a203a0bf28b691d313b75a9fb8976217eee58a6e",
+    "rawSha256": "14947a7c9e629559ea5c8e57a203a0bf28b691d313b75a9fb8976217eee58a6e",
+    "recordId": "1011301",
+    "reportedZ": 4.0,
+    "revision": "130149",
+    "title": "\nStruttura cristallina di alcuni fosfuri di metalli bivalenti e\ntrivalenti",
+    "url": "https://www.crystallography.net/cod/1011301.html",
+    "year": "1928"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    88
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

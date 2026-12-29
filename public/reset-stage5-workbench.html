@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>正在修复微观化学工作台</title>
+    <style>
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #eef3ef; color: #102f27; font: 16px/1.6 system-ui, sans-serif; }
+      main { width: min(520px, calc(100% - 48px)); padding: 32px; border-radius: 18px; background: white; box-shadow: 0 18px 60px #163c2d22; }
+      h1 { margin: 0 0 8px; font-size: 24px; } p { margin: 0; } a { color: #14664f; }
+    </style>
+  </head>
+  <body>
+    <main><h1>正在清理旧版离线缓存…</h1><p id="status">完成后会自动进入结构认知工作台。</p></main>
+    <script>
+      (async () => {
+        if ('serviceWorker' in navigator) {
+          const registrations = await navigator.serviceWorker.getRegistrations()
+          await Promise.all(registrations.map((registration) => registration.unregister()))
+        }
+        if ('caches' in window) {
+          const keys = await caches.keys()
+          await Promise.all(keys.filter((key) => key.startsWith('micro-chemistry-')).map((key) => caches.delete(key)))
+        }
+        location.replace('/?cache-reset=stage5-v7#/workbench')
+      })().catch((error) => {
+        document.getElementById('status').innerHTML = `自动清理失败：${String(error)}。<br><a href="/?cache-reset=manual#/workbench">继续打开工作台</a>`
+      })
+    </script>
+  </body>
+</html>

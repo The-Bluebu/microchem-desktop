@@ -1,0 +1,200 @@
+{
+  "aliases": [
+    "CsI",
+    "Cesium iodide",
+    "CsI"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Cs",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Cs",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "I",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Cs",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Cs:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cs"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "I:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "I"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "离子晶体",
+  "cell": {
+    "a": 4.5667,
+    "alpha": 90.0,
+    "b": 4.5667,
+    "beta": 90.0,
+    "c": 4.5667,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        4.5667,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.5667,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        4.5667
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P m -3 m",
+    "spaceGroup": "P m -3 m",
+    "spaceGroupNumber": 221,
+    "symmetryOperations": [
+      "x,y,z",
+      "z,-x,y",
+      "-y,z,-x",
+      "x,-y,z",
+      "-z,x,-y",
+      "y,-z,x",
+      "-x,y,-z",
+      "x,-z,-y",
+      "-z,y,x",
+      "y,-x,-z",
+      "-x,z,y",
+      "z,-y,-x",
+      "-y,x,z",
+      "x,z,y",
+      "-z,-y,-x",
+      "y,x,z",
+      "-x,-z,-y",
+      "z,y,x",
+      "-y,-x,-z",
+      "z,x,-y",
+      "-y,-z,x",
+      "x,y,-z",
+      "-z,-x,y",
+      "y,z,-x",
+      "-x,-y,z",
+      "-z,x,y",
+      "y,-z,-x",
+      "-x,y,z",
+      "z,-x,-y",
+      "-y,z,x",
+      "x,-y,-z",
+      "-x,z,-y",
+      "z,-y,x",
+      "-y,x,-z",
+      "x,-z,y",
+      "-z,y,-x",
+      "y,-x,z",
+      "-x,-z,y",
+      "z,y,-x",
+      "-y,-x,z",
+      "x,z,-y",
+      "-z,-y,x",
+      "y,x,-z",
+      "-z,-x,-y",
+      "y,z,x",
+      "-x,-y,-z",
+      "z,x,y",
+      "-y,-z,-x"
+    ],
+    "unit": "angstrom",
+    "volume": 95.237381755963
+  },
+  "conceptId": "crystal-cesium-iodide",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Cs": 1.0,
+    "I": 1.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "CsI",
+  "hydrate": "anhydrous",
+  "id": "cod-9008790",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Cesium iodide",
+  "nameZh": "CsI",
+  "originalComposition": "Cs I",
+  "phase": "CsCl型 · P m -3 m",
+  "prototype": "CsCl型",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Wyckoff, R. W. G."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "f743c1a29c7970af6ba369bcb4bf88bc445f8e1d628cccf7fa398ab9e1a9b9e0",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "f743c1a29c7970af6ba369bcb4bf88bc445f8e1d628cccf7fa398ab9e1a9b9e0",
+    "rawSha256": "f743c1a29c7970af6ba369bcb4bf88bc445f8e1d628cccf7fa398ab9e1a9b9e0",
+    "recordId": "9008790",
+    "reportedZ": 1.0,
+    "revision": "301881",
+    "title": "\n Second edition. Interscience Publishers, New York, New York\n Note: CsCl structure, cesium chloride structure",
+    "url": "https://www.crystallography.net/cod/9008790.html",
+    "year": "1963"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    55
+  ],
+  "validation": "validated",
+  "z": 1.0
+}

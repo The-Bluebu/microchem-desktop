@@ -1,0 +1,30 @@
+.copper-refining input[type="range"] {
+  width: 100%;
+  min-width: 0;
+  margin-inline: 0;
+  accent-color: var(--chart-accent);
+}
+
+.copper-refining-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 12 / 5;
+  border: 1px solid var(--chart-border);
+  border-radius: .45rem;
+  background: var(--chart-paper);
+}
+
+.copper-refining-card {
+  display: grid;
+  gap: .55rem;
+  min-width: 0;
+  padding: .7rem;
+  border: 1px solid var(--chart-border);
+  border-radius: .45rem;
+  font-size: .88rem;
+}
+
+.copper-refining-card > button { justify-self: start; }
+.copper-refining a { color: var(--chart-accent); }
+.copper-refining details p { margin-block: .45rem; }

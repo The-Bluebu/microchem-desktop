@@ -1,0 +1,235 @@
+{
+  "aliases": [
+    "K 体心立方",
+    "Potassium",
+    "K"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "K",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "K:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "K"
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "K:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "K"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "金属晶体",
+  "cell": {
+    "a": 5.247,
+    "alpha": 90.0,
+    "b": 5.247,
+    "beta": 90.0,
+    "c": 5.247,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        5.247,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.247,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.247
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "I m -3 m",
+    "spaceGroup": "I m -3 m",
+    "spaceGroupNumber": 229,
+    "symmetryOperations": [
+      "x,y,z",
+      "x+1/2,y+1/2,z+1/2",
+      "z,-x,y",
+      "z+1/2,-x+1/2,y+1/2",
+      "-y,z,-x",
+      "-y+1/2,z+1/2,-x+1/2",
+      "x,-y,z",
+      "x+1/2,-y+1/2,z+1/2",
+      "-z,x,-y",
+      "-z+1/2,x+1/2,-y+1/2",
+      "y,-z,x",
+      "y+1/2,-z+1/2,x+1/2",
+      "-x,y,-z",
+      "-x+1/2,y+1/2,-z+1/2",
+      "x,-z,-y",
+      "x+1/2,-z+1/2,-y+1/2",
+      "-z,y,x",
+      "-z+1/2,y+1/2,x+1/2",
+      "y,-x,-z",
+      "y+1/2,-x+1/2,-z+1/2",
+      "-x,z,y",
+      "-x+1/2,z+1/2,y+1/2",
+      "z,-y,-x",
+      "z+1/2,-y+1/2,-x+1/2",
+      "-y,x,z",
+      "-y+1/2,x+1/2,z+1/2",
+      "x,z,y",
+      "x+1/2,z+1/2,y+1/2",
+      "-z,-y,-x",
+      "-z+1/2,-y+1/2,-x+1/2",
+      "y,x,z",
+      "y+1/2,x+1/2,z+1/2",
+      "-x,-z,-y",
+      "-x+1/2,-z+1/2,-y+1/2",
+      "z,y,x",
+      "z+1/2,y+1/2,x+1/2",
+      "-y,-x,-z",
+      "-y+1/2,-x+1/2,-z+1/2",
+      "z,x,-y",
+      "z+1/2,x+1/2,-y+1/2",
+      "-y,-z,x",
+      "-y+1/2,-z+1/2,x+1/2",
+      "x,y,-z",
+      "x+1/2,y+1/2,-z+1/2",
+      "-z,-x,y",
+      "-z+1/2,-x+1/2,y+1/2",
+      "y,z,-x",
+      "y+1/2,z+1/2,-x+1/2",
+      "-x,-y,z",
+      "-x+1/2,-y+1/2,z+1/2",
+      "-z,x,y",
+      "-z+1/2,x+1/2,y+1/2",
+      "y,-z,-x",
+      "y+1/2,-z+1/2,-x+1/2",
+      "-x,y,z",
+      "-x+1/2,y+1/2,z+1/2",
+      "z,-x,-y",
+      "z+1/2,-x+1/2,-y+1/2",
+      "-y,z,x",
+      "-y+1/2,z+1/2,x+1/2",
+      "x,-y,-z",
+      "x+1/2,-y+1/2,-z+1/2",
+      "-x,z,-y",
+      "-x+1/2,z+1/2,-y+1/2",
+      "z,-y,x",
+      "z+1/2,-y+1/2,x+1/2",
+      "-y,x,-z",
+      "-y+1/2,x+1/2,-z+1/2",
+      "x,-z,y",
+      "x+1/2,-z+1/2,y+1/2",
+      "-z,y,-x",
+      "-z+1/2,y+1/2,-x+1/2",
+      "y,-x,z",
+      "y+1/2,-x+1/2,z+1/2",
+      "-x,-z,y",
+      "-x+1/2,-z+1/2,y+1/2",
+      "z,y,-x",
+      "z+1/2,y+1/2,-x+1/2",
+      "-y,-x,z",
+      "-y+1/2,-x+1/2,z+1/2",
+      "x,z,-y",
+      "x+1/2,z+1/2,-y+1/2",
+      "-z,-y,x",
+      "-z+1/2,-y+1/2,x+1/2",
+      "y,x,-z",
+      "y+1/2,x+1/2,-z+1/2",
+      "-z,-x,-y",
+      "-z+1/2,-x+1/2,-y+1/2",
+      "y,z,x",
+      "y+1/2,z+1/2,x+1/2",
+      "-x,-y,-z",
+      "-x+1/2,-y+1/2,-z+1/2",
+      "z,x,y",
+      "z+1/2,x+1/2,y+1/2",
+      "-y,-z,-x",
+      "-y+1/2,-z+1/2,-x+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 144.45520422299998
+  },
+  "conceptId": "crystal-potassium",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": 78.0
+  },
+  "connections": [],
+  "counts": {
+    "K": 2.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "K",
+  "hydrate": "anhydrous",
+  "id": "cod-9011007",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Potassium",
+  "nameZh": "K 体心立方",
+  "originalComposition": "K",
+  "phase": "BCC · I m -3 m",
+  "prototype": "BCC",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Barrett, C. S."
+    ],
+    "database": "COD",
+    "doi": "10.1107/S0365110X56001790",
+    "inputSha256": "7460b9e9ee526d245eace510545fdd95f80d1b57e20468ff7d7dd6a01d74e9bb",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "7460b9e9ee526d245eace510545fdd95f80d1b57e20468ff7d7dd6a01d74e9bb",
+    "rawSha256": "7460b9e9ee526d245eace510545fdd95f80d1b57e20468ff7d7dd6a01d74e9bb",
+    "recordId": "9011007",
+    "reportedZ": 2.0,
+    "revision": "291792",
+    "title": "\n X-ray study of the alkali metals at low temperatures\n Locality: synthetic\n Sample: at T = 78 K\n Note: lattice parameters are average of 3 values",
+    "url": "https://www.crystallography.net/cod/9011007.html",
+    "year": "1956"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    191
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

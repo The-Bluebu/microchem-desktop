@@ -1,0 +1,91 @@
+.limewater {
+  margin: 14px auto;
+  width: min(1530px, calc(100% - 30px));
+}
+
+.limewater .chemistry-chart-controls input[type="range"] {
+  width: 100%;
+  min-width: 0;
+  accent-color: var(--chart-accent);
+}
+
+.limewater-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 9rem;
+  gap: .7rem;
+  align-items: end;
+}
+
+.limewater-chart {
+  height: clamp(14rem, 29vh, 21rem);
+}
+
+.limewater-figure {
+  margin: 0;
+  text-align: center;
+  display: grid;
+  gap: .38rem;
+}
+
+.limewater-vessel {
+  position: relative;
+  width: 5.8rem;
+  height: 9rem;
+  margin: auto;
+  border: 2px solid #6b9e99;
+  border-top-color: #b8d3ce;
+  border-radius: 5px 5px 12px 12px;
+  overflow: hidden;
+  background: #fbfdfc;
+}
+
+.limewater-liquid {
+  position: absolute;
+  inset: 30% 0 0;
+  border-top: 2px solid #b1dbd8;
+  background: #cfebea;
+  overflow: hidden;
+}
+
+.limewater-cloud {
+  position: absolute;
+  inset: 6% 2% 2%;
+  background:
+    radial-gradient(ellipse at 32% 52%, #fff 0%, #fff8 27%, transparent 49%),
+    radial-gradient(ellipse at 67% 75%, #fff 0%, #fff9 39%, transparent 61%);
+  opacity: var(--cloud);
+}
+
+.limewater-sediment {
+  position: absolute;
+  inset: auto 4% 0;
+  margin: auto;
+  width: var(--sediment);
+  height: .42rem;
+  border-radius: 45% 50% 0 0;
+  background: #f9fffd;
+}
+
+.limewater-figure figcaption {
+  display: grid;
+}
+
+.limewater-figure figcaption span,
+.limewater .chemistry-chart-header p {
+  color: var(--chart-secondary);
+}
+
+.limewater-equations {
+  margin-block: .3rem;
+  overflow-wrap: anywhere;
+}
+
+.limewater-sources {
+  padding-inline-start: 1.3rem;
+}
+
+@media (max-width: 510px) {
+  .limewater-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

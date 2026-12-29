@@ -1,0 +1,887 @@
+{
+  "aliases": [
+    "K₂Cr₂O₇",
+    "Potassium dichromate",
+    "K2Cr2O7"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.59177,
+        0.76886,
+        0.60724
+      ],
+      "id": "Cr(1)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.7929,
+        0.8068,
+        0.4137
+      ],
+      "id": "Cr(2)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.81703,
+        0.42577,
+        0.11362
+      ],
+      "id": "Cr(3)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.81338,
+        0.15247,
+        -0.08318
+      ],
+      "id": "Cr(4)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        1.10346,
+        0.6692,
+        0.64034
+      ],
+      "id": "K(1)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.25016,
+        0.76715,
+        0.34962
+      ],
+      "id": "K(2)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.66245,
+        -0.0853,
+        0.15847
+      ],
+      "id": "K(3)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.69492,
+        0.65228,
+        -0.13585
+      ],
+      "id": "K(4)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7196,
+        0.6125,
+        0.649
+      ],
+      "id": "O(1)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5547,
+        0.91,
+        0.7017
+      ],
+      "id": "O(2)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4024,
+        0.6852,
+        0.5451
+      ],
+      "id": "O(3)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7076,
+        0.8928,
+        0.52682
+      ],
+      "id": "O(4)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9591,
+        0.6753,
+        0.44298
+      ],
+      "id": "O(5)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8688,
+        0.9716,
+        0.3608
+      ],
+      "id": "O(6)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6344,
+        0.6951,
+        0.3365
+      ],
+      "id": "O(7)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.689,
+        0.2929,
+        0.1638
+      ],
+      "id": "O(8)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9756,
+        0.518,
+        0.20002
+      ],
+      "id": "O(9)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6949,
+        0.5755,
+        0.0612
+      ],
+      "id": "O(10)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9293,
+        0.2959,
+        0.02274
+      ],
+      "id": "O(11)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6919,
+        -0.0003,
+        -0.04335
+      ],
+      "id": "O(12)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9604,
+        0.0612,
+        -0.1486
+      ],
+      "id": "O(13)",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6774,
+        0.2736,
+        -0.1518
+      ],
+      "id": "O(14)",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.40823,
+        0.23114,
+        0.39276
+      ],
+      "id": "Cr(1):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr(1)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.59177,
+        0.76886,
+        0.60724
+      ],
+      "id": "Cr(1):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr(1)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.2071,
+        0.1932,
+        0.5863
+      ],
+      "id": "Cr(2):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr(2)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.7929,
+        0.8068,
+        0.4137
+      ],
+      "id": "Cr(2):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr(2)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.18297,
+        0.57423,
+        0.88638
+      ],
+      "id": "Cr(3):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr(3)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.81703,
+        0.42577,
+        0.11362
+      ],
+      "id": "Cr(3):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr(3)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.18662,
+        0.84753,
+        0.08318
+      ],
+      "id": "Cr(4):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr(4)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.81338,
+        0.15247,
+        0.91682
+      ],
+      "id": "Cr(4):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr(4)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.10346,
+        0.6692,
+        0.64034
+      ],
+      "id": "K(1):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "K(1)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.89654,
+        0.3308,
+        0.35966
+      ],
+      "id": "K(1):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "K(1)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.25016,
+        0.76715,
+        0.34962
+      ],
+      "id": "K(2):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "K(2)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.74984,
+        0.23285,
+        0.65038
+      ],
+      "id": "K(2):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "K(2)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.33755,
+        0.0853,
+        0.84153
+      ],
+      "id": "K(3):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "K(3)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.66245,
+        0.9147,
+        0.15847
+      ],
+      "id": "K(3):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "K(3)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.30508,
+        0.34772,
+        0.13585
+      ],
+      "id": "K(4):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "K(4)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.69492,
+        0.65228,
+        0.86415
+      ],
+      "id": "K(4):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "K(4)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2804,
+        0.3875,
+        0.351
+      ],
+      "id": "O(1):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(1)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7196,
+        0.6125,
+        0.649
+      ],
+      "id": "O(1):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(1)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4453,
+        0.09,
+        0.2983
+      ],
+      "id": "O(2):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(2)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5547,
+        0.91,
+        0.7017
+      ],
+      "id": "O(2):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(2)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4024,
+        0.6852,
+        0.5451
+      ],
+      "id": "O(3):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(3)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5976,
+        0.3148,
+        0.4549
+      ],
+      "id": "O(3):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(3)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2924,
+        0.1072,
+        0.47318
+      ],
+      "id": "O(4):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(4)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7076,
+        0.8928,
+        0.52682
+      ],
+      "id": "O(4):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(4)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0409,
+        0.3247,
+        0.55702
+      ],
+      "id": "O(5):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(5)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9591,
+        0.6753,
+        0.44298
+      ],
+      "id": "O(5):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(5)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1312,
+        0.0284,
+        0.6392
+      ],
+      "id": "O(6):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(6)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8688,
+        0.9716,
+        0.3608
+      ],
+      "id": "O(6):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(6)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3656,
+        0.3049,
+        0.6635
+      ],
+      "id": "O(7):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(7)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6344,
+        0.6951,
+        0.3365
+      ],
+      "id": "O(7):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(7)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.311,
+        0.7071,
+        0.8362
+      ],
+      "id": "O(8):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(8)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.689,
+        0.2929,
+        0.1638
+      ],
+      "id": "O(8):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(8)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0244,
+        0.482,
+        0.79998
+      ],
+      "id": "O(9):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(9)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9756,
+        0.518,
+        0.20002
+      ],
+      "id": "O(9):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(9)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3051,
+        0.4245,
+        0.9388
+      ],
+      "id": "O(10):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(10)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6949,
+        0.5755,
+        0.0612
+      ],
+      "id": "O(10):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(10)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0707,
+        0.7041,
+        0.97726
+      ],
+      "id": "O(11):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(11)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9293,
+        0.2959,
+        0.02274
+      ],
+      "id": "O(11):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(11)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3081,
+        0.0003,
+        0.04335
+      ],
+      "id": "O(12):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(12)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6919,
+        0.9997,
+        0.95665
+      ],
+      "id": "O(12):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(12)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0396,
+        0.9388,
+        0.1486
+      ],
+      "id": "O(13):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(13)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9604,
+        0.0612,
+        0.8514
+      ],
+      "id": "O(13):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(13)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3226,
+        0.7264,
+        0.1518
+      ],
+      "id": "O(14):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(14)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6774,
+        0.2736,
+        0.8482
+      ],
+      "id": "O(14):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O(14)"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "无机盐与水合物",
+  "cell": {
+    "a": 7.3837,
+    "alpha": 96.204,
+    "b": 7.4622,
+    "beta": 98.046,
+    "c": 13.3949,
+    "convention": "source-setting",
+    "gamma": 90.943,
+    "matrix": [
+      [
+        7.3837,
+        -0.122810737068,
+        -1.874858624758
+      ],
+      [
+        0.0,
+        7.461189339701,
+        -1.478626381094
+      ],
+      [
+        0.0,
+        0.0,
+        13.180360965175
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P -1",
+    "spaceGroup": "P -1",
+    "spaceGroupNumber": 2,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,-y,-z"
+    ],
+    "unit": "angstrom",
+    "volume": 726.1216875278332
+  },
+  "conceptId": "crystal-potassium-dichromate",
+  "conditions": {
+    "cellTemperatureK": 296.0,
+    "pressureKPa": null,
+    "temperatureK": 296.0
+  },
+  "connections": [],
+  "counts": {
+    "Cr": 8.0,
+    "K": 8.0,
+    "O": 28.0
+  },
+  "crystalSystem": "triclinic",
+  "formula": "K2Cr2O7",
+  "hydrate": "anhydrous",
+  "id": "cod-2102643",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Potassium dichromate",
+  "nameZh": "K₂Cr₂O₇",
+  "originalComposition": "Cr2 K2 O7",
+  "phase": "代表晶型 · P -1",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Weakley, T. J. R.",
+      "Ylvisaker, E. R.",
+      "Yager, R. J.",
+      "Stephens, J. E.",
+      "Wiegel, R. D.",
+      "Mengis, M.",
+      "Bauer, M. R.",
+      "Wu, P.",
+      "Photinos, P.",
+      "Abrahams, S. C."
+    ],
+    "database": "COD",
+    "doi": "10.1107/s010876810402333x",
+    "inputSha256": "967188da6957254b956334e6b576cbc3977702d3e709f6aced4f832955087ce9",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "967188da6957254b956334e6b576cbc3977702d3e709f6aced4f832955087ce9",
+    "rawSha256": "967188da6957254b956334e6b576cbc3977702d3e709f6aced4f832955087ce9",
+    "recordId": "2102643",
+    "reportedZ": 4.0,
+    "revision": "301802",
+    "title": "\n Phase transitions in K~2~Cr~2~O~7~ and structural redeterminations of phase II",
+    "url": "https://www.crystallography.net/cod/2102643.html",
+    "year": "2004"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    181
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

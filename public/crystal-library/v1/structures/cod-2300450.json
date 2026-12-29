@@ -1,0 +1,191 @@
+{
+  "aliases": [
+    "ZnO",
+    "Zinc oxide zincite",
+    "ZnO"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.3333333,
+        0.6666667,
+        0.5
+      ],
+      "id": "Zn",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6666667,
+        0.3333333,
+        0.37901
+      ],
+      "id": "O",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.3333333,
+        0.6666667,
+        0.5
+      ],
+      "id": "Zn:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Zn"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.6666667,
+        0.3333333,
+        0.0
+      ],
+      "id": "Zn:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Zn"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3333333,
+        0.6666667,
+        0.87901
+      ],
+      "id": "O:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6666667,
+        0.3333333,
+        0.37901
+      ],
+      "id": "O:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "离子晶体",
+  "cell": {
+    "a": 3.249308,
+    "alpha": 90.0,
+    "b": 3.249308,
+    "beta": 90.0,
+    "c": 5.205709,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        3.249308,
+        -1.624654,
+        0.0
+      ],
+      [
+        0.0,
+        2.81398327272,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.205709
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 63 m c",
+    "spaceGroup": "P 63 m c",
+    "spaceGroupNumber": 186,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y,x-y,z",
+      "-x+y,-x,z",
+      "-x,-y,z+1/2",
+      "y,-x+y,z+1/2",
+      "x-y,x,z+1/2",
+      "-y,-x,z",
+      "-x+y,y,z",
+      "x,x-y,z",
+      "y,x,z+1/2",
+      "x-y,-y,z+1/2",
+      "-x,-x+y,z+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 47.59839170369632
+  },
+  "conceptId": "crystal-zinc-oxide-zincite",
+  "conditions": {
+    "cellTemperatureK": 298.0,
+    "pressureKPa": null,
+    "temperatureK": 298.0
+  },
+  "connections": [],
+  "counts": {
+    "O": 2.0,
+    "Zn": 2.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "ZnO",
+  "hydrate": "anhydrous",
+  "id": "cod-2300450",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Zinc oxide zincite",
+  "nameZh": "ZnO",
+  "originalComposition": "O Zn",
+  "phase": "纤锌矿型 · P 63 m c",
+  "prototype": "纤锌矿型",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Schreyer, Martin",
+      "Guo, Liangfeng",
+      "Thirunahari, Satyanarayana",
+      "Gao, Feng",
+      "Garland, Marc"
+    ],
+    "database": "COD",
+    "doi": "10.1107/S1600576714003379",
+    "inputSha256": "38e22417c270b0bdf69c62aa93cda1e8d1964a58f76f6fafc6d0da58b3fc9966",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "38e22417c270b0bdf69c62aa93cda1e8d1964a58f76f6fafc6d0da58b3fc9966",
+    "rawSha256": "38e22417c270b0bdf69c62aa93cda1e8d1964a58f76f6fafc6d0da58b3fc9966",
+    "recordId": "2300450",
+    "reportedZ": 2.0,
+    "revision": "199986",
+    "title": "\n Simultaneous determination of several crystal structures from powder\n mixtures: the combination of powder X-ray diffraction, band-target\n entropy minimization and Rietveld methods",
+    "url": "https://www.crystallography.net/cod/2300450.html",
+    "year": "2014"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    59
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

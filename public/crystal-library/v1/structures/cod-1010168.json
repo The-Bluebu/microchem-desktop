@@ -1,0 +1,189 @@
+{
+  "aliases": [
+    "GaN 氮化镓",
+    "Gallium nitride",
+    "GaN"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Ga",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.0
+      ],
+      "id": "Ga1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.375
+      ],
+      "id": "N1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Ga",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.0
+      ],
+      "id": "Ga1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ga1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ga",
+      "fractional": [
+        0.6667,
+        0.3333,
+        0.5
+      ],
+      "id": "Ga1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ga1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.375
+      ],
+      "id": "N1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "N1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.6667,
+        0.3333,
+        0.875
+      ],
+      "id": "N1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "N1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 3.18,
+    "alpha": 90.0,
+    "b": 3.18,
+    "beta": 90.0,
+    "c": 5.166,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        3.18,
+        -1.59,
+        0.0
+      ],
+      [
+        0.0,
+        2.753960784035,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.166
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 63 m c",
+    "spaceGroup": "P 63 m c",
+    "spaceGroupNumber": 186,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y,x-y,z",
+      "-x+y,-x,z",
+      "-y,-x,z",
+      "-x+y,y,z",
+      "x,x-y,z",
+      "-x,-y,z+1/2",
+      "y,-x+y,z+1/2",
+      "x-y,x,z+1/2",
+      "y,x,z+1/2",
+      "x-y,-y,z+1/2",
+      "-x,-x+y,z+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 45.24173728482494
+  },
+  "conceptId": "crystal-gallium-nitride",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Ga": 2.0,
+    "N": 2.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "GaN",
+  "hydrate": "anhydrous",
+  "id": "cod-1010168",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Gallium nitride",
+  "nameZh": "GaN 氮化镓",
+  "originalComposition": "Ga N",
+  "phase": "纤锌矿型 · P 63 m c",
+  "prototype": "纤锌矿型",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Juza, R",
+      "Hahn, H"
+    ],
+    "database": "COD",
+    "doi": "10.1002/zaac.19382390307",
+    "inputSha256": "5cd8ef7ec604a9950174d96af327eafabf9eab8a8712aacc215adabed41e55f4",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "1bd71296851eeddb53ea8c743c0fcd9e96802883d343c5591465a7cde2c48935",
+    "rawSha256": "1bd71296851eeddb53ea8c743c0fcd9e96802883d343c5591465a7cde2c48935",
+    "recordId": "1010168",
+    "reportedZ": 2.0,
+    "revision": "130149",
+    "title": "\r\nUeber die Kristallstrukturen von Cu~3~ N, Ga N und In N",
+    "url": "https://www.crystallography.net/cod/1010168.html",
+    "year": "1938"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    87
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

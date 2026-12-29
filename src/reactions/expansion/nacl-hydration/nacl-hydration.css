@@ -1,0 +1,50 @@
+.rx-nacl-hydration {
+  --nacl-border: #cadede;
+  display: grid;
+  gap: 12px;
+  margin-top: 10px;
+}
+.rx-nacl-hydration .rx-nacl-head h2 { font-size: 24px; color: #193a42; }
+.rx-nacl-head p, .rx-nacl-notes p { color: #42636b; }
+.rx-nacl-card {
+  background: white;
+  border: 1px solid var(--nacl-border);
+  border-radius: 8px;
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  min-width: 0;
+  padding: 10px 12px;
+}
+.rx-nacl-options label { align-items: center; display: flex; gap: 5px; flex-wrap: wrap; }
+.rx-nacl-options input[type='range'] { width: min(120px, 40vw); }
+.rx-nacl-options output { min-width: 4ch; text-align: right; font-variant-numeric: tabular-nums; }
+.rx-nacl-options .rx-actions { column-gap: 10px; }
+.rx-nacl-stage canvas { display: block; width: 100%; height: auto; }
+.rx-nacl-playbar label { align-items: center; display: flex; gap: 6px; flex: 1 1 205px; min-width: 0; }
+.rx-nacl-playbar input { flex: 1 1 90px; min-width: 35px; }
+.rx-nacl-playbar output { min-width: 4ch; text-align: right; font-variant-numeric: tabular-nums; }
+.rx-nacl-data, .rx-nacl-notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+  gap: 12px;
+}
+.rx-nacl-data label { align-items: center; display: flex; gap: 6px; flex-wrap: wrap; }
+.rx-nacl-data dl { margin: 0; }
+.rx-nacl-data dl div {
+  border-top: 1px solid #e0eaea;
+  display: flex;
+  justify-content: space-between;
+  font-variant-numeric: tabular-nums;
+  gap: 4px;
+  padding: 5px 0;
+}
+.rx-nacl-data dd { margin: 0; font-weight: 650; text-align: right; }
+.rx-nacl-data .rx-nacl-equation { background: #eef5f5; border-radius: 4px; padding: 6px; overflow-wrap: anywhere; }
+.rx-nacl-notes :is(ul, ol) { padding-inline-start: 22px; margin: 0; }
+.rx-nacl-notes li + li { margin-top: 4px; }
+.rx-nacl-notes summary { cursor: pointer; font-weight: 650; }
+@media (max-width: 650px) {
+  .rx-nacl-stage { padding-inline: 5px; }
+  .rx-nacl-stage .rx-actions { padding-inline: 4px; }
+}

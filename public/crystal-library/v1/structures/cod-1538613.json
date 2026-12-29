@@ -1,0 +1,323 @@
+{
+  "aliases": [
+    "ZnSe 硒化锌",
+    "Zinc selenide",
+    "ZnSe",
+    "ZnSe"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "Zn1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Se",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Se1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "Zn1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Zn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.25,
+        0.75,
+        0.75
+      ],
+      "id": "Zn1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Zn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.75,
+        0.25,
+        0.75
+      ],
+      "id": "Zn1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Zn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.75,
+        0.75,
+        0.25
+      ],
+      "id": "Zn1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Zn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Se",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Se1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Se1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Se",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "Se1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Se1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Se",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "Se1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Se1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Se",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "Se1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Se1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 5.773,
+    "alpha": 90.0,
+    "b": 5.773,
+    "beta": 90.0,
+    "c": 5.773,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        5.773,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.773,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.773
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "F -4 3 m",
+    "spaceGroup": "F -4 3 m",
+    "spaceGroupNumber": 216,
+    "symmetryOperations": [
+      "x,y,z",
+      "y,-x,-z",
+      "-x,-y,z",
+      "-y,x,-z",
+      "x,-y,-z",
+      "-y,-x,z",
+      "-x,y,-z",
+      "y,x,z",
+      "z,x,y",
+      "x,-z,-y",
+      "-z,-x,y",
+      "-x,z,-y",
+      "z,-x,-y",
+      "-x,-z,y",
+      "-z,x,-y",
+      "x,z,y",
+      "y,z,x",
+      "y,-z,-x",
+      "-z,-y,x",
+      "-y,z,-x",
+      "z,y,x",
+      "-y,-z,x",
+      "-z,y,-x",
+      "z,-y,-x",
+      "x,y+1/2,z+1/2",
+      "y,-x+1/2,-z+1/2",
+      "-x,-y+1/2,z+1/2",
+      "-y,x+1/2,-z+1/2",
+      "x,-y+1/2,-z+1/2",
+      "-y,-x+1/2,z+1/2",
+      "-x,y+1/2,-z+1/2",
+      "y,x+1/2,z+1/2",
+      "z,x+1/2,y+1/2",
+      "x,-z+1/2,-y+1/2",
+      "-z,-x+1/2,y+1/2",
+      "-x,z+1/2,-y+1/2",
+      "z,-x+1/2,-y+1/2",
+      "-x,-z+1/2,y+1/2",
+      "-z,x+1/2,-y+1/2",
+      "x,z+1/2,y+1/2",
+      "y,z+1/2,x+1/2",
+      "y,-z+1/2,-x+1/2",
+      "-z,-y+1/2,x+1/2",
+      "-y,z+1/2,-x+1/2",
+      "z,y+1/2,x+1/2",
+      "-y,-z+1/2,x+1/2",
+      "-z,y+1/2,-x+1/2",
+      "z,-y+1/2,-x+1/2",
+      "x+1/2,y,z+1/2",
+      "y+1/2,-x,-z+1/2",
+      "-x+1/2,-y,z+1/2",
+      "-y+1/2,x,-z+1/2",
+      "x+1/2,-y,-z+1/2",
+      "-y+1/2,-x,z+1/2",
+      "-x+1/2,y,-z+1/2",
+      "y+1/2,x,z+1/2",
+      "z+1/2,x,y+1/2",
+      "x+1/2,-z,-y+1/2",
+      "-z+1/2,-x,y+1/2",
+      "-x+1/2,z,-y+1/2",
+      "z+1/2,-x,-y+1/2",
+      "-x+1/2,-z,y+1/2",
+      "-z+1/2,x,-y+1/2",
+      "x+1/2,z,y+1/2",
+      "y+1/2,z,x+1/2",
+      "y+1/2,-z,-x+1/2",
+      "-z+1/2,-y,x+1/2",
+      "-y+1/2,z,-x+1/2",
+      "z+1/2,y,x+1/2",
+      "-y+1/2,-z,x+1/2",
+      "-z+1/2,y,-x+1/2",
+      "z+1/2,-y,-x+1/2",
+      "x+1/2,y+1/2,z",
+      "y+1/2,-x+1/2,-z",
+      "-x+1/2,-y+1/2,z",
+      "-y+1/2,x+1/2,-z",
+      "x+1/2,-y+1/2,-z",
+      "-y+1/2,-x+1/2,z",
+      "-x+1/2,y+1/2,-z",
+      "y+1/2,x+1/2,z",
+      "z+1/2,x+1/2,y",
+      "x+1/2,-z+1/2,-y",
+      "-z+1/2,-x+1/2,y",
+      "-x+1/2,z+1/2,-y",
+      "z+1/2,-x+1/2,-y",
+      "-x+1/2,-z+1/2,y",
+      "-z+1/2,x+1/2,-y",
+      "x+1/2,z+1/2,y",
+      "y+1/2,z+1/2,x",
+      "y+1/2,-z+1/2,-x",
+      "-z+1/2,-y+1/2,x",
+      "-y+1/2,z+1/2,-x",
+      "z+1/2,y+1/2,x",
+      "-y+1/2,-z+1/2,x",
+      "-z+1/2,y+1/2,-x",
+      "z+1/2,-y+1/2,-x"
+    ],
+    "unit": "angstrom",
+    "volume": 192.399824917
+  },
+  "conceptId": "crystal-zinc-selenide",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Se": 4.0,
+    "Zn": 4.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "ZnSe",
+  "hydrate": "anhydrous",
+  "id": "cod-1538613",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Zinc selenide",
+  "nameZh": "ZnSe 硒化锌",
+  "originalComposition": "Se Zn",
+  "phase": "代表晶型 · F -4 3 m",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Leute, V.",
+      "Plate, H."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "4c78b7708cd562db307fbc42c0f40416252557c92b5740b035bbb02fa2c987b1",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "4c78b7708cd562db307fbc42c0f40416252557c92b5740b035bbb02fa2c987b1",
+    "rawSha256": "4c78b7708cd562db307fbc42c0f40416252557c92b5740b035bbb02fa2c987b1",
+    "recordId": "1538613",
+    "reportedZ": 4.0,
+    "revision": "176429",
+    "title": "\n The phase diagram of the semiconductor alloy Znk Hg1-k Sel Te1-l",
+    "url": "https://www.crystallography.net/cod/1538613.html",
+    "year": "1989"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    96,
+    23
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

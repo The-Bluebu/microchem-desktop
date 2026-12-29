@@ -1,0 +1,518 @@
+{
+  "aliases": [
+    "K₂CrO₄",
+    "Potassium chromate",
+    "K2CrO4"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.25,
+        0.083,
+        0.355
+      ],
+      "id": "K1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.25,
+        -0.306,
+        0.5
+      ],
+      "id": "K2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.25,
+        0.083,
+        -0.231
+      ],
+      "id": "Cr1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.083,
+        -0.019
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        -0.061,
+        -0.3
+      ],
+      "id": "O2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.028,
+        0.156,
+        -0.3
+      ],
+      "id": "O3",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.25,
+        0.083,
+        0.355
+      ],
+      "id": "K1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "K1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.25,
+        0.417,
+        0.855
+      ],
+      "id": "K1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "K1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.75,
+        0.583,
+        0.145
+      ],
+      "id": "K1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "K1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.75,
+        0.917,
+        0.645
+      ],
+      "id": "K1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "K1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.25,
+        0.694,
+        0.5
+      ],
+      "id": "K2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "K2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.25,
+        0.806,
+        0.0
+      ],
+      "id": "K2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "K2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.75,
+        0.194,
+        0.0
+      ],
+      "id": "K2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "K2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "K",
+      "fractional": [
+        0.75,
+        0.306,
+        0.5
+      ],
+      "id": "K2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "K2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.25,
+        0.083,
+        0.769
+      ],
+      "id": "Cr1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.25,
+        0.417,
+        0.269
+      ],
+      "id": "Cr1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.75,
+        0.583,
+        0.731
+      ],
+      "id": "Cr1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.75,
+        0.917,
+        0.231
+      ],
+      "id": "Cr1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.083,
+        0.981
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.417,
+        0.481
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.583,
+        0.519
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.917,
+        0.019
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.561,
+        0.2
+      ],
+      "id": "O2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.939,
+        0.7
+      ],
+      "id": "O2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.061,
+        0.3
+      ],
+      "id": "O2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.439,
+        0.8
+      ],
+      "id": "O2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.028,
+        0.156,
+        0.7
+      ],
+      "id": "O3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.028,
+        0.344,
+        0.2
+      ],
+      "id": "O3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.472,
+        0.156,
+        0.7
+      ],
+      "id": "O3:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.472,
+        0.344,
+        0.2
+      ],
+      "id": "O3:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.528,
+        0.656,
+        0.8
+      ],
+      "id": "O3:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.528,
+        0.844,
+        0.3
+      ],
+      "id": "O3:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.972,
+        0.656,
+        0.8
+      ],
+      "id": "O3:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.972,
+        0.844,
+        0.3
+      ],
+      "id": "O3:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "无机盐与水合物",
+  "cell": {
+    "a": 5.92,
+    "alpha": 90.0,
+    "b": 10.4,
+    "beta": 90.0,
+    "c": 7.61,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        5.92,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        10.4,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        7.61
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P m c n",
+    "spaceGroup": "P m c n",
+    "spaceGroupNumber": 62,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x+1/2,-y+1/2,z+1/2",
+      "x+1/2,-y,-z",
+      "-x,y+1/2,-z+1/2",
+      "-x,-y,-z",
+      "x+1/2,y+1/2,-z+1/2",
+      "-x+1/2,y,z",
+      "x,-y+1/2,z+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 468.53248
+  },
+  "conceptId": "crystal-potassium-chromate",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Cr": 4.0,
+    "K": 8.0,
+    "O": 16.0
+  },
+  "crystalSystem": "orthorhombic",
+  "formula": "K2CrO4",
+  "hydrate": "anhydrous",
+  "id": "cod-1011186",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Potassium chromate",
+  "nameZh": "K₂CrO₄",
+  "originalComposition": "Cr K2 O4",
+  "phase": "代表晶型 · P m c n",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Zachariasen, W H",
+      "Ziegler, G E"
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "15bda278ca0200efeb3369ebe3c41506f727b996525cae7f220777fc910958b0",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "15bda278ca0200efeb3369ebe3c41506f727b996525cae7f220777fc910958b0",
+    "rawSha256": "15bda278ca0200efeb3369ebe3c41506f727b996525cae7f220777fc910958b0",
+    "recordId": "1011186",
+    "reportedZ": 4.0,
+    "revision": "301772",
+    "title": "\nThe crystal structure of potassium chromate K2 Cr O4",
+    "url": "https://www.crystallography.net/cod/1011186.html",
+    "year": "1931"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    182
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

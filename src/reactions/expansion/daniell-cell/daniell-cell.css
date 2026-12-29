@@ -1,0 +1,111 @@
+.daniell-stage {
+  display: grid;
+  min-width: 0;
+  gap: .62rem;
+  padding: .72rem;
+  border: 1px solid var(--chart-border);
+  border-radius: .55rem;
+  background: #f2f7f1;
+}
+
+.daniell-electrodes,
+.daniell-bridge {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .5rem;
+}
+
+.daniell-electrodes > div {
+  min-width: 0;
+  padding: .43rem .5rem;
+  border: 1px solid #b0c5bf;
+  border-radius: .35rem;
+  background: #e1eeea;
+}
+
+.daniell-electrodes > div:last-child {
+  border-color: #e2bcad;
+  background: #f9eee4;
+}
+
+.daniell-track {
+  display: grid;
+  gap: .12rem;
+  position: relative;
+  min-width: 0;
+  color: var(--chart-secondary);
+  font-size: .78rem;
+}
+
+.daniell-track-rail {
+  position: relative;
+  min-width: 0;
+  min-height: 1.85rem;
+}
+
+.daniell-track-rail::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: .2rem;
+  right: .2rem;
+  border-top: 1px solid #55776b;
+}
+
+.daniell-track-rail::after {
+  content: "";
+  position: absolute;
+  top: calc(50% - .186rem);
+  right: .12rem;
+  width: .34rem;
+  height: .34rem;
+  border-top: 1px solid #315d54;
+  border-right: 1px solid #315d54;
+  transform: rotate(45deg);
+}
+
+.daniell-track[data-direction="left"] .daniell-track-rail::after {
+  left: .12rem;
+  right: auto;
+  transform: rotate(225deg);
+}
+
+.daniell-track[data-connected="false"] .daniell-track-rail::before {
+  border-top-style: dashed;
+}
+
+.daniell-track[data-connected="false"] .daniell-track-rail::after {
+  display: none;
+}
+
+.daniell-track-rail i {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  padding: .06rem .24rem;
+  border: 1px solid #6b9385;
+  border-radius: .75rem;
+  background: #f9fdf9;
+  color: #17382d;
+  font-size: .71rem;
+  font-style: normal;
+  white-space: nowrap;
+}
+
+.daniell-review {
+  display: grid;
+  justify-items: start;
+  gap: .38rem;
+}
+
+@media (max-width: 420px) {
+  .daniell-bridge {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.daniell-workbench .chemistry-chart-choices button[aria-pressed="true"]:not(:disabled) {
+  color: #fff;
+  border-color: var(--chart-accent);
+  background: var(--chart-accent);
+}

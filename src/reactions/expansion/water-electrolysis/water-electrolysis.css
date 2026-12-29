@@ -1,0 +1,57 @@
+.rx-water-charge {
+  --water-charge-border: #cddfdd;
+  display: grid;
+  gap: 12px;
+  margin-top: 10px;
+}
+.rx-water-charge .rx-water-charge-head h2 { font-size: 24px; color: #193a42; }
+.rx-water-charge-head p, .rx-water-charge-notes p { color: #42636b; }
+
+.rx-water-charge-stage, .rx-water-charge-card {
+  background: #fff;
+  border: 1px solid var(--water-charge-border);
+  border-radius: 8px;
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  min-width: 0;
+  padding: 10px 12px;
+}
+.rx-water-charge-stage canvas { display: block; width: 100%; height: auto; }
+.rx-water-charge-playbar label { align-items: center; display: flex; gap: 6px; flex: 1 1 250px; min-width: 0; }
+.rx-water-charge-playbar input { flex: 1 1 90px; min-width: 35px; }
+.rx-water-charge-playbar output { font-variant-numeric: tabular-nums; min-width: 12ch; text-align: right; }
+
+.rx-water-charge-grid, .rx-water-charge-notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(275px, 100%), 1fr));
+  gap: 12px;
+}
+.rx-water-charge-card dl { margin: 0; }
+.rx-water-charge-card dl div {
+  border-top: 1px solid #e0eaea;
+  display: flex;
+  justify-content: space-between;
+  font-variant-numeric: tabular-nums;
+  gap: 4px;
+  padding: 5px 0;
+}
+.rx-water-charge-card dd { margin: 0; font-weight: 650; text-align: right; }
+.rx-water-charge-card dd[data-quantity='ratio'] { color: #146854; }
+.rx-water-charge-equation {
+  background: #eef5f5;
+  border-radius: 4px;
+  display: grid;
+  gap: 2px;
+  padding: 6px;
+  overflow-wrap: anywhere;
+}
+.rx-water-charge-equation span { color: #436c71; font-size: 12px; }
+.rx-water-charge-notes :is(ul, ol) { padding-inline-start: 22px; margin: 0; }
+.rx-water-charge-notes li + li { margin-top: 4px; }
+.rx-water-charge-notes summary { cursor: pointer; font-weight: 650; }
+
+@media (max-width: 650px) {
+  .rx-water-charge-stage { padding-inline: 5px; }
+  .rx-water-charge-stage .rx-actions { padding-inline: 4px; }
+}

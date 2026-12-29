@@ -1,0 +1,325 @@
+{
+  "aliases": [
+    "ZnS 闪锌矿",
+    "Zinc sulfide sphalerite zinc blende",
+    "ZnS",
+    "ZnS 闪锌矿型"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Zn1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "S2",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Zn1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Zn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "Zn1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Zn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "Zn1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Zn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "Zn1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Zn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "S2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "S2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.25,
+        0.75,
+        0.75
+      ],
+      "id": "S2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "S2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.75,
+        0.25,
+        0.75
+      ],
+      "id": "S2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "S2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.75,
+        0.75,
+        0.25
+      ],
+      "id": "S2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "S2"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "离子晶体",
+  "cell": {
+    "a": 5.345,
+    "alpha": 90.0,
+    "b": 5.345,
+    "beta": 90.0,
+    "c": 5.345,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        5.345,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.345,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.345
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "F -4 3 m",
+    "spaceGroup": "F -4 3 m",
+    "spaceGroupNumber": 216,
+    "symmetryOperations": [
+      "x,y,z",
+      "y,z,x",
+      "z,x,y",
+      "x,z,y",
+      "y,x,z",
+      "z,y,x",
+      "x,-y,-z",
+      "y,-z,-x",
+      "z,-x,-y",
+      "x,-z,-y",
+      "y,-x,-z",
+      "z,-y,-x",
+      "-x,y,-z",
+      "-y,z,-x",
+      "-z,x,-y",
+      "-x,z,-y",
+      "-y,x,-z",
+      "-z,y,-x",
+      "-x,-y,z",
+      "-y,-z,x",
+      "-z,-x,y",
+      "-x,-z,y",
+      "-y,-x,z",
+      "-z,-y,x",
+      "x,y+1/2,z+1/2",
+      "x+1/2,y,z+1/2",
+      "x+1/2,y+1/2,z",
+      "y,z+1/2,x+1/2",
+      "y+1/2,z,x+1/2",
+      "y+1/2,z+1/2,x",
+      "z,x+1/2,y+1/2",
+      "z+1/2,x,y+1/2",
+      "z+1/2,x+1/2,y",
+      "x,z+1/2,y+1/2",
+      "x+1/2,z,y+1/2",
+      "x+1/2,z+1/2,y",
+      "y,x+1/2,z+1/2",
+      "y+1/2,x,z+1/2",
+      "y+1/2,x+1/2,z",
+      "z,y+1/2,x+1/2",
+      "z+1/2,y,x+1/2",
+      "z+1/2,y+1/2,x",
+      "x,-y+1/2,-z+1/2",
+      "x+1/2,-y,-z+1/2",
+      "x+1/2,-y+1/2,-z",
+      "y,-z+1/2,-x+1/2",
+      "y+1/2,-z,-x+1/2",
+      "y+1/2,-z+1/2,-x",
+      "z,-x+1/2,-y+1/2",
+      "z+1/2,-x,-y+1/2",
+      "z+1/2,-x+1/2,-y",
+      "x,-z+1/2,-y+1/2",
+      "x+1/2,-z,-y+1/2",
+      "x+1/2,-z+1/2,-y",
+      "y,-x+1/2,-z+1/2",
+      "y+1/2,-x,-z+1/2",
+      "y+1/2,-x+1/2,-z",
+      "z,-y+1/2,-x+1/2",
+      "z+1/2,-y,-x+1/2",
+      "z+1/2,-y+1/2,-x",
+      "-x,y+1/2,-z+1/2",
+      "-x+1/2,y,-z+1/2",
+      "-x+1/2,y+1/2,-z",
+      "-y,z+1/2,-x+1/2",
+      "-y+1/2,z,-x+1/2",
+      "-y+1/2,z+1/2,-x",
+      "-z,x+1/2,-y+1/2",
+      "-z+1/2,x,-y+1/2",
+      "-z+1/2,x+1/2,-y",
+      "-x,z+1/2,-y+1/2",
+      "-x+1/2,z,-y+1/2",
+      "-x+1/2,z+1/2,-y",
+      "-y,x+1/2,-z+1/2",
+      "-y+1/2,x,-z+1/2",
+      "-y+1/2,x+1/2,-z",
+      "-z,y+1/2,-x+1/2",
+      "-z+1/2,y,-x+1/2",
+      "-z+1/2,y+1/2,-x",
+      "-x,-y+1/2,z+1/2",
+      "-x+1/2,-y,z+1/2",
+      "-x+1/2,-y+1/2,z",
+      "-y,-z+1/2,x+1/2",
+      "-y+1/2,-z,x+1/2",
+      "-y+1/2,-z+1/2,x",
+      "-z,-x+1/2,y+1/2",
+      "-z+1/2,-x,y+1/2",
+      "-z+1/2,-x+1/2,y",
+      "-x,-z+1/2,y+1/2",
+      "-x+1/2,-z,y+1/2",
+      "-x+1/2,-z+1/2,y",
+      "-y,-x+1/2,z+1/2",
+      "-y+1/2,-x,z+1/2",
+      "-y+1/2,-x+1/2,z",
+      "-z,-y+1/2,x+1/2",
+      "-z+1/2,-y,x+1/2",
+      "-z+1/2,-y+1/2,x"
+    ],
+    "unit": "angstrom",
+    "volume": 152.70143862499998
+  },
+  "conceptId": "crystal-zinc-sulfide-sphalerite-zinc-blende",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "S": 4.0,
+    "Zn": 4.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "ZnS",
+  "hydrate": "anhydrous",
+  "id": "cod-5000088",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Zinc sulfide sphalerite zinc blende",
+  "nameZh": "ZnS 闪锌矿",
+  "originalComposition": "S Zn",
+  "phase": "闪锌矿 · F -4 3 m",
+  "prototype": "闪锌矿",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Yeh, C",
+      "Lu, Z W",
+      "Froyen, S",
+      "Zunger, A"
+    ],
+    "database": "COD",
+    "doi": "10.1103/PhysRevB.46.10086",
+    "inputSha256": "30102b3de612853f6554f2b571aed8e4dec95b7e0008801480ecabb421c739f8",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "774567adfd58f02bbeaed24762601be1a9dd57a1118e38a29da8f439462a67b8",
+    "rawSha256": "774567adfd58f02bbeaed24762601be1a9dd57a1118e38a29da8f439462a67b8",
+    "recordId": "5000088",
+    "reportedZ": 4.0,
+    "revision": "211497",
+    "title": "\r\nZinc-blende-Wurtzite polytypism in semiconductors",
+    "url": "https://www.crystallography.net/cod/5000088.html",
+    "year": "1992"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    32,
+    3
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

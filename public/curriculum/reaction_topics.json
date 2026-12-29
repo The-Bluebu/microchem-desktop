@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "std-2025-mirror",
+      "title": "普通高中化学课程标准日常修订版全文镜像",
+      "url": "https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf",
+      "kind": "document-mirror",
+      "access": "pdf-read",
+      "pdfPages": 108,
+      "edition": "2017年版2025年修订",
+      "publisherVerified": false
+    }
+  ],
+  "links": [
+    {
+      "topicId": "matter",
+      "equation": "2H₂ + O₂ → 2H₂O",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 17,
+          "printedPage": 14,
+          "locator": "必修 主题2 §2.1"
+        }
+      ]
+    },
+    {
+      "topicId": "ion-reactions",
+      "equation": "H⁺ + OH⁻ → H₂O",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 18,
+          "printedPage": 15,
+          "locator": "必修 主题2 §2.3"
+        }
+      ]
+    },
+    {
+      "topicId": "ion-reactions",
+      "equation": "Ag⁺ + Cl⁻ → AgCl",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 18,
+          "printedPage": 15,
+          "locator": "必修 主题2 §2.3"
+        }
+      ]
+    },
+    {
+      "topicId": "redox",
+      "equation": "Fe + Cu²⁺ → Fe²⁺ + Cu",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 18,
+          "printedPage": 15,
+          "locator": "必修 主题2 §2.2"
+        }
+      ]
+    },
+    {
+      "topicId": "elements",
+      "equation": "Fe + 2Fe³⁺ → 3Fe²⁺",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 18,
+          "printedPage": 15,
+          "locator": "必修 主题2 §2.4–2.7"
+        }
+      ]
+    },
+    {
+      "topicId": "elements",
+      "equation": "Al(OH)₃ + 3H⁺ → Al³⁺ + 3H₂O",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 18,
+          "printedPage": 15,
+          "locator": "必修 主题2 §2.4–2.7"
+        }
+      ]
+    },
+    {
+      "topicId": "reaction-basics",
+      "equation": "2H₂ + O₂ → 2H₂O",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 21,
+          "printedPage": 18,
+          "locator": "必修 主题3 §3.3–3.4"
+        }
+      ]
+    },
+    {
+      "topicId": "reaction-basics",
+      "equation": "Zn + Cu²⁺ → Zn²⁺ + Cu",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 21,
+          "printedPage": 18,
+          "locator": "必修 主题3 §3.3–3.4"
+        }
+      ]
+    },
+    {
+      "topicId": "organic",
+      "equation": "CH₂=CH₂ + H₂ → CH₃CH₃",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 24,
+          "printedPage": 21,
+          "locator": "必修 主题4 §4.1–4.3"
+        }
+      ]
+    },
+    {
+      "topicId": "organic",
+      "equation": "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 24,
+          "printedPage": 21,
+          "locator": "必修 主题4 §4.1–4.3"
+        }
+      ]
+    },
+    {
+      "topicId": "industrial-process",
+      "equation": "CaCO₃ + 2H⁺ → Ca²⁺ + CO₂ + H₂O",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 26,
+          "printedPage": 23,
+          "locator": "必修 主题5 §5.1"
+        },
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 27,
+          "printedPage": 24,
+          "locator": "必修 主题5 §5.2–5.5"
+        }
+      ]
+    },
+    {
+      "topicId": "thermochemistry",
+      "equation": "2H₂ + O₂ → 2H₂O",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 31,
+          "printedPage": 28,
+          "locator": "选择性必修1 化学反应原理 主题1 §1.2"
+        }
+      ]
+    },
+    {
+      "topicId": "electrochemistry",
+      "equation": "Zn → Zn²⁺ + 2e⁻",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 31,
+          "printedPage": 28,
+          "locator": "选择性必修1 化学反应原理 主题1 §1.3–1.4"
+        }
+      ]
+    },
+    {
+      "topicId": "electrochemistry",
+      "equation": "Cu²⁺ + 2e⁻ → Cu",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 31,
+          "printedPage": 28,
+          "locator": "选择性必修1 化学反应原理 主题1 §1.3–1.4"
+        }
+      ]
+    },
+    {
+      "topicId": "electrochemistry",
+      "equation": "2H₂O → 2H₂ + O₂",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 31,
+          "printedPage": 28,
+          "locator": "选择性必修1 化学反应原理 主题1 §1.3–1.4"
+        }
+      ]
+    },
+    {
+      "topicId": "equilibrium",
+      "equation": "N₂ + 3H₂ ⇌ 2NH₃",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 33,
+          "printedPage": 30,
+          "locator": "选择性必修1 化学反应原理 主题2 §2.1、§2.3"
+        }
+      ]
+    },
+    {
+      "topicId": "equilibrium",
+      "equation": "CO₂ + 3H₂ ⇌ CH₃OH + H₂O",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 33,
+          "printedPage": 30,
+          "locator": "选择性必修1 化学反应原理 主题2 §2.1、§2.3"
+        }
+      ]
+    },
+    {
+      "topicId": "kinetics",
+      "equation": "2H₂O₂ → 2H₂O + O₂",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 33,
+          "printedPage": 30,
+          "locator": "选择性必修1 化学反应原理 主题2 §2.2–2.3"
+        }
+      ]
+    },
+    {
+      "topicId": "aqueous-equilibrium",
+      "equation": "CH₃COOH ⇌ H⁺ + CH₃COO⁻",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 36,
+          "printedPage": 33,
+          "locator": "选择性必修1 化学反应原理 主题3 §3.1–3.3、§3.5"
+        }
+      ]
+    },
+    {
+      "topicId": "aqueous-equilibrium",
+      "equation": "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 36,
+          "printedPage": 33,
+          "locator": "选择性必修1 化学反应原理 主题3 §3.1–3.3、§3.5"
+        }
+      ]
+    },
+    {
+      "topicId": "precipitation",
+      "equation": "Ag⁺ + Cl⁻ → AgCl",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 36,
+          "printedPage": 33,
+          "locator": "选择性必修1 化学反应原理 主题3 §3.4–3.5"
+        },
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 37,
+          "printedPage": 34,
+          "locator": "选择性必修1 化学反应原理 主题3 §3.6"
+        }
+      ]
+    },
+    {
+      "topicId": "precipitation",
+      "equation": "Ba²⁺ + SO₄²⁻ → BaSO₄",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 36,
+          "printedPage": 33,
+          "locator": "选择性必修1 化学反应原理 主题3 §3.4–3.5"
+        },
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 37,
+          "printedPage": 34,
+          "locator": "选择性必修1 化学反应原理 主题3 §3.6"
+        }
+      ]
+    },
+    {
+      "topicId": "titration",
+      "equation": "H⁺ + OH⁻ → H₂O",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 36,
+          "printedPage": 33,
+          "locator": "选择性必修1 化学反应原理 主题3 §3.5"
+        },
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 37,
+          "printedPage": 34,
+          "locator": "选择性必修1 化学反应原理 主题3 §3.6"
+        }
+      ]
+    },
+    {
+      "topicId": "titration",
+      "equation": "CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 36,
+          "printedPage": 33,
+          "locator": "选择性必修1 化学反应原理 主题3 §3.5"
+        },
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 37,
+          "printedPage": 34,
+          "locator": "选择性必修1 化学反应原理 主题3 §3.6"
+        }
+      ]
+    },
+    {
+      "topicId": "organic-reactions",
+      "equation": "CH₂=CH₂ + H₂ → CH₃CH₃",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 49,
+          "printedPage": 46,
+          "locator": "选择性必修3 有机化学基础 主题2 §2.1–2.3"
+        },
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 50,
+          "printedPage": 47,
+          "locator": "选择性必修3 有机化学基础 主题2 §2.4–2.5"
+        }
+      ]
+    },
+    {
+      "topicId": "organic-reactions",
+      "equation": "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O",
+      "scope": "curriculum-example",
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 49,
+          "printedPage": 46,
+          "locator": "选择性必修3 有机化学基础 主题2 §2.1–2.3"
+        },
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 50,
+          "printedPage": 47,
+          "locator": "选择性必修3 有机化学基础 主题2 §2.4–2.5"
+        }
+      ]
+    }
+  ]
+}

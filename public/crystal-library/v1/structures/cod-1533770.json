@@ -1,0 +1,421 @@
+{
+  "aliases": [
+    "LiNiO₂",
+    "Lithium nickel oxide",
+    "LiNiO2"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.0,
+        0.2585
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Li2",
+      "occupancy": 0.022
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "id": "Li1",
+      "occupancy": 0.978
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ni",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Ni2",
+      "occupancy": 0.978
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ni",
+      "fractional": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "id": "Ni1",
+      "occupancy": 0.022
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.0,
+        0.2585
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.0,
+        0.7415
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.408166667
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.925166667
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.074833333
+      ],
+      "id": "O1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.591833333
+      ],
+      "id": "O1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Li2:0",
+      "occupancy": 0.022,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.666666667
+      ],
+      "id": "Li2:1",
+      "occupancy": 0.022,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.333333333
+      ],
+      "id": "Li2:2",
+      "occupancy": 0.022,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "id": "Li1:0",
+      "occupancy": 0.978,
+      "sourceSiteId": "Li1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.166666667
+      ],
+      "id": "Li1:1",
+      "occupancy": 0.978,
+      "sourceSiteId": "Li1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.833333333
+      ],
+      "id": "Li1:2",
+      "occupancy": 0.978,
+      "sourceSiteId": "Li1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ni",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Ni2:0",
+      "occupancy": 0.978,
+      "sourceSiteId": "Ni2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ni",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.666666667
+      ],
+      "id": "Ni2:1",
+      "occupancy": 0.978,
+      "sourceSiteId": "Ni2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ni",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.333333333
+      ],
+      "id": "Ni2:2",
+      "occupancy": 0.978,
+      "sourceSiteId": "Ni2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ni",
+      "fractional": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "id": "Ni1:0",
+      "occupancy": 0.022,
+      "sourceSiteId": "Ni1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ni",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.166666667
+      ],
+      "id": "Ni1:1",
+      "occupancy": 0.022,
+      "sourceSiteId": "Ni1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ni",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.833333333
+      ],
+      "id": "Ni1:2",
+      "occupancy": 0.022,
+      "sourceSiteId": "Ni1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "功能材料",
+  "cell": {
+    "a": 2.87549,
+    "alpha": 90.0,
+    "b": 2.87549,
+    "beta": 90.0,
+    "c": 14.18056,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        2.87549,
+        -1.437745,
+        0.0
+      ],
+      [
+        0.0,
+        2.490247388328,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        14.18056
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "R -3 m:H",
+    "spaceGroup": "R -3 m:H",
+    "spaceGroupNumber": 166,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y,x-y,z",
+      "-x+y,-x,z",
+      "y,x,-z",
+      "-x,-x+y,-z",
+      "x-y,-y,-z",
+      "-x,-y,-z",
+      "y,-x+y,-z",
+      "x-y,x,-z",
+      "-y,-x,z",
+      "x,x-y,z",
+      "-x+y,y,z",
+      "x+2/3,y+1/3,z+1/3",
+      "-y+2/3,x-y+1/3,z+1/3",
+      "-x+y+2/3,-x+1/3,z+1/3",
+      "y+2/3,x+1/3,-z+1/3",
+      "-x+2/3,-x+y+1/3,-z+1/3",
+      "x-y+2/3,-y+1/3,-z+1/3",
+      "-x+2/3,-y+1/3,-z+1/3",
+      "y+2/3,-x+y+1/3,-z+1/3",
+      "x-y+2/3,x+1/3,-z+1/3",
+      "-y+2/3,-x+1/3,z+1/3",
+      "x+2/3,x-y+1/3,z+1/3",
+      "-x+y+2/3,y+1/3,z+1/3",
+      "x+1/3,y+2/3,z+2/3",
+      "-y+1/3,x-y+2/3,z+2/3",
+      "-x+y+1/3,-x+2/3,z+2/3",
+      "y+1/3,x+2/3,-z+2/3",
+      "-x+1/3,-x+y+2/3,-z+2/3",
+      "x-y+1/3,-y+2/3,-z+2/3",
+      "-x+1/3,-y+2/3,-z+2/3",
+      "y+1/3,-x+y+2/3,-z+2/3",
+      "x-y+1/3,x+2/3,-z+2/3",
+      "-y+1/3,-x+2/3,z+2/3",
+      "x+1/3,x-y+2/3,z+2/3",
+      "-x+y+1/3,y+2/3,z+2/3"
+    ],
+    "unit": "angstrom",
+    "volume": 101.54247312218915
+  },
+  "conceptId": "crystal-lithium-nickel-oxide",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Li": 3.0,
+    "Ni": 3.0,
+    "O": 6.0
+  },
+  "crystalSystem": "trigonal",
+  "formula": "LiNiO2",
+  "hydrate": "anhydrous",
+  "id": "cod-1533770",
+  "limits": [
+    "含部分占位或无序位点；球表示平均位点，不代表同时占据，不生成有序超胞。",
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Lithium nickel oxide",
+  "nameZh": "LiNiO₂",
+  "originalComposition": "Li Ni O2",
+  "phase": "代表晶型 · R -3 m:H",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Stoyanova, R.",
+      "Alcantara, R.",
+      "Zhecheva, E.",
+      "Tirado, J.L.",
+      "Bromiley, G.",
+      "Bromiley, F.",
+      "Boffa Ballaran, T."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "92cf90211f04edf5dd388b37d954aeeb7f2211de878a40b847e94c40760e7f2c",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "92cf90211f04edf5dd388b37d954aeeb7f2211de878a40b847e94c40760e7f2c",
+    "rawSha256": "92cf90211f04edf5dd388b37d954aeeb7f2211de878a40b847e94c40760e7f2c",
+    "recordId": "1533770",
+    "reportedZ": 3.0,
+    "revision": "176429",
+    "title": "\n Lithium/nickel mixing in the transition metal layers of lithium\n nickelate: high-pressure synthesis of layered Li (Lix Ni1-x) O2 oxides as\n cathode materials for lithium-ion batteries",
+    "url": "https://www.crystallography.net/cod/1533770.html",
+    "year": "2003"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    144
+  ],
+  "validation": "limited",
+  "z": 3.0
+}

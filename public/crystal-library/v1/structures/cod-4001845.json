@@ -1,0 +1,526 @@
+{
+  "aliases": [
+    "LiFePO₄",
+    "Lithium iron phosphate triphylite",
+    "LiFePO4",
+    "LiFePO₄"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.282233,
+        0.25,
+        0.97486
+      ],
+      "id": "Fe1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.09494,
+        0.25,
+        0.41836
+      ],
+      "id": "P1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.09706,
+        0.25,
+        0.7431
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.45739,
+        0.25,
+        0.2055
+      ],
+      "id": "O2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.16569,
+        0.0468,
+        0.285
+      ],
+      "id": "O3",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Li1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.217767,
+        0.75,
+        0.47486
+      ],
+      "id": "Fe1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.282233,
+        0.25,
+        0.97486
+      ],
+      "id": "Fe1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.717767,
+        0.75,
+        0.02514
+      ],
+      "id": "Fe1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.782233,
+        0.25,
+        0.52514
+      ],
+      "id": "Fe1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.09494,
+        0.25,
+        0.41836
+      ],
+      "id": "P1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "P1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.40506,
+        0.75,
+        0.91836
+      ],
+      "id": "P1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "P1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.59494,
+        0.25,
+        0.08164
+      ],
+      "id": "P1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "P1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.90506,
+        0.75,
+        0.58164
+      ],
+      "id": "P1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "P1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.09706,
+        0.25,
+        0.7431
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.40294,
+        0.75,
+        0.2431
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.59706,
+        0.25,
+        0.7569
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.90294,
+        0.75,
+        0.2569
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.04261,
+        0.75,
+        0.7055
+      ],
+      "id": "O2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.45739,
+        0.25,
+        0.2055
+      ],
+      "id": "O2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.54261,
+        0.75,
+        0.7945
+      ],
+      "id": "O2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.95739,
+        0.25,
+        0.2945
+      ],
+      "id": "O2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.16569,
+        0.0468,
+        0.285
+      ],
+      "id": "O3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.16569,
+        0.4532,
+        0.285
+      ],
+      "id": "O3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.33431,
+        0.5468,
+        0.785
+      ],
+      "id": "O3:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.33431,
+        0.9532,
+        0.785
+      ],
+      "id": "O3:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.66569,
+        0.0468,
+        0.215
+      ],
+      "id": "O3:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.66569,
+        0.4532,
+        0.215
+      ],
+      "id": "O3:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.83431,
+        0.5468,
+        0.715
+      ],
+      "id": "O3:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.83431,
+        0.9532,
+        0.715
+      ],
+      "id": "O3:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Li1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "id": "Li1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "Li1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Li1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "功能材料",
+  "cell": {
+    "a": 10.336,
+    "alpha": 90.0,
+    "b": 6.006,
+    "beta": 90.0,
+    "c": 4.6932,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        10.336,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        6.006,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        4.6932
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P n m a",
+    "spaceGroup": "P n m a",
+    "spaceGroupNumber": 62,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x+1/2,-y,z+1/2",
+      "-x,y+1/2,-z",
+      "x+1/2,-y+1/2,-z+1/2",
+      "-x,-y,-z",
+      "x+1/2,y,-z+1/2",
+      "x,-y+1/2,z",
+      "-x+1/2,y+1/2,z+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 291.34454469120004
+  },
+  "conceptId": "crystal-lithium-iron-phosphate-triphylite",
+  "conditions": {
+    "cellTemperatureK": 293.0,
+    "pressureKPa": null,
+    "temperatureK": 293.0
+  },
+  "connections": [],
+  "counts": {
+    "Fe": 4.0,
+    "Li": 4.0,
+    "O": 16.0,
+    "P": 4.0
+  },
+  "crystalSystem": "orthorhombic",
+  "formula": "LiFePO4",
+  "hydrate": "anhydrous",
+  "id": "cod-4001845",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Lithium iron phosphate triphylite",
+  "nameZh": "LiFePO₄",
+  "originalComposition": "Fe Li O4 P",
+  "phase": "代表晶型 · P n m a",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Janssen, Yuri",
+      "Santhanagopalan, Dhamodaran",
+      "Qian, Danna",
+      "Chi, Miaofang",
+      "Wang, Xiaoping",
+      "Hoffmann, Christina",
+      "Meng, Ying Shirley",
+      "Khalifah, Peter G."
+    ],
+    "database": "COD",
+    "doi": "10.1021/cm4027682",
+    "inputSha256": "d6a6eb8be5f45c5221b532df282e8e99a61229fb369495a618b8c3956932ae18",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "d6a6eb8be5f45c5221b532df282e8e99a61229fb369495a618b8c3956932ae18",
+    "rawSha256": "d6a6eb8be5f45c5221b532df282e8e99a61229fb369495a618b8c3956932ae18",
+    "recordId": "4001845",
+    "reportedZ": 4.0,
+    "revision": "288070",
+    "title": "\n Reciprocal Salt Flux Growth of LiFePO4Single Crystals with Controlled\n Defect Concentrations",
+    "url": "https://www.crystallography.net/cod/4001845.html",
+    "year": "2013"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    142,
+    22
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

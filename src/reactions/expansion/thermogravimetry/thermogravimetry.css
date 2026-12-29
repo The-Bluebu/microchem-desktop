@@ -1,0 +1,61 @@
+.tg-workbench input[type="range"] {
+  width: 100%;
+  min-width: 0;
+  margin-inline: 0;
+  accent-color: var(--chart-accent);
+}
+
+.tg-workbench :where(select) {
+  min-height: 2rem;
+  padding: .25rem .35rem;
+  border: 1px solid var(--chart-border);
+  border-radius: .35rem;
+  background: #fff;
+  color: var(--chart-ink);
+}
+
+.tg-workbench .chemistry-chart-choices label {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  font-size: .84rem;
+}
+
+.tg-mass-scroll { overflow-x: auto; }
+
+.tg-mass-table {
+  width: 100%;
+  min-width: 23rem;
+  border-collapse: collapse;
+  font-size: .87rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.tg-mass-table :is(th, td) {
+  padding: .45rem .6rem;
+  border-bottom: 1px solid var(--chart-border);
+  text-align: start;
+}
+
+.tg-mass-table tr > :nth-child(3) { background: #edf5ef; }
+.tg-mass-table th[scope="row"] { font-weight: 500; }
+
+.tg-teaching {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: .65rem;
+}
+
+.tg-teaching article {
+  display: grid;
+  align-content: start;
+  gap: .45rem;
+  padding: .75rem;
+  border: 1px solid var(--chart-border);
+  border-radius: .45rem;
+  font-size: .88rem;
+}
+
+.tg-teaching button { justify-self: start; }
+.tg-workbench a { color: var(--chart-accent); }
+.tg-workbench details p { margin: .45rem 0; }

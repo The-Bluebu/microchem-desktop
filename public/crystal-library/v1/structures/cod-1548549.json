@@ -1,0 +1,661 @@
+{
+  "aliases": [
+    "MgSiO₃",
+    "Magnesium silicate enstatite",
+    "MgSiO3"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.0,
+        0.9012,
+        0.25
+      ],
+      "id": "Mg1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.0,
+        0.2627,
+        0.25
+      ],
+      "id": "Mg2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.2929,
+        0.0911,
+        0.069
+      ],
+      "id": "Si",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1197,
+        0.0945,
+        0.0772
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3788,
+        0.2488,
+        0.0713
+      ],
+      "id": "O2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3463,
+        0.9773,
+        0.2982
+      ],
+      "id": "O3",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.0,
+        0.0988,
+        0.75
+      ],
+      "id": "Mg1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.0,
+        0.9012,
+        0.25
+      ],
+      "id": "Mg1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.5,
+        0.4012,
+        0.25
+      ],
+      "id": "Mg1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.5,
+        0.5988,
+        0.75
+      ],
+      "id": "Mg1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.0,
+        0.2627,
+        0.25
+      ],
+      "id": "Mg2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.0,
+        0.7373,
+        0.75
+      ],
+      "id": "Mg2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.5,
+        0.2373,
+        0.75
+      ],
+      "id": "Mg2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mg",
+      "fractional": [
+        0.5,
+        0.7627,
+        0.25
+      ],
+      "id": "Mg2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mg2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.2071,
+        0.4089,
+        0.569
+      ],
+      "id": "Si:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.2071,
+        0.5911,
+        0.069
+      ],
+      "id": "Si:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.2929,
+        0.0911,
+        0.069
+      ],
+      "id": "Si:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.2929,
+        0.9089,
+        0.569
+      ],
+      "id": "Si:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.7071,
+        0.0911,
+        0.431
+      ],
+      "id": "Si:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.7071,
+        0.9089,
+        0.931
+      ],
+      "id": "Si:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.7929,
+        0.4089,
+        0.931
+      ],
+      "id": "Si:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.7929,
+        0.5911,
+        0.431
+      ],
+      "id": "Si:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1197,
+        0.0945,
+        0.0772
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1197,
+        0.9055,
+        0.5772
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3803,
+        0.4055,
+        0.5772
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3803,
+        0.5945,
+        0.0772
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6197,
+        0.4055,
+        0.9228
+      ],
+      "id": "O1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6197,
+        0.5945,
+        0.4228
+      ],
+      "id": "O1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8803,
+        0.0945,
+        0.4228
+      ],
+      "id": "O1:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8803,
+        0.9055,
+        0.9228
+      ],
+      "id": "O1:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1212,
+        0.2512,
+        0.5713
+      ],
+      "id": "O2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1212,
+        0.7488,
+        0.0713
+      ],
+      "id": "O2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3788,
+        0.2488,
+        0.0713
+      ],
+      "id": "O2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3788,
+        0.7512,
+        0.5713
+      ],
+      "id": "O2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6212,
+        0.2488,
+        0.4287
+      ],
+      "id": "O2:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6212,
+        0.7512,
+        0.9287
+      ],
+      "id": "O2:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8788,
+        0.2512,
+        0.9287
+      ],
+      "id": "O2:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8788,
+        0.7488,
+        0.4287
+      ],
+      "id": "O2:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1537,
+        0.4773,
+        0.2982
+      ],
+      "id": "O3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1537,
+        0.5227,
+        0.7982
+      ],
+      "id": "O3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3463,
+        0.0227,
+        0.7982
+      ],
+      "id": "O3:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3463,
+        0.9773,
+        0.2982
+      ],
+      "id": "O3:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6537,
+        0.0227,
+        0.7018
+      ],
+      "id": "O3:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6537,
+        0.9773,
+        0.2018
+      ],
+      "id": "O3:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8463,
+        0.4773,
+        0.2018
+      ],
+      "id": "O3:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8463,
+        0.5227,
+        0.7018
+      ],
+      "id": "O3:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "矿物与氧化物",
+  "cell": {
+    "a": 9.25655,
+    "alpha": 90.0,
+    "b": 8.73919,
+    "beta": 90.0,
+    "c": 5.31939,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        9.25655,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        8.73919,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.31939
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P b c n",
+    "spaceGroup": "P b c n",
+    "spaceGroupNumber": 60,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,-y,-z",
+      "-x+1/2,-y+1/2,z+1/2",
+      "x+1/2,y+1/2,-z+1/2",
+      "-x,y,-z+1/2",
+      "x,-y,z+1/2",
+      "x+1/2,-y+1/2,-z",
+      "-x+1/2,y+1/2,z"
+    ],
+    "unit": "angstrom",
+    "volume": 430.31071991773143
+  },
+  "conceptId": "crystal-magnesium-silicate-enstatite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": 298.0
+  },
+  "connections": [],
+  "counts": {
+    "Mg": 8.0,
+    "O": 24.0,
+    "Si": 8.0
+  },
+  "crystalSystem": "orthorhombic",
+  "formula": "MgSiO3",
+  "hydrate": "anhydrous",
+  "id": "cod-1548549",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Magnesium silicate enstatite",
+  "nameZh": "MgSiO₃",
+  "originalComposition": "Mg O3 Si",
+  "phase": "代表晶型 · P b c n",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Kanzaki, M.",
+      "Xue, X."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "2482ce44004c62aae582498fda9754a54342b76ba742e3693835c37b72b74798",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "2482ce44004c62aae582498fda9754a54342b76ba742e3693835c37b72b74798",
+    "rawSha256": "2482ce44004c62aae582498fda9754a54342b76ba742e3693835c37b72b74798",
+    "recordId": "1548549",
+    "reportedZ": 8.0,
+    "revision": "303120",
+    "title": "\n Protoenstatite in MgSiO3 samples prepared by conventional solid state\n reaction",
+    "url": "https://www.crystallography.net/cod/1548549.html",
+    "year": "2017"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    131
+  ],
+  "validation": "validated",
+  "z": 8.0
+}

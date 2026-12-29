@@ -1,0 +1,300 @@
+{
+  "aliases": [
+    "CO₂ 干冰",
+    "Carbon dioxide dry ice",
+    "CO2",
+    "CO₂ 干冰"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "C1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.108,
+        0.108,
+        0.108
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "C1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "C1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "C1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "C1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.108,
+        0.108,
+        0.108
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.108,
+        0.392,
+        0.608
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.392,
+        0.608,
+        0.108
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.392,
+        0.892,
+        0.608
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.608,
+        0.108,
+        0.392
+      ],
+      "id": "O1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.608,
+        0.392,
+        0.892
+      ],
+      "id": "O1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.892,
+        0.608,
+        0.392
+      ],
+      "id": "O1:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.892,
+        0.892,
+        0.892
+      ],
+      "id": "O1:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "分子晶体",
+  "cell": {
+    "a": 5.63,
+    "alpha": 90.0,
+    "b": 5.63,
+    "beta": 90.0,
+    "c": 5.63,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        5.63,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.63,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.63
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P a -3",
+    "spaceGroup": "P a -3",
+    "spaceGroupNumber": 205,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x+1/2,-y,z+1/2",
+      "x+1/2,-y+1/2,-z",
+      "-x,y+1/2,-z+1/2",
+      "z,x,y",
+      "-z+1/2,-x,y+1/2",
+      "z+1/2,-x+1/2,-y",
+      "-z,x+1/2,-y+1/2",
+      "y,z,x",
+      "y+1/2,-z+1/2,-x",
+      "-y,z+1/2,-x+1/2",
+      "-y+1/2,-z,x+1/2",
+      "-x,-y,-z",
+      "x+1/2,y,-z+1/2",
+      "-x+1/2,y+1/2,z",
+      "x,-y+1/2,z+1/2",
+      "-z,-x,-y",
+      "z+1/2,x,-y+1/2",
+      "-z+1/2,x+1/2,y",
+      "z,-x+1/2,y+1/2",
+      "-y,-z,-x",
+      "-y+1/2,z+1/2,x",
+      "y,-z+1/2,x+1/2",
+      "y+1/2,z,-x+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 178.453547
+  },
+  "conceptId": "crystal-carbon-dioxide-dry-ice",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "C": 4.0,
+    "O": 8.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "CO2",
+  "hydrate": "anhydrous",
+  "id": "cod-1010060",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+    "展示原始三维晶体排列；分子分组尚未验证。"
+  ],
+  "nameEn": "Carbon dioxide dry ice",
+  "nameZh": "CO₂ 干冰",
+  "originalComposition": "C O2",
+  "phase": "分子晶体 · P a -3",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "de Smedt, J.",
+      "Keesom, W. H."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "9fd0b4b8a7a7acddd4d2157f6b04a0f4b972f286bdac369d1542e263ccb3bebe",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "ba088f699edb1e843992624965f154343fb7e4631eef389e4225db4463ea84ac",
+    "rawSha256": "ba088f699edb1e843992624965f154343fb7e4631eef389e4225db4463ea84ac",
+    "recordId": "1010060",
+    "reportedZ": 4.0,
+    "revision": "301772",
+    "title": "\r\n The structure of solid nitrous oxide and carbon dioxide",
+    "url": "https://www.crystallography.net/cod/1010060.html",
+    "year": "1924"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    152,
+    15
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

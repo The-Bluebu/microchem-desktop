@@ -1,0 +1,5 @@
+.silver-complexation-workbench .chemistry-chart-controls button[aria-pressed="true"] {
+  background: var(--chart-accent);
+  border-color: var(--chart-accent);
+  color: #fff;
+}

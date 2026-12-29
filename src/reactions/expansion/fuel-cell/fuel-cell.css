@@ -1,0 +1,127 @@
+.fuel-cell .chemistry-chart-controls input[type='range'] {
+  width: 100%;
+  min-width: 0;
+  accent-color: var(--chart-accent);
+}
+
+.fuel-cell .chemistry-chart-controls output {
+  color: var(--chart-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.fuel-cell .chemistry-chart-choices button[aria-pressed='true'] {
+  border-color: #126c5e;
+  background: #126c5e;
+  color: #fff;
+}
+
+.fuel-cell-stage {
+  display: grid;
+  gap: .5rem;
+  padding: clamp(.55rem, 2vw, 1.2rem);
+  border: 1px solid var(--chart-border);
+  border-radius: .6rem;
+  background: #fff;
+}
+
+.fuel-cell-external,
+.fuel-cell-membrane {
+  display: grid;
+  align-content: center;
+  gap: .3rem;
+  min-width: 0;
+  padding: .55rem .5rem;
+  border-radius: .45rem;
+  color: var(--fuel-cell-path);
+  background: var(--fuel-cell-tint);
+}
+
+.fuel-cell-external {
+  --fuel-cell-path: #1e5689;
+  --fuel-cell-tint: #e8f3ff;
+  margin-inline: 5%;
+}
+
+.fuel-cell-membrane {
+  --fuel-cell-path: #82531f;
+  --fuel-cell-tint: #fcf1d9;
+  text-align: center;
+}
+
+.fuel-cell-external p {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .25rem .7rem;
+}
+
+.fuel-cell-track {
+  position: relative;
+  height: 1.8rem;
+  margin-inline: .18rem .43rem;
+}
+
+.fuel-cell-track::before,
+.fuel-cell-track::after {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  content: '';
+}
+
+.fuel-cell-track::before {
+  right: 0;
+  left: 0;
+  border-top: 2px solid currentColor;
+}
+
+.fuel-cell-track::after {
+  right: -.18rem;
+  border: .27rem solid transparent;
+  border-right: 0;
+  border-left: .43rem solid currentColor;
+}
+
+.fuel-cell-membrane .fuel-cell-track::before { border-top-style: dashed; }
+
+.fuel-cell-carrier {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  padding: 0 .26rem;
+  border: 1px solid currentColor;
+  border-radius: 1rem;
+  background: var(--fuel-cell-tint);
+  font-size: .78rem;
+  font-weight: 700;
+  line-height: 1.2rem;
+  transform: translate(-50%, -50%);
+}
+
+.fuel-cell-stack {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.28rem, 1.1vw, .75rem);
+}
+
+.fuel-cell-electrode {
+  display: grid;
+  align-content: center;
+  gap: .18rem;
+  padding: .5rem;
+  border: 1px solid var(--chart-border);
+  border-radius: .45rem;
+  background: #f1f6ef;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.fuel-cell-electrode span {
+  color: var(--chart-secondary);
+  font-size: .82rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 540px) {
+  .fuel-cell .chemistry-chart-controls { grid-template-columns: minmax(0, 1fr); }
+}

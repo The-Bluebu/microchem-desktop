@@ -1,0 +1,61 @@
+.carbonate-workbench {
+  margin: 14px auto;
+  width: min(1530px, calc(100% - 30px));
+}
+
+.carbonate-workbench .chemistry-chart-header p {
+  color: var(--chart-secondary);
+  margin-top: 3px;
+}
+
+.carbonate-workbench .chemistry-chart-controls input[type="range"] {
+  width: 100%;
+  min-width: 0;
+  accent-color: var(--chart-accent);
+}
+
+.carbonate-chart {
+  height: clamp(14rem, 29vh, 21rem);
+}
+
+.carbonate-distribution {
+  display: grid;
+  gap: 6px;
+  padding: .55rem;
+  border: 1px solid var(--chart-border);
+  border-radius: .45rem;
+}
+
+.carbonate-distribution-row {
+  display: grid;
+  grid-template-columns: 4.5em minmax(0, 1fr) minmax(9em, auto);
+  align-items: center;
+  gap: .45rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.carbonate-distribution-row > :last-child {
+  text-align: right;
+  color: var(--chart-secondary);
+}
+
+.carbonate-bar {
+  height: .45rem;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: #e9f1e9;
+}
+
+.carbonate-bar > div {
+  height: 100%;
+  border-radius: inherit;
+}
+
+.carbonate-sources {
+  margin: .45rem 0 0;
+  padding-inline-start: 1.2rem;
+}
+
+.carbonate-workbench details p {
+  margin-top: .45rem;
+}

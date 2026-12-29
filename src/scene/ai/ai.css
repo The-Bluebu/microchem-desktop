@@ -1,0 +1,98 @@
+.optional-ai {
+  color: var(--mc-ink, #163839);
+  font-size: 0.875rem;
+}
+
+.optional-ai-body,
+.optional-ai-settings {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.optional-ai-body {
+  margin-block: 0.5rem;
+  padding: 0.65rem;
+  border: 1px solid #a9bdb7;
+  border-radius: 0.5rem;
+  background: #f6faf8;
+}
+
+.optional-ai-settings { margin-block: 0.5rem; }
+.optional-ai summary { cursor: pointer; }
+.optional-ai label { display: block; }
+.optional-ai label input:not([type="checkbox"]),
+.optional-ai label select {
+  display: block;
+  width: 100%;
+}
+
+.optional-ai small { display: block; color: #3c5858; }
+.optional-ai-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+}
+
+.optional-ai [role="alert"] { color: #863432; }
+
+.ui2-model-settings {
+  width: min(540px, 92vw);
+  max-height: 88vh;
+  color: #193c38;
+  border: 1px solid #d8e3df;
+  border-radius: 20px;
+  padding: 0 20px 12px;
+}
+.ui2-model-settings::backdrop { background: rgb(15 37 33 / 28%); }
+.ui2-model-settings header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  background: white;
+  padding: 14px 0;
+}
+.ui2-model-settings :is(button, input:not([type=checkbox]), select) {
+  box-sizing: border-box;
+  padding: 8px 10px;
+  border: 1px solid #cadbd4;
+  border-radius: 10px;
+  background: white;
+  color: inherit;
+}
+.ui2-model-settings button { cursor: pointer; }
+.ui2-model-settings button:hover { background: #e5f4ed; }
+.ui2-model-settings button[type=submit] { background: #23695f; color: white; }
+
+.ui2-model-settings {
+  box-sizing: border-box;
+  margin: auto;
+  padding: 0 26px 16px;
+  box-shadow: 0 16px 64px #16383921;
+  font: 14px/1.5 "Segoe UI", "Microsoft YaHei UI", sans-serif;
+}
+.ui2-model-settings::backdrop { backdrop-filter: blur(5px); }
+.ui2-model-settings header { z-index: 1; border-bottom: 1px solid #e3ebe7; }
+.ui2-model-settings strong { font-size: 19px; }
+.ui2-model-settings .optional-ai-body { border: 0; padding: 0; background: transparent; }
+.ui2-model-settings .optional-ai-body > details > summary { display: none; }
+.ui2-model-settings .optional-ai-settings { gap: 15px; }
+.ui2-model-settings :is(input,select,button) { font: inherit; }
+.ui2-model-settings :is(select,input:not([type=checkbox])) { margin-top: 5px; height: 40px; }
+.ui2-model-settings label:has(input[type=checkbox]) { display:flex; align-items:center; justify-content:space-between; }
+.ui2-model-settings input[type=checkbox] {
+  order: 1; appearance: none; width: 36px; height: 21px; border-radius: 16px;
+  background: #b4c1bb; margin: 0; cursor:pointer;
+}
+.ui2-model-settings input[type=checkbox]::before {
+  content: ""; display:block; width: 15px; height: 15px; margin: 3px;
+  background: white; border-radius: 50%; transition: transform .16s;
+}
+.ui2-model-settings input[type=checkbox]:checked { background: #23695f; }
+.ui2-model-settings input[type=checkbox]:checked::before { transform:translateX(15px); }
+.ui2-model-settings input:disabled { opacity: .55; }
+.ui2-model-settings .ai-advanced { padding: 12px 14px; background: #f3f7f4; border-radius: 12px; }
+.ui2-model-settings .ai-advanced div { display:grid; gap: 10px; margin-top: 12px; }
+.ui2-model-settings .optional-ai-actions { border-top: 1px solid #e3ebe7; padding-top: 16px; gap: 8px; }
+.ui2-model-settings button[type=submit] { padding-inline: 18px; }

@@ -1,0 +1,97 @@
+{
+  "aliases": [
+    "简单立方（SC）",
+    "Simple cubic",
+    "A"
+  ],
+  "asymmetricUnit": [],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "A",
+      "fractional": [
+        0,
+        0,
+        0
+      ],
+      "id": "a:0",
+      "occupancy": 1,
+      "sourceSiteId": "a:0"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "抽象母结构",
+  "cell": {
+    "a": 1,
+    "alpha": 90,
+    "b": 1,
+    "beta": 90,
+    "c": 1,
+    "convention": "primitive",
+    "gamma": 90,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "origin": "explicit ideal basis",
+    "setting": "P m -3 m",
+    "spaceGroup": "P m -3 m",
+    "spaceGroupNumber": 221,
+    "symmetryOperations": [],
+    "unit": "normalized",
+    "volume": 1.0
+  },
+  "conceptId": "crystal-simple-cubic",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "A": 1
+  },
+  "crystalSystem": "cubic",
+  "formula": "A",
+  "hydrate": "unknown",
+  "id": "ideal-sc",
+  "limits": [
+    "归一化理想母结构，A 为抽象粒子；不是实验材料。"
+  ],
+  "nameEn": "Simple cubic",
+  "nameZh": "简单立方（SC）",
+  "originalComposition": "A",
+  "phase": "SC",
+  "prototype": "SC",
+  "schemaVersion": "1.0.0",
+  "source": null,
+  "sourceKind": "ideal",
+  "sourceNumbers": [
+    26
+  ],
+  "validation": "ideal",
+  "z": null
+}

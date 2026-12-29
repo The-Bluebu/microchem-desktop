@@ -1,0 +1,202 @@
+{
+  "aliases": [
+    "CsCl",
+    "Cesium chloride",
+    "CsCl",
+    "CsCl 氯化铯"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Cs",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Cs",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cl",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Cl",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Cs",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Cs:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cs"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cl",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Cl:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cl"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "离子晶体",
+  "cell": {
+    "a": 4.123,
+    "alpha": 90.0,
+    "b": 4.123,
+    "beta": 90.0,
+    "c": 4.123,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        4.123,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.123,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        4.123
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P m -3 m",
+    "spaceGroup": "P m -3 m",
+    "spaceGroupNumber": 221,
+    "symmetryOperations": [
+      "x,y,z",
+      "z,-x,y",
+      "-y,z,-x",
+      "x,-y,z",
+      "-z,x,-y",
+      "y,-z,x",
+      "-x,y,-z",
+      "x,-z,-y",
+      "-z,y,x",
+      "y,-x,-z",
+      "-x,z,y",
+      "z,-y,-x",
+      "-y,x,z",
+      "x,z,y",
+      "-z,-y,-x",
+      "y,x,z",
+      "-x,-z,-y",
+      "z,y,x",
+      "-y,-x,-z",
+      "z,x,-y",
+      "-y,-z,x",
+      "x,y,-z",
+      "-z,-x,y",
+      "y,z,-x",
+      "-x,-y,z",
+      "-z,x,y",
+      "y,-z,-x",
+      "-x,y,z",
+      "z,-x,-y",
+      "-y,z,x",
+      "x,-y,-z",
+      "-x,z,-y",
+      "z,-y,x",
+      "-y,x,-z",
+      "x,-z,y",
+      "-z,y,-x",
+      "y,-x,z",
+      "-x,-z,y",
+      "z,y,-x",
+      "-y,-x,z",
+      "x,z,-y",
+      "-z,-y,x",
+      "y,x,-z",
+      "-z,-x,-y",
+      "y,z,x",
+      "-x,-y,-z",
+      "z,x,y",
+      "-y,-z,-x"
+    ],
+    "unit": "angstrom",
+    "volume": 70.08740886700002
+  },
+  "conceptId": "crystal-cesium-chloride",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Cl": 1.0,
+    "Cs": 1.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "CsCl",
+  "hydrate": "anhydrous",
+  "id": "cod-9008789",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Cesium chloride",
+  "nameZh": "CsCl",
+  "originalComposition": "Cl Cs",
+  "phase": "CsCl型 · P m -3 m",
+  "prototype": "CsCl型",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Wyckoff, R. W. G."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "e50f30b2eb1591ad64d7b07c2b9d7c8b8ed6fe32c42ddbc4c717d4b712badbcf",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "776b7702628ce1963c06d88fb7ed0fcd19d48a56654507f28f115e16ec5b20d3",
+    "rawSha256": "776b7702628ce1963c06d88fb7ed0fcd19d48a56654507f28f115e16ec5b20d3",
+    "recordId": "9008789",
+    "reportedZ": 1.0,
+    "revision": "301881",
+    "title": "\r\n Second edition. Interscience Publishers, New York, New York\r\n Note: CsCl structure, cesium chloride structure",
+    "url": "https://www.crystallography.net/cod/9008789.html",
+    "year": "1963"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    31,
+    2
+  ],
+  "validation": "validated",
+  "z": 1.0
+}

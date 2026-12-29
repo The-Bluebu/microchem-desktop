@@ -1,0 +1,864 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "moe-2020",
+      "title": "教育部 2017年版2020年修订印发通知",
+      "url": "https://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html",
+      "kind": "official-notice",
+      "access": "notice-read"
+    },
+    {
+      "id": "changdu-2020-pdf",
+      "title": "昌都市教育局公开转载 2020年修订化学课标",
+      "url": "https://jyj.changdu.gov.cn/cdsjyj/c101476/202205/764ee1914e3c45aaba8e372f1b628a34/files/d8a2cc2af6434ae59f8fa8ac1bc4d4f6.pdf",
+      "kind": "government-republication",
+      "access": "pdf-read",
+      "pdfPages": 113
+    },
+    {
+      "id": "muli-2025",
+      "title": "木里藏族自治县中学课标附件公告",
+      "url": "https://www.scmlzx.cn/news/202511/497838942620618752.html",
+      "kind": "school-publication",
+      "access": "notice-read-attachment-http-403"
+    },
+    {
+      "id": "std-2025-mirror",
+      "title": "普通高中化学课程标准日常修订版全文镜像",
+      "url": "https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf",
+      "kind": "document-mirror",
+      "access": "pdf-read",
+      "pdfPages": 108,
+      "edition": "2017年版2025年修订",
+      "publisherVerified": false,
+      "sha256": "f731543b5cd3fe3dc95657d410ab92d91fe081b31045ee62693cdad8eebeef7f"
+    },
+    {
+      "id": "hep-2025-guide",
+      "title": "课程标准修订组解读书出版记录",
+      "url": "https://xuanshu.hep.com.cn/front/book/findBookDetails?bookId=6a6a3491e119ac97299a8f50",
+      "kind": "publisher",
+      "access": "catalog-read",
+      "isbn": "978-7-04-068182-6"
+    },
+    {
+      "id": "journal-2025-guide",
+      "title": "课程标准修订组解读论文",
+      "url": "https://jcjk.cbpt.cnki.net/portal/journal/portal/client/paper/f55995446ad8f4428272b7503b401bc9",
+      "kind": "journal",
+      "access": "abstract-read"
+    },
+    {
+      "id": "approved-2022",
+      "title": "教育部门公开的 2022 年国家课程教学用书目录",
+      "url": "https://jyt.fj.gov.cn/xxgk/zywj/202205/P020220517540075245309.pdf",
+      "kind": "government-republication",
+      "access": "pdf-read",
+      "pdfPages": 70
+    }
+  ],
+  "topics": [
+    {
+      "id": "inquiry",
+      "title": "实验与证据",
+      "scope": "必修",
+      "goal": "根据现象和对照解释结论，判断所用方法与数据的适用性。",
+      "prerequisites": [],
+      "structures": [],
+      "reactions": [],
+      "practices": [
+        "检验与分离流程分析",
+        "变量控制",
+        "实验风险识别"
+      ],
+      "charts": [
+        "成分变化与实验记录"
+      ],
+      "commonErrors": [
+        "把单一颜色变化视为唯一证据"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 15,
+          "printedPage": 12,
+          "locator": "必修 主题1 §1.2–1.5"
+        }
+      ]
+    },
+    {
+      "id": "matter",
+      "title": "物质分类与计量",
+      "scope": "必修",
+      "goal": "用物质的量、式量和粒子数建立宏观与微观的换算。",
+      "prerequisites": [],
+      "structures": [],
+      "reactions": [
+        "2H₂ + O₂ → 2H₂O"
+      ],
+      "practices": [
+        "按计量图核对原子数"
+      ],
+      "charts": [
+        "粒子数与物质的量"
+      ],
+      "commonErrors": [
+        "认为系数是反应物投入量"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 17,
+          "printedPage": 14,
+          "locator": "必修 主题2 §2.1"
+        }
+      ]
+    },
+    {
+      "id": "ion-reactions",
+      "title": "电离、离子反应与守恒",
+      "scope": "必修",
+      "goal": "区分强弱电解质，写净离子式并核对元素、电荷及条件。",
+      "prerequisites": [
+        "matter"
+      ],
+      "structures": [
+        "H₂O",
+        "NaCl 晶胞"
+      ],
+      "reactions": [
+        "H⁺ + OH⁻ → H₂O",
+        "Ag⁺ + Cl⁻ → AgCl"
+      ],
+      "practices": [
+        "显式比较分子式、完整离子式和净离子式"
+      ],
+      "charts": [
+        "反应进度与物质的量"
+      ],
+      "commonErrors": [
+        "把旁观离子删出实际溶液",
+        "(略去酸碱过量条件)"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 18,
+          "printedPage": 15,
+          "locator": "必修 主题2 §2.3"
+        }
+      ]
+    },
+    {
+      "id": "redox",
+      "title": "氧化还原与电子计量",
+      "scope": "必修",
+      "goal": "从化合价变化判断氧化剂、还原剂，验证电子当量。",
+      "prerequisites": [
+        "matter",
+        "ion-reactions"
+      ],
+      "structures": [],
+      "reactions": [
+        "Fe + Cu²⁺ → Fe²⁺ + Cu"
+      ],
+      "practices": [
+        "对照净式与半反应"
+      ],
+      "charts": [
+        "物质的量与电子当量"
+      ],
+      "commonErrors": [
+        "把电子计量路径认作溶液中的电子轨迹"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 18,
+          "printedPage": 15,
+          "locator": "必修 主题2 §2.2"
+        }
+      ]
+    },
+    {
+      "id": "elements",
+      "title": "常见无机物与转化",
+      "scope": "必修",
+      "goal": "依据类别、价态和介质解释金属与非金属化合物的转化。",
+      "prerequisites": [
+        "ion-reactions",
+        "redox"
+      ],
+      "structures": [
+        "NaCl 晶胞"
+      ],
+      "reactions": [
+        "Fe + 2Fe³⁺ → 3Fe²⁺",
+        "Al(OH)₃ + 3H⁺ → Al³⁺ + 3H₂O"
+      ],
+      "practices": [
+        "比较铁盐、碳酸盐或铝羟基物种"
+      ],
+      "charts": [
+        "价态与类别图"
+      ],
+      "commonErrors": [
+        "忽略价态与介质直接套用反应"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 18,
+          "printedPage": 15,
+          "locator": "必修 主题2 §2.4–2.7"
+        }
+      ]
+    },
+    {
+      "id": "periodicity",
+      "title": "原子结构与元素周期律",
+      "scope": "必修",
+      "goal": "按核电荷与价电子比较元素的同周期、同主族性质。",
+      "prerequisites": [
+        "matter"
+      ],
+      "structures": [],
+      "reactions": [],
+      "practices": [
+        "读取周期信息与趋势证据"
+      ],
+      "charts": [
+        "元素周期趋势图"
+      ],
+      "commonErrors": [
+        "把例外现象误写成周期趋势的普遍反例"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 21,
+          "printedPage": 18,
+          "locator": "必修 主题3 §3.1"
+        }
+      ]
+    },
+    {
+      "id": "bonding",
+      "title": "化学键与结构模型",
+      "scope": "必修",
+      "goal": "区分离子键、共价键和分子间作用，解释模型中显示的连接边界。",
+      "prerequisites": [
+        "periodicity"
+      ],
+      "structures": [
+        "H₂O",
+        "NH₃",
+        "CH₄",
+        "NaCl 晶胞"
+      ],
+      "reactions": [],
+      "practices": [
+        "对比分子和离子晶体微观示意"
+      ],
+      "charts": [
+        "局部键角比较"
+      ],
+      "commonErrors": [
+        "将分子间作用或晶体邻近一律当作共价键"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 21,
+          "printedPage": 18,
+          "locator": "必修 主题3 §3.2"
+        }
+      ]
+    },
+    {
+      "id": "reaction-basics",
+      "title": "反应速率、限度与能量变化",
+      "scope": "必修",
+      "goal": "从现象比较速率、反应方向、热效应和简单原电池。",
+      "prerequisites": [
+        "matter",
+        "redox"
+      ],
+      "structures": [],
+      "reactions": [
+        "2H₂ + O₂ → 2H₂O",
+        "Zn + Cu²⁺ → Zn²⁺ + Cu"
+      ],
+      "practices": [
+        "比较反应完全与平衡模型"
+      ],
+      "charts": [
+        "速率与能量示意"
+      ],
+      "commonErrors": [
+        "认为反应加快必然提高平衡产率"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 21,
+          "printedPage": 18,
+          "locator": "必修 主题3 §3.3–3.4"
+        }
+      ]
+    },
+    {
+      "id": "organic",
+      "title": "典型有机物与官能团",
+      "scope": "必修",
+      "goal": "识别常见烃、醇、酸、酯及基本反应，解释结构与性质关系。",
+      "prerequisites": [
+        "bonding"
+      ],
+      "structures": [
+        "CH₄",
+        "乙醇",
+        "乙酸",
+        "乙酸乙酯"
+      ],
+      "reactions": [
+        "CH₂=CH₂ + H₂ → CH₃CH₃",
+        "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O"
+      ],
+      "practices": [
+        "比较同组成异构候选"
+      ],
+      "charts": [
+        "官能团转化图"
+      ],
+      "commonErrors": [
+        "把分子式当作唯一结构"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 24,
+          "printedPage": 21,
+          "locator": "必修 主题4 §4.1–4.3"
+        }
+      ]
+    },
+    {
+      "id": "industrial-process",
+      "title": "资源利用、环境与工艺流程",
+      "scope": "必修",
+      "goal": "按步骤追踪物质与主要元素流向，分类说明除杂证据。",
+      "prerequisites": [
+        "inquiry",
+        "elements"
+      ],
+      "structures": [],
+      "reactions": [
+        "CaCO₃ + 2H⁺ → Ca²⁺ + CO₂ + H₂O"
+      ],
+      "practices": [
+        "过滤、结晶、萃取等过程的概念判读"
+      ],
+      "charts": [
+        "物料流程图",
+        "热重图"
+      ],
+      "commonErrors": [
+        "按一步反应反推整个工艺的效率"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 26,
+          "printedPage": 23,
+          "locator": "必修 主题5 §5.1"
+        },
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 27,
+          "printedPage": 24,
+          "locator": "必修 主题5 §5.2–5.5"
+        }
+      ]
+    },
+    {
+      "id": "thermochemistry",
+      "title": "热化学与盖斯定律",
+      "scope": "选择性必修1 化学反应原理",
+      "goal": "用物态、式量和反应系数限定反应焓，构建等效路径。",
+      "prerequisites": [
+        "matter",
+        "reaction-basics"
+      ],
+      "structures": [],
+      "reactions": [
+        "2H₂ + O₂ → 2H₂O"
+      ],
+      "practices": [
+        "反向反应与倍乘系数的焓变换算"
+      ],
+      "charts": [
+        "反应焓路径和位形能示意"
+      ],
+      "commonErrors": [
+        "将反应焓和活化能混用"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 31,
+          "printedPage": 28,
+          "locator": "选择性必修1 化学反应原理 主题1 §1.2"
+        }
+      ]
+    },
+    {
+      "id": "electrochemistry",
+      "title": "原电池、电解与电荷计量",
+      "scope": "选择性必修1 化学反应原理",
+      "goal": "联系电极、外电路和离子迁移，从半反应求电子转移量。",
+      "prerequisites": [
+        "redox",
+        "reaction-basics"
+      ],
+      "structures": [],
+      "reactions": [
+        "Zn → Zn²⁺ + 2e⁻",
+        "Cu²⁺ + 2e⁻ → Cu",
+        "2H₂O → 2H₂ + O₂"
+      ],
+      "practices": [
+        "原电池极性和盐桥概念"
+      ],
+      "charts": [
+        "通过电量与物质的量"
+      ],
+      "commonErrors": [
+        "用正负极名称直接判断所有体系的氧化还原位置"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 31,
+          "printedPage": 28,
+          "locator": "选择性必修1 化学反应原理 主题1 §1.3–1.4"
+        }
+      ]
+    },
+    {
+      "id": "equilibrium",
+      "title": "方向、化学平衡与转化率",
+      "scope": "选择性必修1 化学反应原理",
+      "goal": "在有适用条件的模型中区分 Q 与 K、平衡和实际转化率。",
+      "prerequisites": [
+        "matter",
+        "reaction-basics"
+      ],
+      "structures": [],
+      "reactions": [
+        "N₂ + 3H₂ ⇌ 2NH₃",
+        "CO₂ + 3H₂ ⇌ CH₃OH + H₂O"
+      ],
+      "practices": [
+        "通过浓度、温度或压强模型比较平衡"
+      ],
+      "charts": [
+        "限度与反应物转化率"
+      ],
+      "commonErrors": [
+        "把低于平衡转化率的有限时间数据当作平衡值"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 33,
+          "printedPage": 30,
+          "locator": "选择性必修1 化学反应原理 主题2 §2.1、§2.3"
+        }
+      ]
+    },
+    {
+      "id": "kinetics",
+      "title": "反应速率与催化",
+      "scope": "选择性必修1 化学反应原理",
+      "goal": "从浓度变化和证据推断速率变化，区分改变量、机理和终态。",
+      "prerequisites": [
+        "reaction-basics"
+      ],
+      "structures": [],
+      "reactions": [
+        "2H₂O₂ → 2H₂O + O₂"
+      ],
+      "practices": [
+        "在相同初始条件下比较加催化剂与空白"
+      ],
+      "charts": [
+        "浓度–时间",
+        "能级示意"
+      ],
+      "commonErrors": [
+        "默认催化剂会改变化学平衡常数"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 33,
+          "printedPage": 30,
+          "locator": "选择性必修1 化学反应原理 主题2 §2.2–2.3"
+        }
+      ]
+    },
+    {
+      "id": "aqueous-equilibrium",
+      "title": "水溶液电离、物种分布与水解",
+      "scope": "选择性必修1 化学反应原理",
+      "goal": "用物料守恒、电荷守恒和电离常数解释稀释及混合。",
+      "prerequisites": [
+        "ion-reactions",
+        "equilibrium"
+      ],
+      "structures": [],
+      "reactions": [
+        "CH₃COOH ⇌ H⁺ + CH₃COO⁻",
+        "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻"
+      ],
+      "practices": [
+        "比较强弱酸的物种分布"
+      ],
+      "charts": [
+        "pH 与物种分布"
+      ],
+      "commonErrors": [
+        "把弱酸电离度变化等同于氢离子浓度变化"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 36,
+          "printedPage": 33,
+          "locator": "选择性必修1 化学反应原理 主题3 §3.1–3.3、§3.5"
+        }
+      ]
+    },
+    {
+      "id": "precipitation",
+      "title": "沉淀溶解与选择性沉淀",
+      "scope": "选择性必修1 化学反应原理",
+      "goal": "比较离子积与溶度积，区分达到混合条件、析出和达到平衡。",
+      "prerequisites": [
+        "ion-reactions",
+        "aqueous-equilibrium"
+      ],
+      "structures": [
+        "NaCl 晶胞",
+        "萤石晶型"
+      ],
+      "reactions": [
+        "Ag⁺ + Cl⁻ → AgCl",
+        "Ba²⁺ + SO₄²⁻ → BaSO₄"
+      ],
+      "practices": [
+        "用条件变化观察沉淀出现或溶解"
+      ],
+      "charts": [
+        "Qsp 与 Ksp",
+        "分离阈值"
+      ],
+      "commonErrors": [
+        "只比较 Ksp 数值就排序所有不同化学计量的沉淀"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 36,
+          "printedPage": 33,
+          "locator": "选择性必修1 化学反应原理 主题3 §3.4–3.5"
+        },
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 37,
+          "printedPage": 34,
+          "locator": "选择性必修1 化学反应原理 主题3 §3.6"
+        }
+      ]
+    },
+    {
+      "id": "titration",
+      "title": "滴定曲线、终点和误差",
+      "scope": "选择性必修1 化学反应原理",
+      "goal": "按已知计量求未知浓度，区分指示终点和化学计量点。",
+      "prerequisites": [
+        "ion-reactions",
+        "aqueous-equilibrium"
+      ],
+      "structures": [],
+      "reactions": [
+        "H⁺ + OH⁻ → H₂O",
+        "CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O"
+      ],
+      "practices": [
+        "从图中读取加液量、曲线变化和误差方向"
+      ],
+      "charts": [
+        "pH–加液体积"
+      ],
+      "commonErrors": [
+        "所有滴定的计量点 pH 都等于 7"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 36,
+          "printedPage": 33,
+          "locator": "选择性必修1 化学反应原理 主题3 §3.5"
+        },
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 37,
+          "printedPage": 34,
+          "locator": "选择性必修1 化学反应原理 主题3 §3.6"
+        }
+      ]
+    },
+    {
+      "id": "orbitals",
+      "title": "原子轨道、电子排布与周期性",
+      "scope": "选择性必修2 物质结构与性质",
+      "goal": "由轨道占据和电子排布解释元素性质；区分概率模型与运行轨迹。",
+      "prerequisites": [
+        "periodicity"
+      ],
+      "structures": [],
+      "reactions": [],
+      "practices": [
+        "排列基态和激发态示意"
+      ],
+      "charts": [
+        "排布和第一电离能趋势"
+      ],
+      "commonErrors": [
+        "把电子云的边界当成电子永不越过的界线"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 39,
+          "printedPage": 36,
+          "locator": "选择性必修2 物质结构与性质 主题1 §1.1–1.3"
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "title": "分子空间结构、极性与相互作用",
+      "scope": "选择性必修2 物质结构与性质",
+      "goal": "从成键、孤电子对和对称性判断分子几何及有关物性趋势。",
+      "prerequisites": [
+        "bonding",
+        "orbitals"
+      ],
+      "structures": [
+        "H₂O",
+        "NH₃",
+        "CH₄",
+        "CO₂"
+      ],
+      "reactions": [],
+      "practices": [
+        "VSEPR 比较并测量示意模型键角"
+      ],
+      "charts": [
+        "几何与极性对照"
+      ],
+      "commonErrors": [
+        "将电子域排布当作实际分子几何"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 41,
+          "printedPage": 38,
+          "locator": "选择性必修2 物质结构与性质 主题2 §2.1–2.2"
+        },
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 42,
+          "printedPage": 39,
+          "locator": "选择性必修2 物质结构与性质 主题2 §2.3"
+        }
+      ]
+    },
+    {
+      "id": "crystal",
+      "title": "晶体、配位与晶胞",
+      "scope": "选择性必修2 物质结构与性质",
+      "goal": "从所给晶胞、占位和周期性计算共享位点并核对模型限制。",
+      "prerequisites": [
+        "structure"
+      ],
+      "structures": [
+        "金刚石",
+        "石墨",
+        "NaCl 晶胞",
+        "ZnS 晶型"
+      ],
+      "reactions": [],
+      "practices": [
+        "比较常规晶胞中的位点与显示复制"
+      ],
+      "charts": [
+        "结构和性质的证据关系"
+      ],
+      "commonErrors": [
+        "把显示的边界位点全都计入单个晶胞"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 42,
+          "printedPage": 39,
+          "locator": "选择性必修2 物质结构与性质 主题2 §2.4–2.5"
+        },
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 44,
+          "printedPage": 41,
+          "locator": "选择性必修2 物质结构与性质 主题3 §3.2–3.3"
+        }
+      ]
+    },
+    {
+      "id": "organic-isomers",
+      "title": "有机结构、异构与研究方法",
+      "scope": "选择性必修3 有机化学基础",
+      "goal": "用结构连接或空间差别辨识异构体，结合证据限定结构。",
+      "prerequisites": [
+        "organic",
+        "structure"
+      ],
+      "structures": [
+        "乙醇",
+        "二甲醚",
+        "丙酮",
+        "丙醛"
+      ],
+      "reactions": [],
+      "practices": [
+        "比较同分子式候选与结构证据"
+      ],
+      "charts": [
+        "同分异构体关系图"
+      ],
+      "commonErrors": [
+        "认为同分子式或同官能团必然是同一种物质"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 47,
+          "printedPage": 44,
+          "locator": "选择性必修3 有机化学基础 主题1 §1.1–1.3"
+        }
+      ]
+    },
+    {
+      "id": "organic-reactions",
+      "title": "有机反应类型与路线",
+      "scope": "选择性必修3 有机化学基础",
+      "goal": "用碳骨架和官能团的净变化辨识反应类型，按已知证据选择路线。",
+      "prerequisites": [
+        "organic",
+        "organic-isomers"
+      ],
+      "structures": [
+        "乙烯",
+        "乙醇",
+        "乙酸乙酯"
+      ],
+      "reactions": [
+        "CH₂=CH₂ + H₂ → CH₃CH₃",
+        "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O"
+      ],
+      "practices": [
+        "从结构映射检视取代、加成和消去"
+      ],
+      "charts": [
+        "官能团转化图"
+      ],
+      "commonErrors": [
+        "把化学计量净式当作分子级反应机理"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 49,
+          "printedPage": 46,
+          "locator": "选择性必修3 有机化学基础 主题2 §2.1–2.3"
+        },
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 50,
+          "printedPage": 47,
+          "locator": "选择性必修3 有机化学基础 主题2 §2.4–2.5"
+        }
+      ]
+    },
+    {
+      "id": "polymer",
+      "title": "生物大分子与合成高分子",
+      "scope": "选择性必修3 有机化学基础",
+      "goal": "识别重复单元和组成，区分形式净式、端基和真实分布。",
+      "prerequisites": [
+        "organic-reactions"
+      ],
+      "structures": [
+        "葡萄糖",
+        "氨基酸"
+      ],
+      "reactions": [],
+      "practices": [
+        "从聚合物示意反推单体的适用条件"
+      ],
+      "charts": [
+        "重复单元与链节组成"
+      ],
+      "commonErrors": [
+        "忽略端基就把理想重复单元式作为所有分子确切式"
+      ],
+      "evidence": [
+        {
+          "sourceId": "std-2025-mirror",
+          "pdfPage": 52,
+          "printedPage": 49,
+          "locator": "选择性必修3 有机化学基础 主题3 §3.1–3.4"
+        }
+      ]
+    }
+  ],
+  "scopeEvidence": {
+    "nationalGradeRange": "高中阶段",
+    "mandatory": "面向全体高中学生",
+    "selective": "按课程选择安排修读",
+    "gradePolicy": "具体学年与所用教材版本遵循学校安排。目录中的高中1–3年级为目录的适用年级范围。",
+    "evidence": [
+      {
+        "sourceId": "std-2025-mirror",
+        "pdfPage": 11,
+        "printedPage": 8,
+        "locator": "第四部分 课程结构 §（一）"
+      },
+      {
+        "sourceId": "std-2025-mirror",
+        "pdfPage": 12,
+        "printedPage": 9,
+        "locator": "第四部分 课程结构 §（二）"
+      },
+      {
+        "sourceId": "approved-2022",
+        "pdfPage": 30,
+        "locator": "高中 化学"
+      }
+    ]
+  }
+}

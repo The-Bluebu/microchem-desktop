@@ -1,0 +1,1208 @@
+[
+  {
+    "canonicalSmiles": null,
+    "category": "protein-ligand-complex",
+    "conceptKey": "pdb-1atp",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "仅用于生物大分子结构展示，当前不进入小分子教学判定。",
+      "method": "X-RAY DIFFRACTION",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "biological macromolecule",
+    "id": "pdb-1atp",
+    "identityNotes": "RCSB PDB 官方 mmCIF；仅展示，不进入当前小分子判题。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "biomolecule",
+    "knownLimitations": [
+      "仅用于生物大分子结构展示，当前不进入小分子教学判定。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "2.2 angstrom refined crystal structure of the catalytic subunit of cAMP-dependent protein kinase complexed with MNATP and a peptide inhibitor",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 200000,
+      "format": "mmcif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 3070 个原子位点；大结构会自动降低显示质量。"
+    },
+    "review": {
+      "notes": "生物大分子展示用，超出当前小分子教学判定范围。教师审核 deferred。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "RCSB PDB": "1ATP"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "66a0587c6a3b95e73a87e3e9d764eb3318ec13f8514b22242af682097babb4f2",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:58:34Z",
+        "sourceAttribution": "wwPDB/RCSB PDB and original depositors",
+        "sourceDatabase": "RCSB PDB",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1ATP",
+        "sourceRevision": "2024-11-06T00:00:00.000+00:00",
+        "sourceUrl": "https://www.rcsb.org/structure/1ATP"
+      }
+    ],
+    "structureFormat": "mmcif",
+    "structurePath": "assets/pdb-1atp.cif",
+    "structureType": "biomolecule",
+    "synonyms": [],
+    "teachingSupport": "out-of-scope",
+    "topics": [
+      "生物大分子展示",
+      "protein-ligand-complex"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "nucleic-acid",
+    "conceptKey": "pdb-1bna",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "仅用于生物大分子结构展示，当前不进入小分子教学判定。",
+      "method": "X-RAY DIFFRACTION",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "biological macromolecule",
+    "id": "pdb-1bna",
+    "identityNotes": "RCSB PDB 官方 mmCIF；仅展示，不进入当前小分子判题。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "biomolecule",
+    "knownLimitations": [
+      "仅用于生物大分子结构展示，当前不进入小分子教学判定。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "STRUCTURE OF A B-DNA DODECAMER. CONFORMATION AND DYNAMICS",
+    "nameZh": "B 型 DNA 十二聚体",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 200000,
+      "format": "mmcif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 566 个原子位点；大结构会自动降低显示质量。"
+    },
+    "review": {
+      "notes": "生物大分子展示用，超出当前小分子教学判定范围。教师审核 deferred。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "RCSB PDB": "1BNA"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "76d550f32963de46f4f3c63caacb530f91a24f333fbc4312766d240b14e8cf30",
+        "redistributable": true,
+        "retrievedAt": "2026-09-08T16:31:02Z",
+        "sourceAttribution": "wwPDB/RCSB PDB and original depositors",
+        "sourceDatabase": "RCSB PDB",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1BNA",
+        "sourceRevision": "2024-02-07T00:00:00.000+00:00",
+        "sourceUrl": "https://www.rcsb.org/structure/1BNA"
+      }
+    ],
+    "structureFormat": "mmcif",
+    "structurePath": "assets/pdb-1bna.cif",
+    "structureType": "biomolecule",
+    "synonyms": [],
+    "teachingSupport": "out-of-scope",
+    "topics": [
+      "生物大分子展示",
+      "nucleic-acid"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "small-protein",
+    "conceptKey": "pdb-1brs",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "仅用于生物大分子结构展示，当前不进入小分子教学判定。",
+      "method": "X-RAY DIFFRACTION",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "biological macromolecule",
+    "id": "pdb-1brs",
+    "identityNotes": "RCSB PDB 官方 mmCIF；仅展示，不进入当前小分子判题。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "biomolecule",
+    "knownLimitations": [
+      "仅用于生物大分子结构展示，当前不进入小分子教学判定。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "PROTEIN-PROTEIN RECOGNITION: CRYSTAL STRUCTURAL ANALYSIS OF A BARNASE-BARSTAR COMPLEX AT 2.0-A RESOLUTION",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 200000,
+      "format": "mmcif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 5153 个原子位点；大结构会自动降低显示质量。"
+    },
+    "review": {
+      "notes": "生物大分子展示用，超出当前小分子教学判定范围。教师审核 deferred。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "RCSB PDB": "1BRS"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "1c98dcc3eac7ccb88657e3ab0f745121d7ddbd2fe11357c65dbaffdd5704f153",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:58:25Z",
+        "sourceAttribution": "wwPDB/RCSB PDB and original depositors",
+        "sourceDatabase": "RCSB PDB",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1BRS",
+        "sourceRevision": "2024-02-07T00:00:00.000+00:00",
+        "sourceUrl": "https://www.rcsb.org/structure/1BRS"
+      }
+    ],
+    "structureFormat": "mmcif",
+    "structurePath": "assets/pdb-1brs.cif",
+    "structureType": "biomolecule",
+    "synonyms": [],
+    "teachingSupport": "out-of-scope",
+    "topics": [
+      "生物大分子展示",
+      "small-protein"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "small-protein",
+    "conceptKey": "pdb-1crn",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "仅用于生物大分子结构展示，当前不进入小分子教学判定。",
+      "method": "X-RAY DIFFRACTION",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "biological macromolecule",
+    "id": "pdb-1crn",
+    "identityNotes": "RCSB PDB 官方 mmCIF；仅展示，不进入当前小分子判题。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "biomolecule",
+    "knownLimitations": [
+      "仅用于生物大分子结构展示，当前不进入小分子教学判定。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "WATER STRUCTURE OF A HYDROPHOBIC PROTEIN AT ATOMIC RESOLUTION. PENTAGON RINGS OF WATER MOLECULES IN CRYSTALS OF CRAMBIN",
+    "nameZh": "Crambin 蛋白质",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 200000,
+      "format": "mmcif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 327 个原子位点；大结构会自动降低显示质量。"
+    },
+    "review": {
+      "notes": "生物大分子展示用，超出当前小分子教学判定范围。教师审核 deferred。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "RCSB PDB": "1CRN"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "23787562c427d7c1abe5420e86d5f1d0a6c7007dec1e8ce85645a6d69c32e8ba",
+        "redistributable": true,
+        "retrievedAt": "2026-09-08T16:30:59Z",
+        "sourceAttribution": "wwPDB/RCSB PDB and original depositors",
+        "sourceDatabase": "RCSB PDB",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1CRN",
+        "sourceRevision": "2024-10-30T00:00:00.000+00:00",
+        "sourceUrl": "https://www.rcsb.org/structure/1CRN"
+      }
+    ],
+    "structureFormat": "mmcif",
+    "structurePath": "assets/pdb-1crn.cif",
+    "structureType": "biomolecule",
+    "synonyms": [],
+    "teachingSupport": "out-of-scope",
+    "topics": [
+      "生物大分子展示",
+      "small-protein"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "nucleic-acid",
+    "conceptKey": "pdb-1d66",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "仅用于生物大分子结构展示，当前不进入小分子教学判定。",
+      "method": "X-RAY DIFFRACTION",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "biological macromolecule",
+    "id": "pdb-1d66",
+    "identityNotes": "RCSB PDB 官方 mmCIF；仅展示，不进入当前小分子判题。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "biomolecule",
+    "knownLimitations": [
+      "仅用于生物大分子结构展示，当前不进入小分子教学判定。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "DNA RECOGNITION BY GAL4: STRUCTURE OF A PROTEIN/DNA COMPLEX",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 200000,
+      "format": "mmcif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 1762 个原子位点；大结构会自动降低显示质量。"
+    },
+    "review": {
+      "notes": "生物大分子展示用，超出当前小分子教学判定范围。教师审核 deferred。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "RCSB PDB": "1D66"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "4a6176cb8bdcd678fbed71875024100ac2aac9d2282ca8669c738ce5230d5891",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:58:29Z",
+        "sourceAttribution": "wwPDB/RCSB PDB and original depositors",
+        "sourceDatabase": "RCSB PDB",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1D66",
+        "sourceRevision": "2024-02-07T00:00:00.000+00:00",
+        "sourceUrl": "https://www.rcsb.org/structure/1D66"
+      }
+    ],
+    "structureFormat": "mmcif",
+    "structurePath": "assets/pdb-1d66.cif",
+    "structureType": "biomolecule",
+    "synonyms": [],
+    "teachingSupport": "out-of-scope",
+    "topics": [
+      "生物大分子展示",
+      "nucleic-acid"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "nucleic-acid",
+    "conceptKey": "pdb-1ehz",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "仅用于生物大分子结构展示，当前不进入小分子教学判定。",
+      "method": "X-RAY DIFFRACTION",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "biological macromolecule",
+    "id": "pdb-1ehz",
+    "identityNotes": "RCSB PDB 官方 mmCIF；仅展示，不进入当前小分子判题。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "biomolecule",
+    "knownLimitations": [
+      "仅用于生物大分子结构展示，当前不进入小分子教学判定。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "The crystal structure of yeast phenylalanine tRNA at 1.93 A resolution",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 200000,
+      "format": "mmcif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 1821 个原子位点；大结构会自动降低显示质量。"
+    },
+    "review": {
+      "notes": "生物大分子展示用，超出当前小分子教学判定范围。教师审核 deferred。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "RCSB PDB": "1EHZ"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "3021dd2b6461f850bb66d6748d3c22a5e1bb6cc891c625c15d793f38215b28ab",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:58:31Z",
+        "sourceAttribution": "wwPDB/RCSB PDB and original depositors",
+        "sourceDatabase": "RCSB PDB",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1EHZ",
+        "sourceRevision": "2022-12-21T00:00:00.000+00:00",
+        "sourceUrl": "https://www.rcsb.org/structure/1EHZ"
+      }
+    ],
+    "structureFormat": "mmcif",
+    "structurePath": "assets/pdb-1ehz.cif",
+    "structureType": "biomolecule",
+    "synonyms": [],
+    "teachingSupport": "out-of-scope",
+    "topics": [
+      "生物大分子展示",
+      "nucleic-acid"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "protein-ligand-complex",
+    "conceptKey": "pdb-1hsg",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "仅用于生物大分子结构展示，当前不进入小分子教学判定。",
+      "method": "X-RAY DIFFRACTION",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "biological macromolecule",
+    "id": "pdb-1hsg",
+    "identityNotes": "RCSB PDB 官方 mmCIF；仅展示，不进入当前小分子判题。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "biomolecule",
+    "knownLimitations": [
+      "仅用于生物大分子结构展示，当前不进入小分子教学判定。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "CRYSTAL STRUCTURE AT 1.9 ANGSTROMS RESOLUTION OF HUMAN IMMUNODEFICIENCY VIRUS (HIV) II PROTEASE COMPLEXED WITH L-735,524, AN ORALLY BIOAVAILABLE INHIBITOR OF THE HIV PROTEASES",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 200000,
+      "format": "mmcif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 1686 个原子位点；大结构会自动降低显示质量。"
+    },
+    "review": {
+      "notes": "生物大分子展示用，超出当前小分子教学判定范围。教师审核 deferred。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "RCSB PDB": "1HSG"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "d2ba73b5c4be05c45275571bbb4dd042347927f91c6c05038c0df5d1ce23c268",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:58:33Z",
+        "sourceAttribution": "wwPDB/RCSB PDB and original depositors",
+        "sourceDatabase": "RCSB PDB",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1HSG",
+        "sourceRevision": "2024-02-07T00:00:00.000+00:00",
+        "sourceUrl": "https://www.rcsb.org/structure/1HSG"
+      }
+    ],
+    "structureFormat": "mmcif",
+    "structurePath": "assets/pdb-1hsg.cif",
+    "structureType": "biomolecule",
+    "synonyms": [],
+    "teachingSupport": "out-of-scope",
+    "topics": [
+      "生物大分子展示",
+      "protein-ligand-complex"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "small-protein",
+    "conceptKey": "pdb-1lyz",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "仅用于生物大分子结构展示，当前不进入小分子教学判定。",
+      "method": "X-RAY DIFFRACTION",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "biological macromolecule",
+    "id": "pdb-1lyz",
+    "identityNotes": "RCSB PDB 官方 mmCIF；仅展示，不进入当前小分子判题。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "biomolecule",
+    "knownLimitations": [
+      "仅用于生物大分子结构展示，当前不进入小分子教学判定。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Real-space refinement of the structure of hen egg-white lysozyme",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 200000,
+      "format": "mmcif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 1102 个原子位点；大结构会自动降低显示质量。"
+    },
+    "review": {
+      "notes": "生物大分子展示用，超出当前小分子教学判定范围。教师审核 deferred。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "RCSB PDB": "1LYZ"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "7d4eeceaeee0adf6946dd07903907066c3923e103797caee2d40318a1af3cad6",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:58:21Z",
+        "sourceAttribution": "wwPDB/RCSB PDB and original depositors",
+        "sourceDatabase": "RCSB PDB",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1LYZ",
+        "sourceRevision": "2024-10-16T00:00:00.000+00:00",
+        "sourceUrl": "https://www.rcsb.org/structure/1LYZ"
+      }
+    ],
+    "structureFormat": "mmcif",
+    "structurePath": "assets/pdb-1lyz.cif",
+    "structureType": "biomolecule",
+    "synonyms": [],
+    "teachingSupport": "out-of-scope",
+    "topics": [
+      "生物大分子展示",
+      "small-protein"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "small-protein",
+    "conceptKey": "pdb-1mbo",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "仅用于生物大分子结构展示，当前不进入小分子教学判定。",
+      "method": "X-RAY DIFFRACTION",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "biological macromolecule",
+    "id": "pdb-1mbo",
+    "identityNotes": "RCSB PDB 官方 mmCIF；仅展示，不进入当前小分子判题。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "biomolecule",
+    "knownLimitations": [
+      "仅用于生物大分子结构展示，当前不进入小分子教学判定。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Structure and refinement of oxymyoglobin at 1.6 angstroms resolution",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 200000,
+      "format": "mmcif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 1611 个原子位点；大结构会自动降低显示质量。"
+    },
+    "review": {
+      "notes": "生物大分子展示用，超出当前小分子教学判定范围。教师审核 deferred。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "RCSB PDB": "1MBO"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "74e4c55124cda768796f3f448a442365c2a111ddfa90dd052b3516b30898d496",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:58:22Z",
+        "sourceAttribution": "wwPDB/RCSB PDB and original depositors",
+        "sourceDatabase": "RCSB PDB",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1MBO",
+        "sourceRevision": "2026-08-12T00:00:00.000+00:00",
+        "sourceUrl": "https://www.rcsb.org/structure/1MBO"
+      }
+    ],
+    "structureFormat": "mmcif",
+    "structurePath": "assets/pdb-1mbo.cif",
+    "structureType": "biomolecule",
+    "synonyms": [],
+    "teachingSupport": "out-of-scope",
+    "topics": [
+      "生物大分子展示",
+      "small-protein"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "small-protein",
+    "conceptKey": "pdb-1tim",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "仅用于生物大分子结构展示，当前不进入小分子教学判定。",
+      "method": "X-RAY DIFFRACTION",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "biological macromolecule",
+    "id": "pdb-1tim",
+    "identityNotes": "RCSB PDB 官方 mmCIF；仅展示，不进入当前小分子判题。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "biomolecule",
+    "knownLimitations": [
+      "仅用于生物大分子结构展示，当前不进入小分子教学判定。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "STRUCTURE OF TRIOSE PHOSPHATE ISOMERASE FROM CHICKEN MUSCLE",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 200000,
+      "format": "mmcif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 3740 个原子位点；大结构会自动降低显示质量。"
+    },
+    "review": {
+      "notes": "生物大分子展示用，超出当前小分子教学判定范围。教师审核 deferred。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "RCSB PDB": "1TIM"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "ceade3ae0730f20726672a822015722ce52c5b868a1270f2af85eff9bff5b0a1",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:58:24Z",
+        "sourceAttribution": "wwPDB/RCSB PDB and original depositors",
+        "sourceDatabase": "RCSB PDB",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1TIM",
+        "sourceRevision": "2024-02-14T00:00:00.000+00:00",
+        "sourceUrl": "https://www.rcsb.org/structure/1TIM"
+      }
+    ],
+    "structureFormat": "mmcif",
+    "structurePath": "assets/pdb-1tim.cif",
+    "structureType": "biomolecule",
+    "synonyms": [],
+    "teachingSupport": "out-of-scope",
+    "topics": [
+      "生物大分子展示",
+      "small-protein"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "protein-nucleic-complex",
+    "conceptKey": "pdb-1tup",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "仅用于生物大分子结构展示，当前不进入小分子教学判定。",
+      "method": "X-RAY DIFFRACTION",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "biological macromolecule",
+    "id": "pdb-1tup",
+    "identityNotes": "RCSB PDB 官方 mmCIF；仅展示，不进入当前小分子判题。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "biomolecule",
+    "knownLimitations": [
+      "仅用于生物大分子结构展示，当前不进入小分子教学判定。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "TUMOR SUPPRESSOR P53 COMPLEXED WITH DNA",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 200000,
+      "format": "mmcif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 5828 个原子位点；大结构会自动降低显示质量。"
+    },
+    "review": {
+      "notes": "生物大分子展示用，超出当前小分子教学判定范围。教师审核 deferred。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "RCSB PDB": "1TUP"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "cbc6ebdae1444998cf55744339e1a500d8822ac0761841d1eed96f5e8b59cb37",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:58:36Z",
+        "sourceAttribution": "wwPDB/RCSB PDB and original depositors",
+        "sourceDatabase": "RCSB PDB",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1TUP",
+        "sourceRevision": "2024-02-14T00:00:00.000+00:00",
+        "sourceUrl": "https://www.rcsb.org/structure/1TUP"
+      }
+    ],
+    "structureFormat": "mmcif",
+    "structurePath": "assets/pdb-1tup.cif",
+    "structureType": "biomolecule",
+    "synonyms": [],
+    "teachingSupport": "out-of-scope",
+    "topics": [
+      "生物大分子展示",
+      "protein-nucleic-complex"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "small-protein",
+    "conceptKey": "pdb-1ubq",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "仅用于生物大分子结构展示，当前不进入小分子教学判定。",
+      "method": "X-RAY DIFFRACTION",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "biological macromolecule",
+    "id": "pdb-1ubq",
+    "identityNotes": "RCSB PDB 官方 mmCIF；仅展示，不进入当前小分子判题。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "biomolecule",
+    "knownLimitations": [
+      "仅用于生物大分子结构展示，当前不进入小分子教学判定。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "STRUCTURE OF UBIQUITIN REFINED AT 1.8 ANGSTROMS RESOLUTION",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 200000,
+      "format": "mmcif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 660 个原子位点；大结构会自动降低显示质量。"
+    },
+    "review": {
+      "notes": "生物大分子展示用，超出当前小分子教学判定范围。教师审核 deferred。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "RCSB PDB": "1UBQ"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "056f98710cb2b36f633c45e41902a02eb446e82871da21ff2dd44f74a56ca0f6",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:58:20Z",
+        "sourceAttribution": "wwPDB/RCSB PDB and original depositors",
+        "sourceDatabase": "RCSB PDB",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1UBQ",
+        "sourceRevision": "2024-02-14T00:00:00.000+00:00",
+        "sourceUrl": "https://www.rcsb.org/structure/1UBQ"
+      }
+    ],
+    "structureFormat": "mmcif",
+    "structurePath": "assets/pdb-1ubq.cif",
+    "structureType": "biomolecule",
+    "synonyms": [],
+    "teachingSupport": "out-of-scope",
+    "topics": [
+      "生物大分子展示",
+      "small-protein"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "nucleic-acid",
+    "conceptKey": "pdb-1zna",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "仅用于生物大分子结构展示，当前不进入小分子教学判定。",
+      "method": "X-RAY DIFFRACTION",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "biological macromolecule",
+    "id": "pdb-1zna",
+    "identityNotes": "RCSB PDB 官方 mmCIF；仅展示，不进入当前小分子判题。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "biomolecule",
+    "knownLimitations": [
+      "仅用于生物大分子结构展示，当前不进入小分子教学判定。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "CONFORMATION AND DYNAMICS IN A Z-DNA TETRAMER",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 200000,
+      "format": "mmcif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 242 个原子位点；大结构会自动降低显示质量。"
+    },
+    "review": {
+      "notes": "生物大分子展示用，超出当前小分子教学判定范围。教师审核 deferred。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "RCSB PDB": "1ZNA"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "d3c4d746fbd0b61662e445b9c87607afc31bf6d7255ead4ad6addc32989ae4de",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:58:27Z",
+        "sourceAttribution": "wwPDB/RCSB PDB and original depositors",
+        "sourceDatabase": "RCSB PDB",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1ZNA",
+        "sourceRevision": "2024-05-22T00:00:00.000+00:00",
+        "sourceUrl": "https://www.rcsb.org/structure/1ZNA"
+      }
+    ],
+    "structureFormat": "mmcif",
+    "structurePath": "assets/pdb-1zna.cif",
+    "structureType": "biomolecule",
+    "synonyms": [],
+    "teachingSupport": "out-of-scope",
+    "topics": [
+      "生物大分子展示",
+      "nucleic-acid"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "protein-ligand-complex",
+    "conceptKey": "pdb-2hyy",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "仅用于生物大分子结构展示，当前不进入小分子教学判定。",
+      "method": "X-RAY DIFFRACTION",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "biological macromolecule",
+    "id": "pdb-2hyy",
+    "identityNotes": "RCSB PDB 官方 mmCIF；仅展示，不进入当前小分子判题。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "biomolecule",
+    "knownLimitations": [
+      "仅用于生物大分子结构展示，当前不进入小分子教学判定。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Human Abl kinase domain in complex with imatinib (STI571, Glivec)",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 200000,
+      "format": "mmcif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 8702 个原子位点；大结构会自动降低显示质量。"
+    },
+    "review": {
+      "notes": "生物大分子展示用，超出当前小分子教学判定范围。教师审核 deferred。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "RCSB PDB": "2HYY"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "4845da16db0c39e36f8531657c955dff7e92b78be02fa55c4d50eed4425de018",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:58:35Z",
+        "sourceAttribution": "wwPDB/RCSB PDB and original depositors",
+        "sourceDatabase": "RCSB PDB",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "2HYY",
+        "sourceRevision": "2023-08-30T00:00:00.000+00:00",
+        "sourceUrl": "https://www.rcsb.org/structure/2HYY"
+      }
+    ],
+    "structureFormat": "mmcif",
+    "structurePath": "assets/pdb-2hyy.cif",
+    "structureType": "biomolecule",
+    "synonyms": [],
+    "teachingSupport": "out-of-scope",
+    "topics": [
+      "生物大分子展示",
+      "protein-ligand-complex"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "small-protein",
+    "conceptKey": "pdb-2ptc",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "仅用于生物大分子结构展示，当前不进入小分子教学判定。",
+      "method": "X-RAY DIFFRACTION",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "biological macromolecule",
+    "id": "pdb-2ptc",
+    "identityNotes": "RCSB PDB 官方 mmCIF；仅展示，不进入当前小分子判题。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "biomolecule",
+    "knownLimitations": [
+      "仅用于生物大分子结构展示，当前不进入小分子教学判定。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "THE GEOMETRY OF THE REACTIVE SITE AND OF THE PEPTIDE GROUPS IN TRYPSIN, TRYPSINOGEN AND ITS COMPLEXES WITH INHIBITORS",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 200000,
+      "format": "mmcif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2241 个原子位点；大结构会自动降低显示质量。"
+    },
+    "review": {
+      "notes": "生物大分子展示用，超出当前小分子教学判定范围。教师审核 deferred。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "RCSB PDB": "2PTC"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "4b663a459fbbcb1052892c1ac2a1278ad8695f446e757133cbda0b780497e2df",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:58:26Z",
+        "sourceAttribution": "wwPDB/RCSB PDB and original depositors",
+        "sourceDatabase": "RCSB PDB",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "2PTC",
+        "sourceRevision": "2024-10-30T00:00:00.000+00:00",
+        "sourceUrl": "https://www.rcsb.org/structure/2PTC"
+      }
+    ],
+    "structureFormat": "mmcif",
+    "structurePath": "assets/pdb-2ptc.cif",
+    "structureType": "biomolecule",
+    "synonyms": [],
+    "teachingSupport": "out-of-scope",
+    "topics": [
+      "生物大分子展示",
+      "small-protein"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "protein-ligand-complex",
+    "conceptKey": "pdb-3ptb",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "仅用于生物大分子结构展示，当前不进入小分子教学判定。",
+      "method": "X-RAY DIFFRACTION",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "biological macromolecule",
+    "id": "pdb-3ptb",
+    "identityNotes": "RCSB PDB 官方 mmCIF；仅展示，不进入当前小分子判题。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "biomolecule",
+    "knownLimitations": [
+      "仅用于生物大分子结构展示，当前不进入小分子教学判定。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "THE GEOMETRY OF THE REACTIVE SITE AND OF THE PEPTIDE GROUPS IN TRYPSIN, TRYPSINOGEN AND ITS COMPLEXES WITH INHIBITORS",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 200000,
+      "format": "mmcif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 1701 个原子位点；大结构会自动降低显示质量。"
+    },
+    "review": {
+      "notes": "生物大分子展示用，超出当前小分子教学判定范围。教师审核 deferred。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "RCSB PDB": "3PTB"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "d2744dbacfb97ec9b4ff7f5cf4b204418bccf92e46b63130bfebb3916260232f",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:58:32Z",
+        "sourceAttribution": "wwPDB/RCSB PDB and original depositors",
+        "sourceDatabase": "RCSB PDB",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "3PTB",
+        "sourceRevision": "2024-11-20T00:00:00.000+00:00",
+        "sourceUrl": "https://www.rcsb.org/structure/3PTB"
+      }
+    ],
+    "structureFormat": "mmcif",
+    "structurePath": "assets/pdb-3ptb.cif",
+    "structureType": "biomolecule",
+    "synonyms": [],
+    "teachingSupport": "out-of-scope",
+    "topics": [
+      "生物大分子展示",
+      "protein-ligand-complex"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "small-protein",
+    "conceptKey": "pdb-4hhb",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "仅用于生物大分子结构展示，当前不进入小分子教学判定。",
+      "method": "X-RAY DIFFRACTION",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "biological macromolecule",
+    "id": "pdb-4hhb",
+    "identityNotes": "RCSB PDB 官方 mmCIF；仅展示，不进入当前小分子判题。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "biomolecule",
+    "knownLimitations": [
+      "仅用于生物大分子结构展示，当前不进入小分子教学判定。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "THE CRYSTAL STRUCTURE OF HUMAN DEOXYHAEMOGLOBIN AT 1.74 ANGSTROMS RESOLUTION",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 200000,
+      "format": "mmcif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 4779 个原子位点；大结构会自动降低显示质量。"
+    },
+    "review": {
+      "notes": "生物大分子展示用，超出当前小分子教学判定范围。教师审核 deferred。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "RCSB PDB": "4HHB"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "2d3ca1bf21ddff35af2e2bc5d331720f7bfc46a16c4829ea3ec1b41062d5f5a6",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:58:23Z",
+        "sourceAttribution": "wwPDB/RCSB PDB and original depositors",
+        "sourceDatabase": "RCSB PDB",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "4HHB",
+        "sourceRevision": "2026-08-12T00:00:00.000+00:00",
+        "sourceUrl": "https://www.rcsb.org/structure/4HHB"
+      }
+    ],
+    "structureFormat": "mmcif",
+    "structurePath": "assets/pdb-4hhb.cif",
+    "structureType": "biomolecule",
+    "synonyms": [],
+    "teachingSupport": "out-of-scope",
+    "topics": [
+      "生物大分子展示",
+      "small-protein"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "protein-ligand-complex",
+    "conceptKey": "pdb-6lu7",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "仅用于生物大分子结构展示，当前不进入小分子教学判定。",
+      "method": "X-RAY DIFFRACTION",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "biological macromolecule",
+    "id": "pdb-6lu7",
+    "identityNotes": "RCSB PDB 官方 mmCIF；仅展示，不进入当前小分子判题。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "biomolecule",
+    "knownLimitations": [
+      "仅用于生物大分子结构展示，当前不进入小分子教学判定。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "The crystal structure of COVID-19 main protease in complex with an inhibitor N3",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 200000,
+      "format": "mmcif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2500 个原子位点；大结构会自动降低显示质量。"
+    },
+    "review": {
+      "notes": "生物大分子展示用，超出当前小分子教学判定范围。教师审核 deferred。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "RCSB PDB": "6LU7"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "1496edb125c5460e6b9530e65e7007d74631dbfb43950aa46109db2ca3d67d2a",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:58:37Z",
+        "sourceAttribution": "wwPDB/RCSB PDB and original depositors",
+        "sourceDatabase": "RCSB PDB",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "6LU7",
+        "sourceRevision": "2024-11-20T00:00:00.000+00:00",
+        "sourceUrl": "https://www.rcsb.org/structure/6LU7"
+      }
+    ],
+    "structureFormat": "mmcif",
+    "structurePath": "assets/pdb-6lu7.cif",
+    "structureType": "biomolecule",
+    "synonyms": [],
+    "teachingSupport": "out-of-scope",
+    "topics": [
+      "生物大分子展示",
+      "protein-ligand-complex"
+    ]
+  }
+]

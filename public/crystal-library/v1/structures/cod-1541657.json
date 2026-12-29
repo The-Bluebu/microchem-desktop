@@ -1,0 +1,431 @@
+{
+  "aliases": [
+    "NaOH",
+    "Sodium hydroxide",
+    "NaOH"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Na",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "Na2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Na",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Na1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.25,
+        0.75
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.75,
+        0.25
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.75,
+        0.75
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.25,
+        0.25
+      ],
+      "id": "O1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.25,
+        0.75
+      ],
+      "id": "O1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.75,
+        0.25
+      ],
+      "id": "O1:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "id": "O1:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Na",
+      "fractional": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "id": "Na2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Na2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Na",
+      "fractional": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "id": "Na2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Na2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Na",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "Na2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Na2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Na",
+      "fractional": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "id": "Na2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Na2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Na",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "Na2:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Na2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Na",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "Na2:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Na2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Na",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Na1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Na1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Na",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Na1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Na1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "离子晶体",
+  "cell": {
+    "a": 11.0,
+    "alpha": 90.0,
+    "b": 11.0,
+    "beta": 90.0,
+    "c": 11.0,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        11.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        11.0,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        11.0
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "I m -3 m",
+    "spaceGroup": "I m -3 m",
+    "spaceGroupNumber": 229,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y,x,z",
+      "-x,-y,z",
+      "y,-x,z",
+      "x,-y,-z",
+      "y,x,-z",
+      "-x,y,-z",
+      "-y,-x,-z",
+      "z,x,y",
+      "-x,z,y",
+      "-z,-x,y",
+      "x,-z,y",
+      "z,-x,-y",
+      "x,z,-y",
+      "-z,x,-y",
+      "-x,-z,-y",
+      "y,z,x",
+      "y,-z,-x",
+      "z,y,-x",
+      "-y,z,-x",
+      "-z,-y,-x",
+      "-y,-z,x",
+      "z,-y,x",
+      "-z,y,x",
+      "-x,-y,-z",
+      "y,-x,-z",
+      "x,y,-z",
+      "-y,x,-z",
+      "-x,y,z",
+      "-y,-x,z",
+      "x,-y,z",
+      "y,x,z",
+      "-z,-x,-y",
+      "x,-z,-y",
+      "z,x,-y",
+      "-x,z,-y",
+      "-z,x,y",
+      "-x,-z,y",
+      "z,-x,y",
+      "x,z,y",
+      "-y,-z,-x",
+      "-y,z,x",
+      "-z,-y,x",
+      "y,-z,x",
+      "z,y,x",
+      "y,z,-x",
+      "-z,y,-x",
+      "z,-y,-x",
+      "x+1/2,y+1/2,z+1/2",
+      "-y+1/2,x+1/2,z+1/2",
+      "-x+1/2,-y+1/2,z+1/2",
+      "y+1/2,-x+1/2,z+1/2",
+      "x+1/2,-y+1/2,-z+1/2",
+      "y+1/2,x+1/2,-z+1/2",
+      "-x+1/2,y+1/2,-z+1/2",
+      "-y+1/2,-x+1/2,-z+1/2",
+      "z+1/2,x+1/2,y+1/2",
+      "-x+1/2,z+1/2,y+1/2",
+      "-z+1/2,-x+1/2,y+1/2",
+      "x+1/2,-z+1/2,y+1/2",
+      "z+1/2,-x+1/2,-y+1/2",
+      "x+1/2,z+1/2,-y+1/2",
+      "-z+1/2,x+1/2,-y+1/2",
+      "-x+1/2,-z+1/2,-y+1/2",
+      "y+1/2,z+1/2,x+1/2",
+      "y+1/2,-z+1/2,-x+1/2",
+      "z+1/2,y+1/2,-x+1/2",
+      "-y+1/2,z+1/2,-x+1/2",
+      "-z+1/2,-y+1/2,-x+1/2",
+      "-y+1/2,-z+1/2,x+1/2",
+      "z+1/2,-y+1/2,x+1/2",
+      "-z+1/2,y+1/2,x+1/2",
+      "-x+1/2,-y+1/2,-z+1/2",
+      "y+1/2,-x+1/2,-z+1/2",
+      "x+1/2,y+1/2,-z+1/2",
+      "-y+1/2,x+1/2,-z+1/2",
+      "-x+1/2,y+1/2,z+1/2",
+      "-y+1/2,-x+1/2,z+1/2",
+      "x+1/2,-y+1/2,z+1/2",
+      "y+1/2,x+1/2,z+1/2",
+      "-z+1/2,-x+1/2,-y+1/2",
+      "x+1/2,-z+1/2,-y+1/2",
+      "z+1/2,x+1/2,-y+1/2",
+      "-x+1/2,z+1/2,-y+1/2",
+      "-z+1/2,x+1/2,y+1/2",
+      "-x+1/2,-z+1/2,y+1/2",
+      "z+1/2,-x+1/2,y+1/2",
+      "x+1/2,z+1/2,y+1/2",
+      "-y+1/2,-z+1/2,-x+1/2",
+      "-y+1/2,z+1/2,x+1/2",
+      "-z+1/2,-y+1/2,x+1/2",
+      "y+1/2,-z+1/2,x+1/2",
+      "z+1/2,y+1/2,x+1/2",
+      "y+1/2,z+1/2,-x+1/2",
+      "-z+1/2,y+1/2,-x+1/2",
+      "z+1/2,-y+1/2,-x+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 1331.0
+  },
+  "conceptId": "crystal-sodium-hydroxide",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Na": 8.0,
+    "O": 8.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "NaOH",
+  "hydrate": "无水",
+  "id": "cod-1541657",
+  "limits": [
+    "来源未完整给出氢位点；不补氢，关闭成键与氢键能力。",
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Sodium hydroxide",
+  "nameZh": "NaOH",
+  "originalComposition": "H Na O",
+  "phase": "无水 · I m -3 m",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Smothers, W. J.",
+      "Kruh, R. F.",
+      "Carlton, J. K.",
+      "Chiang, Y."
+    ],
+    "database": "COD",
+    "doi": "10.1002/jctb.5010040505",
+    "inputSha256": "8396c576ba0c41949b46bde9bb86336a92ccaa9e2e51901bd8358185dbf12168",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "8396c576ba0c41949b46bde9bb86336a92ccaa9e2e51901bd8358185dbf12168",
+    "rawSha256": "8396c576ba0c41949b46bde9bb86336a92ccaa9e2e51901bd8358185dbf12168",
+    "recordId": "1541657",
+    "reportedZ": 8.0,
+    "revision": "176429",
+    "title": "\n A Study of Phase Transitions in Sodium Hydroxide",
+    "url": "https://www.crystallography.net/cod/1541657.html",
+    "year": "1954"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    62
+  ],
+  "validation": "limited",
+  "z": 8.0
+}

@@ -1,0 +1,797 @@
+{
+  "aliases": [
+    "H₂O 冰晶体",
+    "Water ice",
+    "H2O",
+    "H₂O 冰晶体"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.52944,
+        0.75,
+        0.12894
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.75,
+        -0.25
+      ],
+      "id": "O2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.4686,
+        0.63,
+        0.21
+      ],
+      "id": "D1A",
+      "occupancy": 0.5
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.69,
+        0.75,
+        0.128
+      ],
+      "id": "D1B",
+      "occupancy": 0.5
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.137,
+        0.75,
+        -0.137
+      ],
+      "id": "D2",
+      "occupancy": 0.5
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.462,
+        0.75,
+        -0.023
+      ],
+      "id": "D1C",
+      "occupancy": 0.5
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.02944,
+        0.25,
+        0.87106
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.02944,
+        0.37106
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.47056,
+        0.37106
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.47056,
+        0.25,
+        0.87106
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.52944,
+        0.75,
+        0.12894
+      ],
+      "id": "O1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.52944,
+        0.62894
+      ],
+      "id": "O1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.97056,
+        0.62894
+      ],
+      "id": "O1:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.97056,
+        0.75,
+        0.12894
+      ],
+      "id": "O1:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.75,
+        0.75
+      ],
+      "id": "O2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.25,
+        0.25
+      ],
+      "id": "O2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.0314,
+        0.63,
+        0.21
+      ],
+      "id": "D1A:0",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1A"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.0314,
+        0.87,
+        0.21
+      ],
+      "id": "D1A:1",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1A"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.13,
+        0.5314,
+        0.29
+      ],
+      "id": "D1A:2",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1A"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.13,
+        0.9686,
+        0.29
+      ],
+      "id": "D1A:3",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1A"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.37,
+        0.5314,
+        0.29
+      ],
+      "id": "D1A:4",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1A"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.37,
+        0.9686,
+        0.29
+      ],
+      "id": "D1A:5",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1A"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.4686,
+        0.63,
+        0.21
+      ],
+      "id": "D1A:6",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1A"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.4686,
+        0.87,
+        0.21
+      ],
+      "id": "D1A:7",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1A"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.5314,
+        0.13,
+        0.79
+      ],
+      "id": "D1A:8",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1A"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.5314,
+        0.37,
+        0.79
+      ],
+      "id": "D1A:9",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1A"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.63,
+        0.0314,
+        0.71
+      ],
+      "id": "D1A:10",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1A"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.63,
+        0.4686,
+        0.71
+      ],
+      "id": "D1A:11",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1A"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.87,
+        0.0314,
+        0.71
+      ],
+      "id": "D1A:12",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1A"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.87,
+        0.4686,
+        0.71
+      ],
+      "id": "D1A:13",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1A"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.9686,
+        0.13,
+        0.79
+      ],
+      "id": "D1A:14",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1A"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.9686,
+        0.37,
+        0.79
+      ],
+      "id": "D1A:15",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1A"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.19,
+        0.25,
+        0.872
+      ],
+      "id": "D1B:0",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1B"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.25,
+        0.19,
+        0.372
+      ],
+      "id": "D1B:1",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1B"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.25,
+        0.31,
+        0.372
+      ],
+      "id": "D1B:2",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1B"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.31,
+        0.25,
+        0.872
+      ],
+      "id": "D1B:3",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1B"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.69,
+        0.75,
+        0.128
+      ],
+      "id": "D1B:4",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1B"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.75,
+        0.69,
+        0.628
+      ],
+      "id": "D1B:5",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1B"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.75,
+        0.81,
+        0.628
+      ],
+      "id": "D1B:6",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1B"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.81,
+        0.75,
+        0.128
+      ],
+      "id": "D1B:7",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1B"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.137,
+        0.75,
+        0.863
+      ],
+      "id": "D2:0",
+      "occupancy": 0.5,
+      "sourceSiteId": "D2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.25,
+        0.637,
+        0.637
+      ],
+      "id": "D2:1",
+      "occupancy": 0.5,
+      "sourceSiteId": "D2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.25,
+        0.863,
+        0.637
+      ],
+      "id": "D2:2",
+      "occupancy": 0.5,
+      "sourceSiteId": "D2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.363,
+        0.75,
+        0.863
+      ],
+      "id": "D2:3",
+      "occupancy": 0.5,
+      "sourceSiteId": "D2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.637,
+        0.25,
+        0.137
+      ],
+      "id": "D2:4",
+      "occupancy": 0.5,
+      "sourceSiteId": "D2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.75,
+        0.137,
+        0.363
+      ],
+      "id": "D2:5",
+      "occupancy": 0.5,
+      "sourceSiteId": "D2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.75,
+        0.363,
+        0.363
+      ],
+      "id": "D2:6",
+      "occupancy": 0.5,
+      "sourceSiteId": "D2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.863,
+        0.25,
+        0.137
+      ],
+      "id": "D2:7",
+      "occupancy": 0.5,
+      "sourceSiteId": "D2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.038,
+        0.75,
+        0.977
+      ],
+      "id": "D1C:0",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.25,
+        0.538,
+        0.523
+      ],
+      "id": "D1C:1",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.25,
+        0.962,
+        0.523
+      ],
+      "id": "D1C:2",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.462,
+        0.75,
+        0.977
+      ],
+      "id": "D1C:3",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.538,
+        0.25,
+        0.023
+      ],
+      "id": "D1C:4",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.75,
+        0.038,
+        0.477
+      ],
+      "id": "D1C:5",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.75,
+        0.462,
+        0.477
+      ],
+      "id": "D1C:6",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.962,
+        0.25,
+        0.023
+      ],
+      "id": "D1C:7",
+      "occupancy": 0.5,
+      "sourceSiteId": "D1C"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "分子晶体",
+  "cell": {
+    "a": 6.1732,
+    "alpha": 90.0,
+    "b": 6.1732,
+    "beta": 90.0,
+    "c": 5.6881,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        6.1732,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        6.1732,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.6881
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 42/n m c:2",
+    "spaceGroup": "P 42/n m c:2",
+    "spaceGroupNumber": 137,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y+1/2,x,z+1/2",
+      "y,-x+1/2,z+1/2",
+      "x+1/2,-y,-z",
+      "-x,y+1/2,-z",
+      "-x+1/2,-y+1/2,z",
+      "y+1/2,x+1/2,-z+1/2",
+      "-y,-x,-z+1/2",
+      "-x,-y,-z",
+      "y-1/2,-x,-z-1/2",
+      "-y,x-1/2,-z-1/2",
+      "-x-1/2,y,z",
+      "x,-y-1/2,z",
+      "x-1/2,y-1/2,-z",
+      "-y-1/2,-x-1/2,z-1/2",
+      "y,x,z-1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 216.76438002894398
+  },
+  "conceptId": "crystal-water-ice",
+  "conditions": {
+    "cellTemperatureK": 293.0,
+    "pressureKPa": null,
+    "temperatureK": 293.0
+  },
+  "connections": [],
+  "counts": {
+    "H": 20.0,
+    "O": 10.0
+  },
+  "crystalSystem": "tetragonal",
+  "formula": "H2O",
+  "hydrate": "anhydrous",
+  "id": "cod-1567346",
+  "limits": [
+    "含部分占位或无序位点；球表示平均位点，不代表同时占据，不生成有序超胞。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+    "展示原始三维晶体排列；分子分组尚未验证。"
+  ],
+  "nameEn": "Water ice",
+  "nameZh": "H₂O 冰晶体",
+  "originalComposition": "H2 O",
+  "phase": "冰 VI · P 42/n m c:2",
+  "prototype": "代表冰晶型",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Chodkiewicz, Michal L.",
+      "Gajda, Roman",
+      "Lavina, Barbara",
+      "Tkachev, Sergey",
+      "Prakapenka, Vitali B.",
+      "Dera, Przemyslaw",
+      "Wozniak, Krzysztof"
+    ],
+    "database": "COD",
+    "doi": "10.1107/S2052252522006662",
+    "inputSha256": "a8eba8ab43c98a30d62ee08fe83f003f945aa22018331254df852c8bbdc2efc6",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "a8eba8ab43c98a30d62ee08fe83f003f945aa22018331254df852c8bbdc2efc6",
+    "rawSha256": "a8eba8ab43c98a30d62ee08fe83f003f945aa22018331254df852c8bbdc2efc6",
+    "recordId": "1567346",
+    "reportedZ": 10.0,
+    "revision": "276901",
+    "title": "\n Accurate crystal structure of ice VI from X-ray diffraction with\n Hirshfeld atom refinement",
+    "url": "https://www.crystallography.net/cod/1567346.html",
+    "year": "2022"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    153,
+    16
+  ],
+  "validation": "limited",
+  "z": 10.0
+}

@@ -1,0 +1,28 @@
+.permanganate-workbench input[type="range"] {
+  width: 100%;
+  min-width: 0;
+  margin-inline: 0;
+  accent-color: var(--chart-accent);
+}
+
+.permanganate-card {
+  display: grid;
+  min-width: 0;
+  gap: .55rem;
+  padding: .7rem;
+  border: 1px solid var(--chart-border);
+  border-radius: .45rem;
+  font-size: .88rem;
+}
+
+.permanganate-card button { justify-self: start; }
+.permanganate-workbench a { color: var(--chart-accent); }
+.permanganate-workbench details p { margin-block: .4rem; }
+
+.permanganate-boundary {
+  padding: .5rem .6rem;
+  border-left: 3px solid #a16f25;
+  background: #fff5dd;
+  color: #5b4017;
+  font-size: .88rem;
+}

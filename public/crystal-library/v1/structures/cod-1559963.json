@@ -1,0 +1,250 @@
+{
+  "aliases": [
+    "BaTiO₃",
+    "Barium titanate",
+    "BaTiO3"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Ba",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Ba",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ti",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Ti",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "O",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Ba",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Ba:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ba"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ti",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Ti:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ti"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "O:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "O:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "O:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "功能材料",
+  "cell": {
+    "a": 4.03542,
+    "alpha": 90.0,
+    "b": 4.03542,
+    "beta": 90.0,
+    "c": 4.03542,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        4.03542,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.03542,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        4.03542
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P m -3 m",
+    "spaceGroup": "P m -3 m",
+    "spaceGroupNumber": 221,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,-y,-z",
+      "-x,-y,z",
+      "x,y,-z",
+      "-x,y,-z",
+      "x,-y,z",
+      "x,-y,-z",
+      "-x,y,z",
+      "z,x,y",
+      "-z,-x,-y",
+      "z,-x,-y",
+      "-z,x,y",
+      "-z,-x,y",
+      "z,x,-y",
+      "-z,x,-y",
+      "z,-x,y",
+      "y,z,x",
+      "-y,-z,-x",
+      "-y,z,-x",
+      "y,-z,x",
+      "y,-z,-x",
+      "-y,z,x",
+      "-y,-z,x",
+      "y,z,-x",
+      "y,x,-z",
+      "-y,-x,z",
+      "-y,-x,-z",
+      "y,x,z",
+      "y,-x,z",
+      "-y,x,-z",
+      "-y,x,z",
+      "y,-x,-z",
+      "x,z,-y",
+      "-x,-z,y",
+      "-x,z,y",
+      "x,-z,-y",
+      "-x,-z,-y",
+      "x,z,y",
+      "x,-z,y",
+      "-x,z,-y",
+      "z,y,-x",
+      "-z,-y,x",
+      "z,-y,x",
+      "-z,y,-x",
+      "-z,y,x",
+      "z,-y,-x",
+      "-z,-y,-x",
+      "z,y,x"
+    ],
+    "unit": "angstrom",
+    "volume": 65.7152593538961
+  },
+  "conceptId": "crystal-barium-titanate",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": 100.0,
+    "temperatureK": 298.0
+  },
+  "connections": [],
+  "counts": {
+    "Ba": 1.0,
+    "O": 3.0,
+    "Ti": 1.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "BaTiO3",
+  "hydrate": "anhydrous",
+  "id": "cod-1559963",
+  "limits": [
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Barium titanate",
+  "nameZh": "BaTiO₃",
+  "originalComposition": "Ba O3 Ti",
+  "phase": "代表晶型 · P m -3 m",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Aimi, A.",
+      "Horiuchi, K.",
+      "Yamaguchi, Y.",
+      "Ito, S.",
+      "Fujimoto, K."
+    ],
+    "database": "COD",
+    "doi": "10.2109/jcersj2.20147",
+    "inputSha256": "b4277a7e141ebcf5420ef12787a2aecaf31301c5f3805cc05b73ae74c6b09a76",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "b4277a7e141ebcf5420ef12787a2aecaf31301c5f3805cc05b73ae74c6b09a76",
+    "rawSha256": "b4277a7e141ebcf5420ef12787a2aecaf31301c5f3805cc05b73ae74c6b09a76",
+    "recordId": "1559963",
+    "reportedZ": 1.0,
+    "revision": "260564",
+    "title": "\n Disordered off-center direction of Ti4+ in pseudo-cubic type BaTiO3\n prepared by mixed hydroxide process",
+    "url": "https://www.crystallography.net/cod/1559963.html",
+    "year": "2021"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    134
+  ],
+  "validation": "validated",
+  "z": 1.0
+}

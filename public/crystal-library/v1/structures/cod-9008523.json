@@ -1,0 +1,164 @@
+{
+  "aliases": [
+    "Zr 六方最密堆积",
+    "Zirconium",
+    "Zr"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Zr",
+      "fractional": [
+        0.33333,
+        0.66667,
+        0.25
+      ],
+      "id": "Zr",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Zr",
+      "fractional": [
+        0.33333,
+        0.66667,
+        0.25
+      ],
+      "id": "Zr:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Zr"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Zr",
+      "fractional": [
+        0.66667,
+        0.33334,
+        0.75
+      ],
+      "id": "Zr:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Zr"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "金属晶体",
+  "cell": {
+    "a": 3.232,
+    "alpha": 90.0,
+    "b": 3.232,
+    "beta": 90.0,
+    "c": 5.147,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        3.232,
+        -1.616,
+        0.0
+      ],
+      [
+        0.0,
+        2.798994105031,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.147
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 63/m m c",
+    "spaceGroup": "P 63/m m c",
+    "spaceGroupNumber": 194,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,-x+y,z+1/2",
+      "x,x-y,-z+1/2",
+      "-x+y,-x,-z+1/2",
+      "x-y,x,z+1/2",
+      "-y,-x,z",
+      "y,x,-z",
+      "y,-x+y,-z",
+      "-y,x-y,z",
+      "x-y,-y,z+1/2",
+      "-x+y,y,-z+1/2",
+      "x,y,-z+1/2",
+      "-x,-y,z+1/2",
+      "x,x-y,z",
+      "-x,-x+y,-z",
+      "x-y,x,-z",
+      "-x+y,-x,z",
+      "y,x,z+1/2",
+      "-y,-x,-z+1/2",
+      "-y,x-y,-z+1/2",
+      "y,-x+y,z+1/2",
+      "-x+y,y,z",
+      "x-y,-y,-z",
+      "-x,-y,-z"
+    ],
+    "unit": "angstrom",
+    "volume": 46.56155803258272
+  },
+  "conceptId": "crystal-zirconium",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Zr": 2.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "Zr",
+  "hydrate": "anhydrous",
+  "id": "cod-9008523",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Zirconium",
+  "nameZh": "Zr 六方最密堆积",
+  "originalComposition": "Zr",
+  "phase": "HCP · P 63/m m c",
+  "prototype": "HCP",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Wyckoff, R. W. G."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "baa5fb9efe0defe76f57d92e9e44f704f6362a92b4622bf37602ee35fca82afc",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "baa5fb9efe0defe76f57d92e9e44f704f6362a92b4622bf37602ee35fca82afc",
+    "rawSha256": "baa5fb9efe0defe76f57d92e9e44f704f6362a92b4622bf37602ee35fca82afc",
+    "recordId": "9008523",
+    "reportedZ": 2.0,
+    "revision": "291735",
+    "title": "\n Second edition. Interscience Publishers, New York, New York\n Hexagonal closest packed, hcp, structure",
+    "url": "https://www.crystallography.net/cod/9008523.html",
+    "year": "1963"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    206
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

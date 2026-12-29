@@ -1,0 +1,41 @@
+.ethanol-oxidation-comparison {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.ethanol-oxidation-comparison table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.9rem;
+}
+
+.ethanol-oxidation-comparison th,
+.ethanol-oxidation-comparison td {
+  border-bottom: 1px solid var(--mc-border, #405267);
+  padding: 0.4rem 0.3rem;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.ethanol-oxidation-comparison small {
+  display: block;
+  margin-top: 0.15rem;
+  font-weight: normal;
+}
+
+.ethanol-oxidation-lesson {
+  margin-top: 1rem;
+}
+
+.ethanol-oxidation-lesson label {
+  display: grid;
+  gap: 0.25rem;
+}
+
+@media (max-width: 760px) {
+  .ethanol-oxidation-comparison {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

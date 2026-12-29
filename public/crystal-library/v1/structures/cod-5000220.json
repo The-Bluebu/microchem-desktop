@@ -1,0 +1,238 @@
+{
+  "aliases": [
+    "Cr 体心立方",
+    "Chromium",
+    "Cr"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Cr1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Cr1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cr",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Cr1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cr1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "金属晶体",
+  "cell": {
+    "a": 2.8839,
+    "alpha": 90.0,
+    "b": 2.8839,
+    "beta": 90.0,
+    "c": 2.8839,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        2.8839,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        2.8839,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        2.8839
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "I m -3 m",
+    "spaceGroup": "I m -3 m",
+    "spaceGroupNumber": 229,
+    "symmetryOperations": [
+      "x,y,z",
+      "y,z,x",
+      "z,x,y",
+      "x,z,y",
+      "y,x,z",
+      "z,y,x",
+      "x,-y,-z",
+      "y,-z,-x",
+      "z,-x,-y",
+      "x,-z,-y",
+      "y,-x,-z",
+      "z,-y,-x",
+      "-x,y,-z",
+      "-y,z,-x",
+      "-z,x,-y",
+      "-x,z,-y",
+      "-y,x,-z",
+      "-z,y,-x",
+      "-x,-y,z",
+      "-y,-z,x",
+      "-z,-x,y",
+      "-x,-z,y",
+      "-y,-x,z",
+      "-z,-y,x",
+      "-x,-y,-z",
+      "-y,-z,-x",
+      "-z,-x,-y",
+      "-x,-z,-y",
+      "-y,-x,-z",
+      "-z,-y,-x",
+      "-x,y,z",
+      "-y,z,x",
+      "-z,x,y",
+      "-x,z,y",
+      "-y,x,z",
+      "-z,y,x",
+      "x,-y,z",
+      "y,-z,x",
+      "z,-x,y",
+      "x,-z,y",
+      "y,-x,z",
+      "z,-y,x",
+      "x,y,-z",
+      "y,z,-x",
+      "z,x,-y",
+      "x,z,-y",
+      "y,x,-z",
+      "z,y,-x",
+      "x+1/2,y+1/2,z+1/2",
+      "y+1/2,z+1/2,x+1/2",
+      "z+1/2,x+1/2,y+1/2",
+      "x+1/2,z+1/2,y+1/2",
+      "y+1/2,x+1/2,z+1/2",
+      "z+1/2,y+1/2,x+1/2",
+      "x+1/2,-y+1/2,-z+1/2",
+      "y+1/2,-z+1/2,-x+1/2",
+      "z+1/2,-x+1/2,-y+1/2",
+      "x+1/2,-z+1/2,-y+1/2",
+      "y+1/2,-x+1/2,-z+1/2",
+      "z+1/2,-y+1/2,-x+1/2",
+      "-x+1/2,y+1/2,-z+1/2",
+      "-y+1/2,z+1/2,-x+1/2",
+      "-z+1/2,x+1/2,-y+1/2",
+      "-x+1/2,z+1/2,-y+1/2",
+      "-y+1/2,x+1/2,-z+1/2",
+      "-z+1/2,y+1/2,-x+1/2",
+      "-x+1/2,-y+1/2,z+1/2",
+      "-y+1/2,-z+1/2,x+1/2",
+      "-z+1/2,-x+1/2,y+1/2",
+      "-x+1/2,-z+1/2,y+1/2",
+      "-y+1/2,-x+1/2,z+1/2",
+      "-z+1/2,-y+1/2,x+1/2",
+      "-x+1/2,-y+1/2,-z+1/2",
+      "-y+1/2,-z+1/2,-x+1/2",
+      "-z+1/2,-x+1/2,-y+1/2",
+      "-x+1/2,-z+1/2,-y+1/2",
+      "-y+1/2,-x+1/2,-z+1/2",
+      "-z+1/2,-y+1/2,-x+1/2",
+      "-x+1/2,y+1/2,z+1/2",
+      "-y+1/2,z+1/2,x+1/2",
+      "-z+1/2,x+1/2,y+1/2",
+      "-x+1/2,z+1/2,y+1/2",
+      "-y+1/2,x+1/2,z+1/2",
+      "-z+1/2,y+1/2,x+1/2",
+      "x+1/2,-y+1/2,z+1/2",
+      "y+1/2,-z+1/2,x+1/2",
+      "z+1/2,-x+1/2,y+1/2",
+      "x+1/2,-z+1/2,y+1/2",
+      "y+1/2,-x+1/2,z+1/2",
+      "z+1/2,-y+1/2,x+1/2",
+      "x+1/2,y+1/2,-z+1/2",
+      "y+1/2,z+1/2,-x+1/2",
+      "z+1/2,x+1/2,-y+1/2",
+      "x+1/2,z+1/2,-y+1/2",
+      "y+1/2,x+1/2,-z+1/2",
+      "z+1/2,y+1/2,-x+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 23.985047953719004
+  },
+  "conceptId": "crystal-chromium",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Cr": 2.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "Cr",
+  "hydrate": "anhydrous",
+  "id": "cod-5000220",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Chromium",
+  "nameZh": "Cr 体心立方",
+  "originalComposition": "Cr",
+  "phase": "BCC · I m -3 m",
+  "prototype": "BCC",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Swanson, H E",
+      "Gilfrich, N T",
+      "Ugrinic, G M"
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "7194aaf7b7fb3f4a5de954a66c3f553e095445701ad77f88e177ea3a40c0e573",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "7194aaf7b7fb3f4a5de954a66c3f553e095445701ad77f88e177ea3a40c0e573",
+    "rawSha256": "7194aaf7b7fb3f4a5de954a66c3f553e095445701ad77f88e177ea3a40c0e573",
+    "recordId": "5000220",
+    "reportedZ": 2.0,
+    "revision": "202022",
+    "title": "Standard X-ray diffraction powder patterns",
+    "url": "https://www.crystallography.net/cod/5000220.html",
+    "year": "1955"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    187
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

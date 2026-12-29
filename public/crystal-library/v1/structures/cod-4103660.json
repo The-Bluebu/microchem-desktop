@@ -1,0 +1,294 @@
+{
+  "aliases": [
+    "CaH₂",
+    "Calcium hydride",
+    "CaH2"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.26043,
+        0.25,
+        0.39014
+      ],
+      "id": "Ca1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.138,
+        0.25,
+        0.072
+      ],
+      "id": "H2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.029,
+        0.25,
+        0.672
+      ],
+      "id": "H1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.23957,
+        0.75,
+        0.89014
+      ],
+      "id": "Ca1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.26043,
+        0.25,
+        0.39014
+      ],
+      "id": "Ca1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.73957,
+        0.75,
+        0.60986
+      ],
+      "id": "Ca1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.76043,
+        0.25,
+        0.10986
+      ],
+      "id": "Ca1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.138,
+        0.25,
+        0.072
+      ],
+      "id": "H2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.362,
+        0.75,
+        0.572
+      ],
+      "id": "H2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.638,
+        0.25,
+        0.428
+      ],
+      "id": "H2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.862,
+        0.75,
+        0.928
+      ],
+      "id": "H2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.029,
+        0.25,
+        0.672
+      ],
+      "id": "H1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.471,
+        0.75,
+        0.172
+      ],
+      "id": "H1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.529,
+        0.25,
+        0.828
+      ],
+      "id": "H1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.971,
+        0.75,
+        0.328
+      ],
+      "id": "H1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "离子晶体",
+  "cell": {
+    "a": 5.9696,
+    "alpha": 90.0,
+    "b": 3.6022,
+    "beta": 90.0,
+    "c": 6.8336,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        5.9696,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.6022,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        6.8336
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P n m a",
+    "spaceGroup": "P n m a",
+    "spaceGroupNumber": 62,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x+1/2,-y,z+1/2",
+      "-x,y+1/2,-z",
+      "x+1/2,-y+1/2,-z+1/2",
+      "-x,-y,-z",
+      "x-1/2,y,-z-1/2",
+      "x,-y-1/2,z",
+      "-x-1/2,y-1/2,z-1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 146.94763730483197
+  },
+  "conceptId": "crystal-calcium-hydride",
+  "conditions": {
+    "cellTemperatureK": 150.0,
+    "pressureKPa": null,
+    "temperatureK": 150.0
+  },
+  "connections": [],
+  "counts": {
+    "Ca": 4.0,
+    "H": 8.0
+  },
+  "crystalSystem": "orthorhombic",
+  "formula": "CaH2",
+  "hydrate": "anhydrous",
+  "id": "cod-4103660",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Calcium hydride",
+  "nameZh": "CaH₂",
+  "originalComposition": "Ca H2",
+  "phase": "代表晶型 · P n m a",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "David A. Lang",
+      "Julia V. Zaikina",
+      "Derek D. Lovingood",
+      "Thomas E. Gedris",
+      "Susan E. Latturner"
+    ],
+    "database": "COD",
+    "doi": "10.1021/ja107436n",
+    "inputSha256": "cfe1585cfca8369a46e7e1d93e22389d16786a5d1b9dfe692c4536cae043169f",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "cfe1585cfca8369a46e7e1d93e22389d16786a5d1b9dfe692c4536cae043169f",
+    "rawSha256": "cfe1585cfca8369a46e7e1d93e22389d16786a5d1b9dfe692c4536cae043169f",
+    "recordId": "4103660",
+    "reportedZ": 4.0,
+    "revision": "301832",
+    "title": "\n Ca2LiC3H: A New Complex Carbide Hydride Phase Grown in Metal Flux",
+    "url": "https://www.crystallography.net/cod/4103660.html",
+    "year": "2010"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    70
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

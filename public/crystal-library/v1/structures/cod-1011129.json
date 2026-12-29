@@ -1,0 +1,202 @@
+{
+  "aliases": [
+    "NH₄Cl",
+    "Ammonium chloride",
+    "NH4Cl"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "N1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cl",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Cl1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "N1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "N1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cl",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Cl1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cl1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "离子晶体",
+  "cell": {
+    "a": 3.868,
+    "alpha": 90.0,
+    "b": 3.868,
+    "beta": 90.0,
+    "c": 3.868,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        3.868,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.868,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        3.868
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P m -3 m",
+    "spaceGroup": "P m -3 m",
+    "spaceGroupNumber": 221,
+    "symmetryOperations": [
+      "x,y,z",
+      "y,z,x",
+      "z,x,y",
+      "x,z,y",
+      "y,x,z",
+      "z,y,x",
+      "x,-y,-z",
+      "y,-z,-x",
+      "z,-x,-y",
+      "x,-z,-y",
+      "y,-x,-z",
+      "z,-y,-x",
+      "-x,y,-z",
+      "-y,z,-x",
+      "-z,x,-y",
+      "-x,z,-y",
+      "-y,x,-z",
+      "-z,y,-x",
+      "-x,-y,z",
+      "-y,-z,x",
+      "-z,-x,y",
+      "-x,-z,y",
+      "-y,-x,z",
+      "-z,-y,x",
+      "-x,-y,-z",
+      "-y,-z,-x",
+      "-z,-x,-y",
+      "-x,-z,-y",
+      "-y,-x,-z",
+      "-z,-y,-x",
+      "-x,y,z",
+      "-y,z,x",
+      "-z,x,y",
+      "-x,z,y",
+      "-y,x,z",
+      "-z,y,x",
+      "x,-y,z",
+      "y,-z,x",
+      "z,-x,y",
+      "x,-z,y",
+      "y,-x,z",
+      "z,-y,x",
+      "x,y,-z",
+      "y,z,-x",
+      "z,x,-y",
+      "x,z,-y",
+      "y,x,-z",
+      "z,y,-x"
+    ],
+    "unit": "angstrom",
+    "volume": 57.87078803199999
+  },
+  "conceptId": "crystal-ammonium-chloride",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Cl": 1.0,
+    "N": 1.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "NH4Cl",
+  "hydrate": "anhydrous",
+  "id": "cod-1011129",
+  "limits": [
+    "来源未完整给出氢位点；不补氢，关闭成键与氢键能力。",
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Ammonium chloride",
+  "nameZh": "NH₄Cl",
+  "originalComposition": "Cl H4 N",
+  "phase": "代表晶型 · P m -3 m",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Bartlett, G",
+      "Langmuir, I"
+    ],
+    "database": "COD",
+    "doi": "10.1021/ja01434a010",
+    "inputSha256": "a801c1a54562b08fd1144e01f44c8d7ce8a9cb5fa63ee4c2c6c90f35dccd2081",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "a801c1a54562b08fd1144e01f44c8d7ce8a9cb5fa63ee4c2c6c90f35dccd2081",
+    "rawSha256": "a801c1a54562b08fd1144e01f44c8d7ce8a9cb5fa63ee4c2c6c90f35dccd2081",
+    "recordId": "1011129",
+    "reportedZ": 1.0,
+    "revision": "301772",
+    "title": "\nThe crystal structure of the ammonium halides above and below the\ntransition temperature",
+    "url": "https://www.crystallography.net/cod/1011129.html",
+    "year": "1921"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    60
+  ],
+  "validation": "limited",
+  "z": 1.0
+}

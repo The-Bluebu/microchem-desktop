@@ -1,0 +1,770 @@
+{
+  "aliases": [
+    "CaSO₄·2H₂O 石膏",
+    "Gypsum",
+    "CaSO4·2H2O"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.5,
+        0.07854,
+        0.75
+      ],
+      "id": "CA1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.0,
+        0.0774,
+        0.75
+      ],
+      "id": "S2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0353,
+        0.13257,
+        0.5871
+      ],
+      "id": "O3",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2426,
+        0.02279,
+        0.9101
+      ],
+      "id": "O4",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6191,
+        0.18253,
+        0.0763
+      ],
+      "id": "O5",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.7512,
+        0.1602,
+        0.2578
+      ],
+      "id": "H6",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.5936,
+        0.24203,
+        0.0872
+      ],
+      "id": "H7",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.0,
+        0.42146,
+        0.25
+      ],
+      "id": "CA1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "CA1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.0,
+        0.57854,
+        0.75
+      ],
+      "id": "CA1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "CA1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.5,
+        0.07854,
+        0.75
+      ],
+      "id": "CA1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "CA1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.5,
+        0.92146,
+        0.25
+      ],
+      "id": "CA1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "CA1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.0,
+        0.0774,
+        0.75
+      ],
+      "id": "S2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "S2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.0,
+        0.9226,
+        0.25
+      ],
+      "id": "S2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "S2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.5,
+        0.4226,
+        0.25
+      ],
+      "id": "S2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "S2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.5,
+        0.5774,
+        0.75
+      ],
+      "id": "S2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "S2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0353,
+        0.13257,
+        0.5871
+      ],
+      "id": "O3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0353,
+        0.86743,
+        0.0871
+      ],
+      "id": "O3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4647,
+        0.36743,
+        0.4129
+      ],
+      "id": "O3:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4647,
+        0.63257,
+        0.9129
+      ],
+      "id": "O3:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5353,
+        0.36743,
+        0.0871
+      ],
+      "id": "O3:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5353,
+        0.63257,
+        0.5871
+      ],
+      "id": "O3:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9647,
+        0.13257,
+        0.9129
+      ],
+      "id": "O3:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9647,
+        0.86743,
+        0.4129
+      ],
+      "id": "O3:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2426,
+        0.02279,
+        0.9101
+      ],
+      "id": "O4:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2426,
+        0.97721,
+        0.4101
+      ],
+      "id": "O4:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2574,
+        0.47721,
+        0.0899
+      ],
+      "id": "O4:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2574,
+        0.52279,
+        0.5899
+      ],
+      "id": "O4:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7426,
+        0.47721,
+        0.4101
+      ],
+      "id": "O4:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7426,
+        0.52279,
+        0.9101
+      ],
+      "id": "O4:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7574,
+        0.02279,
+        0.5899
+      ],
+      "id": "O4:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7574,
+        0.97721,
+        0.0899
+      ],
+      "id": "O4:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1191,
+        0.31747,
+        0.5763
+      ],
+      "id": "O5:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1191,
+        0.68253,
+        0.0763
+      ],
+      "id": "O5:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3809,
+        0.18253,
+        0.4237
+      ],
+      "id": "O5:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3809,
+        0.81747,
+        0.9237
+      ],
+      "id": "O5:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6191,
+        0.18253,
+        0.0763
+      ],
+      "id": "O5:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6191,
+        0.81747,
+        0.5763
+      ],
+      "id": "O5:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8809,
+        0.31747,
+        0.9237
+      ],
+      "id": "O5:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8809,
+        0.68253,
+        0.4237
+      ],
+      "id": "O5:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.2488,
+        0.1602,
+        0.2422
+      ],
+      "id": "H6:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "H6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.2488,
+        0.8398,
+        0.7422
+      ],
+      "id": "H6:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "H6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.2512,
+        0.3398,
+        0.7578
+      ],
+      "id": "H6:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "H6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.2512,
+        0.6602,
+        0.2578
+      ],
+      "id": "H6:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "H6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.7488,
+        0.3398,
+        0.7422
+      ],
+      "id": "H6:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "H6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.7488,
+        0.6602,
+        0.2422
+      ],
+      "id": "H6:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "H6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.7512,
+        0.1602,
+        0.2578
+      ],
+      "id": "H6:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "H6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.7512,
+        0.8398,
+        0.7578
+      ],
+      "id": "H6:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "H6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.0936,
+        0.25797,
+        0.5872
+      ],
+      "id": "H7:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "H7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.0936,
+        0.74203,
+        0.0872
+      ],
+      "id": "H7:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "H7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.4064,
+        0.24203,
+        0.4128
+      ],
+      "id": "H7:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "H7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.4064,
+        0.75797,
+        0.9128
+      ],
+      "id": "H7:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "H7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.5936,
+        0.24203,
+        0.0872
+      ],
+      "id": "H7:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "H7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.5936,
+        0.75797,
+        0.5872
+      ],
+      "id": "H7:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "H7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.9064,
+        0.25797,
+        0.9128
+      ],
+      "id": "H7:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "H7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.9064,
+        0.74203,
+        0.4128
+      ],
+      "id": "H7:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "H7"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "无机盐与水合物",
+  "cell": {
+    "a": 6.28689,
+    "alpha": 90.0,
+    "b": 15.2131,
+    "beta": 127.4304,
+    "c": 6.52996,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        6.28689,
+        0.0,
+        -3.968891761912
+      ],
+      [
+        0.0,
+        15.2131,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.185390610535
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "C 1 2/c 1",
+    "spaceGroup": "C 1 2/c 1",
+    "spaceGroupNumber": 15,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,y,-z+1/2",
+      "-x,-y,-z",
+      "x,-y,z+1/2",
+      "x+1/2,y+1/2,z",
+      "-x+1/2,y+1/2,-z+1/2",
+      "-x+1/2,-y+1/2,-z",
+      "x+1/2,-y+1/2,z+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 495.94676144999727
+  },
+  "conceptId": "crystal-gypsum",
+  "conditions": {
+    "cellTemperatureK": 300.0,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Ca": 4.0,
+    "H": 16.0,
+    "O": 24.0,
+    "S": 4.0
+  },
+  "crystalSystem": "monoclinic",
+  "formula": "CaSO4·2H2O",
+  "hydrate": "二水合物",
+  "id": "cod-2300258",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Gypsum",
+  "nameZh": "CaSO₄·2H₂O 石膏",
+  "originalComposition": "Ca H4 O6 S",
+  "phase": "二水合物 · C 1 2/c 1",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Henry, Paul F.",
+      "Weller, Mark T.",
+      "Wilson, Chick C."
+    ],
+    "database": "COD",
+    "doi": "10.1107/S0021889809043210",
+    "inputSha256": "7974b03dd8eecddb694edab459a1e808ee4b5f8515b78cd42410cd98c8528b3b",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "7974b03dd8eecddb694edab459a1e808ee4b5f8515b78cd42410cd98c8528b3b",
+    "rawSha256": "7974b03dd8eecddb694edab459a1e808ee4b5f8515b78cd42410cd98c8528b3b",
+    "recordId": "2300258",
+    "reportedZ": 4.0,
+    "revision": "176809",
+    "title": "\n Neutron powder diffraction in materials with incoherent scattering: an\n illustration of Rietveld refinement quality from nondeuterated gypsum",
+    "url": "https://www.crystallography.net/cod/2300258.html",
+    "year": "2009"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    172
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

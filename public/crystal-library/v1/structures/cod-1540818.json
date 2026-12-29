@@ -1,0 +1,464 @@
+{
+  "aliases": [
+    "CaC₂",
+    "Calcium carbide",
+    "CaC2"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.187,
+        0.126,
+        0.192
+      ],
+      "id": "C2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.375,
+        0.141,
+        0.717
+      ],
+      "id": "Ca1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.875,
+        0.109,
+        0.783
+      ],
+      "id": "Ca2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.066,
+        0.124,
+        0.317
+      ],
+      "id": "C1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.59,
+        0.16,
+        0.317
+      ],
+      "id": "C4",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.66,
+        0.09,
+        0.192
+      ],
+      "id": "C3",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.187,
+        0.126,
+        0.192
+      ],
+      "id": "C2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.313,
+        0.374,
+        0.808
+      ],
+      "id": "C2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.687,
+        0.626,
+        0.192
+      ],
+      "id": "C2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.813,
+        0.874,
+        0.808
+      ],
+      "id": "C2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.125,
+        0.359,
+        0.283
+      ],
+      "id": "Ca1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.375,
+        0.141,
+        0.717
+      ],
+      "id": "Ca1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.625,
+        0.859,
+        0.283
+      ],
+      "id": "Ca1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.875,
+        0.641,
+        0.717
+      ],
+      "id": "Ca1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.125,
+        0.891,
+        0.217
+      ],
+      "id": "Ca2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.375,
+        0.609,
+        0.783
+      ],
+      "id": "Ca2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.625,
+        0.391,
+        0.217
+      ],
+      "id": "Ca2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.875,
+        0.109,
+        0.783
+      ],
+      "id": "Ca2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.066,
+        0.124,
+        0.317
+      ],
+      "id": "C1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.434,
+        0.376,
+        0.683
+      ],
+      "id": "C1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.566,
+        0.624,
+        0.317
+      ],
+      "id": "C1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.934,
+        0.876,
+        0.683
+      ],
+      "id": "C1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.09,
+        0.66,
+        0.317
+      ],
+      "id": "C4:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.41,
+        0.84,
+        0.683
+      ],
+      "id": "C4:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.59,
+        0.16,
+        0.317
+      ],
+      "id": "C4:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "C4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.91,
+        0.34,
+        0.683
+      ],
+      "id": "C4:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "C4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.16,
+        0.59,
+        0.192
+      ],
+      "id": "C3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.34,
+        0.91,
+        0.808
+      ],
+      "id": "C3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.66,
+        0.09,
+        0.192
+      ],
+      "id": "C3:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.84,
+        0.41,
+        0.808
+      ],
+      "id": "C3:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "离子晶体",
+  "cell": {
+    "a": 8.42,
+    "alpha": 93.4,
+    "b": 11.84,
+    "beta": 92.5,
+    "c": 3.94,
+    "convention": "source-setting",
+    "gamma": 89.9,
+    "matrix": [
+      [
+        8.42,
+        0.020664687852,
+        -0.171860386219
+      ],
+      [
+        0.0,
+        11.839981966653,
+        -0.233367514521
+      ],
+      [
+        0.0,
+        0.0,
+        3.929326101358
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "C -1",
+    "spaceGroup": "C -1",
+    "spaceGroupNumber": 2,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,-y,-z",
+      "x+1/2,y+1/2,z",
+      "-x+1/2,-y+1/2,-z"
+    ],
+    "unit": "angstrom",
+    "volume": 391.724924525545
+  },
+  "conceptId": "crystal-calcium-carbide",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "C": 16.0,
+    "Ca": 8.0
+  },
+  "crystalSystem": "triclinic",
+  "formula": "CaC2",
+  "hydrate": "anhydrous",
+  "id": "cod-1540818",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Calcium carbide",
+  "nameZh": "CaC₂",
+  "originalComposition": "C2 Ca",
+  "phase": "代表晶型 · C -1",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Vannerberg, N."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "cf1ae4f152e84c0300607171e362373a68a75a59c840dca0864636e1ad8bdc64",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "cf1ae4f152e84c0300607171e362373a68a75a59c840dca0864636e1ad8bdc64",
+    "rawSha256": "cf1ae4f152e84c0300607171e362373a68a75a59c840dca0864636e1ad8bdc64",
+    "recordId": "1540818",
+    "reportedZ": 8.0,
+    "revision": "176429",
+    "title": "\n The crystal structure of calcium carbide II and IV",
+    "url": "https://www.crystallography.net/cod/1540818.html",
+    "year": "1962"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    67
+  ],
+  "validation": "validated",
+  "z": 8.0
+}

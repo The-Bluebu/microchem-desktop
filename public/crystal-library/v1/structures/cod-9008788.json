@@ -1,0 +1,200 @@
+{
+  "aliases": [
+    "CsBr",
+    "Cesium bromide",
+    "CsBr"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Cs",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Cs",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Br",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Br",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Cs",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Cs:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cs"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Br",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Br:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Br"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "离子晶体",
+  "cell": {
+    "a": 4.286,
+    "alpha": 90.0,
+    "b": 4.286,
+    "beta": 90.0,
+    "c": 4.286,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        4.286,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.286,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        4.286
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P m -3 m",
+    "spaceGroup": "P m -3 m",
+    "spaceGroupNumber": 221,
+    "symmetryOperations": [
+      "x,y,z",
+      "z,-x,y",
+      "-y,z,-x",
+      "x,-y,z",
+      "-z,x,-y",
+      "y,-z,x",
+      "-x,y,-z",
+      "x,-z,-y",
+      "-z,y,x",
+      "y,-x,-z",
+      "-x,z,y",
+      "z,-y,-x",
+      "-y,x,z",
+      "x,z,y",
+      "-z,-y,-x",
+      "y,x,z",
+      "-x,-z,-y",
+      "z,y,x",
+      "-y,-x,-z",
+      "z,x,-y",
+      "-y,-z,x",
+      "x,y,-z",
+      "-z,-x,y",
+      "y,z,-x",
+      "-x,-y,z",
+      "-z,x,y",
+      "y,-z,-x",
+      "-x,y,z",
+      "z,-x,-y",
+      "-y,z,x",
+      "x,-y,-z",
+      "-x,z,-y",
+      "z,-y,x",
+      "-y,x,-z",
+      "x,-z,y",
+      "-z,y,-x",
+      "y,-x,z",
+      "-x,-z,y",
+      "z,y,-x",
+      "-y,-x,z",
+      "x,z,-y",
+      "-z,-y,x",
+      "y,x,-z",
+      "-z,-x,-y",
+      "y,z,x",
+      "-x,-y,-z",
+      "z,x,y",
+      "-y,-z,-x"
+    ],
+    "unit": "angstrom",
+    "volume": 78.73294565599998
+  },
+  "conceptId": "crystal-cesium-bromide",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Br": 1.0,
+    "Cs": 1.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "CsBr",
+  "hydrate": "anhydrous",
+  "id": "cod-9008788",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Cesium bromide",
+  "nameZh": "CsBr",
+  "originalComposition": "Br Cs",
+  "phase": "CsCl型 · P m -3 m",
+  "prototype": "CsCl型",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Wyckoff, R. W. G."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "a7a350ebe165854c7de603f4cebafea6cb846f1be2f2a5c97bc1099aa5a1e5fe",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "a7a350ebe165854c7de603f4cebafea6cb846f1be2f2a5c97bc1099aa5a1e5fe",
+    "rawSha256": "a7a350ebe165854c7de603f4cebafea6cb846f1be2f2a5c97bc1099aa5a1e5fe",
+    "recordId": "9008788",
+    "reportedZ": 1.0,
+    "revision": "301881",
+    "title": "\n Second edition. Interscience Publishers, New York, New York\n Note: CsCl structure, cesium chloride structure",
+    "url": "https://www.crystallography.net/cod/9008788.html",
+    "year": "1963"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    54
+  ],
+  "validation": "validated",
+  "z": 1.0
+}

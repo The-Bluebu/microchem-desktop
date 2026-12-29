@@ -1,0 +1,109 @@
+{
+  "aliases": [
+    "体心立方（BCC）",
+    "Body-centered cubic",
+    "A"
+  ],
+  "asymmetricUnit": [],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "A",
+      "fractional": [
+        0,
+        0,
+        0
+      ],
+      "id": "a:0",
+      "occupancy": 1,
+      "sourceSiteId": "a:0"
+    },
+    {
+      "disorderGroup": null,
+      "element": "A",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "a:1",
+      "occupancy": 1,
+      "sourceSiteId": "a:1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "抽象母结构",
+  "cell": {
+    "a": 1,
+    "alpha": 90,
+    "b": 1,
+    "beta": 90,
+    "c": 1,
+    "convention": "conventional",
+    "gamma": 90,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "origin": "explicit ideal basis",
+    "setting": "I m -3 m",
+    "spaceGroup": "I m -3 m",
+    "spaceGroupNumber": 229,
+    "symmetryOperations": [],
+    "unit": "normalized",
+    "volume": 1.0
+  },
+  "conceptId": "crystal-body-centered-cubic",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "A": 2
+  },
+  "crystalSystem": "cubic",
+  "formula": "A",
+  "hydrate": "unknown",
+  "id": "ideal-bcc",
+  "limits": [
+    "归一化理想母结构，A 为抽象粒子；不是实验材料。"
+  ],
+  "nameEn": "Body-centered cubic",
+  "nameZh": "体心立方（BCC）",
+  "originalComposition": "A",
+  "phase": "BCC",
+  "prototype": "BCC",
+  "schemaVersion": "1.0.0",
+  "source": null,
+  "sourceKind": "ideal",
+  "sourceNumbers": [
+    27
+  ],
+  "validation": "ideal",
+  "z": null
+}

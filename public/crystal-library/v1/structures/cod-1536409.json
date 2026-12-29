@@ -1,0 +1,245 @@
+{
+  "aliases": [
+    "SiO₂ 石英",
+    "Silicon dioxide quartz",
+    "SiO2",
+    "SiO₂ 石英"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.395,
+        0.315,
+        0.7666
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.438,
+        0.0,
+        0.6667
+      ],
+      "id": "Si1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.08,
+        0.685,
+        0.566733333
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.315,
+        0.395,
+        0.2334
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.395,
+        0.315,
+        0.7666
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.605,
+        0.92,
+        0.900066667
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.685,
+        0.08,
+        0.433266667
+      ],
+      "id": "O1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.92,
+        0.605,
+        0.099933333
+      ],
+      "id": "O1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.0,
+        0.438,
+        0.333366667
+      ],
+      "id": "Si1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.438,
+        0.0,
+        0.6667
+      ],
+      "id": "Si1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Si",
+      "fractional": [
+        0.562,
+        0.562,
+        3.3333e-05
+      ],
+      "id": "Si1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Si1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 4.5404,
+    "alpha": 90.0,
+    "b": 4.5404,
+    "beta": 90.0,
+    "c": 5.1761,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        4.5404,
+        -2.2702,
+        0.0
+      ],
+      [
+        0.0,
+        3.932101743343,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.1761
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 32 2 1",
+    "spaceGroup": "P 32 2 1",
+    "spaceGroupNumber": 154,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y,x-y,z+2/3",
+      "-x+y,-x,z+1/3",
+      "y,x,-z",
+      "-x,-x+y,-z+2/3",
+      "x-y,-y,-z+1/3"
+    ],
+    "unit": "angstrom",
+    "volume": 92.4105425058087
+  },
+  "conceptId": "crystal-silicon-dioxide-quartz",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "O": 6.0,
+    "Si": 3.0
+  },
+  "crystalSystem": "trigonal",
+  "formula": "SiO2",
+  "hydrate": "anhydrous",
+  "id": "cod-1536409",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Silicon dioxide quartz",
+  "nameZh": "SiO₂ 石英",
+  "originalComposition": "O2 Si",
+  "phase": "α-石英 · P 32 2 1",
+  "prototype": "α-石英",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Di Pompinio, A.",
+      "Continenza, A."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "ca46afd553ced23259de10e01780d7fdafe591c71ea8479aa9ef3f3cae7b29cf",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "2c606ef4c99e88a2f82419d3a0433742bcaf9d635bd71bd800c0d5b9f1f865f5",
+    "rawSha256": "2c606ef4c99e88a2f82419d3a0433742bcaf9d635bd71bd800c0d5b9f1f865f5",
+    "recordId": "1536409",
+    "reportedZ": 3.0,
+    "revision": "176429",
+    "title": "\r\n Structural properties of alpha-quartz under high pressure and\r\n amorphization effects",
+    "url": "https://www.crystallography.net/cod/1536409.html",
+    "year": "1993"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    77,
+    11
+  ],
+  "validation": "validated",
+  "z": 3.0
+}

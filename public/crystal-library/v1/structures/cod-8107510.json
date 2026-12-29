@@ -1,0 +1,459 @@
+{
+  "aliases": [
+    "BaSO₄",
+    "Barium sulfate barite",
+    "BaSO4"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Ba",
+      "fractional": [
+        0.18452,
+        0.25,
+        0.65843
+      ],
+      "id": "Ba1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.0625,
+        0.25,
+        0.19095
+      ],
+      "id": "S1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.08056,
+        0.0301,
+        0.3111
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1824,
+        0.25,
+        0.0501
+      ],
+      "id": "O2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.412,
+        0.25,
+        0.3927
+      ],
+      "id": "O3",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Ba",
+      "fractional": [
+        0.18452,
+        0.25,
+        0.65843
+      ],
+      "id": "Ba1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ba1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ba",
+      "fractional": [
+        0.31548,
+        0.75,
+        0.15843
+      ],
+      "id": "Ba1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ba1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ba",
+      "fractional": [
+        0.68452,
+        0.25,
+        0.84157
+      ],
+      "id": "Ba1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ba1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ba",
+      "fractional": [
+        0.81548,
+        0.75,
+        0.34157
+      ],
+      "id": "Ba1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ba1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.0625,
+        0.25,
+        0.19095
+      ],
+      "id": "S1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.4375,
+        0.75,
+        0.69095
+      ],
+      "id": "S1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.5625,
+        0.25,
+        0.30905
+      ],
+      "id": "S1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.9375,
+        0.75,
+        0.80905
+      ],
+      "id": "S1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.08056,
+        0.0301,
+        0.3111
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.08056,
+        0.4699,
+        0.3111
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.41944,
+        0.5301,
+        0.8111
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.41944,
+        0.9699,
+        0.8111
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.58056,
+        0.0301,
+        0.1889
+      ],
+      "id": "O1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.58056,
+        0.4699,
+        0.1889
+      ],
+      "id": "O1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.91944,
+        0.5301,
+        0.6889
+      ],
+      "id": "O1:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.91944,
+        0.9699,
+        0.6889
+      ],
+      "id": "O1:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1824,
+        0.25,
+        0.0501
+      ],
+      "id": "O2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3176,
+        0.75,
+        0.5501
+      ],
+      "id": "O2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6824,
+        0.25,
+        0.4499
+      ],
+      "id": "O2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8176,
+        0.75,
+        0.9499
+      ],
+      "id": "O2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.088,
+        0.75,
+        0.8927
+      ],
+      "id": "O3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.412,
+        0.25,
+        0.3927
+      ],
+      "id": "O3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.588,
+        0.75,
+        0.6073
+      ],
+      "id": "O3:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.912,
+        0.25,
+        0.1073
+      ],
+      "id": "O3:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "离子晶体",
+  "cell": {
+    "a": 8.8806,
+    "alpha": 90.0,
+    "b": 5.4539,
+    "beta": 90.0,
+    "c": 7.157,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        8.8806,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.4539,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        7.157
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P n m a",
+    "spaceGroup": "P n m a",
+    "spaceGroupNumber": 62,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x+1/2,-y,z+1/2",
+      "-x,y+1/2,-z",
+      "x+1/2,-y+1/2,-z+1/2",
+      "-x,-y,-z",
+      "x+1/2,y,-z+1/2",
+      "x,-y+1/2,z",
+      "-x+1/2,y+1/2,z+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 346.64145336138
+  },
+  "conceptId": "crystal-barium-sulfate-barite",
+  "conditions": {
+    "cellTemperatureK": 293.0,
+    "pressureKPa": null,
+    "temperatureK": 293.0
+  },
+  "connections": [],
+  "counts": {
+    "Ba": 4.0,
+    "O": 16.0,
+    "S": 4.0
+  },
+  "crystalSystem": "orthorhombic",
+  "formula": "BaSO4",
+  "hydrate": "anhydrous",
+  "id": "cod-8107510",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Barium sulfate barite",
+  "nameZh": "BaSO₄",
+  "originalComposition": "Ba O4 S",
+  "phase": "重晶石 · P n m a",
+  "prototype": "重晶石",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Paulsen, Christian",
+      "Gal\\'ea-Clolus, Val\\'erie",
+      "P\\\"ottgen, Rainer"
+    ],
+    "database": "COD",
+    "doi": "10.1515/ncrs-2023-0117",
+    "inputSha256": "9d20e28df29a265e21ddf7cac8e3b8e1563c6c14bba75192b3420e19298b14f3",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "9d20e28df29a265e21ddf7cac8e3b8e1563c6c14bba75192b3420e19298b14f3",
+    "rawSha256": "9d20e28df29a265e21ddf7cac8e3b8e1563c6c14bba75192b3420e19298b14f3",
+    "recordId": "8107510",
+    "reportedZ": 4.0,
+    "revision": "286399",
+    "title": "\n Crystal structure of baryte from Mine du Pradet (France)",
+    "url": "https://www.crystallography.net/cod/8107510.html",
+    "year": "2023"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    65
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

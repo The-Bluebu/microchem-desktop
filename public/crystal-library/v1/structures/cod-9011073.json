@@ -1,0 +1,3115 @@
+{
+  "aliases": [
+    "C₆₀ 富勒烯",
+    "Buckminsterfullerene",
+    "C60"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.052,
+        0.0,
+        0.249
+      ],
+      "id": "C1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.105,
+        0.085,
+        0.22
+      ],
+      "id": "C2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.185,
+        0.052,
+        0.165
+      ],
+      "id": "C3",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.249,
+        0.052
+      ],
+      "id": "C1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.249,
+        0.948
+      ],
+      "id": "C1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.251,
+        0.448
+      ],
+      "id": "C1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.251,
+        0.552
+      ],
+      "id": "C1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.749,
+        0.448
+      ],
+      "id": "C1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.749,
+        0.552
+      ],
+      "id": "C1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.751,
+        0.052
+      ],
+      "id": "C1:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0,
+        0.751,
+        0.948
+      ],
+      "id": "C1:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.052,
+        0.0,
+        0.249
+      ],
+      "id": "C1:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.052,
+        0.0,
+        0.751
+      ],
+      "id": "C1:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.052,
+        0.5,
+        0.251
+      ],
+      "id": "C1:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.052,
+        0.5,
+        0.749
+      ],
+      "id": "C1:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.249,
+        0.052,
+        0.0
+      ],
+      "id": "C1:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.249,
+        0.448,
+        0.5
+      ],
+      "id": "C1:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.249,
+        0.552,
+        0.5
+      ],
+      "id": "C1:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.249,
+        0.948,
+        0.0
+      ],
+      "id": "C1:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.251,
+        0.052,
+        0.5
+      ],
+      "id": "C1:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.251,
+        0.448,
+        0.0
+      ],
+      "id": "C1:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.251,
+        0.552,
+        0.0
+      ],
+      "id": "C1:18",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.251,
+        0.948,
+        0.5
+      ],
+      "id": "C1:19",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.448,
+        0.0,
+        0.251
+      ],
+      "id": "C1:20",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.448,
+        0.0,
+        0.749
+      ],
+      "id": "C1:21",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.448,
+        0.5,
+        0.249
+      ],
+      "id": "C1:22",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.448,
+        0.5,
+        0.751
+      ],
+      "id": "C1:23",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.5,
+        0.249,
+        0.448
+      ],
+      "id": "C1:24",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.5,
+        0.249,
+        0.552
+      ],
+      "id": "C1:25",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.5,
+        0.251,
+        0.052
+      ],
+      "id": "C1:26",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.5,
+        0.251,
+        0.948
+      ],
+      "id": "C1:27",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.5,
+        0.749,
+        0.052
+      ],
+      "id": "C1:28",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.5,
+        0.749,
+        0.948
+      ],
+      "id": "C1:29",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.5,
+        0.751,
+        0.448
+      ],
+      "id": "C1:30",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.5,
+        0.751,
+        0.552
+      ],
+      "id": "C1:31",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.552,
+        0.0,
+        0.251
+      ],
+      "id": "C1:32",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.552,
+        0.0,
+        0.749
+      ],
+      "id": "C1:33",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.552,
+        0.5,
+        0.249
+      ],
+      "id": "C1:34",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.552,
+        0.5,
+        0.751
+      ],
+      "id": "C1:35",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.749,
+        0.052,
+        0.5
+      ],
+      "id": "C1:36",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.749,
+        0.448,
+        0.0
+      ],
+      "id": "C1:37",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.749,
+        0.552,
+        0.0
+      ],
+      "id": "C1:38",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.749,
+        0.948,
+        0.5
+      ],
+      "id": "C1:39",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.751,
+        0.052,
+        0.0
+      ],
+      "id": "C1:40",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.751,
+        0.448,
+        0.5
+      ],
+      "id": "C1:41",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.751,
+        0.552,
+        0.5
+      ],
+      "id": "C1:42",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.751,
+        0.948,
+        0.0
+      ],
+      "id": "C1:43",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.948,
+        0.0,
+        0.249
+      ],
+      "id": "C1:44",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.948,
+        0.0,
+        0.751
+      ],
+      "id": "C1:45",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.948,
+        0.5,
+        0.251
+      ],
+      "id": "C1:46",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.948,
+        0.5,
+        0.749
+      ],
+      "id": "C1:47",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.085,
+        0.22,
+        0.105
+      ],
+      "id": "C2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.085,
+        0.22,
+        0.895
+      ],
+      "id": "C2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.085,
+        0.28,
+        0.395
+      ],
+      "id": "C2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.085,
+        0.28,
+        0.605
+      ],
+      "id": "C2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.085,
+        0.72,
+        0.395
+      ],
+      "id": "C2:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.085,
+        0.72,
+        0.605
+      ],
+      "id": "C2:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.085,
+        0.78,
+        0.105
+      ],
+      "id": "C2:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.085,
+        0.78,
+        0.895
+      ],
+      "id": "C2:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.105,
+        0.085,
+        0.22
+      ],
+      "id": "C2:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.105,
+        0.085,
+        0.78
+      ],
+      "id": "C2:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.105,
+        0.415,
+        0.28
+      ],
+      "id": "C2:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.105,
+        0.415,
+        0.72
+      ],
+      "id": "C2:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.105,
+        0.585,
+        0.28
+      ],
+      "id": "C2:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.105,
+        0.585,
+        0.72
+      ],
+      "id": "C2:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.105,
+        0.915,
+        0.22
+      ],
+      "id": "C2:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.105,
+        0.915,
+        0.78
+      ],
+      "id": "C2:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.22,
+        0.105,
+        0.085
+      ],
+      "id": "C2:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.22,
+        0.105,
+        0.915
+      ],
+      "id": "C2:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.22,
+        0.395,
+        0.415
+      ],
+      "id": "C2:18",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.22,
+        0.395,
+        0.585
+      ],
+      "id": "C2:19",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.22,
+        0.605,
+        0.415
+      ],
+      "id": "C2:20",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.22,
+        0.605,
+        0.585
+      ],
+      "id": "C2:21",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.22,
+        0.895,
+        0.085
+      ],
+      "id": "C2:22",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.22,
+        0.895,
+        0.915
+      ],
+      "id": "C2:23",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.28,
+        0.105,
+        0.415
+      ],
+      "id": "C2:24",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.28,
+        0.105,
+        0.585
+      ],
+      "id": "C2:25",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.28,
+        0.395,
+        0.085
+      ],
+      "id": "C2:26",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.28,
+        0.395,
+        0.915
+      ],
+      "id": "C2:27",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.28,
+        0.605,
+        0.085
+      ],
+      "id": "C2:28",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.28,
+        0.605,
+        0.915
+      ],
+      "id": "C2:29",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.28,
+        0.895,
+        0.415
+      ],
+      "id": "C2:30",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.28,
+        0.895,
+        0.585
+      ],
+      "id": "C2:31",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.395,
+        0.085,
+        0.28
+      ],
+      "id": "C2:32",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.395,
+        0.085,
+        0.72
+      ],
+      "id": "C2:33",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.395,
+        0.415,
+        0.22
+      ],
+      "id": "C2:34",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.395,
+        0.415,
+        0.78
+      ],
+      "id": "C2:35",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.395,
+        0.585,
+        0.22
+      ],
+      "id": "C2:36",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.395,
+        0.585,
+        0.78
+      ],
+      "id": "C2:37",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.395,
+        0.915,
+        0.28
+      ],
+      "id": "C2:38",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.395,
+        0.915,
+        0.72
+      ],
+      "id": "C2:39",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.415,
+        0.22,
+        0.395
+      ],
+      "id": "C2:40",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.415,
+        0.22,
+        0.605
+      ],
+      "id": "C2:41",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.415,
+        0.28,
+        0.105
+      ],
+      "id": "C2:42",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.415,
+        0.28,
+        0.895
+      ],
+      "id": "C2:43",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.415,
+        0.72,
+        0.105
+      ],
+      "id": "C2:44",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.415,
+        0.72,
+        0.895
+      ],
+      "id": "C2:45",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.415,
+        0.78,
+        0.395
+      ],
+      "id": "C2:46",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.415,
+        0.78,
+        0.605
+      ],
+      "id": "C2:47",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.585,
+        0.22,
+        0.395
+      ],
+      "id": "C2:48",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.585,
+        0.22,
+        0.605
+      ],
+      "id": "C2:49",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.585,
+        0.28,
+        0.105
+      ],
+      "id": "C2:50",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.585,
+        0.28,
+        0.895
+      ],
+      "id": "C2:51",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.585,
+        0.72,
+        0.105
+      ],
+      "id": "C2:52",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.585,
+        0.72,
+        0.895
+      ],
+      "id": "C2:53",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.585,
+        0.78,
+        0.395
+      ],
+      "id": "C2:54",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.585,
+        0.78,
+        0.605
+      ],
+      "id": "C2:55",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.605,
+        0.085,
+        0.28
+      ],
+      "id": "C2:56",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.605,
+        0.085,
+        0.72
+      ],
+      "id": "C2:57",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.605,
+        0.415,
+        0.22
+      ],
+      "id": "C2:58",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.605,
+        0.415,
+        0.78
+      ],
+      "id": "C2:59",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.605,
+        0.585,
+        0.22
+      ],
+      "id": "C2:60",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.605,
+        0.585,
+        0.78
+      ],
+      "id": "C2:61",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.605,
+        0.915,
+        0.28
+      ],
+      "id": "C2:62",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.605,
+        0.915,
+        0.72
+      ],
+      "id": "C2:63",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.72,
+        0.105,
+        0.415
+      ],
+      "id": "C2:64",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.72,
+        0.105,
+        0.585
+      ],
+      "id": "C2:65",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.72,
+        0.395,
+        0.085
+      ],
+      "id": "C2:66",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.72,
+        0.395,
+        0.915
+      ],
+      "id": "C2:67",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.72,
+        0.605,
+        0.085
+      ],
+      "id": "C2:68",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.72,
+        0.605,
+        0.915
+      ],
+      "id": "C2:69",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.72,
+        0.895,
+        0.415
+      ],
+      "id": "C2:70",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.72,
+        0.895,
+        0.585
+      ],
+      "id": "C2:71",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.78,
+        0.105,
+        0.085
+      ],
+      "id": "C2:72",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.78,
+        0.105,
+        0.915
+      ],
+      "id": "C2:73",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.78,
+        0.395,
+        0.415
+      ],
+      "id": "C2:74",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.78,
+        0.395,
+        0.585
+      ],
+      "id": "C2:75",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.78,
+        0.605,
+        0.415
+      ],
+      "id": "C2:76",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.78,
+        0.605,
+        0.585
+      ],
+      "id": "C2:77",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.78,
+        0.895,
+        0.085
+      ],
+      "id": "C2:78",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.78,
+        0.895,
+        0.915
+      ],
+      "id": "C2:79",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.895,
+        0.085,
+        0.22
+      ],
+      "id": "C2:80",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.895,
+        0.085,
+        0.78
+      ],
+      "id": "C2:81",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.895,
+        0.415,
+        0.28
+      ],
+      "id": "C2:82",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.895,
+        0.415,
+        0.72
+      ],
+      "id": "C2:83",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.895,
+        0.585,
+        0.28
+      ],
+      "id": "C2:84",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.895,
+        0.585,
+        0.72
+      ],
+      "id": "C2:85",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.895,
+        0.915,
+        0.22
+      ],
+      "id": "C2:86",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.895,
+        0.915,
+        0.78
+      ],
+      "id": "C2:87",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.915,
+        0.22,
+        0.105
+      ],
+      "id": "C2:88",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.915,
+        0.22,
+        0.895
+      ],
+      "id": "C2:89",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.915,
+        0.28,
+        0.395
+      ],
+      "id": "C2:90",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.915,
+        0.28,
+        0.605
+      ],
+      "id": "C2:91",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.915,
+        0.72,
+        0.395
+      ],
+      "id": "C2:92",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.915,
+        0.72,
+        0.605
+      ],
+      "id": "C2:93",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.915,
+        0.78,
+        0.105
+      ],
+      "id": "C2:94",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.915,
+        0.78,
+        0.895
+      ],
+      "id": "C2:95",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.052,
+        0.165,
+        0.185
+      ],
+      "id": "C3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.052,
+        0.165,
+        0.815
+      ],
+      "id": "C3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.052,
+        0.335,
+        0.315
+      ],
+      "id": "C3:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.052,
+        0.335,
+        0.685
+      ],
+      "id": "C3:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.052,
+        0.665,
+        0.315
+      ],
+      "id": "C3:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.052,
+        0.665,
+        0.685
+      ],
+      "id": "C3:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.052,
+        0.835,
+        0.185
+      ],
+      "id": "C3:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.052,
+        0.835,
+        0.815
+      ],
+      "id": "C3:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.165,
+        0.185,
+        0.052
+      ],
+      "id": "C3:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.165,
+        0.185,
+        0.948
+      ],
+      "id": "C3:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.165,
+        0.315,
+        0.448
+      ],
+      "id": "C3:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.165,
+        0.315,
+        0.552
+      ],
+      "id": "C3:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.165,
+        0.685,
+        0.448
+      ],
+      "id": "C3:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.165,
+        0.685,
+        0.552
+      ],
+      "id": "C3:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.165,
+        0.815,
+        0.052
+      ],
+      "id": "C3:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.165,
+        0.815,
+        0.948
+      ],
+      "id": "C3:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.185,
+        0.052,
+        0.165
+      ],
+      "id": "C3:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.185,
+        0.052,
+        0.835
+      ],
+      "id": "C3:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.185,
+        0.448,
+        0.335
+      ],
+      "id": "C3:18",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.185,
+        0.448,
+        0.665
+      ],
+      "id": "C3:19",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.185,
+        0.552,
+        0.335
+      ],
+      "id": "C3:20",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.185,
+        0.552,
+        0.665
+      ],
+      "id": "C3:21",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.185,
+        0.948,
+        0.165
+      ],
+      "id": "C3:22",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.185,
+        0.948,
+        0.835
+      ],
+      "id": "C3:23",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.315,
+        0.052,
+        0.335
+      ],
+      "id": "C3:24",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.315,
+        0.052,
+        0.665
+      ],
+      "id": "C3:25",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.315,
+        0.448,
+        0.165
+      ],
+      "id": "C3:26",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.315,
+        0.448,
+        0.835
+      ],
+      "id": "C3:27",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.315,
+        0.552,
+        0.165
+      ],
+      "id": "C3:28",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.315,
+        0.552,
+        0.835
+      ],
+      "id": "C3:29",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.315,
+        0.948,
+        0.335
+      ],
+      "id": "C3:30",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.315,
+        0.948,
+        0.665
+      ],
+      "id": "C3:31",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.335,
+        0.185,
+        0.448
+      ],
+      "id": "C3:32",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.335,
+        0.185,
+        0.552
+      ],
+      "id": "C3:33",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.335,
+        0.315,
+        0.052
+      ],
+      "id": "C3:34",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.335,
+        0.315,
+        0.948
+      ],
+      "id": "C3:35",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.335,
+        0.685,
+        0.052
+      ],
+      "id": "C3:36",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.335,
+        0.685,
+        0.948
+      ],
+      "id": "C3:37",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.335,
+        0.815,
+        0.448
+      ],
+      "id": "C3:38",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.335,
+        0.815,
+        0.552
+      ],
+      "id": "C3:39",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.448,
+        0.165,
+        0.315
+      ],
+      "id": "C3:40",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.448,
+        0.165,
+        0.685
+      ],
+      "id": "C3:41",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.448,
+        0.335,
+        0.185
+      ],
+      "id": "C3:42",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.448,
+        0.335,
+        0.815
+      ],
+      "id": "C3:43",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.448,
+        0.665,
+        0.185
+      ],
+      "id": "C3:44",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.448,
+        0.665,
+        0.815
+      ],
+      "id": "C3:45",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.448,
+        0.835,
+        0.315
+      ],
+      "id": "C3:46",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.448,
+        0.835,
+        0.685
+      ],
+      "id": "C3:47",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.552,
+        0.165,
+        0.315
+      ],
+      "id": "C3:48",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.552,
+        0.165,
+        0.685
+      ],
+      "id": "C3:49",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.552,
+        0.335,
+        0.185
+      ],
+      "id": "C3:50",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.552,
+        0.335,
+        0.815
+      ],
+      "id": "C3:51",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.552,
+        0.665,
+        0.185
+      ],
+      "id": "C3:52",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.552,
+        0.665,
+        0.815
+      ],
+      "id": "C3:53",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.552,
+        0.835,
+        0.315
+      ],
+      "id": "C3:54",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.552,
+        0.835,
+        0.685
+      ],
+      "id": "C3:55",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.665,
+        0.185,
+        0.448
+      ],
+      "id": "C3:56",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.665,
+        0.185,
+        0.552
+      ],
+      "id": "C3:57",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.665,
+        0.315,
+        0.052
+      ],
+      "id": "C3:58",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.665,
+        0.315,
+        0.948
+      ],
+      "id": "C3:59",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.665,
+        0.685,
+        0.052
+      ],
+      "id": "C3:60",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.665,
+        0.685,
+        0.948
+      ],
+      "id": "C3:61",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.665,
+        0.815,
+        0.448
+      ],
+      "id": "C3:62",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.665,
+        0.815,
+        0.552
+      ],
+      "id": "C3:63",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.685,
+        0.052,
+        0.335
+      ],
+      "id": "C3:64",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.685,
+        0.052,
+        0.665
+      ],
+      "id": "C3:65",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.685,
+        0.448,
+        0.165
+      ],
+      "id": "C3:66",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.685,
+        0.448,
+        0.835
+      ],
+      "id": "C3:67",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.685,
+        0.552,
+        0.165
+      ],
+      "id": "C3:68",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.685,
+        0.552,
+        0.835
+      ],
+      "id": "C3:69",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.685,
+        0.948,
+        0.335
+      ],
+      "id": "C3:70",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.685,
+        0.948,
+        0.665
+      ],
+      "id": "C3:71",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.815,
+        0.052,
+        0.165
+      ],
+      "id": "C3:72",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.815,
+        0.052,
+        0.835
+      ],
+      "id": "C3:73",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.815,
+        0.448,
+        0.335
+      ],
+      "id": "C3:74",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.815,
+        0.448,
+        0.665
+      ],
+      "id": "C3:75",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.815,
+        0.552,
+        0.335
+      ],
+      "id": "C3:76",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.815,
+        0.552,
+        0.665
+      ],
+      "id": "C3:77",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.815,
+        0.948,
+        0.165
+      ],
+      "id": "C3:78",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.815,
+        0.948,
+        0.835
+      ],
+      "id": "C3:79",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.835,
+        0.185,
+        0.052
+      ],
+      "id": "C3:80",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.835,
+        0.185,
+        0.948
+      ],
+      "id": "C3:81",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.835,
+        0.315,
+        0.448
+      ],
+      "id": "C3:82",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.835,
+        0.315,
+        0.552
+      ],
+      "id": "C3:83",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.835,
+        0.685,
+        0.448
+      ],
+      "id": "C3:84",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.835,
+        0.685,
+        0.552
+      ],
+      "id": "C3:85",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.835,
+        0.815,
+        0.052
+      ],
+      "id": "C3:86",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.835,
+        0.815,
+        0.948
+      ],
+      "id": "C3:87",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.948,
+        0.165,
+        0.185
+      ],
+      "id": "C3:88",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.948,
+        0.165,
+        0.815
+      ],
+      "id": "C3:89",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.948,
+        0.335,
+        0.315
+      ],
+      "id": "C3:90",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.948,
+        0.335,
+        0.685
+      ],
+      "id": "C3:91",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.948,
+        0.665,
+        0.315
+      ],
+      "id": "C3:92",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.948,
+        0.665,
+        0.685
+      ],
+      "id": "C3:93",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.948,
+        0.835,
+        0.185
+      ],
+      "id": "C3:94",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.948,
+        0.835,
+        0.815
+      ],
+      "id": "C3:95",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "分子晶体",
+  "cell": {
+    "a": 14.26,
+    "alpha": 90.0,
+    "b": 14.26,
+    "beta": 90.0,
+    "c": 14.26,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        14.26,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        14.26,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        14.26
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "F m -3",
+    "spaceGroup": "F m -3",
+    "spaceGroupNumber": 202,
+    "symmetryOperations": [
+      "x,y,z",
+      "x,y+1/2,z+1/2",
+      "x+1/2,y,z+1/2",
+      "x+1/2,y+1/2,z",
+      "z,x,-y",
+      "z,x+1/2,-y+1/2",
+      "z+1/2,x,-y+1/2",
+      "z+1/2,x+1/2,-y",
+      "z,-x,y",
+      "z,-x+1/2,y+1/2",
+      "z+1/2,-x,y+1/2",
+      "z+1/2,-x+1/2,y",
+      "-z,x,y",
+      "-z,x+1/2,y+1/2",
+      "-z+1/2,x,y+1/2",
+      "-z+1/2,x+1/2,y",
+      "-z,-x,-y",
+      "-z,-x+1/2,-y+1/2",
+      "-z+1/2,-x,-y+1/2",
+      "-z+1/2,-x+1/2,-y",
+      "y,-z,-x",
+      "y,-z+1/2,-x+1/2",
+      "y+1/2,-z,-x+1/2",
+      "y+1/2,-z+1/2,-x",
+      "-y,-z,x",
+      "-y,-z+1/2,x+1/2",
+      "-y+1/2,-z,x+1/2",
+      "-y+1/2,-z+1/2,x",
+      "-y,z,-x",
+      "-y,z+1/2,-x+1/2",
+      "-y+1/2,z,-x+1/2",
+      "-y+1/2,z+1/2,-x",
+      "y,z,x",
+      "y,z+1/2,x+1/2",
+      "y+1/2,z,x+1/2",
+      "y+1/2,z+1/2,x",
+      "x,-y,z",
+      "x,-y+1/2,z+1/2",
+      "x+1/2,-y,z+1/2",
+      "x+1/2,-y+1/2,z",
+      "-x,y,z",
+      "-x,y+1/2,z+1/2",
+      "-x+1/2,y,z+1/2",
+      "-x+1/2,y+1/2,z",
+      "x,y,-z",
+      "x,y+1/2,-z+1/2",
+      "x+1/2,y,-z+1/2",
+      "x+1/2,y+1/2,-z",
+      "-x,-y,-z",
+      "-x,-y+1/2,-z+1/2",
+      "-x+1/2,-y,-z+1/2",
+      "-x+1/2,-y+1/2,-z",
+      "-z,-x,y",
+      "-z,-x+1/2,y+1/2",
+      "-z+1/2,-x,y+1/2",
+      "-z+1/2,-x+1/2,y",
+      "-z,x,-y",
+      "-z,x+1/2,-y+1/2",
+      "-z+1/2,x,-y+1/2",
+      "-z+1/2,x+1/2,-y",
+      "z,-x,-y",
+      "z,-x+1/2,-y+1/2",
+      "z+1/2,-x,-y+1/2",
+      "z+1/2,-x+1/2,-y",
+      "z,x,y",
+      "z,x+1/2,y+1/2",
+      "z+1/2,x,y+1/2",
+      "z+1/2,x+1/2,y",
+      "-y,z,x",
+      "-y,z+1/2,x+1/2",
+      "-y+1/2,z,x+1/2",
+      "-y+1/2,z+1/2,x",
+      "y,z,-x",
+      "y,z+1/2,-x+1/2",
+      "y+1/2,z,-x+1/2",
+      "y+1/2,z+1/2,-x",
+      "y,-z,x",
+      "y,-z+1/2,x+1/2",
+      "y+1/2,-z,x+1/2",
+      "y+1/2,-z+1/2,x",
+      "-y,-z,-x",
+      "-y,-z+1/2,-x+1/2",
+      "-y+1/2,-z,-x+1/2",
+      "-y+1/2,-z+1/2,-x",
+      "-x,y,-z",
+      "-x,y+1/2,-z+1/2",
+      "-x+1/2,y,-z+1/2",
+      "-x+1/2,y+1/2,-z",
+      "x,-y,-z",
+      "x,-y+1/2,-z+1/2",
+      "x+1/2,-y,-z+1/2",
+      "x+1/2,-y+1/2,-z",
+      "-x,-y,z",
+      "-x,-y+1/2,z+1/2",
+      "-x+1/2,-y,z+1/2",
+      "-x+1/2,-y+1/2,z"
+    ],
+    "unit": "angstrom",
+    "volume": 2899.7367759999997
+  },
+  "conceptId": "crystal-buckminsterfullerene",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": 296.0
+  },
+  "connections": [],
+  "counts": {
+    "C": 240.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "C60",
+  "hydrate": "anhydrous",
+  "id": "cod-9011073",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+    "展示原始三维晶体排列；分子分组尚未验证。"
+  ],
+  "nameEn": "Buckminsterfullerene",
+  "nameZh": "C₆₀ 富勒烯",
+  "originalComposition": "C60",
+  "phase": "C60 · F m -3",
+  "prototype": "C60",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Dorset, D. L.",
+      "McCourt, M. P."
+    ],
+    "database": "COD",
+    "doi": "10.1107/S0108767393012607",
+    "inputSha256": "d63c97d2d57cbd06b67e18e03a98ceacd88e8f8b58f8f703bd80781617583be3",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "d63c97d2d57cbd06b67e18e03a98ceacd88e8f8b58f8f703bd80781617583be3",
+    "rawSha256": "d63c97d2d57cbd06b67e18e03a98ceacd88e8f8b58f8f703bd80781617583be3",
+    "recordId": "9011073",
+    "reportedZ": 4.0,
+    "revision": "291792",
+    "title": "\n Disorder and the molecular packing of C60 buckminsterfullerene:\n a direct electron-crystallographic analysis\n Sample: room T",
+    "url": "https://www.crystallography.net/cod/9011073.html",
+    "year": "1994"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    157
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

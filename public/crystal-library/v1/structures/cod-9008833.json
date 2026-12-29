@@ -1,0 +1,320 @@
+{
+  "aliases": [
+    "BAs 砷化硼",
+    "Boron arsenide",
+    "BAs"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "B",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "B",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "As",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "As",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "B",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "B:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "B"
+    },
+    {
+      "disorderGroup": null,
+      "element": "B",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "B:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "B"
+    },
+    {
+      "disorderGroup": null,
+      "element": "B",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "B:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "B"
+    },
+    {
+      "disorderGroup": null,
+      "element": "B",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "B:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "B"
+    },
+    {
+      "disorderGroup": null,
+      "element": "As",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "As:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "As"
+    },
+    {
+      "disorderGroup": null,
+      "element": "As",
+      "fractional": [
+        0.25,
+        0.75,
+        0.75
+      ],
+      "id": "As:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "As"
+    },
+    {
+      "disorderGroup": null,
+      "element": "As",
+      "fractional": [
+        0.75,
+        0.25,
+        0.75
+      ],
+      "id": "As:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "As"
+    },
+    {
+      "disorderGroup": null,
+      "element": "As",
+      "fractional": [
+        0.75,
+        0.75,
+        0.25
+      ],
+      "id": "As:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "As"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 4.777,
+    "alpha": 90.0,
+    "b": 4.777,
+    "beta": 90.0,
+    "c": 4.777,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        4.777,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.777,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        4.777
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "F -4 3 m",
+    "spaceGroup": "F -4 3 m",
+    "spaceGroupNumber": 216,
+    "symmetryOperations": [
+      "x,y,z",
+      "x,y+1/2,z+1/2",
+      "x+1/2,y,z+1/2",
+      "x+1/2,y+1/2,z",
+      "-z,x,-y",
+      "-z,x+1/2,-y+1/2",
+      "-z+1/2,x,-y+1/2",
+      "-z+1/2,x+1/2,-y",
+      "-y,z,-x",
+      "-y,z+1/2,-x+1/2",
+      "-y+1/2,z,-x+1/2",
+      "-y+1/2,z+1/2,-x",
+      "-x,y,-z",
+      "-x,y+1/2,-z+1/2",
+      "-x+1/2,y,-z+1/2",
+      "-x+1/2,y+1/2,-z",
+      "x,-z,-y",
+      "x,-z+1/2,-y+1/2",
+      "x+1/2,-z,-y+1/2",
+      "x+1/2,-z+1/2,-y",
+      "z,-y,-x",
+      "z,-y+1/2,-x+1/2",
+      "z+1/2,-y,-x+1/2",
+      "z+1/2,-y+1/2,-x",
+      "y,-x,-z",
+      "y,-x+1/2,-z+1/2",
+      "y+1/2,-x,-z+1/2",
+      "y+1/2,-x+1/2,-z",
+      "x,z,y",
+      "x,z+1/2,y+1/2",
+      "x+1/2,z,y+1/2",
+      "x+1/2,z+1/2,y",
+      "z,y,x",
+      "z,y+1/2,x+1/2",
+      "z+1/2,y,x+1/2",
+      "z+1/2,y+1/2,x",
+      "y,x,z",
+      "y,x+1/2,z+1/2",
+      "y+1/2,x,z+1/2",
+      "y+1/2,x+1/2,z",
+      "-z,-x,y",
+      "-z,-x+1/2,y+1/2",
+      "-z+1/2,-x,y+1/2",
+      "-z+1/2,-x+1/2,y",
+      "-y,-z,x",
+      "-y,-z+1/2,x+1/2",
+      "-y+1/2,-z,x+1/2",
+      "-y+1/2,-z+1/2,x",
+      "-x,-y,z",
+      "-x,-y+1/2,z+1/2",
+      "-x+1/2,-y,z+1/2",
+      "-x+1/2,-y+1/2,z",
+      "z,-x,-y",
+      "z,-x+1/2,-y+1/2",
+      "z+1/2,-x,-y+1/2",
+      "z+1/2,-x+1/2,-y",
+      "y,-z,-x",
+      "y,-z+1/2,-x+1/2",
+      "y+1/2,-z,-x+1/2",
+      "y+1/2,-z+1/2,-x",
+      "x,-y,-z",
+      "x,-y+1/2,-z+1/2",
+      "x+1/2,-y,-z+1/2",
+      "x+1/2,-y+1/2,-z",
+      "-x,z,-y",
+      "-x,z+1/2,-y+1/2",
+      "-x+1/2,z,-y+1/2",
+      "-x+1/2,z+1/2,-y",
+      "-z,y,-x",
+      "-z,y+1/2,-x+1/2",
+      "-z+1/2,y,-x+1/2",
+      "-z+1/2,y+1/2,-x",
+      "-y,x,-z",
+      "-y,x+1/2,-z+1/2",
+      "-y+1/2,x,-z+1/2",
+      "-y+1/2,x+1/2,-z",
+      "-x,-z,y",
+      "-x,-z+1/2,y+1/2",
+      "-x+1/2,-z,y+1/2",
+      "-x+1/2,-z+1/2,y",
+      "-z,-y,x",
+      "-z,-y+1/2,x+1/2",
+      "-z+1/2,-y,x+1/2",
+      "-z+1/2,-y+1/2,x",
+      "-y,-x,z",
+      "-y,-x+1/2,z+1/2",
+      "-y+1/2,-x,z+1/2",
+      "-y+1/2,-x+1/2,z",
+      "z,x,y",
+      "z,x+1/2,y+1/2",
+      "z+1/2,x,y+1/2",
+      "z+1/2,x+1/2,y",
+      "y,z,x",
+      "y,z+1/2,x+1/2",
+      "y+1/2,z,x+1/2",
+      "y+1/2,z+1/2,x"
+    ],
+    "unit": "angstrom",
+    "volume": 109.00984543300001
+  },
+  "conceptId": "crystal-boron-arsenide",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "As": 4.0,
+    "B": 4.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "BAs",
+  "hydrate": "anhydrous",
+  "id": "cod-9008833",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Boron arsenide",
+  "nameZh": "BAs 砷化硼",
+  "originalComposition": "As B",
+  "phase": "闪锌矿型 · F -4 3 m",
+  "prototype": "闪锌矿型",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Wyckoff, R. W. G."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "478efdc7b153ef1c13481c9f2ccf590c9b018f050c18b88bf4f774bc83d3a260",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "478efdc7b153ef1c13481c9f2ccf590c9b018f050c18b88bf4f774bc83d3a260",
+    "rawSha256": "478efdc7b153ef1c13481c9f2ccf590c9b018f050c18b88bf4f774bc83d3a260",
+    "recordId": "9008833",
+    "reportedZ": 4.0,
+    "revision": "291735",
+    "title": "\n Second edition. Interscience Publishers, New York, New York\n Note: ZnS structure, sphalerite structure",
+    "url": "https://www.crystallography.net/cod/9008833.html",
+    "year": "1963"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    85
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

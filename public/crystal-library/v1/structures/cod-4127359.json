@@ -1,0 +1,400 @@
+{
+  "aliases": [
+    "CsPbI₃",
+    "Cesium lead iodide",
+    "CsPbI3"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Pb",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Pb1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cs",
+      "fractional": [
+        0.43839,
+        0.25,
+        0.02006
+      ],
+      "id": "Cs1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.50303,
+        0.25,
+        0.56458
+      ],
+      "id": "I1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.19871,
+        0.03272,
+        0.30445
+      ],
+      "id": "I2",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Pb",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Pb1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Pb1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Pb",
+      "fractional": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "id": "Pb1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Pb1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Pb",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "Pb1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Pb1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Pb",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Pb1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Pb1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cs",
+      "fractional": [
+        0.06161,
+        0.75,
+        0.52006
+      ],
+      "id": "Cs1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cs1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cs",
+      "fractional": [
+        0.43839,
+        0.25,
+        0.02006
+      ],
+      "id": "Cs1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cs1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cs",
+      "fractional": [
+        0.56161,
+        0.75,
+        0.97994
+      ],
+      "id": "Cs1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cs1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cs",
+      "fractional": [
+        0.93839,
+        0.25,
+        0.47994
+      ],
+      "id": "Cs1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cs1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.00303,
+        0.25,
+        0.93542
+      ],
+      "id": "I1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "I1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.49697,
+        0.75,
+        0.43542
+      ],
+      "id": "I1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "I1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.50303,
+        0.25,
+        0.56458
+      ],
+      "id": "I1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "I1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.99697,
+        0.75,
+        0.06458
+      ],
+      "id": "I1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "I1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.19871,
+        0.03272,
+        0.30445
+      ],
+      "id": "I2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "I2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.19871,
+        0.46728,
+        0.30445
+      ],
+      "id": "I2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "I2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.30129,
+        0.53272,
+        0.80445
+      ],
+      "id": "I2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "I2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.30129,
+        0.96728,
+        0.80445
+      ],
+      "id": "I2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "I2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.69871,
+        0.03272,
+        0.19555
+      ],
+      "id": "I2:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "I2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.69871,
+        0.46728,
+        0.19555
+      ],
+      "id": "I2:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "I2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.80129,
+        0.53272,
+        0.69555
+      ],
+      "id": "I2:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "I2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.80129,
+        0.96728,
+        0.69555
+      ],
+      "id": "I2:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "I2"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "功能材料",
+  "cell": {
+    "a": 8.8637,
+    "alpha": 90.0,
+    "b": 12.4838,
+    "beta": 90.0,
+    "c": 8.5783,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        8.8637,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        12.4838,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        8.5783
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P n m a",
+    "spaceGroup": "P n m a",
+    "spaceGroupNumber": 62,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x+1/2,-y,z+1/2",
+      "x+1/2,-y+1/2,-z+1/2",
+      "-x,y+1/2,-z",
+      "-x,-y,-z",
+      "x-1/2,y,-z-1/2",
+      "-x-1/2,y-1/2,z-1/2",
+      "x,-y-1/2,z"
+    ],
+    "unit": "angstrom",
+    "volume": 949.2116966360979
+  },
+  "conceptId": "crystal-cesium-lead-iodide",
+  "conditions": {
+    "cellTemperatureK": 295.0,
+    "pressureKPa": null,
+    "temperatureK": 295.03
+  },
+  "connections": [],
+  "counts": {
+    "Cs": 4.0,
+    "I": 12.0,
+    "Pb": 4.0
+  },
+  "crystalSystem": "orthorhombic",
+  "formula": "CsPbI3",
+  "hydrate": "anhydrous",
+  "id": "cod-4127359",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Cesium lead iodide",
+  "nameZh": "CsPbI₃",
+  "originalComposition": "Cs I3 Pb",
+  "phase": "代表晶型 · P n m a",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Straus, Daniel B.",
+      "Guo, Shu",
+      "Cava, Robert J."
+    ],
+    "database": "COD",
+    "doi": "10.1021/jacs.9b06055",
+    "inputSha256": "0ec2de3f792278f3228ad30712767941951ac3cbd26971c79a8da0a584ceb1d8",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "0ec2de3f792278f3228ad30712767941951ac3cbd26971c79a8da0a584ceb1d8",
+    "rawSha256": "0ec2de3f792278f3228ad30712767941951ac3cbd26971c79a8da0a584ceb1d8",
+    "recordId": "4127359",
+    "reportedZ": 4.0,
+    "revision": "220641",
+    "title": "\n Kinetically Stable Single Crystals of Perovskite-Phase CsPbI<sub>3</sub>.",
+    "url": "https://www.crystallography.net/cod/4127359.html",
+    "year": "2019"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    150
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

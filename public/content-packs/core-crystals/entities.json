@@ -1,0 +1,5235 @@
+[
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-1000041",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1000041",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Sodium chloride",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1000041"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "02d4f4fa315f7b97147256118acc7f9f20190d7246c3ea7209cfb8bd5d6e1fed",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:09Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1000041",
+        "sourceRevision": "130149",
+        "sourceUrl": "https://www.crystallography.net/cod/1000041.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1000041.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-1000049",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1000049",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。含部分占位，展示时保留占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Potassium sulfate - high-temperature phase",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 5 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1000049"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "4f1c66c781c3f6792db860cc783d1499c5ef11ff979c2f05609424e549d2ba2f",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:10Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1000049",
+        "sourceRevision": "130149",
+        "sourceUrl": "https://www.crystallography.net/cod/1000049.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1000049.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-1000050",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1000050",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Potassium chloride",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1000050"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "f142fccc5c2a56e0975c86c1640e4d9e8f9e205c273c745c867cb48ccb6ef760",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:11Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1000050",
+        "sourceRevision": "301771",
+        "sourceUrl": "https://www.crystallography.net/cod/1000050.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1000050.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-1010046",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "Br",
+      "K"
+    ],
+    "formula": "KBr",
+    "id": "cod-1010046",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-potassium-bromide；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Potassium bromide",
+    "nameZh": "KBr · 岩盐型 · F m -3 m",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1010046"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "ff6514d9a23b72d4955c5c14b5676263a24d0eb6361d1de6892dd892649b52b9",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:12Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1010046",
+        "sourceRevision": "259054",
+        "sourceUrl": "https://www.crystallography.net/cod/1010046.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1010046.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "KBr",
+      "Potassium bromide"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "molecular-crystals",
+    "conceptKey": "cod-1010060",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。；展示原始三维晶体排列；分子分组尚未验证。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "C",
+      "O"
+    ],
+    "formula": "CO2",
+    "id": "cod-1010060",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-carbon-dioxide-dry-ice；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "展示原始三维晶体排列；分子分组尚未验证。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Carbon dioxide dry ice",
+    "nameZh": "干冰晶体 · 分子晶体 · P a -3",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1010060"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "ba088f699edb1e843992624965f154343fb7e4631eef389e4225db4463ea84ac",
+        "redistributable": true,
+        "retrievedAt": "2026-09-08T16:29:08Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1010060",
+        "sourceRevision": "1010060",
+        "sourceUrl": "https://www.crystallography.net/cod/1010060.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1010060.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "CO2",
+      "CO₂ 干冰",
+      "Carbon dioxide dry ice"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "molecular-crystals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "materials-semiconductors",
+    "conceptKey": "cod-1010146",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "In",
+      "P"
+    ],
+    "formula": "InP",
+    "id": "cod-1010146",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-indium-phosphide；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Indium phosphide",
+    "nameZh": "InP 磷化铟 · 闪锌矿型 · F -4 3 m",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1010146"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "dae92a9da8c000121f86e0f5c0f133d39f65cb94ccfb005410f2c213532afb42",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:14Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1010146",
+        "sourceRevision": "130149",
+        "sourceUrl": "https://www.crystallography.net/cod/1010146.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1010146.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "InP",
+      "InP 磷化铟",
+      "Indium phosphide"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "materials-semiconductors"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "materials-semiconductors",
+    "conceptKey": "cod-1010168",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "Ga",
+      "N"
+    ],
+    "formula": "GaN",
+    "id": "cod-1010168",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-gallium-nitride；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Gallium nitride",
+    "nameZh": "GaN 氮化镓 · 纤锌矿型 · P 63 m c",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1010168"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "1bd71296851eeddb53ea8c743c0fcd9e96802883d343c5591465a7cde2c48935",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:16Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1010168",
+        "sourceRevision": "130149",
+        "sourceUrl": "https://www.crystallography.net/cod/1010168.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1010168.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "GaN",
+      "GaN 氮化镓",
+      "Gallium nitride"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "materials-semiconductors"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-1010326",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1010326",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Lithium chloride",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1010326"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "4df95098ce2d59476288c23c4d093e3cad3379f7f5c96b14df8cd0b323974580",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:16Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1010326",
+        "sourceRevision": "301772",
+        "sourceUrl": "https://www.crystallography.net/cod/1010326.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1010326.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "carbonates-silicates",
+    "conceptKey": "cod-1010329",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1010329",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Dialuminium silicate oxide",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 16 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1010329"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "789dc1e7916b108a88eba3a8e268cd65fc61203a737b38bf05c3c9f259fc602a",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:17Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1010329",
+        "sourceRevision": "130149",
+        "sourceUrl": "https://www.crystallography.net/cod/1010329.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1010329.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "carbonates-silicates"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "molecular-crystals",
+    "conceptKey": "cod-1010439",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1010439",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "COD crystal 1010439",
+    "nameZh": "冰晶体",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 1 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1010439"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "d92c5da27c1ef2a201a5d7d02d283244e68095ff4af506c706a587f24bafbdac",
+        "redistributable": true,
+        "retrievedAt": "2026-09-08T16:30:28Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1010439",
+        "sourceRevision": "1010439",
+        "sourceUrl": "https://www.crystallography.net/cod/1010439.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1010439.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "molecular-crystals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "molecular-crystals",
+    "conceptKey": "cod-1010492",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1010492",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Carbon dioxide",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1010492"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "5070281364531f690ccb3fae50c9df3db097bbfdf56c324008ab8c55b55eaef9",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:25Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1010492",
+        "sourceRevision": "301772",
+        "sourceUrl": "https://www.crystallography.net/cod/1010492.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1010492.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "molecular-crystals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "materials-semiconductors",
+    "conceptKey": "cod-1010514",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "Al",
+      "N"
+    ],
+    "formula": "AlN",
+    "id": "cod-1010514",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-aluminium-nitride；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Aluminium nitride",
+    "nameZh": "AlN 氮化铝 · 纤锌矿型 · P 63 m c",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1010514"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "a4cec0678d420974724d83e6e9e3b5fc841a343c45b6b7b83902432081972d8a",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:26Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1010514",
+        "sourceRevision": "130149",
+        "sourceUrl": "https://www.crystallography.net/cod/1010514.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1010514.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "AlN",
+      "AlN 氮化铝",
+      "Aluminium nitride"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "materials-semiconductors"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-1010522",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1010522",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Sodium sulfate - III",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 5 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1010522"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "e3635d2689214eb3affd0f176791892db6a3604a9cb749e604b605dbf2e1a2cb",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:28Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1010522",
+        "sourceRevision": "303120",
+        "sourceUrl": "https://www.crystallography.net/cod/1010522.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1010522.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "oxides-sulfides-minerals",
+    "conceptKey": "cod-1010914",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "Al",
+      "O"
+    ],
+    "formula": "Al2O3",
+    "id": "cod-1010914",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-aluminium-oxide-corundum；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Aluminium oxide corundum",
+    "nameZh": "Al₂O₃ 刚玉 · 刚玉 · R -3 c:R",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1010914"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "7af0671408329a1b4c3d8a1b5ffd99fd17e29ada95b16857499d53e175eeb310",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:29Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1010914",
+        "sourceRevision": "282053",
+        "sourceUrl": "https://www.crystallography.net/cod/1010914.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1010914.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "Al2O3",
+      "Aluminium oxide corundum",
+      "Al₂O₃ 刚玉"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "oxides-sulfides-minerals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-1010990",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "F",
+      "Li"
+    ],
+    "formula": "LiF",
+    "id": "cod-1010990",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-lithium-fluoride-griceite；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Lithium fluoride griceite",
+    "nameZh": "LiF · 岩盐型 · F m -3 m",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1010990"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "ef91a3ae5bdb8c3e42b9bb598339eb7e1609bccda0e63568e6737535bd7d24ae",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:37Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1010990",
+        "sourceRevision": "301772",
+        "sourceUrl": "https://www.crystallography.net/cod/1010990.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1010990.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "LiF",
+      "Lithium fluoride griceite"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "materials-semiconductors",
+    "conceptKey": "cod-1010995",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "C",
+      "Si"
+    ],
+    "formula": "SiC",
+    "id": "cod-1010995",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-silicon-carbide-moissanite-3c；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Silicon carbide moissanite 3C",
+    "nameZh": "3C-SiC · 3C · F -4 3 m",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1010995"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "e78734a1f0880a23fc0bc7ffe72c760934b4c961d54cac2a9874591f9268486e",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:38Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1010995",
+        "sourceRevision": "278158",
+        "sourceUrl": "https://www.crystallography.net/cod/1010995.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1010995.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "3C-SiC",
+      "SiC",
+      "Silicon carbide moissanite 3C"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "materials-semiconductors"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "materials-semiconductors",
+    "conceptKey": "cod-1011031",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1011031",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Moissanite 3C",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1011031"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "bc014503557b7fd03b7e662b988fb2cf79be4d324f073d6d51d4cfbd8de5daf6",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:39Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1011031",
+        "sourceRevision": "278158",
+        "sourceUrl": "https://www.crystallography.net/cod/1011031.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1011031.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "materials-semiconductors"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "materials-semiconductors",
+    "conceptKey": "cod-1011053",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1011053",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Moissanite 6H",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 6 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1011053"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "19daaf99cb9617aee2c6f868d965650fde05ae32431d541acfa78de84dc8b148",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:40Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1011053",
+        "sourceRevision": "278158",
+        "sourceUrl": "https://www.crystallography.net/cod/1011053.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1011053.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "materials-semiconductors"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "materials-semiconductors",
+    "conceptKey": "cod-1011054",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "Cd",
+      "S"
+    ],
+    "formula": "CdS",
+    "id": "cod-1011054",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-cadmium-sulfide-greenockite-hawleyite；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Cadmium sulfide greenockite hawleyite",
+    "nameZh": "CdS 硫化镉 · 代表晶型 · P 63 m c",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1011054"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "1b79ff2e796bc34f5041e51bfcd3b0d6a828a41c8b5f66529ec157573985045f",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:41Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1011054",
+        "sourceRevision": "200075",
+        "sourceUrl": "https://www.crystallography.net/cod/1011054.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1011054.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "Cadmium sulfide greenockite hawleyite",
+      "CdS",
+      "CdS 硫化镉"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "materials-semiconductors"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-1011127",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "Cl",
+      "K"
+    ],
+    "formula": "KCl",
+    "id": "cod-1011127",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-potassium-chloride-sylvite；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Potassium chloride sylvite",
+    "nameZh": "KCl · 岩盐型 · F m -3 m",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1011127"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "be2974b24bce1fce1e7ce3a149a3e229573c0ce8436e8e4a9cfd25ef53fd091b",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:42Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1011127",
+        "sourceRevision": "301772",
+        "sourceUrl": "https://www.crystallography.net/cod/1011127.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1011127.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "KCl",
+      "Potassium chloride sylvite"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "oxides-sulfides-minerals",
+    "conceptKey": "cod-1011195",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "S",
+      "Zn"
+    ],
+    "formula": "ZnS",
+    "id": "cod-1011195",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-zinc-sulfide-wurtzite；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Zinc sulfide wurtzite",
+    "nameZh": "ZnS 纤锌矿 · 纤锌矿 2H · P 63 m c",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1011195"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "2a59fc77cb14d2c5e324dfb77085d2a39d464e20729d50afdb4713c55200319e",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:51Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1011195",
+        "sourceRevision": "130149",
+        "sourceUrl": "https://www.crystallography.net/cod/1011195.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1011195.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "Zinc sulfide wurtzite",
+      "ZnS",
+      "ZnS 纤锌矿",
+      "ZnS 纤锌矿型"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "oxides-sulfides-minerals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "oxides-sulfides-minerals",
+    "conceptKey": "cod-1011240",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "含部分占位或无序位点；球表示平均位点，不代表同时占据，不生成有序超胞。；来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "Fe",
+      "O"
+    ],
+    "formula": "Fe2O3",
+    "id": "cod-1011240",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-iron-oxide-hematite；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "含部分占位或无序位点；球表示平均位点，不代表同时占据，不生成有序超胞。",
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Iron oxide hematite",
+    "nameZh": "α-Fe₂O₃ · α-Fe2O3 · R -3 c:R",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1011240"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "1823a2e46f6d5c9d51f3a50b578846d762e828ba793a2939f0738e7d28e2ed59",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:52Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1011240",
+        "sourceRevision": "303120",
+        "sourceUrl": "https://www.crystallography.net/cod/1011240.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1011240.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "Fe2O3",
+      "Iron oxide hematite",
+      "α-Fe₂O₃"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "oxides-sulfides-minerals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "materials-semiconductors",
+    "conceptKey": "cod-1011251",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1011251",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Hawleyite",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1011251"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "ce290f399d5561fa0e0e15911b8cf643cab386dad5220d12e91adf5c3bf27ea1",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:53Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1011251",
+        "sourceRevision": "130149",
+        "sourceUrl": "https://www.crystallography.net/cod/1011251.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1011251.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "materials-semiconductors"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "materials-semiconductors",
+    "conceptKey": "cod-1011260",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1011260",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Hawleyite",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1011260"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "f7530b615986358d3c626ef14481dbd8e6241179747a2e25b3bf8ea97a8b03b9",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:54Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1011260",
+        "sourceRevision": "200075",
+        "sourceUrl": "https://www.crystallography.net/cod/1011260.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1011260.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "materials-semiconductors"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-1011280",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1011280",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Hydrophilite",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1011280"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "608555394b6a381f5666a4b3e1734c586084fd93ab87aa6033747c5a4c51dfb6",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T06:59:54Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1011280",
+        "sourceRevision": "130149",
+        "sourceUrl": "https://www.crystallography.net/cod/1011280.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1011280.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "oxides-sulfides-minerals",
+    "conceptKey": "cod-1100044",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1100044",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Wurtzite",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1100044"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "58803a8f10ea78984d8833b8f1edd263ccda2f189a4554cc844e4484a9f6a40b",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:03Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1100044",
+        "sourceRevision": "278161",
+        "sourceUrl": "https://www.crystallography.net/cod/1100044.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1100044.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "oxides-sulfides-minerals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-1200011",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1200011",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Potassium sulfate - $-beta",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 6 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1200011"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "49611291d236b5d27dcb5b4ca19e1c8634a7ff20519a6a36c0047e46ee4d7eaa",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:04Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1200011",
+        "sourceRevision": "301774",
+        "sourceUrl": "https://www.crystallography.net/cod/1200011.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1200011.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "elements-allotropes",
+    "conceptKey": "cod-1200017",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "C",
+    "id": "cod-1200017",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Graphite 2H",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1200017"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "4e5d083c9aa2507dfbcdd0881d68ad4adf7f1ada6b247f254865de9b19240906",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:04Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1200017",
+        "sourceRevision": "202022",
+        "sourceUrl": "https://www.crystallography.net/cod/1200017.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1200017.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "elements-allotropes"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "elements-allotropes",
+    "conceptKey": "cod-1200018",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "C"
+    ],
+    "formula": "C",
+    "id": "cod-1200018",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-carbon-graphite；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Carbon graphite",
+    "nameZh": "石墨晶体 · 石墨 3R · R -3 m:R",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 1 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1200018"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "d895e0abe3ab39dca5d61945bf4c15d37b341dbf43e6280373e112264dbb0ebc",
+        "redistributable": true,
+        "retrievedAt": "2026-09-08T16:29:04Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1200018",
+        "sourceRevision": "303120",
+        "sourceUrl": "https://www.crystallography.net/cod/1200018.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1200018.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "C",
+      "Carbon graphite",
+      "石墨 C"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "elements-allotropes"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "elements-allotropes",
+    "conceptKey": "cod-1200019",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "C",
+    "id": "cod-1200019",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Lonsdaleite",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1200019"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "09f3e7134be8f9f15821630f6bdbab9adbbaaf4ead00da732b856d6339de09a0",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:06Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1200019",
+        "sourceRevision": "130149",
+        "sourceUrl": "https://www.crystallography.net/cod/1200019.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1200019.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "elements-allotropes"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "elements-allotropes",
+    "conceptKey": "cod-1502689",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "Al"
+    ],
+    "formula": "Al",
+    "id": "cod-1502689",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-aluminium；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Aluminium",
+    "nameZh": "Al 面心立方 · FCC · F m -3 m",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 1 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1502689"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "57645dbe491e112d2e83bb3f8167d079228498e6df056d8a1af14e2a7ff91a33",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:07Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1502689",
+        "sourceRevision": "176729",
+        "sourceUrl": "https://www.crystallography.net/cod/1502689.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1502689.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "Al",
+      "Al 面心立方",
+      "Aluminium"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "elements-allotropes"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "molecular-crystals",
+    "conceptKey": "cod-1517802",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1517802",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Structure of Polymeric Carbon Dioxide CO~2~-V",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1517802"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "e4e04c103f4ede8580fc23446e4b0ef7218f7f1fea08aa9238335e3c8d888dda",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:07Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1517802",
+        "sourceRevision": "209050",
+        "sourceUrl": "https://www.crystallography.net/cod/1517802.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1517802.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "molecular-crystals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "molecular-crystals",
+    "conceptKey": "cod-1517803",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1517803",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "carbon dioxide",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1517803"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "775955f6e22124a50aaf5c9128cc9565aa32824335500256d0f11cf02799e9be",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:08Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1517803",
+        "sourceRevision": "301776",
+        "sourceUrl": "https://www.crystallography.net/cod/1517803.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1517803.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "molecular-crystals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "materials-semiconductors",
+    "conceptKey": "cod-1523095",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1523095",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Pressure-induced rocksalt phase of aluminum nitride: A metastable phase at ambient conditions",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1523095"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "9e34839cf9f64e7641b7be4f80ae23f4e17136540cfd4319535d4de2e9acff2a",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:09Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1523095",
+        "sourceRevision": "211196",
+        "sourceUrl": "https://www.crystallography.net/cod/1523095.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1523095.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "materials-semiconductors"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "oxides-sulfides-minerals",
+    "conceptKey": "cod-1528427",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1528427",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。含部分占位，展示时保留占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Transformation of the corundum structure upon high-temperature reduction",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 3 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1528427"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "b6837380670f2a5fe800b74070848d904cd6606a363710d45b562ef5ba7b583d",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:10Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1528427",
+        "sourceRevision": "211196",
+        "sourceUrl": "https://www.crystallography.net/cod/1528427.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1528427.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "oxides-sulfides-minerals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-1534338",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1534338",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Mg Cl2",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1534338"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "98262175a55b2b707bc98be088cab1b4c7a656606c5059088e6fba98a0cd1f98",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:11Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1534338",
+        "sourceRevision": "176429",
+        "sourceUrl": "https://www.crystallography.net/cod/1534338.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1534338.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "carbonates-silicates",
+    "conceptKey": "cod-1535811",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1535811",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。含部分占位，展示时保留占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Ca2 (Si O4)",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 5 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1535811"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "12af1674c2ae3e75474ab54a376475b2ef50e8fda251ee76a1c1262618841813",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:20Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1535811",
+        "sourceRevision": "176429",
+        "sourceUrl": "https://www.crystallography.net/cod/1535811.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1535811.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "carbonates-silicates"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "carbonates-silicates",
+    "conceptKey": "cod-1536409",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "O",
+      "Si"
+    ],
+    "formula": "SiO2",
+    "id": "cod-1536409",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-silicon-dioxide-quartz；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Silicon dioxide quartz",
+    "nameZh": "石英晶体 · α-石英 · P 32 2 1",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1536409"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "2c606ef4c99e88a2f82419d3a0433742bcaf9d635bd71bd800c0d5b9f1f865f5",
+        "redistributable": true,
+        "retrievedAt": "2026-09-08T16:30:32Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1536409",
+        "sourceRevision": "1536409",
+        "sourceUrl": "https://www.crystallography.net/cod/1536409.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1536409.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "SiO2",
+      "SiO₂ 石英",
+      "Silicon dioxide quartz"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "carbonates-silicates"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-1537315",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "Ca",
+      "O",
+      "S"
+    ],
+    "formula": "CaSO4",
+    "id": "cod-1537315",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-calcium-sulfate-anhydrite；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Calcium sulfate anhydrite",
+    "nameZh": "CaSO₄ · 无水 · P 62 2 2",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 3 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1537315"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "0de958c3e1f35c02acfdb561129079327a8986c557909c541cf500dea01c6dd6",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:21Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1537315",
+        "sourceRevision": "176429",
+        "sourceUrl": "https://www.crystallography.net/cod/1537315.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1537315.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "CaSO4",
+      "CaSO₄",
+      "Calcium sulfate anhydrite"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "carbonates-silicates",
+    "conceptKey": "cod-1545170",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1545170",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "CaSiO3 cubic perovskite",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 3 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1545170"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "7e4014802f3294c1e808d479d82bcfb2b246f0cde03b432c6098f0cf7809b08c",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:23Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1545170",
+        "sourceRevision": "191056",
+        "sourceUrl": "https://www.crystallography.net/cod/1545170.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1545170.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "carbonates-silicates"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "carbonates-silicates",
+    "conceptKey": "cod-1547381",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1547381",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。含部分占位，展示时保留占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Structural evolution of calcite at high temperatures: Phase V unveiled",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 3 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1547381"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "5c152d03f5a3460885a3d3d97124ba58154185451b606e275bbe5122c81ec821",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:32Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1547381",
+        "sourceRevision": "288072",
+        "sourceUrl": "https://www.crystallography.net/cod/1547381.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1547381.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "carbonates-silicates"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "carbonates-silicates",
+    "conceptKey": "cod-1547382",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1547382",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。含部分占位，展示时保留占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Structural evolution of calcite at high temperatures: Phase V unveiled",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 3 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1547382"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "ad1ed93a7dfb50d53952c72062f5ae864d5c45790458a5b0f8d2caad9f763ad6",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:34Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1547382",
+        "sourceRevision": "288072",
+        "sourceUrl": "https://www.crystallography.net/cod/1547382.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1547382.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "carbonates-silicates"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "elements-allotropes",
+    "conceptKey": "cod-1557220",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。；展示原始三维晶体排列；分子分组尚未验证。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "S"
+    ],
+    "formula": "S8",
+    "id": "cod-1557220",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-sulfur-cyclooctasulfur；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "展示原始三维晶体排列；分子分组尚未验证。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Sulfur cyclooctasulfur",
+    "nameZh": "S₈ 硫晶体 · S8 · F d d d:2",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 4 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1557220"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "5478d2171457efb20d67a72663af340cd7de7d723cd86549fd11b18709436cf9",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:35Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1557220",
+        "sourceRevision": "301780",
+        "sourceUrl": "https://www.crystallography.net/cod/1557220.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1557220.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "S8",
+      "Sulfur cyclooctasulfur",
+      "S₈ 硫晶体"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "elements-allotropes"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "oxides-sulfides-minerals",
+    "conceptKey": "cod-1557789",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1557789",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。含部分占位，展示时保留占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Riesite IMA-2015-110",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 4 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1557789"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "6f24fe93c67de9bec6107f36cad1977519957d2b48600b01aeea249a86d7fced",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:36Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1557789",
+        "sourceRevision": "250752",
+        "sourceUrl": "https://www.crystallography.net/cod/1557789.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1557789.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "oxides-sulfides-minerals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-1562978",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "F",
+      "Na"
+    ],
+    "formula": "NaF",
+    "id": "cod-1562978",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-sodium-fluoride；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Sodium fluoride",
+    "nameZh": "NaF · 岩盐型 · F m -3 m",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1562978"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "3bcc7c8fb12b06bf9c2dd0b5f3f9023aa656ca645e0a19af0b686fc883ba9422",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:44Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1562978",
+        "sourceRevision": "265624",
+        "sourceUrl": "https://www.crystallography.net/cod/1562978.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1562978.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "NaF",
+      "Sodium fluoride"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "elements-allotropes",
+    "conceptKey": "cod-1563565",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "Ge"
+    ],
+    "formula": "Ge",
+    "id": "cod-1563565",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-germanium-diamond-cubic；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Germanium diamond cubic",
+    "nameZh": "晶体锗 Ge · 金刚石型 · F d -3 m:2",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 1 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1563565"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "67e31707e7dc83deb65aca2eb6a98f1a0742a754593ffbeeb5ae20191612ac6a",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:46Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1563565",
+        "sourceRevision": "266559",
+        "sourceUrl": "https://www.crystallography.net/cod/1563565.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1563565.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "Ge",
+      "Germanium diamond cubic",
+      "晶体锗 Ge"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "elements-allotropes"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "elements-allotropes",
+    "conceptKey": "cod-1563567",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "Ge",
+    "id": "cod-1563567",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Structure and thermal conductivity of Na1−Ge3+",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 1 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1563567"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "8f0c5e8d60776ae3f79c5ea0c15fbc8de8008001167de53850a68521e4f35c06",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:47Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1563567",
+        "sourceRevision": "266559",
+        "sourceUrl": "https://www.crystallography.net/cod/1563567.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1563567.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "elements-allotropes"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "molecular-crystals",
+    "conceptKey": "cod-1570433",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1570433",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "dimethyl ether",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 9 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1570433"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "4e7354011fd1d1e71f99c0f3cc1c5e8643c0227173bc1f66754cdf3fbdd45a4c",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:48Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1570433",
+        "sourceRevision": "289697",
+        "sourceUrl": "https://www.crystallography.net/cod/1570433.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1570433.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "molecular-crystals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "molecular-crystals",
+    "conceptKey": "cod-1570434",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1570434",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "dimethyl ether",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 9 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1570434"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "f8c2c4b4832c36e37a1fd673e2c31846b0391657597e9c8ae57c5626df0c7278",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:55Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1570434",
+        "sourceRevision": "289697",
+        "sourceUrl": "https://www.crystallography.net/cod/1570434.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1570434.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "molecular-crystals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "molecular-crystals",
+    "conceptKey": "cod-1570435",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1570435",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "dimethyl ether",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 9 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1570435"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "fd0a2c444fe931b88abc0afb24a36fb646015dca2ddb949f6b8886b2a016c109",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:56Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1570435",
+        "sourceRevision": "289697",
+        "sourceUrl": "https://www.crystallography.net/cod/1570435.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1570435.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "molecular-crystals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "molecular-crystals",
+    "conceptKey": "cod-1570436",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1570436",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "dimethyl ether",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 36 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1570436"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "dc4816cdde5b0933a01814648ef3ecbbe9510d053d2ffc94588d35e9a83743fa",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:58Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1570436",
+        "sourceRevision": "289697",
+        "sourceUrl": "https://www.crystallography.net/cod/1570436.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1570436.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "molecular-crystals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "molecular-crystals",
+    "conceptKey": "cod-1570437",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-1570437",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "dimethyl ether",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 36 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1570437"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "1e599cb4c2bf4616d94a6136b280b2107563fa8d57b7a83125c26f0532d36533",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:00:59Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1570437",
+        "sourceRevision": "289697",
+        "sourceUrl": "https://www.crystallography.net/cod/1570437.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1570437.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "molecular-crystals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "elements-allotropes",
+    "conceptKey": "cod-1573832",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "Si",
+    "id": "cod-1573832",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "hexagonal 4H Si-IV",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "1573832"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "e7af383d87384261228a7610e9295050c0d0a6698ea668cc36c18165c7fdde14",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:00Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "1573832",
+        "sourceRevision": "297570",
+        "sourceUrl": "https://www.crystallography.net/cod/1573832.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-1573832.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "elements-allotropes"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "elements-allotropes",
+    "conceptKey": "cod-2002079",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "S8",
+    "id": "cod-2002079",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "gamma sulfur",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 8 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "2002079"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "5d02d3606801d2bdfa1aed9cd839434db7efbf2082fb4cedf0ca9c2adc944c42",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:01Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "2002079",
+        "sourceRevision": "201955",
+        "sourceUrl": "https://www.crystallography.net/cod/2002079.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-2002079.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "elements-allotropes"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-2101318",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-2101318",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Dipotassium sulfate",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 6 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "2101318"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "8aa89150ceb269c7b914fbeefd6101f6eb87643bf1648e60b4b061d5e683d15c",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:09Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "2101318",
+        "sourceRevision": "301802",
+        "sourceUrl": "https://www.crystallography.net/cod/2101318.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-2101318.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-2101319",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-2101319",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Dipotassium sulfate",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 6 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "2101319"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "e6327702d147f2dc63356daef315043f031fa59c08237afa1016e529651c882f",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:10Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "2101319",
+        "sourceRevision": "301802",
+        "sourceUrl": "https://www.crystallography.net/cod/2101319.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-2101319.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-2101320",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-2101320",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Dipotassium sulfate",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 6 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "2101320"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "611b8cd142454ff85e03ebbf197ee198789bb8af99ff2798364a484fe624edaa",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:11Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "2101320",
+        "sourceRevision": "301802",
+        "sourceUrl": "https://www.crystallography.net/cod/2101320.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-2101320.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-2101321",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-2101321",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Dipotassium sulfate",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 6 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "2101321"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "794c08bf3e8a9ecb3a27053e42e8a031962983f32fd28e1306a52afa7ab466c2",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:13Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "2101321",
+        "sourceRevision": "301802",
+        "sourceUrl": "https://www.crystallography.net/cod/2101321.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-2101321.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-2101322",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-2101322",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Dipotassium sulfate",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 6 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "2101322"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "998599b7beea144637bb4f37aaac4505df12f11faf92f74469f333313f90aea5",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:21Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "2101322",
+        "sourceRevision": "301802",
+        "sourceUrl": "https://www.crystallography.net/cod/2101322.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-2101322.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "carbonates-silicates",
+    "conceptKey": "cod-2103119",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-2103119",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "aragonite",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 10 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "2103119"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "3ee4eff62544a4e0dc1beb1773cfa26ba2ab0cd8613d5dc115786fb1d23eb068",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:22Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "2103119",
+        "sourceRevision": "277834",
+        "sourceUrl": "https://www.crystallography.net/cod/2103119.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-2103119.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "carbonates-silicates"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "carbonates-silicates",
+    "conceptKey": "cod-2103316",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-2103316",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "dicalcium silicate",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 14 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "2103316"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "00260f04c01c27e6db227c552e22900a05768cd2f3846523f6016a93b8c565a2",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:22Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "2103316",
+        "sourceRevision": "176435",
+        "sourceUrl": "https://www.crystallography.net/cod/2103316.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-2103316.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "carbonates-silicates"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "carbonates-silicates",
+    "conceptKey": "cod-2103919",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-2103919",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "sodium carbonate",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 6 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "2103919"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "1586cc5fe479876cdd9d11fe94c5915f60056d08d434502a2e09fee7f64cf4b6",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:23Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "2103919",
+        "sourceRevision": "176435",
+        "sourceUrl": "https://www.crystallography.net/cod/2103919.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-2103919.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "carbonates-silicates"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "carbonates-silicates",
+    "conceptKey": "cod-2103920",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-2103920",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "sodium carbonate",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 6 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "2103920"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "2790b77fab17e6d9998d339767180aabc78b33b16debb592f33664d031ef47e9",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:24Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "2103920",
+        "sourceRevision": "176435",
+        "sourceUrl": "https://www.crystallography.net/cod/2103920.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-2103920.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "carbonates-silicates"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "oxides-sulfides-minerals",
+    "conceptKey": "cod-2108027",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-2108027",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "hematite",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 3 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "2108027"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "8976f6a218e8fba9fe77b233ff7b41830f8e5740a961a5d0fc459ea7d37f7fba",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:26Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "2108027",
+        "sourceRevision": "191415",
+        "sourceUrl": "https://www.crystallography.net/cod/2108027.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-2108027.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "oxides-sulfides-minerals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "oxides-sulfides-minerals",
+    "conceptKey": "cod-2108028",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-2108028",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "hematite",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 3 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "2108028"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "3edcc6529e732eae912066baa5c35d0bce0c2a01ddf9f763fac1afa0b60e8e23",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:27Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "2108028",
+        "sourceRevision": "191415",
+        "sourceUrl": "https://www.crystallography.net/cod/2108028.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-2108028.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "oxides-sulfides-minerals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "oxides-sulfides-minerals",
+    "conceptKey": "cod-4102355",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "O",
+      "Ti"
+    ],
+    "formula": "TiO2",
+    "id": "cod-4102355",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-titanium-dioxide-rutile；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Titanium dioxide rutile",
+    "nameZh": "TiO₂ 金红石 · 金红石 · P 42/m n m",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "4102355"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "ce43ea4ce693ad6c85a8efbec77bcd040fd0bfaa33f11a797c530ee7b2c1507d",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:28Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "4102355",
+        "sourceRevision": "176467",
+        "sourceUrl": "https://www.crystallography.net/cod/4102355.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-4102355.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "TiO2",
+      "TiO₂ 金红石",
+      "Titanium dioxide rutile"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "oxides-sulfides-minerals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "oxides-sulfides-minerals",
+    "conceptKey": "cod-5000088",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "S",
+      "Zn"
+    ],
+    "formula": "ZnS",
+    "id": "cod-5000088",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-zinc-sulfide-sphalerite-zinc-blende；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Zinc sulfide sphalerite zinc blende",
+    "nameZh": "ZnS 闪锌矿 · 闪锌矿 · F -4 3 m",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "5000088"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "774567adfd58f02bbeaed24762601be1a9dd57a1118e38a29da8f439462a67b8",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:29Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "5000088",
+        "sourceRevision": "211497",
+        "sourceUrl": "https://www.crystallography.net/cod/5000088.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-5000088.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "Zinc sulfide sphalerite zinc blende",
+      "ZnS",
+      "ZnS 闪锌矿",
+      "ZnS 闪锌矿型"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "oxides-sulfides-minerals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-9003308",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "Cl",
+      "Na"
+    ],
+    "formula": "NaCl",
+    "id": "cod-9003308",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-sodium-chloride-halite；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Sodium chloride halite",
+    "nameZh": "氯化钠晶体 · 岩盐型 · F m -3 m",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "9003308"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "42b80e8bbe6f2d63c0751e8b0366588e052e46ff86c1e8c0ac192eebad9e4923",
+        "redistributable": true,
+        "retrievedAt": "2026-09-08T16:28:44Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "9003308",
+        "sourceRevision": "9003308",
+        "sourceUrl": "https://www.crystallography.net/cod/9003308.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-9003308.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "NaCl",
+      "NaCl 氯化钠",
+      "Sodium chloride halite"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "oxides-sulfides-minerals",
+    "conceptKey": "cod-9005852",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-9005852",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Stishovite",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "9005852"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "eda0a665d5f3d201f3633394d09f10ab15c790eeeda41a7ce084811dbf9cb676",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:37Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "9005852",
+        "sourceRevision": "291351",
+        "sourceUrl": "https://www.crystallography.net/cod/9005852.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-9005852.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "oxides-sulfides-minerals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "oxides-sulfides-minerals",
+    "conceptKey": "cod-9007151",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-9007151",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Stishovite",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "9007151"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "e306b436773e50652eb0510c8a052d2e00501ea10b2eabeceb100b32fd9ba1d1",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:39Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "9007151",
+        "sourceRevision": "291455",
+        "sourceUrl": "https://www.crystallography.net/cod/9007151.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-9007151.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "oxides-sulfides-minerals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "oxides-sulfides-minerals",
+    "conceptKey": "cod-9007152",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-9007152",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Stishovite",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "9007152"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "64b7f897f774c0df1235995fbb99b549292147c3e9d00956c7ef245413d5c324",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:41Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "9007152",
+        "sourceRevision": "291455",
+        "sourceUrl": "https://www.crystallography.net/cod/9007152.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-9007152.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "oxides-sulfides-minerals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "oxides-sulfides-minerals",
+    "conceptKey": "cod-9007153",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-9007153",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Stishovite",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "9007153"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "18d8cf503ee3b2a5ef3d6c5214a061dce01748d761cb85b8a9671f28404deda7",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:42Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "9007153",
+        "sourceRevision": "291455",
+        "sourceUrl": "https://www.crystallography.net/cod/9007153.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-9007153.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "oxides-sulfides-minerals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "oxides-sulfides-minerals",
+    "conceptKey": "cod-9007432",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。",
+      "method": "experimental CIF deposited in COD",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [],
+    "formula": "formula unavailable",
+    "id": "cod-9007432",
+    "identityNotes": "COD 独立记录；晶型不跨 COD ID 静默合并。未检测到低于 1 的原子位点占位率。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "显示的是带晶胞边界的有限重复单元；有限截取不等于完整无限晶体。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Rutile",
+    "nameZh": "",
+    "nameZhStatus": "pending",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "9007432"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "4851db8ac4646b48b4f6c25ed288bf6e2fd38783e4888279032d97a007246708",
+        "redistributable": true,
+        "retrievedAt": "2026-09-09T07:01:49Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "9007432",
+        "sourceRevision": "291455",
+        "sourceUrl": "https://www.crystallography.net/cod/9007432.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-9007432.cif",
+    "structureType": "crystal",
+    "synonyms": [],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "oxides-sulfides-minerals"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "ionic-salts",
+    "conceptKey": "cod-9008789",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确温度。；来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "Cl",
+      "Cs"
+    ],
+    "formula": "CsCl",
+    "id": "cod-9008789",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-cesium-chloride；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确温度。",
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Cesium chloride",
+    "nameZh": "氯化铯晶体 · CsCl型 · P m -3 m",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 2 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "9008789"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "776b7702628ce1963c06d88fb7ed0fcd19d48a56654507f28f115e16ec5b20d3",
+        "redistributable": true,
+        "retrievedAt": "2026-09-08T16:28:49Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "9008789",
+        "sourceRevision": "301881",
+        "sourceUrl": "https://www.crystallography.net/cod/9008789.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-9008789.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "Cesium chloride",
+      "CsCl",
+      "CsCl 氯化铯"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "ionic-salts"
+    ]
+  },
+  {
+    "canonicalSmiles": null,
+    "category": "elements-allotropes",
+    "conceptKey": "cod-9012293",
+    "coordinateProvenance": {
+      "kind": "experimental",
+      "limitation": "来源未提供明确压力。；示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+      "method": "Gemmi 0.7.3 validated CIF; see versioned crystal sidecar",
+      "parameters": {},
+      "toolVersion": "source-deposited coordinates"
+    },
+    "elements": [
+      "C"
+    ],
+    "formula": "C",
+    "id": "cod-9012293",
+    "identityNotes": "晶胞身份已按原始 CIF 核验。对应 crystal-carbon-diamond；保留旧 ID、课程绑定和审核状态。",
+    "inchi": null,
+    "inchikey": null,
+    "kind": "crystal",
+    "knownLimitations": [
+      "来源未提供明确压力。",
+      "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+    ],
+    "molecularGraph": null,
+    "nameEn": "Carbon diamond",
+    "nameZh": "金刚石晶体 · 金刚石 · F d -3 m:1",
+    "nameZhStatus": "verified",
+    "netCharge": 0,
+    "offlineAvailable": true,
+    "renderSupport": {
+      "atomLimit": 20000,
+      "format": "cif",
+      "level": "supported",
+      "reason": "已由 gemmi 0.7.3 解析 1 个原子位点；3Dmol 可显示 CIF 与晶胞。"
+    },
+    "review": {
+      "notes": "机器结构校验通过；教师审核 deferred，当前不得创建学生判题任务。",
+      "reviewVersion": "unreviewed",
+      "reviewedAt": null,
+      "reviewer": null,
+      "teacherReviewed": false
+    },
+    "schemaVersion": "1.0.0",
+    "sourceIds": {
+      "COD": "9012293"
+    },
+    "sourceReferences": [
+      {
+        "rawSha256": "0c05811e5981dbbb0b4306c41f75a6a54fc9c6fde7d6bedf628b777396f8e2b7",
+        "redistributable": true,
+        "retrievedAt": "2026-09-08T16:28:54Z",
+        "sourceAttribution": "Crystallography Open Database and original structure authors",
+        "sourceDatabase": "COD",
+        "sourceLicense": "CC0 1.0",
+        "sourceRecordId": "9012293",
+        "sourceRevision": "9012293",
+        "sourceUrl": "https://www.crystallography.net/cod/9012293.html"
+      }
+    ],
+    "structureFormat": "cif",
+    "structurePath": "assets/cod-9012293.cif",
+    "structureType": "crystal",
+    "synonyms": [
+      "C",
+      "Carbon diamond",
+      "金刚石 C"
+    ],
+    "teachingSupport": "machine-validated",
+    "topics": [
+      "晶体结构",
+      "elements-allotropes"
+    ]
+  }
+]

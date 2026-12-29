@@ -1,0 +1,536 @@
+{
+  "aliases": [
+    "NaNO₃",
+    "Sodium nitrate nitratine",
+    "NaNO3"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Na",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Na",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.0,
+        0.0,
+        0.25
+      ],
+      "id": "N",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.245,
+        0.0,
+        0.25
+      ],
+      "id": "O",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Na",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Na:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Na"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Na",
+      "fractional": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "id": "Na:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Na"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Na",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.166666667
+      ],
+      "id": "Na:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Na"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Na",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.666666667
+      ],
+      "id": "Na:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Na"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Na",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.333333333
+      ],
+      "id": "Na:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Na"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Na",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.833333333
+      ],
+      "id": "Na:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Na"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.0,
+        0.0,
+        0.25
+      ],
+      "id": "N:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "N"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.0,
+        0.0,
+        0.75
+      ],
+      "id": "N:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "N"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.416666667
+      ],
+      "id": "N:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "N"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.333333333,
+        0.666666667,
+        0.916666667
+      ],
+      "id": "N:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "N"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.083333333
+      ],
+      "id": "N:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "N"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.666666667,
+        0.333333333,
+        0.583333333
+      ],
+      "id": "N:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "N"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.245,
+        0.25
+      ],
+      "id": "O:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.755,
+        0.75
+      ],
+      "id": "O:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.088333333,
+        0.421666667,
+        0.916666667
+      ],
+      "id": "O:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.088333333,
+        0.666666667,
+        0.416666667
+      ],
+      "id": "O:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.245,
+        0.0,
+        0.25
+      ],
+      "id": "O:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.245,
+        0.245,
+        0.75
+      ],
+      "id": "O:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.333333333,
+        0.421666667,
+        0.416666667
+      ],
+      "id": "O:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.333333333,
+        0.911666667,
+        0.916666667
+      ],
+      "id": "O:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.421666667,
+        0.088333333,
+        0.583333333
+      ],
+      "id": "O:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.421666667,
+        0.333333333,
+        0.083333333
+      ],
+      "id": "O:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.578333333,
+        0.666666667,
+        0.916666667
+      ],
+      "id": "O:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.578333333,
+        0.911666667,
+        0.416666667
+      ],
+      "id": "O:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.666666667,
+        0.088333333,
+        0.083333333
+      ],
+      "id": "O:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.666666667,
+        0.578333333,
+        0.583333333
+      ],
+      "id": "O:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.755,
+        0.0,
+        0.75
+      ],
+      "id": "O:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.755,
+        0.755,
+        0.25
+      ],
+      "id": "O:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.911666667,
+        0.333333333,
+        0.583333333
+      ],
+      "id": "O:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.911666667,
+        0.578333333,
+        0.083333333
+      ],
+      "id": "O:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "O"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "无机盐与水合物",
+  "cell": {
+    "a": 5.07,
+    "alpha": 90.0,
+    "b": 5.07,
+    "beta": 90.0,
+    "c": 16.82,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        5.07,
+        -2.535,
+        0.0
+      ],
+      [
+        0.0,
+        4.390748797187,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        16.82
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "R -3 c:H",
+    "spaceGroup": "R -3 c:H",
+    "spaceGroupNumber": 167,
+    "symmetryOperations": [
+      "x,y,z",
+      "x+2/3,y+1/3,z+1/3",
+      "x+1/3,y+2/3,z+2/3",
+      "x,x-y,z+1/2",
+      "x+2/3,x-y+1/3,z+5/6",
+      "x+1/3,x-y+2/3,z+1/6",
+      "y,x,-z+1/2",
+      "y+2/3,x+1/3,-z+5/6",
+      "y+1/3,x+2/3,-z+1/6",
+      "-x+y,y,z+1/2",
+      "-x+y+2/3,y+1/3,z+5/6",
+      "-x+y+1/3,y+2/3,z+1/6",
+      "-x,-x+y,-z+1/2",
+      "-x+2/3,-x+y+1/3,-z+5/6",
+      "-x+1/3,-x+y+2/3,-z+1/6",
+      "-y,-x,z+1/2",
+      "-y+2/3,-x+1/3,z+5/6",
+      "-y+1/3,-x+2/3,z+1/6",
+      "x-y,-y,-z+1/2",
+      "x-y+2/3,-y+1/3,-z+5/6",
+      "x-y+1/3,-y+2/3,-z+1/6",
+      "y,-x+y,-z",
+      "y+2/3,-x+y+1/3,-z+1/3",
+      "y+1/3,-x+y+2/3,-z+2/3",
+      "-x+y,-x,z",
+      "-x+y+2/3,-x+1/3,z+1/3",
+      "-x+y+1/3,-x+2/3,z+2/3",
+      "-x,-y,-z",
+      "-x+2/3,-y+1/3,-z+1/3",
+      "-x+1/3,-y+2/3,-z+2/3",
+      "-y,x-y,z",
+      "-y+2/3,x-y+1/3,z+1/3",
+      "-y+1/3,x-y+2/3,z+2/3",
+      "x-y,x,-z",
+      "x-y+2/3,x+1/3,-z+1/3",
+      "x-y+1/3,x+2/3,-z+2/3"
+    ],
+    "unit": "angstrom",
+    "volume": 374.4316414772436
+  },
+  "conceptId": "crystal-sodium-nitrate-nitratine",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": 293.15
+  },
+  "connections": [],
+  "counts": {
+    "N": 6.0,
+    "Na": 6.0,
+    "O": 18.0
+  },
+  "crystalSystem": "trigonal",
+  "formula": "NaNO3",
+  "hydrate": "anhydrous",
+  "id": "cod-9007554",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Sodium nitrate nitratine",
+  "nameZh": "NaNO₃",
+  "originalComposition": "N Na O3",
+  "phase": "代表晶型 · R -3 c:H",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Paul, G. L.",
+      "Pryor, A. W."
+    ],
+    "database": "COD",
+    "doi": "10.1107/S0567740872006806",
+    "inputSha256": "6043fe33864cf61aa7be0afbc46d55872a081045fb4ed8d843bb264a887d192b",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "6043fe33864cf61aa7be0afbc46d55872a081045fb4ed8d843bb264a887d192b",
+    "rawSha256": "6043fe33864cf61aa7be0afbc46d55872a081045fb4ed8d843bb264a887d192b",
+    "recordId": "9007554",
+    "reportedZ": 6.0,
+    "revision": "291455",
+    "title": "\n The study of sodium nitrate by neutron diffraction\n Sample: T = 20 C",
+    "url": "https://www.crystallography.net/cod/9007554.html",
+    "year": "1972"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    170
+  ],
+  "validation": "validated",
+  "z": 6.0
+}

@@ -1,0 +1,644 @@
+{
+  "aliases": [
+    "萘 C₁₀H₈",
+    "Naphthalene",
+    "C10H8"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0868,
+        0.0188,
+        0.3316
+      ],
+      "id": "C1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.1314,
+        0.0596,
+        0.4537
+      ],
+      "id": "H1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.1158,
+        0.1641,
+        0.2229
+      ],
+      "id": "C2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.1805,
+        0.302,
+        0.2723
+      ],
+      "id": "H2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0474,
+        0.1048,
+        0.0353
+      ],
+      "id": "C3",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0746,
+        0.2518,
+        -0.0807
+      ],
+      "id": "C4",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.1374,
+        0.3911,
+        -0.0337
+      ],
+      "id": "H4",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        -0.0102,
+        -0.1921,
+        0.2591
+      ],
+      "id": "C5",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        -0.0299,
+        -0.2895,
+        0.333
+      ],
+      "id": "H5",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0868,
+        0.0188,
+        0.3316
+      ],
+      "id": "C1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.4132,
+        0.5188,
+        0.6684
+      ],
+      "id": "C1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.5868,
+        0.4812,
+        0.3316
+      ],
+      "id": "C1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.9132,
+        0.9812,
+        0.6684
+      ],
+      "id": "C1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.1314,
+        0.0596,
+        0.4537
+      ],
+      "id": "H1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.3686,
+        0.5596,
+        0.5463
+      ],
+      "id": "H1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.6314,
+        0.4404,
+        0.4537
+      ],
+      "id": "H1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.8686,
+        0.9404,
+        0.5463
+      ],
+      "id": "H1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.1158,
+        0.1641,
+        0.2229
+      ],
+      "id": "C2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.3842,
+        0.6641,
+        0.7771
+      ],
+      "id": "C2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.6158,
+        0.3359,
+        0.2229
+      ],
+      "id": "C2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.8842,
+        0.8359,
+        0.7771
+      ],
+      "id": "C2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "C2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.1805,
+        0.302,
+        0.2723
+      ],
+      "id": "H2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.3195,
+        0.802,
+        0.7277
+      ],
+      "id": "H2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.6805,
+        0.198,
+        0.2723
+      ],
+      "id": "H2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.8195,
+        0.698,
+        0.7277
+      ],
+      "id": "H2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0474,
+        0.1048,
+        0.0353
+      ],
+      "id": "C3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.4526,
+        0.6048,
+        0.9647
+      ],
+      "id": "C3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.5474,
+        0.3952,
+        0.0353
+      ],
+      "id": "C3:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.9526,
+        0.8952,
+        0.9647
+      ],
+      "id": "C3:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "C3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0746,
+        0.2518,
+        0.9193
+      ],
+      "id": "C4:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.4254,
+        0.7518,
+        0.0807
+      ],
+      "id": "C4:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.5746,
+        0.2482,
+        0.9193
+      ],
+      "id": "C4:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "C4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.9254,
+        0.7482,
+        0.0807
+      ],
+      "id": "C4:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "C4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.1374,
+        0.3911,
+        0.9663
+      ],
+      "id": "H4:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "H4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.3626,
+        0.8911,
+        0.0337
+      ],
+      "id": "H4:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "H4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.6374,
+        0.1089,
+        0.9663
+      ],
+      "id": "H4:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "H4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.8626,
+        0.6089,
+        0.0337
+      ],
+      "id": "H4:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "H4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0102,
+        0.1921,
+        0.7409
+      ],
+      "id": "C5:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.4898,
+        0.6921,
+        0.2591
+      ],
+      "id": "C5:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.5102,
+        0.3079,
+        0.7409
+      ],
+      "id": "C5:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "C5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.9898,
+        0.8079,
+        0.2591
+      ],
+      "id": "C5:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "C5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.0299,
+        0.2895,
+        0.667
+      ],
+      "id": "H5:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "H5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.4701,
+        0.7895,
+        0.333
+      ],
+      "id": "H5:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "H5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.5299,
+        0.2105,
+        0.667
+      ],
+      "id": "H5:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "H5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.9701,
+        0.7105,
+        0.333
+      ],
+      "id": "H5:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "H5"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "分子晶体",
+  "cell": {
+    "a": 8.0348,
+    "alpha": 90.0,
+    "b": 5.8899,
+    "beta": 123.59,
+    "c": 8.565,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        8.0348,
+        0.0,
+        -4.738553434357
+      ],
+      [
+        0.0,
+        5.8899,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        7.134797568939
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 1 21/a 1",
+    "spaceGroup": "P 1 21/a 1",
+    "spaceGroupNumber": 14,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x+1/2,y+1/2,-z",
+      "-x,-y,-z",
+      "x-1/2,-y-1/2,z"
+    ],
+    "unit": "angstrom",
+    "volume": 337.6483625085601
+  },
+  "conceptId": "crystal-naphthalene",
+  "conditions": {
+    "cellTemperatureK": 298.0,
+    "pressureKPa": null,
+    "temperatureK": 298.0
+  },
+  "connections": [],
+  "counts": {
+    "C": 20.0,
+    "H": 16.0
+  },
+  "crystalSystem": "monoclinic",
+  "formula": "C10H8",
+  "hydrate": "无水",
+  "id": "cod-2100603",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+    "展示原始三维晶体排列；分子分组尚未验证。"
+  ],
+  "nameEn": "Naphthalene",
+  "nameZh": "萘 C₁₀H₈",
+  "originalComposition": "C10 H8",
+  "phase": "无水 · P 1 21/a 1",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "F. P. A. Fabbiani",
+      "D. R. Allan",
+      "S. Parsons",
+      "C. R. Pulham"
+    ],
+    "database": "COD",
+    "doi": "10.1107/S0108768106026814",
+    "inputSha256": "3f98503be1fcaeba2240feb4e8d92ba324be5ca6ee7b116f5162082831aabbb0",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "3f98503be1fcaeba2240feb4e8d92ba324be5ca6ee7b116f5162082831aabbb0",
+    "rawSha256": "3f98503be1fcaeba2240feb4e8d92ba324be5ca6ee7b116f5162082831aabbb0",
+    "recordId": "2100603",
+    "reportedZ": 2.0,
+    "revision": "301802",
+    "title": "\n Exploration of the high-pressure behaviour of polycyclic aromatic\n hydrocarbons: naphthalene, phenanthrene and pyrene",
+    "url": "https://www.crystallography.net/cod/2100603.html",
+    "year": "2006"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    159
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

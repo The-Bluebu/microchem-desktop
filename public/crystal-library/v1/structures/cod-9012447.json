@@ -1,0 +1,236 @@
+{
+  "aliases": [
+    "Li 体心立方",
+    "Lithium",
+    "Li"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Li",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Li:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Li:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "金属晶体",
+  "cell": {
+    "a": 3.5107,
+    "alpha": 90.0,
+    "b": 3.5107,
+    "beta": 90.0,
+    "c": 3.5107,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        3.5107,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.5107,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        3.5107
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "I m -3 m",
+    "spaceGroup": "I m -3 m",
+    "spaceGroupNumber": 229,
+    "symmetryOperations": [
+      "x,y,z",
+      "x+1/2,y+1/2,z+1/2",
+      "z,-x,y",
+      "z+1/2,-x+1/2,y+1/2",
+      "-y,z,-x",
+      "-y+1/2,z+1/2,-x+1/2",
+      "x,-y,z",
+      "x+1/2,-y+1/2,z+1/2",
+      "-z,x,-y",
+      "-z+1/2,x+1/2,-y+1/2",
+      "y,-z,x",
+      "y+1/2,-z+1/2,x+1/2",
+      "-x,y,-z",
+      "-x+1/2,y+1/2,-z+1/2",
+      "x,-z,-y",
+      "x+1/2,-z+1/2,-y+1/2",
+      "-z,y,x",
+      "-z+1/2,y+1/2,x+1/2",
+      "y,-x,-z",
+      "y+1/2,-x+1/2,-z+1/2",
+      "-x,z,y",
+      "-x+1/2,z+1/2,y+1/2",
+      "z,-y,-x",
+      "z+1/2,-y+1/2,-x+1/2",
+      "-y,x,z",
+      "-y+1/2,x+1/2,z+1/2",
+      "x,z,y",
+      "x+1/2,z+1/2,y+1/2",
+      "-z,-y,-x",
+      "-z+1/2,-y+1/2,-x+1/2",
+      "y,x,z",
+      "y+1/2,x+1/2,z+1/2",
+      "-x,-z,-y",
+      "-x+1/2,-z+1/2,-y+1/2",
+      "z,y,x",
+      "z+1/2,y+1/2,x+1/2",
+      "-y,-x,-z",
+      "-y+1/2,-x+1/2,-z+1/2",
+      "z,x,-y",
+      "z+1/2,x+1/2,-y+1/2",
+      "-y,-z,x",
+      "-y+1/2,-z+1/2,x+1/2",
+      "x,y,-z",
+      "x+1/2,y+1/2,-z+1/2",
+      "-z,-x,y",
+      "-z+1/2,-x+1/2,y+1/2",
+      "y,z,-x",
+      "y+1/2,z+1/2,-x+1/2",
+      "-x,-y,z",
+      "-x+1/2,-y+1/2,z+1/2",
+      "-z,x,y",
+      "-z+1/2,x+1/2,y+1/2",
+      "y,-z,-x",
+      "y+1/2,-z+1/2,-x+1/2",
+      "-x,y,z",
+      "-x+1/2,y+1/2,z+1/2",
+      "z,-x,-y",
+      "z+1/2,-x+1/2,-y+1/2",
+      "-y,z,x",
+      "-y+1/2,z+1/2,x+1/2",
+      "x,-y,-z",
+      "x+1/2,-y+1/2,-z+1/2",
+      "-x,z,-y",
+      "-x+1/2,z+1/2,-y+1/2",
+      "z,-y,x",
+      "z+1/2,-y+1/2,x+1/2",
+      "-y,x,-z",
+      "-y+1/2,x+1/2,-z+1/2",
+      "x,-z,y",
+      "x+1/2,-z+1/2,y+1/2",
+      "-z,y,-x",
+      "-z+1/2,y+1/2,-x+1/2",
+      "y,-x,z",
+      "y+1/2,-x+1/2,z+1/2",
+      "-x,-z,y",
+      "-x+1/2,-z+1/2,y+1/2",
+      "z,y,-x",
+      "z+1/2,y+1/2,-x+1/2",
+      "-y,-x,z",
+      "-y+1/2,-x+1/2,z+1/2",
+      "x,z,-y",
+      "x+1/2,z+1/2,-y+1/2",
+      "-z,-y,x",
+      "-z+1/2,-y+1/2,x+1/2",
+      "y,x,-z",
+      "y+1/2,x+1/2,-z+1/2",
+      "-z,-x,-y",
+      "-z+1/2,-x+1/2,-y+1/2",
+      "y,z,x",
+      "y+1/2,z+1/2,x+1/2",
+      "-x,-y,-z",
+      "-x+1/2,-y+1/2,-z+1/2",
+      "z,x,y",
+      "z+1/2,x+1/2,y+1/2",
+      "-y,-z,-x",
+      "-y+1/2,-z+1/2,-x+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 43.269428370042995
+  },
+  "conceptId": "crystal-lithium",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": 293.15
+  },
+  "connections": [],
+  "counts": {
+    "Li": 2.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "Li",
+  "hydrate": "anhydrous",
+  "id": "cod-9012447",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Lithium",
+  "nameZh": "Li 体心立方",
+  "originalComposition": "Li",
+  "phase": "BCC · I m -3 m",
+  "prototype": "BCC",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Covington, E. J.",
+      "Montgomery, D. J."
+    ],
+    "database": "COD",
+    "doi": "10.1063/1.1743926",
+    "inputSha256": "1f2a19380780baecccbc1e2e7ebe9e906a83074dc18a003bab3bad8a5317c1da",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "1f2a19380780baecccbc1e2e7ebe9e906a83074dc18a003bab3bad8a5317c1da",
+    "rawSha256": "1f2a19380780baecccbc1e2e7ebe9e906a83074dc18a003bab3bad8a5317c1da",
+    "recordId": "9012447",
+    "reportedZ": 2.0,
+    "revision": "291877",
+    "title": "\n Sample: at T = 20 C\n Note: Li6 isotope",
+    "url": "https://www.crystallography.net/cod/9012447.html",
+    "year": "1957"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    192
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

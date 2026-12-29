@@ -1,0 +1,236 @@
+{
+  "aliases": [
+    "W 体心立方",
+    "Tungsten",
+    "W"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "W",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "W",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "W",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "W:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "W"
+    },
+    {
+      "disorderGroup": null,
+      "element": "W",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "W:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "W"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "金属晶体",
+  "cell": {
+    "a": 3.1648,
+    "alpha": 90.0,
+    "b": 3.1648,
+    "beta": 90.0,
+    "c": 3.1648,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        3.1648,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.1648,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        3.1648
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "I m -3 m",
+    "spaceGroup": "I m -3 m",
+    "spaceGroupNumber": 229,
+    "symmetryOperations": [
+      "x,y,z",
+      "x+1/2,y+1/2,z+1/2",
+      "z,-x,y",
+      "z+1/2,-x+1/2,y+1/2",
+      "-y,z,-x",
+      "-y+1/2,z+1/2,-x+1/2",
+      "x,-y,z",
+      "x+1/2,-y+1/2,z+1/2",
+      "-z,x,-y",
+      "-z+1/2,x+1/2,-y+1/2",
+      "y,-z,x",
+      "y+1/2,-z+1/2,x+1/2",
+      "-x,y,-z",
+      "-x+1/2,y+1/2,-z+1/2",
+      "x,-z,-y",
+      "x+1/2,-z+1/2,-y+1/2",
+      "-z,y,x",
+      "-z+1/2,y+1/2,x+1/2",
+      "y,-x,-z",
+      "y+1/2,-x+1/2,-z+1/2",
+      "-x,z,y",
+      "-x+1/2,z+1/2,y+1/2",
+      "z,-y,-x",
+      "z+1/2,-y+1/2,-x+1/2",
+      "-y,x,z",
+      "-y+1/2,x+1/2,z+1/2",
+      "x,z,y",
+      "x+1/2,z+1/2,y+1/2",
+      "-z,-y,-x",
+      "-z+1/2,-y+1/2,-x+1/2",
+      "y,x,z",
+      "y+1/2,x+1/2,z+1/2",
+      "-x,-z,-y",
+      "-x+1/2,-z+1/2,-y+1/2",
+      "z,y,x",
+      "z+1/2,y+1/2,x+1/2",
+      "-y,-x,-z",
+      "-y+1/2,-x+1/2,-z+1/2",
+      "z,x,-y",
+      "z+1/2,x+1/2,-y+1/2",
+      "-y,-z,x",
+      "-y+1/2,-z+1/2,x+1/2",
+      "x,y,-z",
+      "x+1/2,y+1/2,-z+1/2",
+      "-z,-x,y",
+      "-z+1/2,-x+1/2,y+1/2",
+      "y,z,-x",
+      "y+1/2,z+1/2,-x+1/2",
+      "-x,-y,z",
+      "-x+1/2,-y+1/2,z+1/2",
+      "-z,x,y",
+      "-z+1/2,x+1/2,y+1/2",
+      "y,-z,-x",
+      "y+1/2,-z+1/2,-x+1/2",
+      "-x,y,z",
+      "-x+1/2,y+1/2,z+1/2",
+      "z,-x,-y",
+      "z+1/2,-x+1/2,-y+1/2",
+      "-y,z,x",
+      "-y+1/2,z+1/2,x+1/2",
+      "x,-y,-z",
+      "x+1/2,-y+1/2,-z+1/2",
+      "-x,z,-y",
+      "-x+1/2,z+1/2,-y+1/2",
+      "z,-y,x",
+      "z+1/2,-y+1/2,x+1/2",
+      "-y,x,-z",
+      "-y+1/2,x+1/2,-z+1/2",
+      "x,-z,y",
+      "x+1/2,-z+1/2,y+1/2",
+      "-z,y,-x",
+      "-z+1/2,y+1/2,-x+1/2",
+      "y,-x,z",
+      "y+1/2,-x+1/2,z+1/2",
+      "-x,-z,y",
+      "-x+1/2,-z+1/2,y+1/2",
+      "z,y,-x",
+      "z+1/2,y+1/2,-x+1/2",
+      "-y,-x,z",
+      "-y+1/2,-x+1/2,z+1/2",
+      "x,z,-y",
+      "x+1/2,z+1/2,-y+1/2",
+      "-z,-y,x",
+      "-z+1/2,-y+1/2,x+1/2",
+      "y,x,-z",
+      "y+1/2,x+1/2,-z+1/2",
+      "-z,-x,-y",
+      "-z+1/2,-x+1/2,-y+1/2",
+      "y,z,x",
+      "y+1/2,z+1/2,x+1/2",
+      "-x,-y,-z",
+      "-x+1/2,-y+1/2,-z+1/2",
+      "z,x,y",
+      "z+1/2,x+1/2,y+1/2",
+      "-y,-z,-x",
+      "-y+1/2,-z+1/2,-x+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 31.698507169792002
+  },
+  "conceptId": "crystal-tungsten",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": 298.0
+  },
+  "connections": [],
+  "counts": {
+    "W": 2.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "W",
+  "hydrate": "anhydrous",
+  "id": "cod-9006486",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Tungsten",
+  "nameZh": "W 体心立方",
+  "originalComposition": "W",
+  "phase": "BCC · I m -3 m",
+  "prototype": "BCC",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Dubrovinsky, L. S.",
+      "Saxena, S. K."
+    ],
+    "database": "COD",
+    "doi": "10.1007/s002690050070",
+    "inputSha256": "bead372073153bfa398449b296cb60137e0169a7434ed5288d8ac1ff779e0c76",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "bead372073153bfa398449b296cb60137e0169a7434ed5288d8ac1ff779e0c76",
+    "rawSha256": "bead372073153bfa398449b296cb60137e0169a7434ed5288d8ac1ff779e0c76",
+    "recordId": "9006486",
+    "reportedZ": 2.0,
+    "revision": "291455",
+    "title": "\n Thermal expansion of periclase (MgO) and tungsten (W)\n to melting temperatures\n Sample: T = 298 K",
+    "url": "https://www.crystallography.net/cod/9006486.html",
+    "year": "1997"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    188
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

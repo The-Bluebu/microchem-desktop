@@ -1,0 +1,102 @@
+.crystallization-workbench {
+  margin: 14px auto;
+  width: min(1530px, calc(100% - 30px));
+}
+
+.crystallization-workbench .chemistry-chart-header p,
+.crystallization-path > p,
+.crystallization-path .chemistry-chart-toolbar > span {
+  color: var(--chart-secondary);
+}
+
+.crystallization-workbench .chemistry-chart-controls input[type="range"] {
+  width: 100%;
+  min-width: 0;
+  accent-color: var(--chart-accent);
+}
+
+.crystallization-canvas {
+  height: clamp(14rem, 29vh, 21rem);
+}
+
+.crystallization-paths {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: .7rem;
+}
+
+.crystallization-path {
+  display: grid;
+  gap: .4rem;
+  padding: .6rem;
+  border: 1px solid var(--chart-border);
+  border-radius: .45rem;
+}
+
+.crystallization-bar {
+  height: .45rem;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: #cfddd7;
+}
+
+.crystallization-bar > div {
+  height: 100%;
+  background: var(--chart-accent);
+}
+
+.crystallization-measurements {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .84rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.crystallization-measurements caption {
+  text-align: start;
+  font-weight: 600;
+}
+
+.crystallization-measurements :is(th, td) {
+  text-align: center;
+  padding: .28rem;
+  border-bottom: 1px solid var(--chart-border);
+}
+
+.crystallization-measurements tr[data-used="false"] {
+  background: #fff7e7;
+}
+
+.crystallization-sources {
+  margin: .45rem 0 0;
+  padding-inline-start: 1.2rem;
+}
+
+.crystallization-lesson {
+  display: grid;
+  gap: .6rem;
+  padding: .75rem;
+  border: 1px solid var(--chart-border);
+  border-radius: .45rem;
+}
+
+.crystallization-lesson h3,
+.crystallization-lesson p {
+  margin: 0;
+}
+
+.crystallization-lesson label {
+  display: grid;
+  gap: .2rem;
+}
+
+.crystallization-lesson :is(input, select) {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  font: inherit;
+}
+
+.crystallization-lesson button {
+  justify-self: start;
+}

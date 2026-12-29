@@ -1,0 +1,29 @@
+.formation-enthalpy select {
+  width: 100%;
+  min-width: 0;
+  min-height: 2rem;
+  color: var(--chart-ink);
+  background: #fff;
+  border: 1px solid var(--chart-border);
+  border-radius: .38rem;
+  font: inherit;
+}
+
+.formation-enthalpy-table {
+  margin-block: .55rem;
+  overflow-x: auto;
+}
+
+.formation-enthalpy-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.formation-enthalpy-table :is(th, td) {
+  padding: .4rem;
+  text-align: right;
+  border-bottom: 1px solid var(--chart-border);
+}
+
+.formation-enthalpy-table th:first-child { text-align: left; }

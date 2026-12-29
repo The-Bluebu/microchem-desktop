@@ -1,0 +1,6388 @@
+{
+  "aliases": [
+    "LiMn₂O₄",
+    "Lithium manganese oxide",
+    "LiMn2O4"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.25,
+        0.25,
+        0.5
+      ],
+      "id": "Mn1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.08098,
+        0.08515,
+        0.50078
+      ],
+      "id": "Mn2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.08407,
+        0.33028,
+        0.2497
+      ],
+      "id": "Mn3",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.2533,
+        0.16797,
+        0.24552
+      ],
+      "id": "Mn4",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.1667,
+        0.24425,
+        0.24413
+      ],
+      "id": "Mn5",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "id": "Li1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.375,
+        0.2125,
+        0.375
+      ],
+      "id": "Li2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.2057,
+        0.375,
+        0.375
+      ],
+      "id": "Li3",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.2904,
+        0.2941,
+        0.1238
+      ],
+      "id": "Li4",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.17421,
+        0.16794,
+        0.2618
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.07879,
+        0.00779,
+        0.4798
+      ],
+      "id": "O2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.07873,
+        0.33193,
+        0.4818
+      ],
+      "id": "O3",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25251,
+        0.17247,
+        0.4771
+      ],
+      "id": "O4",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0063,
+        0.00677,
+        0.2387
+      ],
+      "id": "O5",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25616,
+        0.09018,
+        0.2385
+      ],
+      "id": "O6",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.16281,
+        0.32326,
+        0.2352
+      ],
+      "id": "O7",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.09041,
+        0.24386,
+        0.2346
+      ],
+      "id": "O8",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.08407,
+        0.16142,
+        0.516
+      ],
+      "id": "O9",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "id": "Mn1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.0,
+        0.25,
+        0.75
+      ],
+      "id": "Mn1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "id": "Mn1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.0,
+        0.75,
+        0.25
+      ],
+      "id": "Mn1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.25,
+        0.0,
+        0.75
+      ],
+      "id": "Mn1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.25,
+        0.25,
+        0.5
+      ],
+      "id": "Mn1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "id": "Mn1:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.25,
+        0.75,
+        0.0
+      ],
+      "id": "Mn1:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "id": "Mn1:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.5,
+        0.25,
+        0.25
+      ],
+      "id": "Mn1:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Mn1:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.5,
+        0.75,
+        0.75
+      ],
+      "id": "Mn1:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.75,
+        0.0,
+        0.25
+      ],
+      "id": "Mn1:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.75,
+        0.25,
+        0.0
+      ],
+      "id": "Mn1:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.75,
+        0.5,
+        0.75
+      ],
+      "id": "Mn1:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.75,
+        0.75,
+        0.5
+      ],
+      "id": "Mn1:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.08098,
+        0.08515,
+        0.50078
+      ],
+      "id": "Mn2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.08098,
+        0.16485,
+        0.74922
+      ],
+      "id": "Mn2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.08098,
+        0.58515,
+        0.00078
+      ],
+      "id": "Mn2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.08098,
+        0.66485,
+        0.24922
+      ],
+      "id": "Mn2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.16902,
+        0.08515,
+        0.74922
+      ],
+      "id": "Mn2:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.16902,
+        0.16485,
+        0.50078
+      ],
+      "id": "Mn2:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.16902,
+        0.58515,
+        0.24922
+      ],
+      "id": "Mn2:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.16902,
+        0.66485,
+        0.00078
+      ],
+      "id": "Mn2:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.33098,
+        0.33515,
+        0.49922
+      ],
+      "id": "Mn2:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.33098,
+        0.41485,
+        0.25078
+      ],
+      "id": "Mn2:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.33098,
+        0.83515,
+        0.99922
+      ],
+      "id": "Mn2:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.33098,
+        0.91485,
+        0.75078
+      ],
+      "id": "Mn2:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.41902,
+        0.33515,
+        0.25078
+      ],
+      "id": "Mn2:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.41902,
+        0.41485,
+        0.49922
+      ],
+      "id": "Mn2:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.41902,
+        0.83515,
+        0.75078
+      ],
+      "id": "Mn2:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.41902,
+        0.91485,
+        0.99922
+      ],
+      "id": "Mn2:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.58098,
+        0.08515,
+        0.00078
+      ],
+      "id": "Mn2:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.58098,
+        0.16485,
+        0.24922
+      ],
+      "id": "Mn2:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.58098,
+        0.58515,
+        0.50078
+      ],
+      "id": "Mn2:18",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.58098,
+        0.66485,
+        0.74922
+      ],
+      "id": "Mn2:19",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.66902,
+        0.08515,
+        0.24922
+      ],
+      "id": "Mn2:20",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.66902,
+        0.16485,
+        0.00078
+      ],
+      "id": "Mn2:21",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.66902,
+        0.58515,
+        0.74922
+      ],
+      "id": "Mn2:22",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.66902,
+        0.66485,
+        0.50078
+      ],
+      "id": "Mn2:23",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.83098,
+        0.33515,
+        0.99922
+      ],
+      "id": "Mn2:24",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.83098,
+        0.41485,
+        0.75078
+      ],
+      "id": "Mn2:25",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.83098,
+        0.83515,
+        0.49922
+      ],
+      "id": "Mn2:26",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.83098,
+        0.91485,
+        0.25078
+      ],
+      "id": "Mn2:27",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.91902,
+        0.33515,
+        0.75078
+      ],
+      "id": "Mn2:28",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.91902,
+        0.41485,
+        0.99922
+      ],
+      "id": "Mn2:29",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.91902,
+        0.83515,
+        0.25078
+      ],
+      "id": "Mn2:30",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.91902,
+        0.91485,
+        0.49922
+      ],
+      "id": "Mn2:31",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.08407,
+        0.33028,
+        0.2497
+      ],
+      "id": "Mn3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.08407,
+        0.41972,
+        0.5003
+      ],
+      "id": "Mn3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.08407,
+        0.83028,
+        0.7497
+      ],
+      "id": "Mn3:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.08407,
+        0.91972,
+        0.0003
+      ],
+      "id": "Mn3:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.16593,
+        0.33028,
+        0.0003
+      ],
+      "id": "Mn3:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.16593,
+        0.41972,
+        0.7497
+      ],
+      "id": "Mn3:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.16593,
+        0.83028,
+        0.5003
+      ],
+      "id": "Mn3:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.16593,
+        0.91972,
+        0.2497
+      ],
+      "id": "Mn3:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.33407,
+        0.08028,
+        0.2503
+      ],
+      "id": "Mn3:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.33407,
+        0.16972,
+        0.9997
+      ],
+      "id": "Mn3:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.33407,
+        0.58028,
+        0.7503
+      ],
+      "id": "Mn3:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.33407,
+        0.66972,
+        0.4997
+      ],
+      "id": "Mn3:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.41593,
+        0.08028,
+        0.4997
+      ],
+      "id": "Mn3:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.41593,
+        0.16972,
+        0.7503
+      ],
+      "id": "Mn3:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.41593,
+        0.58028,
+        0.9997
+      ],
+      "id": "Mn3:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.41593,
+        0.66972,
+        0.2503
+      ],
+      "id": "Mn3:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.58407,
+        0.33028,
+        0.7497
+      ],
+      "id": "Mn3:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.58407,
+        0.41972,
+        0.0003
+      ],
+      "id": "Mn3:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.58407,
+        0.83028,
+        0.2497
+      ],
+      "id": "Mn3:18",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.58407,
+        0.91972,
+        0.5003
+      ],
+      "id": "Mn3:19",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.66593,
+        0.33028,
+        0.5003
+      ],
+      "id": "Mn3:20",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.66593,
+        0.41972,
+        0.2497
+      ],
+      "id": "Mn3:21",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.66593,
+        0.83028,
+        0.0003
+      ],
+      "id": "Mn3:22",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.66593,
+        0.91972,
+        0.7497
+      ],
+      "id": "Mn3:23",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.83407,
+        0.08028,
+        0.7503
+      ],
+      "id": "Mn3:24",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.83407,
+        0.16972,
+        0.4997
+      ],
+      "id": "Mn3:25",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.83407,
+        0.58028,
+        0.2503
+      ],
+      "id": "Mn3:26",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.83407,
+        0.66972,
+        0.9997
+      ],
+      "id": "Mn3:27",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.91593,
+        0.08028,
+        0.9997
+      ],
+      "id": "Mn3:28",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.91593,
+        0.16972,
+        0.2503
+      ],
+      "id": "Mn3:29",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.91593,
+        0.58028,
+        0.4997
+      ],
+      "id": "Mn3:30",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.91593,
+        0.66972,
+        0.7503
+      ],
+      "id": "Mn3:31",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.0033,
+        0.33203,
+        0.49552
+      ],
+      "id": "Mn4:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.0033,
+        0.41797,
+        0.25448
+      ],
+      "id": "Mn4:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.0033,
+        0.83203,
+        0.99552
+      ],
+      "id": "Mn4:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.0033,
+        0.91797,
+        0.75448
+      ],
+      "id": "Mn4:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.2467,
+        0.33203,
+        0.75448
+      ],
+      "id": "Mn4:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.2467,
+        0.41797,
+        0.99552
+      ],
+      "id": "Mn4:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.2467,
+        0.83203,
+        0.25448
+      ],
+      "id": "Mn4:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.2467,
+        0.91797,
+        0.49552
+      ],
+      "id": "Mn4:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.2533,
+        0.08203,
+        0.00448
+      ],
+      "id": "Mn4:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.2533,
+        0.16797,
+        0.24552
+      ],
+      "id": "Mn4:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.2533,
+        0.58203,
+        0.50448
+      ],
+      "id": "Mn4:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.2533,
+        0.66797,
+        0.74552
+      ],
+      "id": "Mn4:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.4967,
+        0.08203,
+        0.74552
+      ],
+      "id": "Mn4:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.4967,
+        0.16797,
+        0.50448
+      ],
+      "id": "Mn4:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.4967,
+        0.58203,
+        0.24552
+      ],
+      "id": "Mn4:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.4967,
+        0.66797,
+        0.00448
+      ],
+      "id": "Mn4:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.5033,
+        0.33203,
+        0.99552
+      ],
+      "id": "Mn4:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.5033,
+        0.41797,
+        0.75448
+      ],
+      "id": "Mn4:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.5033,
+        0.83203,
+        0.49552
+      ],
+      "id": "Mn4:18",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.5033,
+        0.91797,
+        0.25448
+      ],
+      "id": "Mn4:19",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.7467,
+        0.33203,
+        0.25448
+      ],
+      "id": "Mn4:20",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.7467,
+        0.41797,
+        0.49552
+      ],
+      "id": "Mn4:21",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.7467,
+        0.83203,
+        0.75448
+      ],
+      "id": "Mn4:22",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.7467,
+        0.91797,
+        0.99552
+      ],
+      "id": "Mn4:23",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.7533,
+        0.08203,
+        0.50448
+      ],
+      "id": "Mn4:24",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.7533,
+        0.16797,
+        0.74552
+      ],
+      "id": "Mn4:25",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.7533,
+        0.58203,
+        0.00448
+      ],
+      "id": "Mn4:26",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.7533,
+        0.66797,
+        0.24552
+      ],
+      "id": "Mn4:27",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.9967,
+        0.08203,
+        0.24552
+      ],
+      "id": "Mn4:28",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.9967,
+        0.16797,
+        0.00448
+      ],
+      "id": "Mn4:29",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.9967,
+        0.58203,
+        0.74552
+      ],
+      "id": "Mn4:30",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.9967,
+        0.66797,
+        0.50448
+      ],
+      "id": "Mn4:31",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.0833,
+        0.00575,
+        0.24413
+      ],
+      "id": "Mn5:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.0833,
+        0.24425,
+        0.00587
+      ],
+      "id": "Mn5:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.0833,
+        0.50575,
+        0.74413
+      ],
+      "id": "Mn5:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.0833,
+        0.74425,
+        0.50587
+      ],
+      "id": "Mn5:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.1667,
+        0.00575,
+        0.00587
+      ],
+      "id": "Mn5:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.1667,
+        0.24425,
+        0.24413
+      ],
+      "id": "Mn5:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.1667,
+        0.50575,
+        0.50587
+      ],
+      "id": "Mn5:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.1667,
+        0.74425,
+        0.74413
+      ],
+      "id": "Mn5:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.3333,
+        0.25575,
+        0.75587
+      ],
+      "id": "Mn5:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.3333,
+        0.49425,
+        0.99413
+      ],
+      "id": "Mn5:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.3333,
+        0.75575,
+        0.25587
+      ],
+      "id": "Mn5:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.3333,
+        0.99425,
+        0.49413
+      ],
+      "id": "Mn5:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.4167,
+        0.25575,
+        0.99413
+      ],
+      "id": "Mn5:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.4167,
+        0.49425,
+        0.75587
+      ],
+      "id": "Mn5:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.4167,
+        0.75575,
+        0.49413
+      ],
+      "id": "Mn5:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.4167,
+        0.99425,
+        0.25587
+      ],
+      "id": "Mn5:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.5833,
+        0.00575,
+        0.74413
+      ],
+      "id": "Mn5:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.5833,
+        0.24425,
+        0.50587
+      ],
+      "id": "Mn5:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.5833,
+        0.50575,
+        0.24413
+      ],
+      "id": "Mn5:18",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.5833,
+        0.74425,
+        0.00587
+      ],
+      "id": "Mn5:19",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.6667,
+        0.00575,
+        0.50587
+      ],
+      "id": "Mn5:20",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.6667,
+        0.24425,
+        0.74413
+      ],
+      "id": "Mn5:21",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.6667,
+        0.50575,
+        0.00587
+      ],
+      "id": "Mn5:22",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.6667,
+        0.74425,
+        0.24413
+      ],
+      "id": "Mn5:23",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.8333,
+        0.25575,
+        0.25587
+      ],
+      "id": "Mn5:24",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.8333,
+        0.49425,
+        0.49413
+      ],
+      "id": "Mn5:25",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.8333,
+        0.75575,
+        0.75587
+      ],
+      "id": "Mn5:26",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.8333,
+        0.99425,
+        0.99413
+      ],
+      "id": "Mn5:27",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.9167,
+        0.25575,
+        0.49413
+      ],
+      "id": "Mn5:28",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.9167,
+        0.49425,
+        0.25587
+      ],
+      "id": "Mn5:29",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.9167,
+        0.75575,
+        0.99413
+      ],
+      "id": "Mn5:30",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.9167,
+        0.99425,
+        0.75587
+      ],
+      "id": "Mn5:31",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "id": "Li1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.125,
+        0.625,
+        0.625
+      ],
+      "id": "Li1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.375,
+        0.375,
+        0.875
+      ],
+      "id": "Li1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.375,
+        0.875,
+        0.375
+      ],
+      "id": "Li1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.625,
+        0.125,
+        0.625
+      ],
+      "id": "Li1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.625,
+        0.625,
+        0.125
+      ],
+      "id": "Li1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.875,
+        0.375,
+        0.375
+      ],
+      "id": "Li1:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.875,
+        0.875,
+        0.875
+      ],
+      "id": "Li1:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.125,
+        0.2875,
+        0.625
+      ],
+      "id": "Li2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.125,
+        0.4625,
+        0.125
+      ],
+      "id": "Li2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.125,
+        0.7875,
+        0.125
+      ],
+      "id": "Li2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.125,
+        0.9625,
+        0.625
+      ],
+      "id": "Li2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.375,
+        0.0375,
+        0.875
+      ],
+      "id": "Li2:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.375,
+        0.2125,
+        0.375
+      ],
+      "id": "Li2:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.375,
+        0.5375,
+        0.375
+      ],
+      "id": "Li2:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.375,
+        0.7125,
+        0.875
+      ],
+      "id": "Li2:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.625,
+        0.2875,
+        0.125
+      ],
+      "id": "Li2:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.625,
+        0.4625,
+        0.625
+      ],
+      "id": "Li2:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.625,
+        0.7875,
+        0.625
+      ],
+      "id": "Li2:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.625,
+        0.9625,
+        0.125
+      ],
+      "id": "Li2:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.875,
+        0.0375,
+        0.375
+      ],
+      "id": "Li2:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.875,
+        0.2125,
+        0.875
+      ],
+      "id": "Li2:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.875,
+        0.5375,
+        0.875
+      ],
+      "id": "Li2:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.875,
+        0.7125,
+        0.375
+      ],
+      "id": "Li2:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.0443,
+        0.375,
+        0.875
+      ],
+      "id": "Li3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.0443,
+        0.875,
+        0.375
+      ],
+      "id": "Li3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.2057,
+        0.375,
+        0.375
+      ],
+      "id": "Li3:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.2057,
+        0.875,
+        0.875
+      ],
+      "id": "Li3:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.2943,
+        0.125,
+        0.625
+      ],
+      "id": "Li3:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.2943,
+        0.625,
+        0.125
+      ],
+      "id": "Li3:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.4557,
+        0.125,
+        0.125
+      ],
+      "id": "Li3:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.4557,
+        0.625,
+        0.625
+      ],
+      "id": "Li3:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.5443,
+        0.375,
+        0.375
+      ],
+      "id": "Li3:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.5443,
+        0.875,
+        0.875
+      ],
+      "id": "Li3:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.7057,
+        0.375,
+        0.875
+      ],
+      "id": "Li3:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.7057,
+        0.875,
+        0.375
+      ],
+      "id": "Li3:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.7943,
+        0.125,
+        0.125
+      ],
+      "id": "Li3:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.7943,
+        0.625,
+        0.625
+      ],
+      "id": "Li3:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.9557,
+        0.125,
+        0.625
+      ],
+      "id": "Li3:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.9557,
+        0.625,
+        0.125
+      ],
+      "id": "Li3:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.0404,
+        0.0441,
+        0.8762
+      ],
+      "id": "Li4:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.0404,
+        0.2059,
+        0.3738
+      ],
+      "id": "Li4:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.0404,
+        0.5441,
+        0.3762
+      ],
+      "id": "Li4:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.0404,
+        0.7059,
+        0.8738
+      ],
+      "id": "Li4:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.2096,
+        0.0441,
+        0.3738
+      ],
+      "id": "Li4:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.2096,
+        0.2059,
+        0.8762
+      ],
+      "id": "Li4:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.2096,
+        0.5441,
+        0.8738
+      ],
+      "id": "Li4:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.2096,
+        0.7059,
+        0.3762
+      ],
+      "id": "Li4:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.2904,
+        0.2941,
+        0.1238
+      ],
+      "id": "Li4:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.2904,
+        0.4559,
+        0.6262
+      ],
+      "id": "Li4:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.2904,
+        0.7941,
+        0.6238
+      ],
+      "id": "Li4:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.2904,
+        0.9559,
+        0.1262
+      ],
+      "id": "Li4:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.4596,
+        0.2941,
+        0.6262
+      ],
+      "id": "Li4:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.4596,
+        0.4559,
+        0.1238
+      ],
+      "id": "Li4:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.4596,
+        0.7941,
+        0.1262
+      ],
+      "id": "Li4:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.4596,
+        0.9559,
+        0.6238
+      ],
+      "id": "Li4:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.5404,
+        0.0441,
+        0.3762
+      ],
+      "id": "Li4:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.5404,
+        0.2059,
+        0.8738
+      ],
+      "id": "Li4:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.5404,
+        0.5441,
+        0.8762
+      ],
+      "id": "Li4:18",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.5404,
+        0.7059,
+        0.3738
+      ],
+      "id": "Li4:19",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.7096,
+        0.0441,
+        0.8738
+      ],
+      "id": "Li4:20",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.7096,
+        0.2059,
+        0.3762
+      ],
+      "id": "Li4:21",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.7096,
+        0.5441,
+        0.3738
+      ],
+      "id": "Li4:22",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.7096,
+        0.7059,
+        0.8762
+      ],
+      "id": "Li4:23",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.7904,
+        0.2941,
+        0.6238
+      ],
+      "id": "Li4:24",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.7904,
+        0.4559,
+        0.1262
+      ],
+      "id": "Li4:25",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.7904,
+        0.7941,
+        0.1238
+      ],
+      "id": "Li4:26",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.7904,
+        0.9559,
+        0.6262
+      ],
+      "id": "Li4:27",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.9596,
+        0.2941,
+        0.1262
+      ],
+      "id": "Li4:28",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.9596,
+        0.4559,
+        0.6238
+      ],
+      "id": "Li4:29",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.9596,
+        0.7941,
+        0.6262
+      ],
+      "id": "Li4:30",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Li",
+      "fractional": [
+        0.9596,
+        0.9559,
+        0.1238
+      ],
+      "id": "Li4:31",
+      "occupancy": 1.0,
+      "sourceSiteId": "Li4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.07579,
+        0.08206,
+        0.2618
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.07579,
+        0.16794,
+        0.9882
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.07579,
+        0.58206,
+        0.7618
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.07579,
+        0.66794,
+        0.4882
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.17421,
+        0.08206,
+        0.9882
+      ],
+      "id": "O1:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.17421,
+        0.16794,
+        0.2618
+      ],
+      "id": "O1:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.17421,
+        0.58206,
+        0.4882
+      ],
+      "id": "O1:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.17421,
+        0.66794,
+        0.7618
+      ],
+      "id": "O1:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.32579,
+        0.33206,
+        0.7382
+      ],
+      "id": "O1:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.32579,
+        0.41794,
+        0.0118
+      ],
+      "id": "O1:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.32579,
+        0.83206,
+        0.2382
+      ],
+      "id": "O1:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.32579,
+        0.91794,
+        0.5118
+      ],
+      "id": "O1:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.42421,
+        0.33206,
+        0.0118
+      ],
+      "id": "O1:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.42421,
+        0.41794,
+        0.7382
+      ],
+      "id": "O1:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.42421,
+        0.83206,
+        0.5118
+      ],
+      "id": "O1:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.42421,
+        0.91794,
+        0.2382
+      ],
+      "id": "O1:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.57579,
+        0.08206,
+        0.7618
+      ],
+      "id": "O1:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.57579,
+        0.16794,
+        0.4882
+      ],
+      "id": "O1:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.57579,
+        0.58206,
+        0.2618
+      ],
+      "id": "O1:18",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.57579,
+        0.66794,
+        0.9882
+      ],
+      "id": "O1:19",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.67421,
+        0.08206,
+        0.4882
+      ],
+      "id": "O1:20",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.67421,
+        0.16794,
+        0.7618
+      ],
+      "id": "O1:21",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.67421,
+        0.58206,
+        0.9882
+      ],
+      "id": "O1:22",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.67421,
+        0.66794,
+        0.2618
+      ],
+      "id": "O1:23",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.82579,
+        0.33206,
+        0.2382
+      ],
+      "id": "O1:24",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.82579,
+        0.41794,
+        0.5118
+      ],
+      "id": "O1:25",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.82579,
+        0.83206,
+        0.7382
+      ],
+      "id": "O1:26",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.82579,
+        0.91794,
+        0.0118
+      ],
+      "id": "O1:27",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.92421,
+        0.33206,
+        0.5118
+      ],
+      "id": "O1:28",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.92421,
+        0.41794,
+        0.2382
+      ],
+      "id": "O1:29",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.92421,
+        0.83206,
+        0.0118
+      ],
+      "id": "O1:30",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.92421,
+        0.91794,
+        0.7382
+      ],
+      "id": "O1:31",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.07879,
+        0.00779,
+        0.4798
+      ],
+      "id": "O2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.07879,
+        0.24221,
+        0.7702
+      ],
+      "id": "O2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.07879,
+        0.50779,
+        0.9798
+      ],
+      "id": "O2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.07879,
+        0.74221,
+        0.2702
+      ],
+      "id": "O2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.17121,
+        0.00779,
+        0.7702
+      ],
+      "id": "O2:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.17121,
+        0.24221,
+        0.4798
+      ],
+      "id": "O2:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.17121,
+        0.50779,
+        0.2702
+      ],
+      "id": "O2:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.17121,
+        0.74221,
+        0.9798
+      ],
+      "id": "O2:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.32879,
+        0.25779,
+        0.5202
+      ],
+      "id": "O2:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.32879,
+        0.49221,
+        0.2298
+      ],
+      "id": "O2:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.32879,
+        0.75779,
+        0.0202
+      ],
+      "id": "O2:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.32879,
+        0.99221,
+        0.7298
+      ],
+      "id": "O2:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.42121,
+        0.25779,
+        0.2298
+      ],
+      "id": "O2:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.42121,
+        0.49221,
+        0.5202
+      ],
+      "id": "O2:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.42121,
+        0.75779,
+        0.7298
+      ],
+      "id": "O2:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.42121,
+        0.99221,
+        0.0202
+      ],
+      "id": "O2:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.57879,
+        0.00779,
+        0.9798
+      ],
+      "id": "O2:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.57879,
+        0.24221,
+        0.2702
+      ],
+      "id": "O2:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.57879,
+        0.50779,
+        0.4798
+      ],
+      "id": "O2:18",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.57879,
+        0.74221,
+        0.7702
+      ],
+      "id": "O2:19",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.67121,
+        0.00779,
+        0.2702
+      ],
+      "id": "O2:20",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.67121,
+        0.24221,
+        0.9798
+      ],
+      "id": "O2:21",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.67121,
+        0.50779,
+        0.7702
+      ],
+      "id": "O2:22",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.67121,
+        0.74221,
+        0.4798
+      ],
+      "id": "O2:23",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.82879,
+        0.25779,
+        0.0202
+      ],
+      "id": "O2:24",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.82879,
+        0.49221,
+        0.7298
+      ],
+      "id": "O2:25",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.82879,
+        0.75779,
+        0.5202
+      ],
+      "id": "O2:26",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.82879,
+        0.99221,
+        0.2298
+      ],
+      "id": "O2:27",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.92121,
+        0.25779,
+        0.7298
+      ],
+      "id": "O2:28",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.92121,
+        0.49221,
+        0.0202
+      ],
+      "id": "O2:29",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.92121,
+        0.75779,
+        0.2298
+      ],
+      "id": "O2:30",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.92121,
+        0.99221,
+        0.5202
+      ],
+      "id": "O2:31",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.07873,
+        0.33193,
+        0.4818
+      ],
+      "id": "O3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.07873,
+        0.41807,
+        0.2682
+      ],
+      "id": "O3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.07873,
+        0.83193,
+        0.9818
+      ],
+      "id": "O3:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.07873,
+        0.91807,
+        0.7682
+      ],
+      "id": "O3:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.17127,
+        0.33193,
+        0.7682
+      ],
+      "id": "O3:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.17127,
+        0.41807,
+        0.9818
+      ],
+      "id": "O3:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.17127,
+        0.83193,
+        0.2682
+      ],
+      "id": "O3:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.17127,
+        0.91807,
+        0.4818
+      ],
+      "id": "O3:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.32873,
+        0.08193,
+        0.0182
+      ],
+      "id": "O3:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.32873,
+        0.16807,
+        0.2318
+      ],
+      "id": "O3:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.32873,
+        0.58193,
+        0.5182
+      ],
+      "id": "O3:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.32873,
+        0.66807,
+        0.7318
+      ],
+      "id": "O3:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.42127,
+        0.08193,
+        0.7318
+      ],
+      "id": "O3:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.42127,
+        0.16807,
+        0.5182
+      ],
+      "id": "O3:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.42127,
+        0.58193,
+        0.2318
+      ],
+      "id": "O3:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.42127,
+        0.66807,
+        0.0182
+      ],
+      "id": "O3:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.57873,
+        0.33193,
+        0.9818
+      ],
+      "id": "O3:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.57873,
+        0.41807,
+        0.7682
+      ],
+      "id": "O3:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.57873,
+        0.83193,
+        0.4818
+      ],
+      "id": "O3:18",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.57873,
+        0.91807,
+        0.2682
+      ],
+      "id": "O3:19",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.67127,
+        0.33193,
+        0.2682
+      ],
+      "id": "O3:20",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.67127,
+        0.41807,
+        0.4818
+      ],
+      "id": "O3:21",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.67127,
+        0.83193,
+        0.7682
+      ],
+      "id": "O3:22",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.67127,
+        0.91807,
+        0.9818
+      ],
+      "id": "O3:23",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.82873,
+        0.08193,
+        0.5182
+      ],
+      "id": "O3:24",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.82873,
+        0.16807,
+        0.7318
+      ],
+      "id": "O3:25",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.82873,
+        0.58193,
+        0.0182
+      ],
+      "id": "O3:26",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.82873,
+        0.66807,
+        0.2318
+      ],
+      "id": "O3:27",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.92127,
+        0.08193,
+        0.2318
+      ],
+      "id": "O3:28",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.92127,
+        0.16807,
+        0.0182
+      ],
+      "id": "O3:29",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.92127,
+        0.58193,
+        0.7318
+      ],
+      "id": "O3:30",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.92127,
+        0.66807,
+        0.5182
+      ],
+      "id": "O3:31",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.00251,
+        0.32753,
+        0.7271
+      ],
+      "id": "O4:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.00251,
+        0.42247,
+        0.0229
+      ],
+      "id": "O4:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.00251,
+        0.82753,
+        0.2271
+      ],
+      "id": "O4:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.00251,
+        0.92247,
+        0.5229
+      ],
+      "id": "O4:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.24749,
+        0.32753,
+        0.5229
+      ],
+      "id": "O4:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.24749,
+        0.42247,
+        0.2271
+      ],
+      "id": "O4:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.24749,
+        0.82753,
+        0.0229
+      ],
+      "id": "O4:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.24749,
+        0.92247,
+        0.7271
+      ],
+      "id": "O4:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25251,
+        0.07753,
+        0.7729
+      ],
+      "id": "O4:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25251,
+        0.17247,
+        0.4771
+      ],
+      "id": "O4:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25251,
+        0.57753,
+        0.2729
+      ],
+      "id": "O4:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25251,
+        0.67247,
+        0.9771
+      ],
+      "id": "O4:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.49749,
+        0.07753,
+        0.9771
+      ],
+      "id": "O4:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.49749,
+        0.17247,
+        0.2729
+      ],
+      "id": "O4:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.49749,
+        0.57753,
+        0.4771
+      ],
+      "id": "O4:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.49749,
+        0.67247,
+        0.7729
+      ],
+      "id": "O4:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.50251,
+        0.32753,
+        0.2271
+      ],
+      "id": "O4:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.50251,
+        0.42247,
+        0.5229
+      ],
+      "id": "O4:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.50251,
+        0.82753,
+        0.7271
+      ],
+      "id": "O4:18",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.50251,
+        0.92247,
+        0.0229
+      ],
+      "id": "O4:19",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.74749,
+        0.32753,
+        0.0229
+      ],
+      "id": "O4:20",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.74749,
+        0.42247,
+        0.7271
+      ],
+      "id": "O4:21",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.74749,
+        0.82753,
+        0.5229
+      ],
+      "id": "O4:22",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.74749,
+        0.92247,
+        0.2271
+      ],
+      "id": "O4:23",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75251,
+        0.07753,
+        0.2729
+      ],
+      "id": "O4:24",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75251,
+        0.17247,
+        0.9771
+      ],
+      "id": "O4:25",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75251,
+        0.57753,
+        0.7729
+      ],
+      "id": "O4:26",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75251,
+        0.67247,
+        0.4771
+      ],
+      "id": "O4:27",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.99749,
+        0.07753,
+        0.4771
+      ],
+      "id": "O4:28",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.99749,
+        0.17247,
+        0.7729
+      ],
+      "id": "O4:29",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.99749,
+        0.57753,
+        0.9771
+      ],
+      "id": "O4:30",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.99749,
+        0.67247,
+        0.2729
+      ],
+      "id": "O4:31",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0063,
+        0.00677,
+        0.2387
+      ],
+      "id": "O5:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0063,
+        0.24323,
+        0.0113
+      ],
+      "id": "O5:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0063,
+        0.50677,
+        0.7387
+      ],
+      "id": "O5:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0063,
+        0.74323,
+        0.5113
+      ],
+      "id": "O5:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2437,
+        0.00677,
+        0.0113
+      ],
+      "id": "O5:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2437,
+        0.24323,
+        0.2387
+      ],
+      "id": "O5:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2437,
+        0.50677,
+        0.5113
+      ],
+      "id": "O5:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2437,
+        0.74323,
+        0.7387
+      ],
+      "id": "O5:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2563,
+        0.25677,
+        0.7613
+      ],
+      "id": "O5:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2563,
+        0.49323,
+        0.9887
+      ],
+      "id": "O5:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2563,
+        0.75677,
+        0.2613
+      ],
+      "id": "O5:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2563,
+        0.99323,
+        0.4887
+      ],
+      "id": "O5:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4937,
+        0.25677,
+        0.9887
+      ],
+      "id": "O5:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4937,
+        0.49323,
+        0.7613
+      ],
+      "id": "O5:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4937,
+        0.75677,
+        0.4887
+      ],
+      "id": "O5:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4937,
+        0.99323,
+        0.2613
+      ],
+      "id": "O5:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5063,
+        0.00677,
+        0.7387
+      ],
+      "id": "O5:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5063,
+        0.24323,
+        0.5113
+      ],
+      "id": "O5:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5063,
+        0.50677,
+        0.2387
+      ],
+      "id": "O5:18",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5063,
+        0.74323,
+        0.0113
+      ],
+      "id": "O5:19",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7437,
+        0.00677,
+        0.5113
+      ],
+      "id": "O5:20",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7437,
+        0.24323,
+        0.7387
+      ],
+      "id": "O5:21",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7437,
+        0.50677,
+        0.0113
+      ],
+      "id": "O5:22",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7437,
+        0.74323,
+        0.2387
+      ],
+      "id": "O5:23",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7563,
+        0.25677,
+        0.2613
+      ],
+      "id": "O5:24",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7563,
+        0.49323,
+        0.4887
+      ],
+      "id": "O5:25",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7563,
+        0.75677,
+        0.7613
+      ],
+      "id": "O5:26",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7563,
+        0.99323,
+        0.9887
+      ],
+      "id": "O5:27",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9937,
+        0.25677,
+        0.4887
+      ],
+      "id": "O5:28",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9937,
+        0.49323,
+        0.2613
+      ],
+      "id": "O5:29",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9937,
+        0.75677,
+        0.9887
+      ],
+      "id": "O5:30",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9937,
+        0.99323,
+        0.7613
+      ],
+      "id": "O5:31",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.00616,
+        0.34018,
+        0.2615
+      ],
+      "id": "O6:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.00616,
+        0.40982,
+        0.4885
+      ],
+      "id": "O6:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.00616,
+        0.84018,
+        0.7615
+      ],
+      "id": "O6:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.00616,
+        0.90982,
+        0.9885
+      ],
+      "id": "O6:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.24384,
+        0.34018,
+        0.9885
+      ],
+      "id": "O6:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.24384,
+        0.40982,
+        0.7615
+      ],
+      "id": "O6:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.24384,
+        0.84018,
+        0.4885
+      ],
+      "id": "O6:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.24384,
+        0.90982,
+        0.2615
+      ],
+      "id": "O6:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25616,
+        0.09018,
+        0.2385
+      ],
+      "id": "O6:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25616,
+        0.15982,
+        0.0115
+      ],
+      "id": "O6:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25616,
+        0.59018,
+        0.7385
+      ],
+      "id": "O6:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25616,
+        0.65982,
+        0.5115
+      ],
+      "id": "O6:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.49384,
+        0.09018,
+        0.5115
+      ],
+      "id": "O6:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.49384,
+        0.15982,
+        0.7385
+      ],
+      "id": "O6:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.49384,
+        0.59018,
+        0.0115
+      ],
+      "id": "O6:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.49384,
+        0.65982,
+        0.2385
+      ],
+      "id": "O6:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.50616,
+        0.34018,
+        0.7615
+      ],
+      "id": "O6:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.50616,
+        0.40982,
+        0.9885
+      ],
+      "id": "O6:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.50616,
+        0.84018,
+        0.2615
+      ],
+      "id": "O6:18",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.50616,
+        0.90982,
+        0.4885
+      ],
+      "id": "O6:19",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.74384,
+        0.34018,
+        0.4885
+      ],
+      "id": "O6:20",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.74384,
+        0.40982,
+        0.2615
+      ],
+      "id": "O6:21",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.74384,
+        0.84018,
+        0.9885
+      ],
+      "id": "O6:22",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.74384,
+        0.90982,
+        0.7615
+      ],
+      "id": "O6:23",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75616,
+        0.09018,
+        0.7385
+      ],
+      "id": "O6:24",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75616,
+        0.15982,
+        0.5115
+      ],
+      "id": "O6:25",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75616,
+        0.59018,
+        0.2385
+      ],
+      "id": "O6:26",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75616,
+        0.65982,
+        0.0115
+      ],
+      "id": "O6:27",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.99384,
+        0.09018,
+        0.0115
+      ],
+      "id": "O6:28",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.99384,
+        0.15982,
+        0.2385
+      ],
+      "id": "O6:29",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.99384,
+        0.59018,
+        0.5115
+      ],
+      "id": "O6:30",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.99384,
+        0.65982,
+        0.7385
+      ],
+      "id": "O6:31",
+      "occupancy": 1.0,
+      "sourceSiteId": "O6"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.08719,
+        0.32326,
+        0.0148
+      ],
+      "id": "O7:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.08719,
+        0.42674,
+        0.7352
+      ],
+      "id": "O7:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.08719,
+        0.82326,
+        0.5148
+      ],
+      "id": "O7:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.08719,
+        0.92674,
+        0.2352
+      ],
+      "id": "O7:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.16281,
+        0.32326,
+        0.2352
+      ],
+      "id": "O7:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.16281,
+        0.42674,
+        0.5148
+      ],
+      "id": "O7:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.16281,
+        0.82326,
+        0.7352
+      ],
+      "id": "O7:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.16281,
+        0.92674,
+        0.0148
+      ],
+      "id": "O7:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.33719,
+        0.07326,
+        0.4852
+      ],
+      "id": "O7:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.33719,
+        0.17674,
+        0.7648
+      ],
+      "id": "O7:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.33719,
+        0.57326,
+        0.9852
+      ],
+      "id": "O7:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.33719,
+        0.67674,
+        0.2648
+      ],
+      "id": "O7:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.41281,
+        0.07326,
+        0.2648
+      ],
+      "id": "O7:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.41281,
+        0.17674,
+        0.9852
+      ],
+      "id": "O7:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.41281,
+        0.57326,
+        0.7648
+      ],
+      "id": "O7:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.41281,
+        0.67674,
+        0.4852
+      ],
+      "id": "O7:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.58719,
+        0.32326,
+        0.5148
+      ],
+      "id": "O7:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.58719,
+        0.42674,
+        0.2352
+      ],
+      "id": "O7:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.58719,
+        0.82326,
+        0.0148
+      ],
+      "id": "O7:18",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.58719,
+        0.92674,
+        0.7352
+      ],
+      "id": "O7:19",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.66281,
+        0.32326,
+        0.7352
+      ],
+      "id": "O7:20",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.66281,
+        0.42674,
+        0.0148
+      ],
+      "id": "O7:21",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.66281,
+        0.82326,
+        0.2352
+      ],
+      "id": "O7:22",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.66281,
+        0.92674,
+        0.5148
+      ],
+      "id": "O7:23",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.83719,
+        0.07326,
+        0.9852
+      ],
+      "id": "O7:24",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.83719,
+        0.17674,
+        0.2648
+      ],
+      "id": "O7:25",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.83719,
+        0.57326,
+        0.4852
+      ],
+      "id": "O7:26",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.83719,
+        0.67674,
+        0.7648
+      ],
+      "id": "O7:27",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.91281,
+        0.07326,
+        0.7648
+      ],
+      "id": "O7:28",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.91281,
+        0.17674,
+        0.4852
+      ],
+      "id": "O7:29",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.91281,
+        0.57326,
+        0.2648
+      ],
+      "id": "O7:30",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.91281,
+        0.67674,
+        0.9852
+      ],
+      "id": "O7:31",
+      "occupancy": 1.0,
+      "sourceSiteId": "O7"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.09041,
+        0.00614,
+        0.0154
+      ],
+      "id": "O8:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.09041,
+        0.24386,
+        0.2346
+      ],
+      "id": "O8:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.09041,
+        0.50614,
+        0.5154
+      ],
+      "id": "O8:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.09041,
+        0.74386,
+        0.7346
+      ],
+      "id": "O8:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.15959,
+        0.00614,
+        0.2346
+      ],
+      "id": "O8:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.15959,
+        0.24386,
+        0.0154
+      ],
+      "id": "O8:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.15959,
+        0.50614,
+        0.7346
+      ],
+      "id": "O8:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.15959,
+        0.74386,
+        0.5154
+      ],
+      "id": "O8:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.34041,
+        0.25614,
+        0.9846
+      ],
+      "id": "O8:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.34041,
+        0.49386,
+        0.7654
+      ],
+      "id": "O8:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.34041,
+        0.75614,
+        0.4846
+      ],
+      "id": "O8:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.34041,
+        0.99386,
+        0.2654
+      ],
+      "id": "O8:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.40959,
+        0.25614,
+        0.7654
+      ],
+      "id": "O8:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.40959,
+        0.49386,
+        0.9846
+      ],
+      "id": "O8:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.40959,
+        0.75614,
+        0.2654
+      ],
+      "id": "O8:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.40959,
+        0.99386,
+        0.4846
+      ],
+      "id": "O8:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.59041,
+        0.00614,
+        0.5154
+      ],
+      "id": "O8:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.59041,
+        0.24386,
+        0.7346
+      ],
+      "id": "O8:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.59041,
+        0.50614,
+        0.0154
+      ],
+      "id": "O8:18",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.59041,
+        0.74386,
+        0.2346
+      ],
+      "id": "O8:19",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.65959,
+        0.00614,
+        0.7346
+      ],
+      "id": "O8:20",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.65959,
+        0.24386,
+        0.5154
+      ],
+      "id": "O8:21",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.65959,
+        0.50614,
+        0.2346
+      ],
+      "id": "O8:22",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.65959,
+        0.74386,
+        0.0154
+      ],
+      "id": "O8:23",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.84041,
+        0.25614,
+        0.4846
+      ],
+      "id": "O8:24",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.84041,
+        0.49386,
+        0.2654
+      ],
+      "id": "O8:25",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.84041,
+        0.75614,
+        0.9846
+      ],
+      "id": "O8:26",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.84041,
+        0.99386,
+        0.7654
+      ],
+      "id": "O8:27",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.90959,
+        0.25614,
+        0.2654
+      ],
+      "id": "O8:28",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.90959,
+        0.49386,
+        0.4846
+      ],
+      "id": "O8:29",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.90959,
+        0.75614,
+        0.7654
+      ],
+      "id": "O8:30",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.90959,
+        0.99386,
+        0.9846
+      ],
+      "id": "O8:31",
+      "occupancy": 1.0,
+      "sourceSiteId": "O8"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.08407,
+        0.08858,
+        0.734
+      ],
+      "id": "O9:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.08407,
+        0.16142,
+        0.516
+      ],
+      "id": "O9:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.08407,
+        0.58858,
+        0.234
+      ],
+      "id": "O9:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.08407,
+        0.66142,
+        0.016
+      ],
+      "id": "O9:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.16593,
+        0.08858,
+        0.516
+      ],
+      "id": "O9:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.16593,
+        0.16142,
+        0.734
+      ],
+      "id": "O9:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.16593,
+        0.58858,
+        0.016
+      ],
+      "id": "O9:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.16593,
+        0.66142,
+        0.234
+      ],
+      "id": "O9:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.33407,
+        0.33858,
+        0.266
+      ],
+      "id": "O9:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.33407,
+        0.41142,
+        0.484
+      ],
+      "id": "O9:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.33407,
+        0.83858,
+        0.766
+      ],
+      "id": "O9:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.33407,
+        0.91142,
+        0.984
+      ],
+      "id": "O9:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.41593,
+        0.33858,
+        0.484
+      ],
+      "id": "O9:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.41593,
+        0.41142,
+        0.266
+      ],
+      "id": "O9:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.41593,
+        0.83858,
+        0.984
+      ],
+      "id": "O9:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.41593,
+        0.91142,
+        0.766
+      ],
+      "id": "O9:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.58407,
+        0.08858,
+        0.234
+      ],
+      "id": "O9:16",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.58407,
+        0.16142,
+        0.016
+      ],
+      "id": "O9:17",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.58407,
+        0.58858,
+        0.734
+      ],
+      "id": "O9:18",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.58407,
+        0.66142,
+        0.516
+      ],
+      "id": "O9:19",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.66593,
+        0.08858,
+        0.016
+      ],
+      "id": "O9:20",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.66593,
+        0.16142,
+        0.234
+      ],
+      "id": "O9:21",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.66593,
+        0.58858,
+        0.516
+      ],
+      "id": "O9:22",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.66593,
+        0.66142,
+        0.734
+      ],
+      "id": "O9:23",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.83407,
+        0.33858,
+        0.766
+      ],
+      "id": "O9:24",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.83407,
+        0.41142,
+        0.984
+      ],
+      "id": "O9:25",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.83407,
+        0.83858,
+        0.266
+      ],
+      "id": "O9:26",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.83407,
+        0.91142,
+        0.484
+      ],
+      "id": "O9:27",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.91593,
+        0.33858,
+        0.984
+      ],
+      "id": "O9:28",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.91593,
+        0.41142,
+        0.766
+      ],
+      "id": "O9:29",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.91593,
+        0.83858,
+        0.484
+      ],
+      "id": "O9:30",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.91593,
+        0.91142,
+        0.266
+      ],
+      "id": "O9:31",
+      "occupancy": 1.0,
+      "sourceSiteId": "O9"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "功能材料",
+  "cell": {
+    "a": 24.755,
+    "alpha": 90.0,
+    "b": 24.8832,
+    "beta": 90.0,
+    "c": 8.2003,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        24.755,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        24.8832,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        8.2003
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "F d d d:2",
+    "spaceGroup": "F d d d:2",
+    "spaceGroupNumber": 70,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x+3/4,-y+3/4,z",
+      "x,-y+3/4,-z+3/4",
+      "-x+3/4,y,-z+3/4",
+      "-x,-y,-z",
+      "x+1/4,y+1/4,-z",
+      "-x,y+1/4,z+1/4",
+      "x+1/4,-y,z+1/4",
+      "x,y+1/2,z+1/2",
+      "x+1/2,y,z+1/2",
+      "x+1/2,y+1/2,z",
+      "-x+3/4,-y+1/4,z+1/2",
+      "-x+1/4,-y+3/4,z+1/2",
+      "-x+1/4,-y+1/4,z",
+      "x,-y+1/4,-z+1/4",
+      "x+1/2,-y+3/4,-z+1/4",
+      "x+1/2,-y+1/4,-z+3/4",
+      "-x+3/4,y+1/2,-z+1/4",
+      "-x+1/4,y,-z+1/4",
+      "-x+1/4,y+1/2,-z+3/4",
+      "-x,-y+1/2,-z+1/2",
+      "-x+1/2,-y,-z+1/2",
+      "-x+1/2,-y+1/2,-z",
+      "x+1/4,y+3/4,-z+1/2",
+      "x+3/4,y+1/4,-z+1/2",
+      "x+3/4,y+3/4,-z",
+      "-x,y+3/4,z+3/4",
+      "-x+1/2,y+1/4,z+3/4",
+      "-x+1/2,y+3/4,z+1/4",
+      "x+1/4,-y+1/2,z+3/4",
+      "x+3/4,-y,z+3/4",
+      "x+3/4,-y+1/2,z+1/4"
+    ],
+    "unit": "angstrom",
+    "volume": 5051.2504462848
+  },
+  "conceptId": "crystal-lithium-manganese-oxide",
+  "conditions": {
+    "cellTemperatureK": 297.0,
+    "pressureKPa": null,
+    "temperatureK": 297.0
+  },
+  "connections": [],
+  "counts": {
+    "Li": 72.0,
+    "Mn": 144.0,
+    "O": 288.0
+  },
+  "crystalSystem": "orthorhombic",
+  "formula": "LiMn2O4",
+  "hydrate": "anhydrous",
+  "id": "cod-2203239",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Lithium manganese oxide",
+  "nameZh": "LiMn₂O₄",
+  "originalComposition": "Li Mn2 O4",
+  "phase": "代表晶型 · F d d d:2",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Tateishi, Kenji",
+      "Suda, Katsumi",
+      "du Boulay, Douglas",
+      "Ishizawa, Nobuo",
+      "Oishi, Shuji"
+    ],
+    "database": "COD",
+    "doi": "10.1107/S160053680400025X",
+    "inputSha256": "3c0c7407d6e2deb4895de790565f745c0a1195c584551347d0a956dd54e64ca0",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "3c0c7407d6e2deb4895de790565f745c0a1195c584551347d0a956dd54e64ca0",
+    "rawSha256": "3c0c7407d6e2deb4895de790565f745c0a1195c584551347d0a956dd54e64ca0",
+    "recordId": "2203239",
+    "reportedZ": 72.0,
+    "revision": "282068",
+    "title": "\nLiMn~2~O~4~: a spinel-related low-temperature modification",
+    "url": "https://www.crystallography.net/cod/2203239.html",
+    "year": "2004"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    145
+  ],
+  "validation": "validated",
+  "z": 72.0
+}

@@ -1,0 +1,29 @@
+.conversion-legend i[data-kind="point"] {
+  width: .48rem;
+  height: .48rem;
+  border: 0;
+  border-radius: 50%;
+  background: currentColor;
+}
+.conversion-table-scroll {
+  overflow: auto;
+  margin-top: .8rem;
+}
+.conversion-table-scroll table {
+  border-collapse: collapse;
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+}
+.conversion-table-scroll :is(th, td) {
+  text-align: right;
+  padding: .34rem .6rem;
+  border-bottom: 1px solid #dce7df;
+}
+.conversion-table-scroll tr[data-current="true"] {
+  background: #e7f2ec;
+}
+.actual-conversion .chemistry-chart-choices button[aria-pressed="true"] {
+  border-color: #12675e;
+  color: white;
+  background: #12675e;
+}

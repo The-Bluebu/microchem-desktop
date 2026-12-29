@@ -1,0 +1,51 @@
+.organic-route-structures,
+.organic-route-step,
+.organic-route-playhead {
+  display: grid;
+  gap: .6rem;
+}
+
+.organic-route-structures {
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+}
+
+.organic-route-structures code {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.organic-route-structures mark {
+  color: #174052;
+  background: #c5eaf8;
+}
+
+.organic-route-stock {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.organic-route-stock :is(td, th) {
+  padding: .4rem;
+  border-bottom: 1px solid #bfccd3;
+  text-align: left;
+}
+
+.organic-route-playhead label {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: .4rem;
+}
+
+.organic-route-playhead input {
+  width: 100%;
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 550px) {
+  .organic-route-stock :is(td, th) {
+    padding: .3rem .15rem;
+    font-size: .85rem;
+  }
+}

@@ -1,0 +1,533 @@
+{
+  "aliases": [
+    "草酸二水合物",
+    "Oxalic acid dihydrate",
+    "C2H2O4·2H2O"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        -0.0442,
+        0.056,
+        0.05147
+      ],
+      "id": "C1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        -0.0493,
+        0.1143,
+        0.32
+      ],
+      "id": "O3",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        -0.2209,
+        0.2316,
+        0.0359
+      ],
+      "id": "O2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0846,
+        -0.0577,
+        0.1487
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        -0.1396,
+        -0.056,
+        0.3486
+      ],
+      "id": "H3",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.025,
+        0.0104,
+        0.2182
+      ],
+      "id": "H1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.0723,
+        0.187,
+        0.3859
+      ],
+      "id": "H2",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.0442,
+        0.944,
+        0.94853
+      ],
+      "id": "C1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.4558,
+        0.444,
+        0.55147
+      ],
+      "id": "C1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.5442,
+        0.556,
+        0.44853
+      ],
+      "id": "C1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.9558,
+        0.056,
+        0.05147
+      ],
+      "id": "C1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "C1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0493,
+        0.8857,
+        0.68
+      ],
+      "id": "O3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4507,
+        0.3857,
+        0.82
+      ],
+      "id": "O3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5493,
+        0.6143,
+        0.18
+      ],
+      "id": "O3:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9507,
+        0.1143,
+        0.32
+      ],
+      "id": "O3:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2209,
+        0.7684,
+        0.9641
+      ],
+      "id": "O2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2791,
+        0.2684,
+        0.5359
+      ],
+      "id": "O2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7209,
+        0.7316,
+        0.4641
+      ],
+      "id": "O2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7791,
+        0.2316,
+        0.0359
+      ],
+      "id": "O2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0846,
+        0.9423,
+        0.1487
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4154,
+        0.4423,
+        0.3513
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5846,
+        0.5577,
+        0.6487
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9154,
+        0.0577,
+        0.8513
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.1396,
+        0.056,
+        0.6514
+      ],
+      "id": "H3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "H3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.3604,
+        0.556,
+        0.8486
+      ],
+      "id": "H3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "H3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.6396,
+        0.444,
+        0.1514
+      ],
+      "id": "H3:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "H3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.8604,
+        0.944,
+        0.3486
+      ],
+      "id": "H3:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "H3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.025,
+        0.0104,
+        0.2182
+      ],
+      "id": "H1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.475,
+        0.5104,
+        0.2818
+      ],
+      "id": "H1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.525,
+        0.4896,
+        0.7182
+      ],
+      "id": "H1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.975,
+        0.9896,
+        0.7818
+      ],
+      "id": "H1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "H1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.0723,
+        0.187,
+        0.3859
+      ],
+      "id": "H2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.4277,
+        0.687,
+        0.1141
+      ],
+      "id": "H2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.5723,
+        0.313,
+        0.8859
+      ],
+      "id": "H2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "H",
+      "fractional": [
+        0.9277,
+        0.813,
+        0.6141
+      ],
+      "id": "H2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "H2"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "分子晶体",
+  "cell": {
+    "a": 6.0514,
+    "alpha": 90.0,
+    "b": 3.5482,
+    "beta": 106.26,
+    "c": 11.996,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        6.0514,
+        0.0,
+        -3.35883885465
+      ],
+      [
+        0.0,
+        3.5482,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        11.516172000647
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 1 21/n 1",
+    "spaceGroup": "P 1 21/n 1",
+    "spaceGroupNumber": 14,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x+1/2,y+1/2,-z+1/2",
+      "-x,-y,-z",
+      "x-1/2,-y-1/2,z-1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 247.2703793849058
+  },
+  "conceptId": "crystal-oxalic-acid-dihydrate",
+  "conditions": {
+    "cellTemperatureK": 293.0,
+    "pressureKPa": null,
+    "temperatureK": 293.0
+  },
+  "connections": [],
+  "counts": {
+    "C": 4.0,
+    "H": 12.0,
+    "O": 12.0
+  },
+  "crystalSystem": "monoclinic",
+  "formula": "C2H2O4·2H2O",
+  "hydrate": "二水合物",
+  "id": "cod-2300356",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+    "展示原始三维晶体排列；分子分组尚未验证。"
+  ],
+  "nameEn": "Oxalic acid dihydrate",
+  "nameZh": "草酸二水合物",
+  "originalComposition": "C2 H6 O6",
+  "phase": "二水合物 · P 1 21/n 1",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Chakoumakos, Bryan C.",
+      "Cao, Huibo",
+      "Ye, Feng",
+      "Stoica, Alexandru D.",
+      "Popovici, Mihai",
+      "Sundaram, Madhan",
+      "Zhou, Wenduo",
+      "Hicks, J. Steve",
+      "Lynn, Gary W.",
+      "Riedel, Richard A."
+    ],
+    "database": "COD",
+    "doi": "10.1107/S0021889811012301",
+    "inputSha256": "8e8d41d2418def27603fc72e00e849b4377123cc8fbd186b229dc5f17588304f",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "8e8d41d2418def27603fc72e00e849b4377123cc8fbd186b229dc5f17588304f",
+    "rawSha256": "8e8d41d2418def27603fc72e00e849b4377123cc8fbd186b229dc5f17588304f",
+    "recordId": "2300356",
+    "reportedZ": 2.0,
+    "revision": "301808",
+    "title": "\n Four-circle single-crystal neutron diffractometer at the High Flux\n Isotope Reactor",
+    "url": "https://www.crystallography.net/cod/2300356.html",
+    "year": "2011"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    163
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

@@ -1,0 +1,235 @@
+{
+  "aliases": [
+    "α-Fe 体心立方（BCC）",
+    "Iron alpha ferrite",
+    "Fe"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Fe",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Fe:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Fe:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "金属晶体",
+  "cell": {
+    "a": 2.8654,
+    "alpha": 90.0,
+    "b": 2.8654,
+    "beta": 90.0,
+    "c": 2.8654,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        2.8654,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        2.8654,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        2.8654
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "I m -3 m",
+    "spaceGroup": "I m -3 m",
+    "spaceGroupNumber": 229,
+    "symmetryOperations": [
+      "x,y,z",
+      "x+1/2,y+1/2,z+1/2",
+      "z,-x,y",
+      "z+1/2,-x+1/2,y+1/2",
+      "-y,z,-x",
+      "-y+1/2,z+1/2,-x+1/2",
+      "x,-y,z",
+      "x+1/2,-y+1/2,z+1/2",
+      "-z,x,-y",
+      "-z+1/2,x+1/2,-y+1/2",
+      "y,-z,x",
+      "y+1/2,-z+1/2,x+1/2",
+      "-x,y,-z",
+      "-x+1/2,y+1/2,-z+1/2",
+      "x,-z,-y",
+      "x+1/2,-z+1/2,-y+1/2",
+      "-z,y,x",
+      "-z+1/2,y+1/2,x+1/2",
+      "y,-x,-z",
+      "y+1/2,-x+1/2,-z+1/2",
+      "-x,z,y",
+      "-x+1/2,z+1/2,y+1/2",
+      "z,-y,-x",
+      "z+1/2,-y+1/2,-x+1/2",
+      "-y,x,z",
+      "-y+1/2,x+1/2,z+1/2",
+      "x,z,y",
+      "x+1/2,z+1/2,y+1/2",
+      "-z,-y,-x",
+      "-z+1/2,-y+1/2,-x+1/2",
+      "y,x,z",
+      "y+1/2,x+1/2,z+1/2",
+      "-x,-z,-y",
+      "-x+1/2,-z+1/2,-y+1/2",
+      "z,y,x",
+      "z+1/2,y+1/2,x+1/2",
+      "-y,-x,-z",
+      "-y+1/2,-x+1/2,-z+1/2",
+      "z,x,-y",
+      "z+1/2,x+1/2,-y+1/2",
+      "-y,-z,x",
+      "-y+1/2,-z+1/2,x+1/2",
+      "x,y,-z",
+      "x+1/2,y+1/2,-z+1/2",
+      "-z,-x,y",
+      "-z+1/2,-x+1/2,y+1/2",
+      "y,z,-x",
+      "y+1/2,z+1/2,-x+1/2",
+      "-x,-y,z",
+      "-x+1/2,-y+1/2,z+1/2",
+      "-z,x,y",
+      "-z+1/2,x+1/2,y+1/2",
+      "y,-z,-x",
+      "y+1/2,-z+1/2,-x+1/2",
+      "-x,y,z",
+      "-x+1/2,y+1/2,z+1/2",
+      "z,-x,-y",
+      "z+1/2,-x+1/2,-y+1/2",
+      "-y,z,x",
+      "-y+1/2,z+1/2,x+1/2",
+      "x,-y,-z",
+      "x+1/2,-y+1/2,-z+1/2",
+      "-x,z,-y",
+      "-x+1/2,z+1/2,-y+1/2",
+      "z,-y,x",
+      "z+1/2,-y+1/2,x+1/2",
+      "-y,x,-z",
+      "-y+1/2,x+1/2,-z+1/2",
+      "x,-z,y",
+      "x+1/2,-z+1/2,y+1/2",
+      "-z,y,-x",
+      "-z+1/2,y+1/2,-x+1/2",
+      "y,-x,z",
+      "y+1/2,-x+1/2,z+1/2",
+      "-x,-z,y",
+      "-x+1/2,-z+1/2,y+1/2",
+      "z,y,-x",
+      "z+1/2,y+1/2,-x+1/2",
+      "-y,-x,z",
+      "-y+1/2,-x+1/2,z+1/2",
+      "x,z,-y",
+      "x+1/2,z+1/2,-y+1/2",
+      "-z,-y,x",
+      "-z+1/2,-y+1/2,x+1/2",
+      "y,x,-z",
+      "y+1/2,x+1/2,-z+1/2",
+      "-z,-x,-y",
+      "-z+1/2,-x+1/2,-y+1/2",
+      "y,z,x",
+      "y+1/2,z+1/2,x+1/2",
+      "-x,-y,-z",
+      "-x+1/2,-y+1/2,-z+1/2",
+      "z,x,y",
+      "z+1/2,x+1/2,y+1/2",
+      "-y,-z,-x",
+      "-y+1/2,-z+1/2,-x+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 23.526415870264003
+  },
+  "conceptId": "crystal-iron-alpha-ferrite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": 0.0,
+    "temperatureK": 298.0
+  },
+  "connections": [],
+  "counts": {
+    "Fe": 2.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "Fe",
+  "hydrate": "anhydrous",
+  "id": "cod-9006587",
+  "limits": [
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Iron alpha ferrite",
+  "nameZh": "α-Fe 体心立方（BCC）",
+  "originalComposition": "Fe",
+  "phase": "BCC · I m -3 m",
+  "prototype": "BCC",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Zhang, J.",
+      "Guyot, F."
+    ],
+    "database": "COD",
+    "doi": "10.1007/s002690050178",
+    "inputSha256": "d75ae35b4707f0de0bc90509f108862cd2dce7f97c5eb6e523c726172a697876",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "d75ae35b4707f0de0bc90509f108862cd2dce7f97c5eb6e523c726172a697876",
+    "rawSha256": "d75ae35b4707f0de0bc90509f108862cd2dce7f97c5eb6e523c726172a697876",
+    "recordId": "9006587",
+    "reportedZ": 2.0,
+    "revision": "291455",
+    "title": "\n Thermal equation of iron and Fe0.91Si0.09\n Sample: P = 0.0 GPa, T = 298 K, prior to experiment",
+    "url": "https://www.crystallography.net/cod/9006587.html",
+    "year": "1999"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    186
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

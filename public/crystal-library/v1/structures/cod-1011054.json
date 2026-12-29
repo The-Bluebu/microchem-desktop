@@ -1,0 +1,189 @@
+{
+  "aliases": [
+    "CdS 硫化镉",
+    "Cadmium sulfide greenockite hawleyite",
+    "CdS"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Cd",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.0
+      ],
+      "id": "Cd1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.375
+      ],
+      "id": "S1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Cd",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.0
+      ],
+      "id": "Cd1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cd1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Cd",
+      "fractional": [
+        0.6667,
+        0.3333,
+        0.5
+      ],
+      "id": "Cd1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Cd1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.375
+      ],
+      "id": "S1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.6667,
+        0.3333,
+        0.875
+      ],
+      "id": "S1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 4.15,
+    "alpha": 90.0,
+    "b": 4.15,
+    "beta": 90.0,
+    "c": 6.737,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        4.15,
+        -2.075,
+        0.0
+      ],
+      [
+        0.0,
+        3.594005425705,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        6.737
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 63 m c",
+    "spaceGroup": "P 63 m c",
+    "spaceGroupNumber": 186,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y,x-y,z",
+      "-x+y,-x,z",
+      "-y,-x,z",
+      "-x+y,y,z",
+      "x,x-y,z",
+      "-x,-y,z+1/2",
+      "y,-x+y,z+1/2",
+      "x-y,x,z+1/2",
+      "y,x,z+1/2",
+      "x-y,-y,z+1/2",
+      "-x,-x+y,z+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 100.48318039485632
+  },
+  "conceptId": "crystal-cadmium-sulfide-greenockite-hawleyite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Cd": 2.0,
+    "S": 2.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "CdS",
+  "hydrate": "anhydrous",
+  "id": "cod-1011054",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Cadmium sulfide greenockite hawleyite",
+  "nameZh": "CdS 硫化镉",
+  "originalComposition": "Cd S",
+  "phase": "代表晶型 · P 63 m c",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Ulrich, F.",
+      "Zachariasen, W."
+    ],
+    "database": "COD",
+    "doi": "10.1524/zkri.1925.62.1.260",
+    "inputSha256": "2fde9208d5eb0c9f931bb5b6dea43f209375dfa31fa2a4a459627f69ac3209d5",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "1b79ff2e796bc34f5041e51bfcd3b0d6a828a41c8b5f66529ec157573985045f",
+    "rawSha256": "1b79ff2e796bc34f5041e51bfcd3b0d6a828a41c8b5f66529ec157573985045f",
+    "recordId": "1011054",
+    "reportedZ": 2.0,
+    "revision": "200075",
+    "title": "\r\n XIV. \\\"Uber die Kristallstruktur des \\a- und \\b-CdS, sowie des Wurtzits",
+    "url": "https://www.crystallography.net/cod/1011054.html",
+    "year": "1925"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    98
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

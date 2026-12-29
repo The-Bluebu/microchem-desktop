@@ -1,0 +1,403 @@
+{
+  "aliases": [
+    "LaMnO₃",
+    "Lanthanum manganite",
+    "LaMnO3"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "La",
+      "fractional": [
+        -0.0078,
+        0.049,
+        0.25
+      ],
+      "id": "La1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "id": "Mn1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0745,
+        0.4874,
+        0.25
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7256,
+        0.3066,
+        0.0384
+      ],
+      "id": "O2",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "La",
+      "fractional": [
+        0.0078,
+        0.951,
+        0.75
+      ],
+      "id": "La1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "La1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "La",
+      "fractional": [
+        0.4922,
+        0.451,
+        0.75
+      ],
+      "id": "La1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "La1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "La",
+      "fractional": [
+        0.5078,
+        0.549,
+        0.25
+      ],
+      "id": "La1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "La1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "La",
+      "fractional": [
+        0.9922,
+        0.049,
+        0.25
+      ],
+      "id": "La1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "La1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "id": "Mn1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "Mn1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "id": "Mn1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mn",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "Mn1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0745,
+        0.4874,
+        0.25
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4255,
+        0.9874,
+        0.25
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5745,
+        0.0126,
+        0.75
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9255,
+        0.5126,
+        0.75
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2256,
+        0.1934,
+        0.5384
+      ],
+      "id": "O2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2256,
+        0.1934,
+        0.9616
+      ],
+      "id": "O2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2744,
+        0.6934,
+        0.5384
+      ],
+      "id": "O2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.2744,
+        0.6934,
+        0.9616
+      ],
+      "id": "O2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7256,
+        0.3066,
+        0.0384
+      ],
+      "id": "O2:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7256,
+        0.3066,
+        0.4616
+      ],
+      "id": "O2:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7744,
+        0.8066,
+        0.0384
+      ],
+      "id": "O2:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.7744,
+        0.8066,
+        0.4616
+      ],
+      "id": "O2:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "功能材料",
+  "cell": {
+    "a": 5.5367,
+    "alpha": 90.0,
+    "b": 5.7473,
+    "beta": 90.0,
+    "c": 7.6929,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        5.5367,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.7473,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        7.6929
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P b n m",
+    "spaceGroup": "P b n m",
+    "spaceGroupNumber": 62,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x+1/2,y+1/2,-z+1/2",
+      "-x,-y,z+1/2",
+      "x+1/2,-y+1/2,-z",
+      "-x,-y,-z",
+      "x+1/2,-y+1/2,z+1/2",
+      "x,y,-z+1/2",
+      "-x+1/2,y+1/2,z"
+    ],
+    "unit": "angstrom",
+    "volume": 244.79635486803897
+  },
+  "conceptId": "crystal-lanthanum-manganite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": 298.0
+  },
+  "connections": [],
+  "counts": {
+    "La": 4.0,
+    "Mn": 4.0,
+    "O": 12.0
+  },
+  "crystalSystem": "orthorhombic",
+  "formula": "LaMnO3",
+  "hydrate": "anhydrous",
+  "id": "cod-1006141",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Lanthanum manganite",
+  "nameZh": "LaMnO₃",
+  "originalComposition": "La Mn O3",
+  "phase": "代表晶型 · P b n m",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Rodriguez-Carvajal, J",
+      "Hennion, M",
+      "Moussa, F",
+      "Moudden, A H",
+      "Pinsard, L",
+      "Revcolevschi, A"
+    ],
+    "database": "COD",
+    "doi": "10.1103/PhysRevB.57.R3189",
+    "inputSha256": "602f108793b76f0331a1a4e383559d984ba125585594432f70fc77fbffc2a24a",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "602f108793b76f0331a1a4e383559d984ba125585594432f70fc77fbffc2a24a",
+    "rawSha256": "602f108793b76f0331a1a4e383559d984ba125585594432f70fc77fbffc2a24a",
+    "recordId": "1006141",
+    "reportedZ": 4.0,
+    "revision": "248650",
+    "title": "\nNeutron-diffraction of the Jahn-Teller transition in stoichiometric La\nMn O3",
+    "url": "https://www.crystallography.net/cod/1006141.html",
+    "year": "1998"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    139
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

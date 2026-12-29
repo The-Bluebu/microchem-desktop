@@ -1,0 +1,66 @@
+.rx-hydrolysis {
+  --hydrolysis-border: #cddfdd;
+  display: grid;
+  gap: 12px;
+  margin-top: 10px;
+}
+.rx-hydrolysis .rx-hydrolysis-head h2 { font-size: 24px; color: #193a42; }
+.rx-hydrolysis-head p, .rx-hydrolysis-notes p { color: #42636b; }
+
+.rx-hydrolysis-stage, .rx-hydrolysis-salt, .rx-hydrolysis-notes > section {
+  background: #fff;
+  border: 1px solid var(--hydrolysis-border);
+  border-radius: 8px;
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  min-width: 0;
+  padding: 10px 12px;
+}
+.rx-hydrolysis-stage canvas { display: block; width: 100%; height: auto; }
+.rx-hydrolysis-playbar label {
+  align-items: center;
+  display: flex;
+  flex: 1 1 270px;
+  gap: 6px;
+  min-width: 0;
+}
+.rx-hydrolysis-playbar input { flex: 1 1 90px; min-width: 35px; }
+.rx-hydrolysis-playbar output { min-width: 16ch; font-variant-numeric: tabular-nums; }
+.rx-hydrolysis-salts, .rx-hydrolysis-notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr));
+  gap: 12px;
+}
+
+.rx-hydrolysis-salt header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.rx-hydrolysis-salt header strong { padding: 2px 6px; border-radius: 4px; background: #edf5f5; }
+.rx-hydrolysis-salt [data-kind='naac'] { background: #e3f2ec; color: #136952; }
+.rx-hydrolysis-salt [data-kind='nh4cl'] { background: #f7ebe5; color: #9d4127; }
+.rx-hydrolysis-equation { background: #eef5f5; border-radius: 4px; padding: 6px; overflow-wrap: anywhere; }
+
+.rx-hydrolysis-salt dl { margin: 0; }
+.rx-hydrolysis-salt dl div {
+  border-top: 1px solid #e0eaea;
+  display: flex;
+  justify-content: space-between;
+  font-variant-numeric: tabular-nums;
+  gap: 4px;
+  padding: 5px 0;
+}
+.rx-hydrolysis-salt dd { margin: 0; font-weight: 650; text-align: right; }
+.rx-hydrolysis-notes :is(ul, ol) { padding-inline-start: 22px; margin: 0; }
+.rx-hydrolysis-notes li + li { margin-top: 4px; }
+.rx-hydrolysis-notes summary { cursor: pointer; font-weight: 650; }
+
+@media (max-width: 650px) {
+  .rx-hydrolysis-stage { padding-inline: 5px; }
+  .rx-hydrolysis-stage .rx-actions { padding-inline: 4px; }
+  .rx-hydrolysis-playbar output { min-width: 10ch; font-size: 12px; }
+}

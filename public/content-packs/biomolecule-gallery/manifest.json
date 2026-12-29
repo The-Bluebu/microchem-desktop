@@ -1,0 +1,57 @@
+{
+  "assetHashes": {
+    "assets/pdb-1atp.cif": "bc7d13ba32460675914bf2ab761477715df81ac7f0dc370dd2bef4c1e3e57050",
+    "assets/pdb-1bna.cif": "d7e8d8a695a73f692faeae08377050570c011adfac369583e9d67a3401b78092",
+    "assets/pdb-1brs.cif": "ecdb89e8677264a8c756d215b9781a4ac3a51172c59e3633805d9e7ca1e94c85",
+    "assets/pdb-1crn.cif": "906659138248207f55f5f42a9e755e03f7bdde405263b3b4261049f99010964b",
+    "assets/pdb-1d66.cif": "f46525eaafa63416d61afd84eea597139abf0d08b9aa8b6aa310f3b4f067ffd9",
+    "assets/pdb-1ehz.cif": "ff0a54ffbd85e5b2112faf27c100583613fdba46e70d354728a0bd411fbe0fb5",
+    "assets/pdb-1hsg.cif": "db54024c9684223f41ec6c135b0b109ac70b844a49314cca1f5fd83190293540",
+    "assets/pdb-1lyz.cif": "8e75d8efa9bac33f90e29a46b0fd1018974d0353941c7c1b6f08ff4bcf4c6528",
+    "assets/pdb-1mbo.cif": "2b8a3c3f9532aa6a7c30efa695f1d706eb9b7f87ae272f1fb52861b2fc207cec",
+    "assets/pdb-1tim.cif": "8304b593fa27282850a998cecb0f0ccb6edf274da1f0791d57583ceee8e02187",
+    "assets/pdb-1tup.cif": "07439d089d18b051700f7c0116471d908d670388c3ac7bb4d586dd6acc6f55ad",
+    "assets/pdb-1ubq.cif": "da349974b04d3eaae03c07ee9123d289cbc569323fc80384b3203840f34f2726",
+    "assets/pdb-1zna.cif": "888bb6d030b8830098efdc34d7187619165e0a8f916c5711b8782ecf5f4298f1",
+    "assets/pdb-2hyy.cif": "7d407323517e6fa4aa7e91674fd995bfbdb54b4293ebed55a462dc33c2699bb2",
+    "assets/pdb-2ptc.cif": "75de5579fef3c87985d8c628218fef89819fd1694fd18ff7c3c799250dc1318d",
+    "assets/pdb-3ptb.cif": "91e608064c0c0d3a6f3796e20c7819512f13a4881ec1d63d79fd5e4db451dfa0",
+    "assets/pdb-4hhb.cif": "d34a1c0308dd33196ad8730e0eda09d93590e04674b74c518fa8b3a28087e08c",
+    "assets/pdb-6lu7.cif": "6b6cafbb380bae30d133d4365532daec7d0d43d21c426481cf2f01485140c34e",
+    "entities.json": "3a460e80f839f5c90e4bcfa1eb46e3fce2af424be38e7ed9ac35e6f9f17cd10f",
+    "index.jsonl": "254c76b7ed466f0ba9406f50f793b89d53d572f0f4ac2c0045f9361ca6b6c3d5"
+  },
+  "entityIds": [
+    "pdb-1atp",
+    "pdb-1bna",
+    "pdb-1brs",
+    "pdb-1crn",
+    "pdb-1d66",
+    "pdb-1ehz",
+    "pdb-1hsg",
+    "pdb-1lyz",
+    "pdb-1mbo",
+    "pdb-1tim",
+    "pdb-1tup",
+    "pdb-1ubq",
+    "pdb-1zna",
+    "pdb-2hyy",
+    "pdb-2ptc",
+    "pdb-3ptb",
+    "pdb-4hhb",
+    "pdb-6lu7"
+  ],
+  "generatedAt": "2026-09-09T07:13:26.370975Z",
+  "licenseSummary": {
+    "RCSB PDB": "CC0 1.0"
+  },
+  "minimumAppVersion": "3.0.0",
+  "packId": "biomolecule-gallery",
+  "packVersion": "2026.09.2",
+  "schemaVersion": "1.0.0",
+  "sourceReleases": {
+    "pdb": "RCSB-PDB-live-2026-09-09"
+  },
+  "tier": "extension",
+  "totalBytes": 6267396
+}

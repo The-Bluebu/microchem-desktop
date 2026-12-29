@@ -1,0 +1,190 @@
+{
+  "aliases": [
+    "ZnS 纤锌矿",
+    "Zinc sulfide wurtzite",
+    "ZnS",
+    "ZnS 纤锌矿型"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.0
+      ],
+      "id": "Zn1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.375
+      ],
+      "id": "S1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.0
+      ],
+      "id": "Zn1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Zn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.6667,
+        0.3333,
+        0.5
+      ],
+      "id": "Zn1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Zn1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.375
+      ],
+      "id": "S1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "S",
+      "fractional": [
+        0.6667,
+        0.3333,
+        0.875
+      ],
+      "id": "S1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "S1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "离子晶体",
+  "cell": {
+    "a": 3.8,
+    "alpha": 90.0,
+    "b": 3.8,
+    "beta": 90.0,
+    "c": 6.23,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        3.8,
+        -1.9,
+        0.0
+      ],
+      [
+        0.0,
+        3.290896534381,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        6.23
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 63 m c",
+    "spaceGroup": "P 63 m c",
+    "spaceGroupNumber": 186,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y,x-y,z",
+      "-x+y,-x,z",
+      "-y,-x,z",
+      "-x+y,y,z",
+      "x,x-y,z",
+      "-x,-y,z+1/2",
+      "y,-x+y,z+1/2",
+      "x-y,x,z+1/2",
+      "y,x,z+1/2",
+      "x-y,-y,z+1/2",
+      "-x,-x+y,z+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 77.90868455493266
+  },
+  "conceptId": "crystal-zinc-sulfide-wurtzite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "S": 2.0,
+    "Zn": 2.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "ZnS",
+  "hydrate": "anhydrous",
+  "id": "cod-1011195",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Zinc sulfide wurtzite",
+  "nameZh": "ZnS 纤锌矿",
+  "originalComposition": "S Zn",
+  "phase": "纤锌矿 2H · P 63 m c",
+  "prototype": "纤锌矿 2H",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Aminoff, G."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "276cc46c8eec448125abdef45aac2121f1257ff3973986b950e3a17da3b5296d",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "2a59fc77cb14d2c5e324dfb77085d2a39d464e20729d50afdb4713c55200319e",
+    "rawSha256": "2a59fc77cb14d2c5e324dfb77085d2a39d464e20729d50afdb4713c55200319e",
+    "recordId": "1011195",
+    "reportedZ": 2.0,
+    "revision": "130149",
+    "title": "\r\n Untersuchungen ueber die kristallstrukturen von wurtzit und rotnickelkies",
+    "url": "https://www.crystallography.net/cod/1011195.html",
+    "year": "1923"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    33,
+    4
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

@@ -1,0 +1,188 @@
+{
+  "aliases": [
+    "AlN 氮化铝",
+    "Aluminium nitride",
+    "AlN"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.0
+      ],
+      "id": "Al1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.38
+      ],
+      "id": "N1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.0
+      ],
+      "id": "Al1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Al1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Al",
+      "fractional": [
+        0.6667,
+        0.3333,
+        0.5
+      ],
+      "id": "Al1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Al1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.3333,
+        0.6667,
+        0.38
+      ],
+      "id": "N1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "N1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "N",
+      "fractional": [
+        0.6667,
+        0.3333,
+        0.88
+      ],
+      "id": "N1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "N1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 3.113,
+    "alpha": 90.0,
+    "b": 3.113,
+    "beta": 90.0,
+    "c": 4.981,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        3.113,
+        -1.5565,
+        0.0
+      ],
+      [
+        0.0,
+        2.695937081981,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        4.981
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 63 m c",
+    "spaceGroup": "P 63 m c",
+    "spaceGroupNumber": 186,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y,x-y,z",
+      "-x+y,-x,z",
+      "-y,-x,z",
+      "-x+y,y,z",
+      "x,x-y,z",
+      "-x,-y,z+1/2",
+      "y,-x+y,z+1/2",
+      "x-y,x,z+1/2",
+      "y,x,z+1/2",
+      "x-y,-y,z+1/2",
+      "-x,-x+y,z+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 41.80280409044568
+  },
+  "conceptId": "crystal-aluminium-nitride",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Al": 2.0,
+    "N": 2.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "AlN",
+  "hydrate": "anhydrous",
+  "id": "cod-1010514",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Aluminium nitride",
+  "nameZh": "AlN 氮化铝",
+  "originalComposition": "Al N",
+  "phase": "纤锌矿型 · P 63 m c",
+  "prototype": "纤锌矿型",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Ott, H"
+    ],
+    "database": "COD",
+    "doi": "10.1007/BF01328124",
+    "inputSha256": "e85c02f454909a7eb1705e068de797d8c6ba25feb3a390774c7e0d4200f28a87",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "a4cec0678d420974724d83e6e9e3b5fc841a343c45b6b7b83902432081972d8a",
+    "rawSha256": "a4cec0678d420974724d83e6e9e3b5fc841a343c45b6b7b83902432081972d8a",
+    "recordId": "1010514",
+    "reportedZ": 2.0,
+    "revision": "130149",
+    "title": "Das Gitter des Aluminiumnitrids (Al N).",
+    "url": "https://www.crystallography.net/cod/1010514.html",
+    "year": "1924"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    86
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

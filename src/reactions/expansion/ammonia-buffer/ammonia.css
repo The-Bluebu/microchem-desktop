@@ -1,0 +1,35 @@
+.rx-ammonia { display: grid; gap: 12px; margin-top: 10px; }
+.rx-ammonia .rx-ammonia-head h2 { font-size: 24px; color: #193a42; }
+.rx-ammonia-head { align-items: center; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.rx-ammonia-head p, .rx-ammonia-footer p { color: #42636b; }
+.rx-ammonia-card {
+  background: white;
+  border: 1px solid #c9dfdd;
+  border-radius: 8px;
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  min-width: 0;
+  padding: 10px 12px;
+}
+.rx-ammonia-settings label { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.rx-ammonia-stage canvas { display: block; width: 100%; height: auto; }
+.rx-ammonia-playbar label { align-items: center; display: flex; gap: 6px; flex: 1 1 210px; min-width: 0; }
+.rx-ammonia-playbar input { flex: 1 1 90px; min-width: 35px; }
+.rx-ammonia-playbar output { min-width: 8ch; text-align: right; font-variant-numeric: tabular-nums; }
+.rx-ammonia-panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(277px, 100%), 1fr)); gap: 12px; }
+.rx-ammonia-card dl { margin: 0; }
+.rx-ammonia-card dl div {
+  border-top: 1px solid #e0eaea; display: flex; justify-content: space-between; font-variant-numeric: tabular-nums;
+  gap: 6px; padding: 5px 0;
+}
+.rx-ammonia-card dd { margin: 0; font-weight: 650; text-align: right; }
+.rx-ammonia-card .rx-ammonia-formula { background: #edf5f5; border-radius: 4px; padding: 6px; overflow-wrap: anywhere; }
+.rx-ammonia-card summary { cursor: pointer; font-weight: 650; }
+.rx-ammonia-card details > p:first-of-type { margin-top: 5px; }
+.rx-ammonia-footer :is(ul, ol) { padding-inline-start: 22px; margin: 0; }
+.rx-ammonia-footer li + li { margin-top: 4px; }
+@media (max-width: 650px) {
+  .rx-ammonia-stage { padding-inline: 5px; }
+  .rx-ammonia-stage .rx-actions { padding-inline: 4px; }
+}

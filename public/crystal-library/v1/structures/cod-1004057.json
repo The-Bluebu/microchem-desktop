@@ -1,0 +1,310 @@
+{
+  "aliases": [
+    "WO₃",
+    "Tungsten trioxide",
+    "WO3"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "W",
+      "fractional": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "id": "W1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.212,
+        0.424,
+        0.0
+      ],
+      "id": "O2",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "W",
+      "fractional": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "id": "W1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "W1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "W",
+      "fractional": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "id": "W1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "W1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "W",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "W1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "W1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.212,
+        0.424,
+        0.0
+      ],
+      "id": "O2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.212,
+        0.788,
+        0.0
+      ],
+      "id": "O2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.424,
+        0.212,
+        0.0
+      ],
+      "id": "O2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.576,
+        0.788,
+        0.0
+      ],
+      "id": "O2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.788,
+        0.212,
+        0.0
+      ],
+      "id": "O2:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.788,
+        0.576,
+        0.0
+      ],
+      "id": "O2:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "矿物与氧化物",
+  "cell": {
+    "a": 7.298,
+    "alpha": 90.0,
+    "b": 7.298,
+    "beta": 90.0,
+    "c": 3.899,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        7.298,
+        -3.649,
+        0.0
+      ],
+      [
+        0.0,
+        6.320253396819,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        3.899
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 6/m m m",
+    "spaceGroup": "P 6/m m m",
+    "spaceGroupNumber": 191,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y,x-y,z",
+      "-x+y,-x,z",
+      "y,x,z",
+      "x-y,-y,z",
+      "-x,-x+y,z",
+      "-x,-y,z",
+      "y,-x+y,z",
+      "x-y,x,z",
+      "-y,-x,z",
+      "-x+y,y,z",
+      "x,x-y,z",
+      "-x,-y,-z",
+      "y,-x+y,-z",
+      "x-y,x,-z",
+      "-y,-x,-z",
+      "-x+y,y,-z",
+      "x,x-y,-z",
+      "x,y,-z",
+      "-y,x-y,-z",
+      "-x+y,-x,-z",
+      "y,x,-z",
+      "x-y,-y,-z",
+      "-x,-x+y,-z"
+    ],
+    "unit": "angstrom",
+    "volume": 179.84219102164707
+  },
+  "conceptId": "crystal-tungsten-trioxide",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "O": 9.0,
+    "W": 3.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "WO3",
+  "hydrate": "anhydrous",
+  "id": "cod-1004057",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Tungsten trioxide",
+  "nameZh": "WO₃",
+  "originalComposition": "O3 W",
+  "phase": "代表晶型 · P 6/m m m",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Gerand, B",
+      "Nowogrocki, G",
+      "Guenot, J",
+      "Figlarz, M"
+    ],
+    "database": "COD",
+    "doi": "10.1016/0022-4596(79)90199-3",
+    "inputSha256": "8dd284e78d3f01d192c7b8f2c13fe42e27ba2af4416ee7f8d2408183e62247fa",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "8dd284e78d3f01d192c7b8f2c13fe42e27ba2af4416ee7f8d2408183e62247fa",
+    "rawSha256": "8dd284e78d3f01d192c7b8f2c13fe42e27ba2af4416ee7f8d2408183e62247fa",
+    "recordId": "1004057",
+    "reportedZ": 3.0,
+    "revision": "130149",
+    "title": "\nStructural study of a new hexagonal form of tungsten trioxide",
+    "url": "https://www.crystallography.net/cod/1004057.html",
+    "year": "1979"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    122
+  ],
+  "validation": "validated",
+  "z": 3.0
+}

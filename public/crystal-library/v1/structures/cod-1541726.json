@@ -1,0 +1,321 @@
+{
+  "aliases": [
+    "BP 磷化硼",
+    "Boron phosphide",
+    "BP"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "P1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "B",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "B1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "P1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "P1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.25,
+        0.75,
+        0.75
+      ],
+      "id": "P1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "P1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.75,
+        0.25,
+        0.75
+      ],
+      "id": "P1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "P1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.75,
+        0.75,
+        0.25
+      ],
+      "id": "P1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "P1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "B",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "B1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "B1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "B",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "B1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "B1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "B",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "B1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "B1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "B",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "B1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "B1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 4.55,
+    "alpha": 90.0,
+    "b": 4.55,
+    "beta": 90.0,
+    "c": 4.55,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        4.55,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.55,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        4.55
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "F -4 3 m",
+    "spaceGroup": "F -4 3 m",
+    "spaceGroupNumber": 216,
+    "symmetryOperations": [
+      "x,y,z",
+      "y,-x,-z",
+      "-x,-y,z",
+      "-y,x,-z",
+      "x,-y,-z",
+      "-y,-x,z",
+      "-x,y,-z",
+      "y,x,z",
+      "z,x,y",
+      "x,-z,-y",
+      "-z,-x,y",
+      "-x,z,-y",
+      "z,-x,-y",
+      "-x,-z,y",
+      "-z,x,-y",
+      "x,z,y",
+      "y,z,x",
+      "y,-z,-x",
+      "-z,-y,x",
+      "-y,z,-x",
+      "z,y,x",
+      "-y,-z,x",
+      "-z,y,-x",
+      "z,-y,-x",
+      "x,y+1/2,z+1/2",
+      "y,-x+1/2,-z+1/2",
+      "-x,-y+1/2,z+1/2",
+      "-y,x+1/2,-z+1/2",
+      "x,-y+1/2,-z+1/2",
+      "-y,-x+1/2,z+1/2",
+      "-x,y+1/2,-z+1/2",
+      "y,x+1/2,z+1/2",
+      "z,x+1/2,y+1/2",
+      "x,-z+1/2,-y+1/2",
+      "-z,-x+1/2,y+1/2",
+      "-x,z+1/2,-y+1/2",
+      "z,-x+1/2,-y+1/2",
+      "-x,-z+1/2,y+1/2",
+      "-z,x+1/2,-y+1/2",
+      "x,z+1/2,y+1/2",
+      "y,z+1/2,x+1/2",
+      "y,-z+1/2,-x+1/2",
+      "-z,-y+1/2,x+1/2",
+      "-y,z+1/2,-x+1/2",
+      "z,y+1/2,x+1/2",
+      "-y,-z+1/2,x+1/2",
+      "-z,y+1/2,-x+1/2",
+      "z,-y+1/2,-x+1/2",
+      "x+1/2,y,z+1/2",
+      "y+1/2,-x,-z+1/2",
+      "-x+1/2,-y,z+1/2",
+      "-y+1/2,x,-z+1/2",
+      "x+1/2,-y,-z+1/2",
+      "-y+1/2,-x,z+1/2",
+      "-x+1/2,y,-z+1/2",
+      "y+1/2,x,z+1/2",
+      "z+1/2,x,y+1/2",
+      "x+1/2,-z,-y+1/2",
+      "-z+1/2,-x,y+1/2",
+      "-x+1/2,z,-y+1/2",
+      "z+1/2,-x,-y+1/2",
+      "-x+1/2,-z,y+1/2",
+      "-z+1/2,x,-y+1/2",
+      "x+1/2,z,y+1/2",
+      "y+1/2,z,x+1/2",
+      "y+1/2,-z,-x+1/2",
+      "-z+1/2,-y,x+1/2",
+      "-y+1/2,z,-x+1/2",
+      "z+1/2,y,x+1/2",
+      "-y+1/2,-z,x+1/2",
+      "-z+1/2,y,-x+1/2",
+      "z+1/2,-y,-x+1/2",
+      "x+1/2,y+1/2,z",
+      "y+1/2,-x+1/2,-z",
+      "-x+1/2,-y+1/2,z",
+      "-y+1/2,x+1/2,-z",
+      "x+1/2,-y+1/2,-z",
+      "-y+1/2,-x+1/2,z",
+      "-x+1/2,y+1/2,-z",
+      "y+1/2,x+1/2,z",
+      "z+1/2,x+1/2,y",
+      "x+1/2,-z+1/2,-y",
+      "-z+1/2,-x+1/2,y",
+      "-x+1/2,z+1/2,-y",
+      "z+1/2,-x+1/2,-y",
+      "-x+1/2,-z+1/2,y",
+      "-z+1/2,x+1/2,-y",
+      "x+1/2,z+1/2,y",
+      "y+1/2,z+1/2,x",
+      "y+1/2,-z+1/2,-x",
+      "-z+1/2,-y+1/2,x",
+      "-y+1/2,z+1/2,-x",
+      "z+1/2,y+1/2,x",
+      "-y+1/2,-z+1/2,x",
+      "-z+1/2,y+1/2,-x",
+      "z+1/2,-y+1/2,-x"
+    ],
+    "unit": "angstrom",
+    "volume": 94.19637499999999
+  },
+  "conceptId": "crystal-boron-phosphide",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "B": 4.0,
+    "P": 4.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "BP",
+  "hydrate": "anhydrous",
+  "id": "cod-1541726",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Boron phosphide",
+  "nameZh": "BP 磷化硼",
+  "originalComposition": "B P",
+  "phase": "闪锌矿型 · F -4 3 m",
+  "prototype": "闪锌矿型",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Popper, P.",
+      "Ingles, T.A."
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "9f8f5a98b4b83ccb9a5a641676a8a7888a1066ff193d2d1848c6c241d6e363ce",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "9f8f5a98b4b83ccb9a5a641676a8a7888a1066ff193d2d1848c6c241d6e363ce",
+    "rawSha256": "9f8f5a98b4b83ccb9a5a641676a8a7888a1066ff193d2d1848c6c241d6e363ce",
+    "recordId": "1541726",
+    "reportedZ": 4.0,
+    "revision": "211196",
+    "title": "\n Boron Phosphide, a III - V Compound of Zinc-Blende Structure",
+    "url": "https://www.crystallography.net/cod/1541726.html",
+    "year": "1957"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    84
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

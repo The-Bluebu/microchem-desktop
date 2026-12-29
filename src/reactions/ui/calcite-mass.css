@@ -1,0 +1,31 @@
+.rx-calcite-mass {
+  display: grid;
+  gap: 5px;
+  font-size: .86rem;
+  font-variant-numeric: tabular-nums;
+}
+.rx-calcite-mass > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  column-gap: 8px;
+}
+.rx-calcite-mass dd {
+  margin: 0;
+  white-space: nowrap;
+}
+.rx-calcite-atoms {
+  width: 100%;
+  margin-block: 7px;
+  border-collapse: collapse;
+  text-align: right;
+  font-size: .74rem;
+  font-variant-numeric: tabular-nums;
+}
+.rx-calcite-atoms th, .rx-calcite-atoms td {
+  border-bottom: 1px solid #c7dadb;
+  padding-block: 3px;
+}
+.rx-calcite-atoms th:first-child {
+  text-align: left;
+}

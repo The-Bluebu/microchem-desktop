@@ -1,0 +1,357 @@
+{
+  "aliases": [
+    "V₂O₅",
+    "Vanadium pentoxide",
+    "V2O5"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "V",
+      "fractional": [
+        0.0998,
+        0.25,
+        0.8103
+      ],
+      "id": "V1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "V",
+      "fractional": [
+        0.2773,
+        0.25,
+        0.2557
+      ],
+      "id": "V2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8241,
+        0.75,
+        0.4374
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9693,
+        0.25,
+        0.1464
+      ],
+      "id": "O2",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4914,
+        0.25,
+        0.3248
+      ],
+      "id": "O3",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3012,
+        0.25,
+        0.9576
+      ],
+      "id": "O4",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1992,
+        0.75,
+        0.2627
+      ],
+      "id": "O5",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "V",
+      "fractional": [
+        0.0998,
+        0.25,
+        0.8103
+      ],
+      "id": "V1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "V1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "V",
+      "fractional": [
+        0.9002,
+        0.75,
+        0.1897
+      ],
+      "id": "V1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "V1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "V",
+      "fractional": [
+        0.2773,
+        0.25,
+        0.2557
+      ],
+      "id": "V2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "V2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "V",
+      "fractional": [
+        0.7227,
+        0.75,
+        0.7443
+      ],
+      "id": "V2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "V2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1759,
+        0.25,
+        0.5626
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8241,
+        0.75,
+        0.4374
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0307,
+        0.75,
+        0.8536
+      ],
+      "id": "O2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.9693,
+        0.25,
+        0.1464
+      ],
+      "id": "O2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.4914,
+        0.25,
+        0.3248
+      ],
+      "id": "O3:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5086,
+        0.75,
+        0.6752
+      ],
+      "id": "O3:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O3"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.3012,
+        0.25,
+        0.9576
+      ],
+      "id": "O4:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.6988,
+        0.75,
+        0.0424
+      ],
+      "id": "O4:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O4"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.1992,
+        0.75,
+        0.2627
+      ],
+      "id": "O5:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.8008,
+        0.25,
+        0.7373
+      ],
+      "id": "O5:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O5"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "矿物与氧化物",
+  "cell": {
+    "a": 7.114,
+    "alpha": 90.0,
+    "b": 3.57177,
+    "beta": 90.069,
+    "c": 6.2846,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        7.114,
+        0.0,
+        -0.00756839856
+      ],
+      [
+        0.0,
+        3.57177,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        6.284595442775
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 1 21/m 1",
+    "spaceGroup": "P 1 21/m 1",
+    "spaceGroupNumber": 11,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,y+1/2,-z",
+      "-x,-y,-z",
+      "x,-y+1/2,z"
+    ],
+    "unit": "angstrom",
+    "volume": 159.688879011442
+  },
+  "conceptId": "crystal-vanadium-pentoxide",
+  "conditions": {
+    "cellTemperatureK": 293.0,
+    "pressureKPa": null,
+    "temperatureK": 295.0
+  },
+  "connections": [],
+  "counts": {
+    "O": 10.0,
+    "V": 4.0
+  },
+  "crystalSystem": "monoclinic",
+  "formula": "V2O5",
+  "hydrate": "anhydrous",
+  "id": "cod-2102582",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Vanadium pentoxide",
+  "nameZh": "V₂O₅",
+  "originalComposition": "O5 V2",
+  "phase": "代表晶型 · P 1 21/m 1",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Filonenko, V. P.",
+      "Sundberg, M.",
+      "Werner, P.-E.",
+      "Zibrov, I. P."
+    ],
+    "database": "COD",
+    "doi": "10.1107/S0108768104012881",
+    "inputSha256": "3c66faea2cc8e35d54bb86298f54d518466d64e66514765003ea427f046d5dc6",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "3c66faea2cc8e35d54bb86298f54d518466d64e66514765003ea427f046d5dc6",
+    "rawSha256": "3c66faea2cc8e35d54bb86298f54d518466d64e66514765003ea427f046d5dc6",
+    "recordId": "2102582",
+    "reportedZ": 2.0,
+    "revision": "201972",
+    "title": "\n Structure of a high-pressure phase of vanadium pentoxide, \\b-V~2~O~5~",
+    "url": "https://www.crystallography.net/cod/2102582.html",
+    "year": "2004"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    121
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

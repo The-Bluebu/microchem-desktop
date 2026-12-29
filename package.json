@@ -1,0 +1,49 @@
+{
+  "name": "micro-chemistry-stage",
+  "private": true,
+  "version": "6.0.0-v3.preview.19",
+  "type": "module",
+  "scripts": {
+    "desktop:frontend": "tsc -b && node scripts/build-v3-content-report.mjs && node scripts/build-v3-agent-tools.mjs && vite build --mode desktop --config vite.desktop.config.ts",
+    "desktop:backend": ".venv\\Scripts\\python.exe -m PyInstaller --noconfirm --distpath .desktop-build/v3/backend --workpath .desktop-build/v3/pyinstaller desktop/backend.spec",
+    "desktop:dev": "electron desktop",
+    "desktop:notices": "node scripts/desktop-notices.mjs",
+    "dev": "vite",
+    "build": "tsc -b && node scripts/build-v3-content-report.mjs && vite build",
+    "test": "vitest run",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "3dmol": "^2.4.2",
+    "events": "^3.3.0",
+    "fflate": "^0.8.2",
+    "ketcher-core": "^3.18.0",
+    "ketcher-react": "^3.18.0",
+    "ketcher-standalone": "^3.18.0",
+    "lucide-react": "^0.542.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "zod": "^4.1.5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.34.0",
+    "@playwright/test": "^1.55.0",
+    "@testing-library/jest-dom": "^6.8.0",
+    "@testing-library/react": "^16.3.0",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.2",
+    "electron": "44.3.0",
+    "electron-builder": "26.15.3",
+    "eslint": "^9.34.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "globals": "^16.3.0",
+    "jsdom": "^26.1.0",
+    "typescript": "~5.8.3",
+    "typescript-eslint": "^8.41.0",
+    "vite": "^7.1.3",
+    "vite-plugin-node-polyfills": "^0.28.0",
+    "vitest": "^3.2.4"
+  }
+}

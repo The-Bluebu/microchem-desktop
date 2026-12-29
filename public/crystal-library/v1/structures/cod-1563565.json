@@ -1,0 +1,507 @@
+{
+  "aliases": [
+    "晶体锗 Ge",
+    "Germanium diamond cubic",
+    "Ge"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Ge",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Ge:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.0,
+        0.25,
+        0.25
+      ],
+      "id": "Ge:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "Ge:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.0,
+        0.75,
+        0.75
+      ],
+      "id": "Ge:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.25,
+        0.0,
+        0.25
+      ],
+      "id": "Ge:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.25,
+        0.25,
+        0.0
+      ],
+      "id": "Ge:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "id": "Ge:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.25,
+        0.75,
+        0.5
+      ],
+      "id": "Ge:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "Ge:8",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.5,
+        0.25,
+        0.75
+      ],
+      "id": "Ge:9",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "Ge:10",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.5,
+        0.75,
+        0.25
+      ],
+      "id": "Ge:11",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.75,
+        0.0,
+        0.75
+      ],
+      "id": "Ge:12",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.75,
+        0.25,
+        0.5
+      ],
+      "id": "Ge:13",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.75,
+        0.5,
+        0.25
+      ],
+      "id": "Ge:14",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ge",
+      "fractional": [
+        0.75,
+        0.75,
+        0.0
+      ],
+      "id": "Ge:15",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ge"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 5.6455,
+    "alpha": 90.0,
+    "b": 5.6455,
+    "beta": 90.0,
+    "c": 5.6455,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        5.6455,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.6455,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.6455
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "F d -3 m:2",
+    "spaceGroup": "F d -3 m:2",
+    "spaceGroupNumber": 227,
+    "symmetryOperations": [
+      "x,y,z",
+      "z,x,y",
+      "y,z,x",
+      "x+1/4,y+1/4,-z",
+      "-z,x+1/4,y+1/4",
+      "y+1/4,-z,x+1/4",
+      "-z+1/4,x+1/2,-y+3/4",
+      "-y+3/4,-z+1/4,x+1/2",
+      "y+1/2,-z+1/4,-x+3/4",
+      "-x+3/4,y+1/2,-z+1/4",
+      "-z+1/4,-x+3/4,y+1/2",
+      "x+1/2,-y+3/4,-z+1/4",
+      "y,x,z",
+      "z,y,x",
+      "x,z,y",
+      "y+1/4,x+1/4,-z",
+      "-z,y+1/4,x+1/4",
+      "x+1/4,-z,y+1/4",
+      "-z+1/4,y+1/2,-x+3/4",
+      "-x+3/4,-z+1/4,y+1/2",
+      "x+1/2,-z+1/4,-y+3/4",
+      "-y+3/4,x+1/2,-z+1/4",
+      "-z+1/4,-y+3/4,x+1/2",
+      "y+1/2,-x+3/4,-z+1/4",
+      "-x,-y,-z",
+      "-z,-x,-y",
+      "-y,-z,-x",
+      "-x+3/4,-y+3/4,z",
+      "z,-x+3/4,-y+3/4",
+      "-y+3/4,z,-x+3/4",
+      "z+3/4,-x+1/2,y+1/4",
+      "y+1/4,z+3/4,-x+1/2",
+      "-y+1/2,z+3/4,x+1/4",
+      "x+1/4,-y+1/2,z+3/4",
+      "z+3/4,x+1/4,-y+1/2",
+      "-x+1/2,y+1/4,z+3/4",
+      "-y,-x,-z",
+      "-z,-y,-x",
+      "-x,-z,-y",
+      "-y+3/4,-x+3/4,z",
+      "z,-y+3/4,-x+3/4",
+      "-x+3/4,z,-y+3/4",
+      "z+3/4,-y+1/2,x+1/4",
+      "x+1/4,z+3/4,-y+1/2",
+      "-x+1/2,z+3/4,y+1/4",
+      "y+1/4,-x+1/2,z+3/4",
+      "z+3/4,y+1/4,-x+1/2",
+      "-y+1/2,x+1/4,z+3/4",
+      "x,y+1/2,z+1/2",
+      "z,x+1/2,y+1/2",
+      "y,z+1/2,x+1/2",
+      "x+1/4,y+3/4,-z+1/2",
+      "-z,x+3/4,y+3/4",
+      "y+1/4,-z+1/2,x+3/4",
+      "-z+1/4,x,-y+1/4",
+      "-y+3/4,-z+3/4,x",
+      "y+1/2,-z+3/4,-x+1/4",
+      "-x+3/4,y,-z+3/4",
+      "-z+1/4,-x+1/4,y",
+      "x+1/2,-y+1/4,-z+3/4",
+      "y,x+1/2,z+1/2",
+      "z,y+1/2,x+1/2",
+      "x,z+1/2,y+1/2",
+      "y+1/4,x+3/4,-z+1/2",
+      "-z,y+3/4,x+3/4",
+      "x+1/4,-z+1/2,y+3/4",
+      "-z+1/4,y,-x+1/4",
+      "-x+3/4,-z+3/4,y",
+      "x+1/2,-z+3/4,-y+1/4",
+      "-y+3/4,x,-z+3/4",
+      "-z+1/4,-y+1/4,x",
+      "y+1/2,-x+1/4,-z+3/4",
+      "-x,-y+1/2,-z+1/2",
+      "-z,-x+1/2,-y+1/2",
+      "-y,-z+1/2,-x+1/2",
+      "-x+3/4,-y+1/4,z+1/2",
+      "z,-x+1/4,-y+1/4",
+      "-y+3/4,z+1/2,-x+1/4",
+      "z+3/4,-x,y+3/4",
+      "y+1/4,z+1/4,-x",
+      "-y+1/2,z+1/4,x+3/4",
+      "x+1/4,-y,z+1/4",
+      "z+3/4,x+3/4,-y",
+      "-x+1/2,y+3/4,z+1/4",
+      "-y,-x+1/2,-z+1/2",
+      "-z,-y+1/2,-x+1/2",
+      "-x,-z+1/2,-y+1/2",
+      "-y+3/4,-x+1/4,z+1/2",
+      "z,-y+1/4,-x+1/4",
+      "-x+3/4,z+1/2,-y+1/4",
+      "z+3/4,-y,x+3/4",
+      "x+1/4,z+1/4,-y",
+      "-x+1/2,z+1/4,y+3/4",
+      "y+1/4,-x,z+1/4",
+      "z+3/4,y+3/4,-x",
+      "-y+1/2,x+3/4,z+1/4",
+      "x+1/2,y,z+1/2",
+      "z+1/2,x,y+1/2",
+      "y+1/2,z,x+1/2",
+      "x+3/4,y+1/4,-z+1/2",
+      "-z+1/2,x+1/4,y+3/4",
+      "y+3/4,-z,x+3/4",
+      "-z+3/4,x+1/2,-y+1/4",
+      "-y+1/4,-z+1/4,x",
+      "y,-z+1/4,-x+1/4",
+      "-x+1/4,y+1/2,-z+3/4",
+      "-z+3/4,-x+3/4,y",
+      "x,-y+3/4,-z+3/4",
+      "y+1/2,x,z+1/2",
+      "z+1/2,y,x+1/2",
+      "x+1/2,z,y+1/2",
+      "y+3/4,x+1/4,-z+1/2",
+      "-z+1/2,y+1/4,x+3/4",
+      "x+3/4,-z,y+3/4",
+      "-z+3/4,y+1/2,-x+1/4",
+      "-x+1/4,-z+1/4,y",
+      "x,-z+1/4,-y+1/4",
+      "-y+1/4,x+1/2,-z+3/4",
+      "-z+3/4,-y+3/4,x",
+      "y,-x+3/4,-z+3/4",
+      "-x+1/2,-y,-z+1/2",
+      "-z+1/2,-x,-y+1/2",
+      "-y+1/2,-z,-x+1/2",
+      "-x+1/4,-y+3/4,z+1/2",
+      "z+1/2,-x+3/4,-y+1/4",
+      "-y+1/4,z,-x+1/4",
+      "z+1/4,-x+1/2,y+3/4",
+      "y+3/4,z+3/4,-x",
+      "-y,z+3/4,x+3/4",
+      "x+3/4,-y+1/2,z+1/4",
+      "z+1/4,x+1/4,-y",
+      "-x,y+1/4,z+1/4",
+      "-y+1/2,-x,-z+1/2",
+      "-z+1/2,-y,-x+1/2",
+      "-x+1/2,-z,-y+1/2",
+      "-y+1/4,-x+3/4,z+1/2",
+      "z+1/2,-y+3/4,-x+1/4",
+      "-x+1/4,z,-y+1/4",
+      "z+1/4,-y+1/2,x+3/4",
+      "x+3/4,z+3/4,-y",
+      "-x,z+3/4,y+3/4",
+      "y+3/4,-x+1/2,z+1/4",
+      "z+1/4,y+1/4,-x",
+      "-y,x+1/4,z+1/4",
+      "x+1/2,y+1/2,z",
+      "z+1/2,x+1/2,y",
+      "y+1/2,z+1/2,x",
+      "x+3/4,y+3/4,-z",
+      "-z+1/2,x+3/4,y+1/4",
+      "y+3/4,-z+1/2,x+1/4",
+      "-z+3/4,x,-y+3/4",
+      "-y+1/4,-z+3/4,x+1/2",
+      "y,-z+3/4,-x+3/4",
+      "-x+1/4,y,-z+1/4",
+      "-z+3/4,-x+1/4,y+1/2",
+      "x,-y+1/4,-z+1/4",
+      "y+1/2,x+1/2,z",
+      "z+1/2,y+1/2,x",
+      "x+1/2,z+1/2,y",
+      "y+3/4,x+3/4,-z",
+      "-z+1/2,y+3/4,x+1/4",
+      "x+3/4,-z+1/2,y+1/4",
+      "-z+3/4,y,-x+3/4",
+      "-x+1/4,-z+3/4,y+1/2",
+      "x,-z+3/4,-y+3/4",
+      "-y+1/4,x,-z+1/4",
+      "-z+3/4,-y+1/4,x+1/2",
+      "y,-x+1/4,-z+1/4",
+      "-x+1/2,-y+1/2,-z",
+      "-z+1/2,-x+1/2,-y",
+      "-y+1/2,-z+1/2,-x",
+      "-x+1/4,-y+1/4,z",
+      "z+1/2,-x+1/4,-y+3/4",
+      "-y+1/4,z+1/2,-x+3/4",
+      "z+1/4,-x,y+1/4",
+      "y+3/4,z+1/4,-x+1/2",
+      "-y,z+1/4,x+1/4",
+      "x+3/4,-y,z+3/4",
+      "z+1/4,x+3/4,-y+1/2",
+      "-x,y+3/4,z+3/4",
+      "-y+1/2,-x+1/2,-z",
+      "-z+1/2,-y+1/2,-x",
+      "-x+1/2,-z+1/2,-y",
+      "-y+1/4,-x+1/4,z",
+      "z+1/2,-y+1/4,-x+3/4",
+      "-x+1/4,z+1/2,-y+3/4",
+      "z+1/4,-y,x+1/4",
+      "x+3/4,z+1/4,-y+1/2",
+      "-x,z+1/4,y+1/4",
+      "y+3/4,-x,z+3/4",
+      "z+1/4,y+3/4,-x+1/2",
+      "-y,x+3/4,z+3/4"
+    ],
+    "unit": "angstrom",
+    "volume": 179.931514396375
+  },
+  "conceptId": "crystal-germanium-diamond-cubic",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Ge": 16.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "Ge",
+  "hydrate": "anhydrous",
+  "id": "cod-1563565",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Germanium diamond cubic",
+  "nameZh": "晶体锗 Ge",
+  "originalComposition": "Ge",
+  "phase": "金刚石型 · F d -3 m:2",
+  "prototype": "金刚石型",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Beekman, M.",
+      "Stefanoski, S.",
+      "Wong-Ng, W.",
+      "Kaduk, J.A.",
+      "Huang, Q.",
+      "Reeg, C.",
+      "Bowers, C.R.",
+      "Nolas, G.S."
+    ],
+    "database": "COD",
+    "doi": "10.1016/j.jssc.2010.03.035",
+    "inputSha256": "a06473568e18dcbda8e4cfb7fa4aa81642d366adec7675da7e91197ad255a810",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "67e31707e7dc83deb65aca2eb6a98f1a0742a754593ffbeeb5ae20191612ac6a",
+    "rawSha256": "67e31707e7dc83deb65aca2eb6a98f1a0742a754593ffbeeb5ae20191612ac6a",
+    "recordId": "1563565",
+    "reportedZ": 16.0,
+    "revision": "266559",
+    "title": "\r\n Structure and thermal conductivity of Na1&#x2212;Ge3+",
+    "url": "https://www.crystallography.net/cod/1563565.html",
+    "year": "2010"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    76
+  ],
+  "validation": "validated",
+  "z": 16.0
+}

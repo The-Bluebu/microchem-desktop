@@ -1,0 +1,218 @@
+.chemistry-chart {
+  --chart-ink: #172f27;
+  --chart-secondary: #4b655a;
+  --chart-border: #cfded4;
+  --chart-paper: #fcfdf9;
+  --chart-accent: #126c5e;
+  display: grid;
+  gap: 1rem;
+  color: var(--chart-ink);
+  padding: clamp(.75rem, 2vw, 1.5rem);
+  border: 1px solid var(--chart-border);
+  border-radius: .75rem;
+  background: var(--chart-paper);
+}
+
+.chemistry-chart h2,
+.chemistry-chart h3,
+.chemistry-chart p {
+  margin: 0;
+}
+
+.chemistry-chart h2 {
+  font-size: 1.45rem;
+}
+
+.chemistry-chart h3 {
+  font-size: 1rem;
+}
+
+.chemistry-chart-header,
+.chemistry-chart-toolbar,
+.chemistry-chart-choices,
+.chemistry-chart-legend {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.chemistry-chart-header,
+.chemistry-chart-toolbar {
+  justify-content: space-between;
+}
+
+.chemistry-chart-layout {
+  display: grid;
+  grid-template-columns: minmax(11rem, 15rem) minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.chemistry-chart-controls {
+  align-self: start;
+  display: grid;
+  gap: .7rem;
+  padding: .85rem;
+  border: 1px solid var(--chart-border);
+  border-radius: .6rem;
+  background: #f3f7f2;
+}
+
+.chemistry-chart-controls label,
+.chemistry-chart-position {
+  display: grid;
+  gap: .32rem;
+  font-size: .86rem;
+  color: var(--chart-secondary);
+}
+
+.chemistry-chart-controls input[type="number"] {
+  box-sizing: border-box;
+  padding: .38rem .48rem;
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #aebfb5;
+  border-radius: .32rem;
+  background: #fff;
+  color: var(--chart-ink);
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+}
+
+.chemistry-chart button {
+  min-height: 2rem;
+  padding: .28rem .58rem;
+  border: 1px solid var(--chart-border);
+  border-radius: .38rem;
+  background: #fff;
+  color: var(--chart-ink);
+  font: inherit;
+  font-size: .84rem;
+  cursor: pointer;
+}
+
+.chemistry-chart button[aria-pressed="true"],
+.rx-workspace .chemistry-chart button[aria-pressed="true"]:not(:disabled) {
+  color: #fff;
+  background: var(--chart-accent);
+  border-color: var(--chart-accent);
+}
+
+.chemistry-chart button:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+.chemistry-chart button:focus-visible,
+.chemistry-chart input:focus-visible,
+.chemistry-chart summary:focus-visible {
+  outline: 2px solid #267b72;
+  outline-offset: 2px;
+}
+
+.chemistry-chart-main {
+  display: grid;
+  align-content: start;
+  min-width: 0;
+  gap: .6rem;
+}
+
+.chemistry-chart-canvas {
+  display: block;
+  width: 100%;
+  height: clamp(16rem, 34vh, 26rem);
+  box-sizing: border-box;
+  border: 1px solid var(--chart-border);
+  border-radius: .45rem;
+  cursor: crosshair;
+}
+
+.chemistry-chart-legend {
+  color: var(--chart-secondary);
+  font-size: .81rem;
+  gap: .42rem .95rem;
+}
+
+.chemistry-chart-legend span {
+  display: inline-flex;
+  gap: .4rem;
+  align-items: center;
+}
+
+.chemistry-chart-legend i {
+  display: inline-block;
+  width: 1.25rem;
+  border-top: 2px solid currentColor;
+}
+
+.chemistry-chart-legend i[data-line="1"] { border-top-style: dashed; }
+.chemistry-chart-legend i[data-line="2"] { border-top-style: dotted; }
+.chemistry-chart-legend i[data-line="3"] { border-top-style: double; }
+
+.chemistry-chart-position input {
+  width: 100%;
+  accent-color: var(--chart-accent);
+}
+
+.chemistry-chart-marker {
+  justify-self: start;
+}
+
+.chemistry-chart-point {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 6.6rem), 1fr));
+  margin: 0;
+  gap: .4rem;
+}
+
+.chemistry-chart-point div {
+  min-width: 0;
+  padding: .48rem .55rem;
+  background: #f1f6ef;
+  border-radius: .42rem;
+}
+
+.chemistry-chart-point dt,
+.chemistry-chart-boundary,
+.chemistry-chart-diagnostics {
+  font-size: .83rem;
+  line-height: 1.55;
+  color: var(--chart-secondary);
+}
+
+.chemistry-chart-point dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.chemistry-chart-diagnostics summary {
+  cursor: pointer;
+}
+
+.chemistry-chart-diagnostics[open] summary {
+  margin-bottom: .38rem;
+}
+
+.chemistry-chart-warning {
+  padding: .55rem .65rem;
+  border: 1px solid #dfbd8d;
+  border-radius: .4rem;
+  background: #fff7e7;
+  color: #774416;
+}
+
+@media (max-width: 740px) {
+  .chemistry-chart-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .chemistry-chart-controls {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+    align-items: end;
+  }
+
+  .chemistry-chart-controls h3 {
+    grid-column: 1 / -1;
+  }
+}

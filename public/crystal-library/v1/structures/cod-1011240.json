@@ -1,0 +1,334 @@
+{
+  "aliases": [
+    "α-Fe₂O₃",
+    "Iron oxide hematite",
+    "Fe2O3"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.105,
+        0.105,
+        0.105
+      ],
+      "id": "Fe1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.292,
+        -0.292,
+        0.0
+      ],
+      "id": "O1",
+      "occupancy": 0.5
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.105,
+        0.105,
+        0.105
+      ],
+      "id": "Fe1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.395,
+        0.395,
+        0.395
+      ],
+      "id": "Fe1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.605,
+        0.605,
+        0.605
+      ],
+      "id": "Fe1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Fe",
+      "fractional": [
+        0.895,
+        0.895,
+        0.895
+      ],
+      "id": "Fe1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Fe1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.292,
+        0.708
+      ],
+      "id": "O1:0",
+      "occupancy": 0.5,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.0,
+        0.708,
+        0.292
+      ],
+      "id": "O1:1",
+      "occupancy": 0.5,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.208,
+        0.5,
+        0.792
+      ],
+      "id": "O1:2",
+      "occupancy": 0.5,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.208,
+        0.792,
+        0.5
+      ],
+      "id": "O1:3",
+      "occupancy": 0.5,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.292,
+        0.0,
+        0.708
+      ],
+      "id": "O1:4",
+      "occupancy": 0.5,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.292,
+        0.708,
+        0.0
+      ],
+      "id": "O1:5",
+      "occupancy": 0.5,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.208,
+        0.792
+      ],
+      "id": "O1:6",
+      "occupancy": 0.5,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.5,
+        0.792,
+        0.208
+      ],
+      "id": "O1:7",
+      "occupancy": 0.5,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.708,
+        0.0,
+        0.292
+      ],
+      "id": "O1:8",
+      "occupancy": 0.5,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.708,
+        0.292,
+        0.0
+      ],
+      "id": "O1:9",
+      "occupancy": 0.5,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.792,
+        0.208,
+        0.5
+      ],
+      "id": "O1:10",
+      "occupancy": 0.5,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.792,
+        0.5,
+        0.208
+      ],
+      "id": "O1:11",
+      "occupancy": 0.5,
+      "sourceSiteId": "O1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "矿物与氧化物",
+  "cell": {
+    "a": 5.43,
+    "alpha": 55.28,
+    "b": 5.43,
+    "beta": 55.28,
+    "c": 5.43,
+    "convention": "source-setting",
+    "gamma": 55.28,
+    "matrix": [
+      [
+        5.43,
+        3.092745938352,
+        3.092745938352
+      ],
+      [
+        0.0,
+        4.463162842739,
+        1.619598760063
+      ],
+      [
+        0.0,
+        0.0,
+        4.158932845961
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "R -3 c:R",
+    "spaceGroup": "R -3 c:R",
+    "spaceGroupNumber": 167,
+    "symmetryOperations": [
+      "x,y,z",
+      "y,z,x",
+      "z,x,y",
+      "-x,-y,-z",
+      "-y,-z,-x",
+      "-z,-x,-y",
+      "y+1/2,x+1/2,z+1/2",
+      "z+1/2,y+1/2,x+1/2",
+      "x+1/2,z+1/2,y+1/2",
+      "-y+1/2,-x+1/2,-z+1/2",
+      "-z+1/2,-y+1/2,-x+1/2",
+      "-x+1/2,-z+1/2,-y+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 100.79163037142034
+  },
+  "conceptId": "crystal-iron-oxide-hematite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "Fe": 4.0,
+    "O": 6.0
+  },
+  "crystalSystem": "trigonal",
+  "formula": "Fe2O3",
+  "hydrate": "anhydrous",
+  "id": "cod-1011240",
+  "limits": [
+    "含部分占位或无序位点；球表示平均位点，不代表同时占据，不生成有序超胞。",
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Iron oxide hematite",
+  "nameZh": "α-Fe₂O₃",
+  "originalComposition": "Fe2 O3",
+  "phase": "α-Fe2O3 · R -3 c:R",
+  "prototype": "α-Fe2O3",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Pauling, L",
+      "Hendricks, S B"
+    ],
+    "database": "COD",
+    "doi": "10.1021/ja01680a027",
+    "inputSha256": "fdb432a52a7c3fbdae0ec9954386b9e87d75ff34e06d45a9b14c4fde79bebde5",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "1823a2e46f6d5c9d51f3a50b578846d762e828ba793a2939f0738e7d28e2ed59",
+    "rawSha256": "1823a2e46f6d5c9d51f3a50b578846d762e828ba793a2939f0738e7d28e2ed59",
+    "recordId": "1011240",
+    "reportedZ": 2.0,
+    "revision": "303120",
+    "title": "The Structure of Hematite",
+    "url": "https://www.crystallography.net/cod/1011240.html",
+    "year": "1925"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    118
+  ],
+  "validation": "limited",
+  "z": 2.0
+}

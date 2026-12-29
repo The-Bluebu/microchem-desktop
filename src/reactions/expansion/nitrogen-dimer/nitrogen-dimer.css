@@ -1,0 +1,16 @@
+.dimer-swatches {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .5rem;
+}
+
+.dimer-swatch {
+  display: grid;
+  justify-items: center;
+  gap: .2rem;
+  border: 1px solid #d4b9a9;
+  border-radius: .45rem;
+  padding: .42rem .25rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}

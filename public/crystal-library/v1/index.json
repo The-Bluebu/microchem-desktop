@@ -1,0 +1,6583 @@
+[
+  {
+    "action": "reuse",
+    "aliases": [
+      "简单立方（SC）",
+      "Simple cubic",
+      "A"
+    ],
+    "assetPath": "structures/ideal-sc.json",
+    "assetSha256": "d28c636a36e85dc030a53526ae0461f8d3830b57c909806bdb6c0ad3041db2ab",
+    "attempts": [],
+    "category": "抽象母结构",
+    "conceptId": "crystal-simple-cubic",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      221
+    ],
+    "formula": "A",
+    "hydrate": "unknown",
+    "legacyIds": [],
+    "nameEn": "Simple cubic",
+    "nameZh": "简单立方（SC）",
+    "phase": "SC",
+    "prototype": "SC",
+    "reason": "归一化理想模型",
+    "sourceNumbers": [
+      26
+    ],
+    "status": "ideal",
+    "structureId": "ideal-sc"
+  },
+  {
+    "action": "reuse",
+    "aliases": [
+      "体心立方（BCC）",
+      "Body-centered cubic",
+      "A"
+    ],
+    "assetPath": "structures/ideal-bcc.json",
+    "assetSha256": "a9479978331aa6f8aac76d00e144c0da96e1156cfee2ad184d83d63247cc1e14",
+    "attempts": [],
+    "category": "抽象母结构",
+    "conceptId": "crystal-body-centered-cubic",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      229
+    ],
+    "formula": "A",
+    "hydrate": "unknown",
+    "legacyIds": [],
+    "nameEn": "Body-centered cubic",
+    "nameZh": "体心立方（BCC）",
+    "phase": "BCC",
+    "prototype": "BCC",
+    "reason": "归一化理想模型",
+    "sourceNumbers": [
+      27
+    ],
+    "status": "ideal",
+    "structureId": "ideal-bcc"
+  },
+  {
+    "action": "reuse",
+    "aliases": [
+      "面心立方（FCC）",
+      "Face-centered cubic",
+      "A"
+    ],
+    "assetPath": "structures/ideal-fcc.json",
+    "assetSha256": "72ee7e8892476370572e3244dc345b10911a69cda712f39f65955d3032019490",
+    "attempts": [],
+    "category": "抽象母结构",
+    "conceptId": "crystal-face-centered-cubic",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "A",
+    "hydrate": "unknown",
+    "legacyIds": [],
+    "nameEn": "Face-centered cubic",
+    "nameZh": "面心立方（FCC）",
+    "phase": "FCC",
+    "prototype": "FCC",
+    "reason": "归一化理想模型",
+    "sourceNumbers": [
+      28
+    ],
+    "status": "ideal",
+    "structureId": "ideal-fcc"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "六方最密堆积（HCP）",
+      "Hexagonal close packing",
+      "A"
+    ],
+    "assetPath": "structures/ideal-hcp.json",
+    "assetSha256": "19eb35d5e9294a9d0664f794e8c141a44481ba12f43eda83cbf1411bb157eb53",
+    "attempts": [],
+    "category": "抽象母结构",
+    "conceptId": "crystal-hexagonal-close-packing",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [
+      194
+    ],
+    "formula": "A",
+    "hydrate": "unknown",
+    "legacyIds": [],
+    "nameEn": "Hexagonal close packing",
+    "nameZh": "六方最密堆积（HCP）",
+    "phase": "HCP",
+    "prototype": "HCP",
+    "reason": "归一化理想模型",
+    "sourceNumbers": [
+      29
+    ],
+    "status": "ideal",
+    "structureId": "ideal-hcp"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "NaCl",
+      "Sodium chloride halite",
+      "NaCl",
+      "NaCl 氯化钠"
+    ],
+    "assetPath": "structures/cod-9003308.json",
+    "assetSha256": "2a26687e60d4566fd810f64cac0b0b036e49c0c4b4139ea402e8287fffbcc7dd",
+    "attempts": [
+      {
+        "recordId": "cod-9003308",
+        "result": "verified existing"
+      },
+      {
+        "recordId": "cod-1000041",
+        "result": "verified existing"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-sodium-chloride-halite",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "NaCl",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-9003308",
+      "cod-1000041"
+    ],
+    "nameEn": "Sodium chloride halite",
+    "nameZh": "NaCl",
+    "phase": "岩盐型 · F m -3 m",
+    "prototype": "岩盐型",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      30,
+      1
+    ],
+    "status": "validated",
+    "structureId": "cod-9003308"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "CsCl",
+      "Cesium chloride",
+      "CsCl",
+      "CsCl 氯化铯"
+    ],
+    "assetPath": "structures/cod-9008789.json",
+    "assetSha256": "e588bf0c06f2f3225f496e8adce651bf8587b073eb963399bdf670bdbd61d06b",
+    "attempts": [
+      {
+        "recordId": "cod-9008789",
+        "result": "verified existing"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-cesium-chloride",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      221
+    ],
+    "formula": "CsCl",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-9008789"
+    ],
+    "nameEn": "Cesium chloride",
+    "nameZh": "CsCl",
+    "phase": "CsCl型 · P m -3 m",
+    "prototype": "CsCl型",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      31,
+      2
+    ],
+    "status": "validated",
+    "structureId": "cod-9008789"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "ZnS 闪锌矿",
+      "Zinc sulfide sphalerite zinc blende",
+      "ZnS",
+      "ZnS 闪锌矿型"
+    ],
+    "assetPath": "structures/cod-5000088.json",
+    "assetSha256": "0d89ff4a20372de8e6774c37ed9bc306830e0d3a62a41103997a9d0c6cb74b88",
+    "attempts": [
+      {
+        "recordId": "cod-5000088",
+        "result": "verified existing"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-zinc-sulfide-sphalerite-zinc-blende",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      216
+    ],
+    "formula": "ZnS",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-5000088"
+    ],
+    "nameEn": "Zinc sulfide sphalerite zinc blende",
+    "nameZh": "ZnS 闪锌矿",
+    "phase": "闪锌矿 · F -4 3 m",
+    "prototype": "闪锌矿",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      32,
+      3
+    ],
+    "status": "validated",
+    "structureId": "cod-5000088"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "ZnS 纤锌矿",
+      "Zinc sulfide wurtzite",
+      "ZnS",
+      "ZnS 纤锌矿型"
+    ],
+    "assetPath": "structures/cod-1011195.json",
+    "assetSha256": "abdc0203e0bca893cd89391d915f5fe248b0cfe1e7cc31a1d77b2d5ecc73f292",
+    "attempts": [
+      {
+        "recordId": "cod-1011195",
+        "result": "verified existing"
+      },
+      {
+        "recordId": "cod-1100044",
+        "result": "verified existing"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-zinc-sulfide-wurtzite",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [
+      186
+    ],
+    "formula": "ZnS",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-1011195",
+      "cod-1100044"
+    ],
+    "nameEn": "Zinc sulfide wurtzite",
+    "nameZh": "ZnS 纤锌矿",
+    "phase": "纤锌矿 2H · P 63 m c",
+    "prototype": "纤锌矿 2H",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      33,
+      4
+    ],
+    "status": "validated",
+    "structureId": "cod-1011195"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CaF₂",
+      "Calcium fluoride fluorite",
+      "CaF2",
+      "CaF₂ 萤石型"
+    ],
+    "assetPath": "structures/cod-2300449.json",
+    "assetSha256": "a533c86fab6b899fcdb7f796f19141ba8f8e4f6934e336e394f497f884e5d005",
+    "attempts": [
+      {
+        "recordId": "2300449",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-calcium-fluoride-fluorite",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "CaF2",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Calcium fluoride fluorite",
+    "nameZh": "CaF₂",
+    "phase": "萤石型 · F m -3 m",
+    "prototype": "萤石型",
+    "queryResults": 17,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ca+F2&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      34,
+      5
+    ],
+    "status": "validated",
+    "structureId": "cod-2300449"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Li₂O",
+      "Lithium oxide",
+      "Li2O",
+      "Li₂O 反萤石型"
+    ],
+    "assetPath": "structures/cod-1010064.json",
+    "assetSha256": "4293b490ef2d59ceb4c84a59ff79502fcc01c83f2da3e3b62e4d41286611ebe7",
+    "attempts": [
+      {
+        "recordId": "1010064",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-lithium-oxide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "Li2O",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Lithium oxide",
+    "nameZh": "Li₂O",
+    "phase": "反萤石型 · F m -3 m",
+    "prototype": "反萤石型",
+    "queryResults": 16,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Li2+O&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      35,
+      6
+    ],
+    "status": "validated",
+    "structureId": "cod-1010064"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Na₂O",
+      "Sodium oxide",
+      "Na2O"
+    ],
+    "assetPath": "structures/cod-1010876.json",
+    "assetSha256": "ef0adccf7c31f60ab67a12d1d4236c8039d9e4d531c3cbc00f0ffd131a8c042d",
+    "attempts": [
+      {
+        "recordId": "1010876",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-sodium-oxide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "Na2O",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Sodium oxide",
+    "nameZh": "Na₂O",
+    "phase": "反萤石型 · F m -3 m",
+    "prototype": "反萤石型",
+    "queryResults": 2,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Na2+O&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      36
+    ],
+    "status": "validated",
+    "structureId": "cod-1010876"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "K₂O",
+      "Potassium oxide",
+      "K2O"
+    ],
+    "assetPath": "structures/cod-1010878.json",
+    "assetSha256": "61f633ecd2aa7e3433b6c9ce54df89badc42007b2b1cb65860cf23a0df16dd2a",
+    "attempts": [
+      {
+        "recordId": "1010878",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-potassium-oxide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "K2O",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Potassium oxide",
+    "nameZh": "K₂O",
+    "phase": "反萤石型 · F m -3 m",
+    "prototype": "反萤石型",
+    "queryResults": 2,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=K2+O&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      37
+    ],
+    "status": "validated",
+    "structureId": "cod-1010878"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "MgO",
+      "Magnesium oxide periclase",
+      "MgO"
+    ],
+    "assetPath": "structures/cod-9006456.json",
+    "assetSha256": "467268baa1d4808cf9dc8537de46261b8589402ba31094127333b230800659e9",
+    "attempts": [
+      {
+        "recordId": "9006456",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-magnesium-oxide-periclase",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "MgO",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Magnesium oxide periclase",
+    "nameZh": "MgO",
+    "phase": "岩盐型 · F m -3 m",
+    "prototype": "岩盐型",
+    "queryResults": 203,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Mg+O&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      38
+    ],
+    "status": "validated",
+    "structureId": "cod-9006456"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CaO",
+      "Calcium oxide",
+      "CaO"
+    ],
+    "assetPath": "structures/cod-7200686.json",
+    "assetSha256": "2fb1b0ea89090674d12ef177cb3e12ddefef55cc2256f7423665eee83434eb74",
+    "attempts": [
+      {
+        "recordId": "7200686",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-calcium-oxide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "CaO",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Calcium oxide",
+    "nameZh": "CaO",
+    "phase": "岩盐型 · F m -3 m",
+    "prototype": "岩盐型",
+    "queryResults": 63,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ca+O&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      39
+    ],
+    "status": "validated",
+    "structureId": "cod-7200686"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "SrO",
+      "Strontium oxide",
+      "SrO"
+    ],
+    "assetPath": "structures/cod-7200689.json",
+    "assetSha256": "8f36dddc05d4f6254ad70e5ca28832e4a4c81a537a046c692bafa206627c1c96",
+    "attempts": [
+      {
+        "recordId": "7200689",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-strontium-oxide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "SrO",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Strontium oxide",
+    "nameZh": "SrO",
+    "phase": "岩盐型 · F m -3 m",
+    "prototype": "岩盐型",
+    "queryResults": 7,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=O+Sr&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      40
+    ],
+    "status": "validated",
+    "structureId": "cod-7200689"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "BaO",
+      "Barium oxide",
+      "BaO"
+    ],
+    "assetPath": "structures/cod-1011362.json",
+    "assetSha256": "64a2e0c31460a13fa780839329cf8279a39663a3dec81c5ccca0cf0b0a55954d",
+    "attempts": [
+      {
+        "recordId": "1011362",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-barium-oxide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "BaO",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Barium oxide",
+    "nameZh": "BaO",
+    "phase": "岩盐型 · F m -3 m",
+    "prototype": "岩盐型",
+    "queryResults": 4,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ba+O&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      41
+    ],
+    "status": "validated",
+    "structureId": "cod-1011362"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "MnO",
+      "Manganese oxide",
+      "MnO"
+    ],
+    "assetPath": "structures/cod-1010393.json",
+    "assetSha256": "2e2ec6081e437ea4fe2b4ab08525247214c7c64f22707abe65b1afe983d55efc",
+    "attempts": [
+      {
+        "recordId": "1010393",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-manganese-oxide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "MnO",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Manganese oxide",
+    "nameZh": "MnO",
+    "phase": "代表晶型 · F m -3 m",
+    "prototype": "unknown",
+    "queryResults": 31,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Mn+O&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      42
+    ],
+    "status": "validated",
+    "structureId": "cod-1010393"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "FeO",
+      "Iron monoxide wustite",
+      "FeO"
+    ],
+    "assetPath": "structures/cod-9009766.json",
+    "assetSha256": "37e0dbc7870a4f3d1443a58761698870251664d64504295a236254af1909db38",
+    "attempts": [
+      {
+        "recordId": "9009766",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-iron-monoxide-wustite",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "FeO",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Iron monoxide wustite",
+    "nameZh": "FeO",
+    "phase": "代表晶型 · F m -3 m",
+    "prototype": "unknown",
+    "queryResults": 5,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Fe+O&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      43
+    ],
+    "status": "validated",
+    "structureId": "cod-9009766"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CoO",
+      "Cobalt monoxide",
+      "CoO"
+    ],
+    "assetPath": "structures/cod-1528838.json",
+    "assetSha256": "5300fdf4962b3e93436f1cd01ecce8905fac736e1d19372fda765daa76ef99c4",
+    "attempts": [
+      {
+        "recordId": "1528838",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-cobalt-monoxide",
+    "crystalSystem": "monoclinic",
+    "expectedGroups": [],
+    "formula": "CoO",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Cobalt monoxide",
+    "nameZh": "CoO",
+    "phase": "代表晶型 · C 1 2/m 1",
+    "prototype": "unknown",
+    "queryResults": 5,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Co+O&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      44
+    ],
+    "status": "validated",
+    "structureId": "cod-1528838"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "NiO",
+      "Nickel oxide",
+      "NiO"
+    ],
+    "assetPath": "structures/cod-1010093.json",
+    "assetSha256": "8cc7c7735e4673f900c51a6dfa859fb8f8944fbb0e9ac17303305dc48b30054a",
+    "attempts": [
+      {
+        "recordId": "1010093",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-nickel-oxide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "NiO",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Nickel oxide",
+    "nameZh": "NiO",
+    "phase": "代表晶型 · F m -3 m",
+    "prototype": "unknown",
+    "queryResults": 15,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ni+O&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      45
+    ],
+    "status": "validated",
+    "structureId": "cod-1010093"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "AgCl",
+      "Silver chloride",
+      "AgCl"
+    ],
+    "assetPath": "structures/cod-9008597.json",
+    "assetSha256": "8b1e0ec7df495129091a6bec87feecc02aa1da6cbe91294a38802231f189d511",
+    "attempts": [
+      {
+        "recordId": "9008597",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-silver-chloride",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "AgCl",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Silver chloride",
+    "nameZh": "AgCl",
+    "phase": "岩盐型 · F m -3 m",
+    "prototype": "岩盐型",
+    "queryResults": 17,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ag+Cl&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      46
+    ],
+    "status": "validated",
+    "structureId": "cod-9008597"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "AgBr",
+      "Silver bromide",
+      "AgBr"
+    ],
+    "assetPath": "structures/cod-1509151.json",
+    "assetSha256": "88df89bbc48994be47c4d70646f04b43343c1c2430834376e9fc5e141b913d31",
+    "attempts": [
+      {
+        "recordId": "1509151",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-silver-bromide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "AgBr",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Silver bromide",
+    "nameZh": "AgBr",
+    "phase": "岩盐型 · F m -3 m",
+    "prototype": "岩盐型",
+    "queryResults": 13,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ag+Br&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      47
+    ],
+    "status": "validated",
+    "structureId": "cod-1509151"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "LiF",
+      "Lithium fluoride griceite",
+      "LiF"
+    ],
+    "assetPath": "structures/cod-1010990.json",
+    "assetSha256": "129ef72c3d664f58ee8d8b4689d164a7d3fa4c2ae8b5e97c81705fb7977f478a",
+    "attempts": [
+      {
+        "recordId": "cod-1010990",
+        "result": "verified existing"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-lithium-fluoride-griceite",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "LiF",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-1010990"
+    ],
+    "nameEn": "Lithium fluoride griceite",
+    "nameZh": "LiF",
+    "phase": "岩盐型 · F m -3 m",
+    "prototype": "岩盐型",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      48
+    ],
+    "status": "validated",
+    "structureId": "cod-1010990"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "NaF",
+      "Sodium fluoride",
+      "NaF"
+    ],
+    "assetPath": "structures/cod-1562978.json",
+    "assetSha256": "f9d71ea8b462d84b640e30f13dab9611daea090f8fb3581054f1ddd52701693d",
+    "attempts": [
+      {
+        "recordId": "cod-1562978",
+        "result": "verified existing"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-sodium-fluoride",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "NaF",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-1562978"
+    ],
+    "nameEn": "Sodium fluoride",
+    "nameZh": "NaF",
+    "phase": "岩盐型 · F m -3 m",
+    "prototype": "岩盐型",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      49
+    ],
+    "status": "validated",
+    "structureId": "cod-1562978"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "KF",
+      "Potassium fluoride",
+      "KF"
+    ],
+    "assetPath": "structures/cod-1010978.json",
+    "assetSha256": "14a903452156c86b4881c661a2a8a3547816651076ef06ed6553836716d32706",
+    "attempts": [
+      {
+        "recordId": "1010978",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-potassium-fluoride",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "KF",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Potassium fluoride",
+    "nameZh": "KF",
+    "phase": "岩盐型 · F m -3 m",
+    "prototype": "岩盐型",
+    "queryResults": 2,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=F+K&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      50
+    ],
+    "status": "validated",
+    "structureId": "cod-1010978"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "KCl",
+      "Potassium chloride sylvite",
+      "KCl"
+    ],
+    "assetPath": "structures/cod-1011127.json",
+    "assetSha256": "f7ee9d7205308d134788786e7b36cddc990a2268142ed41f288ebaf146ca8108",
+    "attempts": [
+      {
+        "recordId": "cod-1011127",
+        "result": "verified existing"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-potassium-chloride-sylvite",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "KCl",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-1011127"
+    ],
+    "nameEn": "Potassium chloride sylvite",
+    "nameZh": "KCl",
+    "phase": "岩盐型 · F m -3 m",
+    "prototype": "岩盐型",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      51
+    ],
+    "status": "validated",
+    "structureId": "cod-1011127"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "KBr",
+      "Potassium bromide",
+      "KBr"
+    ],
+    "assetPath": "structures/cod-1010046.json",
+    "assetSha256": "db2e45e316b5ab183c1903f5eec09c6fb30e4ba0a9f1e994179549fac6ec1b6d",
+    "attempts": [
+      {
+        "recordId": "cod-1010046",
+        "result": "verified existing"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-potassium-bromide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "KBr",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-1010046"
+    ],
+    "nameEn": "Potassium bromide",
+    "nameZh": "KBr",
+    "phase": "岩盐型 · F m -3 m",
+    "prototype": "岩盐型",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      52
+    ],
+    "status": "validated",
+    "structureId": "cod-1010046"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "KI",
+      "Potassium iodide",
+      "KI"
+    ],
+    "assetPath": "structures/cod-9008654.json",
+    "assetSha256": "d1485f569a88709204b92a22bd69b89b0f50fc1714e1ac2a8698975812a9ba9d",
+    "attempts": [
+      {
+        "recordId": "9008654",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-potassium-iodide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "KI",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Potassium iodide",
+    "nameZh": "KI",
+    "phase": "岩盐型 · F m -3 m",
+    "prototype": "岩盐型",
+    "queryResults": 3,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=I+K&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      53
+    ],
+    "status": "validated",
+    "structureId": "cod-9008654"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CsBr",
+      "Cesium bromide",
+      "CsBr"
+    ],
+    "assetPath": "structures/cod-9008788.json",
+    "assetSha256": "42ece0fe4fcb5cdb0cf72921a42aae5faf85bfa4d44ce9238ebd44c33a2f31a9",
+    "attempts": [
+      {
+        "recordId": "9008788",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-cesium-bromide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      221
+    ],
+    "formula": "CsBr",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Cesium bromide",
+    "nameZh": "CsBr",
+    "phase": "CsCl型 · P m -3 m",
+    "prototype": "CsCl型",
+    "queryResults": 2,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Br+Cs&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      54
+    ],
+    "status": "validated",
+    "structureId": "cod-9008788"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CsI",
+      "Cesium iodide",
+      "CsI"
+    ],
+    "assetPath": "structures/cod-9008790.json",
+    "assetSha256": "e41a581c46af5e3732671dcc5c8d6216d90677e9e19be647ac9fdfa9a882f895",
+    "attempts": [
+      {
+        "recordId": "9008790",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-cesium-iodide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      221
+    ],
+    "formula": "CsI",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Cesium iodide",
+    "nameZh": "CsI",
+    "phase": "CsCl型 · P m -3 m",
+    "prototype": "CsCl型",
+    "queryResults": 2,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Cs+I&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      55
+    ],
+    "status": "validated",
+    "structureId": "cod-9008790"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CuCl",
+      "Copper chloride nantokite",
+      "CuCl"
+    ],
+    "assetPath": "structures/cod-1010991.json",
+    "assetSha256": "cfdb14c9db4bcafbfab9552fbaa0872fa8328632e3fb5684ecdef48352ea24fe",
+    "attempts": [
+      {
+        "recordId": "1010991",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-copper-chloride-nantokite",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "CuCl",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Copper chloride nantokite",
+    "nameZh": "CuCl",
+    "phase": "代表晶型 · F -4 3 m",
+    "prototype": "unknown",
+    "queryResults": 7,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Cl+Cu&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      56
+    ],
+    "status": "validated",
+    "structureId": "cod-1010991"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "AgI",
+      "Silver iodide",
+      "AgI"
+    ],
+    "assetPath": "structures/cod-1011050.json",
+    "assetSha256": "fbc63e8ff47e9bd3abeaa665635e30e6d4c38214084146da459700d164e6eadb",
+    "attempts": [
+      {
+        "recordId": "1011025",
+        "result": "空间群缺失或无法确定 setting"
+      },
+      {
+        "recordId": "1011050",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-silver-iodide",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [],
+    "formula": "AgI",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Silver iodide",
+    "nameZh": "AgI",
+    "phase": "代表晶型 · P 63 m c",
+    "prototype": "unknown",
+    "queryResults": 22,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ag+I&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      57
+    ],
+    "status": "validated",
+    "structureId": "cod-1011050"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "BeO",
+      "Beryllium oxide bromellite",
+      "BeO"
+    ],
+    "assetPath": "structures/cod-1010526.json",
+    "assetSha256": "2f62f4f14dd5ceb116042f53b956b8ed818c88abf773b7ecfce884323f457c91",
+    "attempts": [
+      {
+        "recordId": "1010526",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-beryllium-oxide-bromellite",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [
+      186
+    ],
+    "formula": "BeO",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Beryllium oxide bromellite",
+    "nameZh": "BeO",
+    "phase": "纤锌矿型 · P 63 m c",
+    "prototype": "纤锌矿型",
+    "queryResults": 22,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Be+O&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      58
+    ],
+    "status": "validated",
+    "structureId": "cod-1010526"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "ZnO",
+      "Zinc oxide zincite",
+      "ZnO"
+    ],
+    "assetPath": "structures/cod-2300450.json",
+    "assetSha256": "89ccdf2c6481eb8b68a39a0bee32ba385b40ca6a60bd478920d96c8b8fde799e",
+    "attempts": [
+      {
+        "recordId": "2300450",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-zinc-oxide-zincite",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [
+      186
+    ],
+    "formula": "ZnO",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Zinc oxide zincite",
+    "nameZh": "ZnO",
+    "phase": "纤锌矿型 · P 63 m c",
+    "prototype": "纤锌矿型",
+    "queryResults": 18,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=O+Zn&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      59
+    ],
+    "status": "validated",
+    "structureId": "cod-2300450"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "NH₄Cl",
+      "Ammonium chloride",
+      "NH4Cl"
+    ],
+    "assetPath": "structures/cod-1011129.json",
+    "assetSha256": "7fce05bf42bba6d073dd8cc9508c8dc9a65dfbd5a0a5fc7626045fc8797d7073",
+    "attempts": [
+      {
+        "recordId": "1011129",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-ammonium-chloride",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "NH4Cl",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Ammonium chloride",
+    "nameZh": "NH₄Cl",
+    "phase": "代表晶型 · P m -3 m",
+    "prototype": "unknown",
+    "queryResults": 3,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Cl+H4+N&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      60
+    ],
+    "status": "limited",
+    "structureId": "cod-1011129"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "NH₄NO₃",
+      "Ammonium nitrate",
+      "NH4NO3"
+    ],
+    "assetPath": "structures/cod-1565173.json",
+    "assetSha256": "78d99f04ad0b66910b3f1fc7b42cc9e659baa5c066ccdab49a641b17e42cee16",
+    "attempts": [
+      {
+        "recordId": "1565173",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-ammonium-nitrate",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "NH4NO3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Ammonium nitrate",
+    "nameZh": "NH₄NO₃",
+    "phase": "代表晶型 · P m m n:2",
+    "prototype": "unknown",
+    "queryResults": 8,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=H4+N2+O3&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      61
+    ],
+    "status": "validated",
+    "structureId": "cod-1565173"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "NaOH",
+      "Sodium hydroxide",
+      "NaOH"
+    ],
+    "assetPath": "structures/cod-1541657.json",
+    "assetSha256": "b39bd3e99c180b59a7d14aa4e32aa52c40972e46dcce90638978a9e56a879c20",
+    "attempts": [
+      {
+        "recordId": "1541657",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-sodium-hydroxide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "NaOH",
+    "hydrate": "无水",
+    "legacyIds": [],
+    "nameEn": "Sodium hydroxide",
+    "nameZh": "NaOH",
+    "phase": "无水 · I m -3 m",
+    "prototype": "unknown",
+    "queryResults": 4,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=H+Na+O&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      62
+    ],
+    "status": "limited",
+    "structureId": "cod-1541657"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "KOH",
+      "Potassium hydroxide",
+      "KOH"
+    ],
+    "assetPath": "structures/cod-9008655.json",
+    "assetSha256": "3ce05990b43b760475b763c8c4191195a35106484fd65b76798468e31f0b3a36",
+    "attempts": [
+      {
+        "recordId": "9008655",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-potassium-hydroxide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "KOH",
+    "hydrate": "无水",
+    "legacyIds": [],
+    "nameEn": "Potassium hydroxide",
+    "nameZh": "KOH",
+    "phase": "无水 · F m -3 m",
+    "prototype": "unknown",
+    "queryResults": 1,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=H+K+O&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      63
+    ],
+    "status": "limited",
+    "structureId": "cod-9008655"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Ba(OH)₂",
+      "Barium hydroxide",
+      "Ba(OH)2"
+    ],
+    "assetPath": "structures/cod-1533172.json",
+    "assetSha256": "b87523a55e56023b29e390b656e6a3a625aca45ce62c3f2c6d45d6cea79d57d0",
+    "attempts": [
+      {
+        "recordId": "1533172",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-barium-hydroxide",
+    "crystalSystem": "monoclinic",
+    "expectedGroups": [],
+    "formula": "Ba(OH)2",
+    "hydrate": "无水",
+    "legacyIds": [],
+    "nameEn": "Barium hydroxide",
+    "nameZh": "Ba(OH)₂",
+    "phase": "无水 · P 1 21/n 1",
+    "prototype": "unknown",
+    "queryResults": 1,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ba+H2+O2&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      64
+    ],
+    "status": "limited",
+    "structureId": "cod-1533172"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "BaSO₄",
+      "Barium sulfate barite",
+      "BaSO4"
+    ],
+    "assetPath": "structures/cod-8107510.json",
+    "assetSha256": "dd8a8418b7b04e692b19475deca40a574f10094e361beb236672af902ca2bcbb",
+    "attempts": [
+      {
+        "recordId": "8107510",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-barium-sulfate-barite",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "BaSO4",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Barium sulfate barite",
+    "nameZh": "BaSO₄",
+    "phase": "重晶石 · P n m a",
+    "prototype": "重晶石",
+    "queryResults": 6,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ba+O4+S&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      65
+    ],
+    "status": "validated",
+    "structureId": "cod-8107510"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "CaSO₄",
+      "Calcium sulfate anhydrite",
+      "CaSO4"
+    ],
+    "assetPath": "structures/cod-1537315.json",
+    "assetSha256": "075e965054c9e11e32ffb1481f686d52e5ad56f64ebde677f5b530438860a0ba",
+    "attempts": [
+      {
+        "recordId": "cod-1537315",
+        "result": "verified existing"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-calcium-sulfate-anhydrite",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [],
+    "formula": "CaSO4",
+    "hydrate": "无水",
+    "legacyIds": [
+      "cod-1537315"
+    ],
+    "nameEn": "Calcium sulfate anhydrite",
+    "nameZh": "CaSO₄",
+    "phase": "无水 · P 62 2 2",
+    "prototype": "unknown",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      66
+    ],
+    "status": "validated",
+    "structureId": "cod-1537315"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CaC₂",
+      "Calcium carbide",
+      "CaC2"
+    ],
+    "assetPath": "structures/cod-1540818.json",
+    "assetSha256": "4ab0da9888637ca64b4e4ee02f3c7625cfd2b3d65e533b7732305dafd432d3cf",
+    "attempts": [
+      {
+        "recordId": "1540818",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-calcium-carbide",
+    "crystalSystem": "triclinic",
+    "expectedGroups": [],
+    "formula": "CaC2",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Calcium carbide",
+    "nameZh": "CaC₂",
+    "phase": "代表晶型 · C -1",
+    "prototype": "unknown",
+    "queryResults": 3,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C2+Ca&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      67
+    ],
+    "status": "validated",
+    "structureId": "cod-1540818"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "NaH",
+      "Sodium hydride",
+      "NaH"
+    ],
+    "assetPath": "structures/cod-9008680.json",
+    "assetSha256": "a622772811bde411b4d2298a4dddb09d1ee68fb31a8b0fb66de9da7e801b3464",
+    "attempts": [
+      {
+        "recordId": "9008680",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-sodium-hydride",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "NaH",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Sodium hydride",
+    "nameZh": "NaH",
+    "phase": "岩盐型 · F m -3 m",
+    "prototype": "岩盐型",
+    "queryResults": 1,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=H+Na&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      68
+    ],
+    "status": "validated",
+    "structureId": "cod-9008680"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "LiH",
+      "Lithium hydride",
+      "LiH"
+    ],
+    "assetPath": "structures/cod-1010895.json",
+    "assetSha256": "5d4c4ada73c8b2f4a94a5c55bbe529118f449ed6b83e94f3e0dc7e0a500ce8bf",
+    "attempts": [
+      {
+        "recordId": "1010895",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-lithium-hydride",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "LiH",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Lithium hydride",
+    "nameZh": "LiH",
+    "phase": "岩盐型 · F m -3 m",
+    "prototype": "岩盐型",
+    "queryResults": 2,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=H+Li&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      69
+    ],
+    "status": "validated",
+    "structureId": "cod-1010895"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CaH₂",
+      "Calcium hydride",
+      "CaH2"
+    ],
+    "assetPath": "structures/cod-4103660.json",
+    "assetSha256": "b51e9f69813099d5d02683680abab407a8d6e8b64747eb27865d249a9b862052",
+    "attempts": [
+      {
+        "recordId": "4103660",
+        "result": "verified"
+      }
+    ],
+    "category": "离子晶体",
+    "conceptId": "crystal-calcium-hydride",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "CaH2",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Calcium hydride",
+    "nameZh": "CaH₂",
+    "phase": "代表晶型 · P n m a",
+    "prototype": "unknown",
+    "queryResults": 2,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ca+H2&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      70
+    ],
+    "status": "validated",
+    "structureId": "cod-4103660"
+  },
+  {
+    "action": "pending",
+    "aliases": [
+      "Mg₃N₂",
+      "Magnesium nitride",
+      "Mg3N2"
+    ],
+    "assetPath": null,
+    "attempts": [],
+    "broadQueryResults": 0,
+    "broadQueryUrl": "https://www.crystallography.net/cod/result?el1=Mg&el2=N&strictmin=2&strictmax=2&format=json",
+    "category": "离子晶体",
+    "conceptId": "crystal-magnesium-nitride",
+    "crystalSystem": "unknown",
+    "expectedGroups": [],
+    "formula": "Mg3N2",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Magnesium nitride",
+    "nameZh": "Mg₃N₂",
+    "phase": "代表晶型",
+    "prototype": "unknown",
+    "queryResults": 0,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Mg3+N2&format=json",
+    "reason": "官方检索后尚无通过组成、晶型及晶胞核验的代表记录；详见尝试记录。",
+    "sourceNumbers": [
+      71
+    ],
+    "status": "pending",
+    "structureId": null
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "金刚石 C",
+      "Carbon diamond",
+      "C",
+      "金刚石 C"
+    ],
+    "assetPath": "structures/cod-9012293.json",
+    "assetSha256": "2a7ceec861d21c9835bee8b9d3b2ca3a6010fa991c1c9bff804c8d39e8cfd522",
+    "attempts": [
+      {
+        "recordId": "cod-9012293",
+        "result": "verified existing"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-carbon-diamond",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      227
+    ],
+    "formula": "C",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-9012293"
+    ],
+    "nameEn": "Carbon diamond",
+    "nameZh": "金刚石 C",
+    "phase": "金刚石 · F d -3 m:1",
+    "prototype": "金刚石",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      72,
+      7
+    ],
+    "status": "validated",
+    "structureId": "cod-9012293"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "石墨 C",
+      "Carbon graphite",
+      "C",
+      "石墨 C"
+    ],
+    "assetPath": "structures/cod-1200018.json",
+    "assetSha256": "6420e145210ba5bbdb45c351f00bfd49461d3af61da6c7261816036f2097deac",
+    "attempts": [
+      {
+        "recordId": "cod-1200018",
+        "result": "verified existing"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-carbon-graphite",
+    "crystalSystem": "trigonal",
+    "expectedGroups": [
+      194,
+      166
+    ],
+    "formula": "C",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-1200018"
+    ],
+    "nameEn": "Carbon graphite",
+    "nameZh": "石墨 C",
+    "phase": "石墨 3R · R -3 m:R",
+    "prototype": "石墨",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      73,
+      8
+    ],
+    "status": "validated",
+    "structureId": "cod-1200018"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "晶体硅 Si",
+      "Silicon diamond cubic",
+      "Si",
+      "晶体硅 Si"
+    ],
+    "assetPath": "structures/cod-9011998.json",
+    "assetSha256": "07f5ffcb3c33665117893cd262ae9052db60a85d19e80fcf4e1efde1d90fcf17",
+    "attempts": [
+      {
+        "recordId": "9011998",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-silicon-diamond-cubic",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      227
+    ],
+    "formula": "Si",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Silicon diamond cubic",
+    "nameZh": "晶体硅 Si",
+    "phase": "金刚石型 · F d -3 m:1",
+    "prototype": "金刚石型",
+    "queryResults": 26,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Si&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      75,
+      10
+    ],
+    "status": "validated",
+    "structureId": "cod-9011998"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "晶体锗 Ge",
+      "Germanium diamond cubic",
+      "Ge"
+    ],
+    "assetPath": "structures/cod-1563565.json",
+    "assetSha256": "71f7b505234022db38076bf02ccff8c28626f6c11bc41241aec454f16f78ae73",
+    "attempts": [
+      {
+        "recordId": "cod-1563565",
+        "result": "verified existing"
+      },
+      {
+        "recordId": "cod-1563567",
+        "result": "verified existing"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-germanium-diamond-cubic",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      227
+    ],
+    "formula": "Ge",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-1563565",
+      "cod-1563567"
+    ],
+    "nameEn": "Germanium diamond cubic",
+    "nameZh": "晶体锗 Ge",
+    "phase": "金刚石型 · F d -3 m:2",
+    "prototype": "金刚石型",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      76
+    ],
+    "status": "validated",
+    "structureId": "cod-1563565"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "SiO₂ 石英",
+      "Silicon dioxide quartz",
+      "SiO2",
+      "SiO₂ 石英"
+    ],
+    "assetPath": "structures/cod-1536409.json",
+    "assetSha256": "9827bb2c577bf11110bb6333252a29415ec8529107fb592a7e14228c780a1fd8",
+    "attempts": [
+      {
+        "recordId": "cod-1536409",
+        "result": "verified existing"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-silicon-dioxide-quartz",
+    "crystalSystem": "trigonal",
+    "expectedGroups": [
+      152,
+      154
+    ],
+    "formula": "SiO2",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-1536409"
+    ],
+    "nameEn": "Silicon dioxide quartz",
+    "nameZh": "SiO₂ 石英",
+    "phase": "α-石英 · P 32 2 1",
+    "prototype": "α-石英",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      77,
+      11
+    ],
+    "status": "validated",
+    "structureId": "cod-1536409"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "SiO₂ 方石英",
+      "Silicon dioxide cristobalite",
+      "SiO2"
+    ],
+    "assetPath": "structures/cod-3000625.json",
+    "assetSha256": "c363f5d8adb82d0e0dfc4d4ea6476a384c18adc24455bfd812c2ddcfd1f36722",
+    "attempts": [
+      {
+        "recordId": "3000625",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-silicon-dioxide-cristobalite",
+    "crystalSystem": "tetragonal",
+    "expectedGroups": [
+      92,
+      96,
+      227
+    ],
+    "formula": "SiO2",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Silicon dioxide cristobalite",
+    "nameZh": "SiO₂ 方石英",
+    "phase": "方石英 · P 41 21 2",
+    "prototype": "方石英",
+    "queryResults": 247,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=O2+Si&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      78
+    ],
+    "status": "validated",
+    "structureId": "cod-3000625"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "3C-SiC",
+      "Silicon carbide moissanite 3C",
+      "SiC",
+      "3C-SiC"
+    ],
+    "assetPath": "structures/cod-1010995.json",
+    "assetSha256": "62fe4faea6b3eba4d9312f81b20bc7372da68c6a685e2ce6a5a816850492d6f4",
+    "attempts": [
+      {
+        "recordId": "cod-1010995",
+        "result": "verified existing"
+      },
+      {
+        "recordId": "cod-1011031",
+        "result": "verified existing"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-silicon-carbide-moissanite-3c",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      216
+    ],
+    "formula": "SiC",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-1010995",
+      "cod-1011031"
+    ],
+    "nameEn": "Silicon carbide moissanite 3C",
+    "nameZh": "3C-SiC",
+    "phase": "3C · F -4 3 m",
+    "prototype": "3C",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      79,
+      12
+    ],
+    "status": "validated",
+    "structureId": "cod-1010995"
+  },
+  {
+    "action": "pending",
+    "aliases": [
+      "4H-SiC",
+      "Silicon carbide moissanite 4H",
+      "SiC"
+    ],
+    "assetPath": null,
+    "attempts": [
+      {
+        "recordId": "2310932",
+        "result": "SiC 多型层数不匹配"
+      },
+      {
+        "recordId": "9008875",
+        "result": "SiC 多型层数不匹配"
+      },
+      {
+        "recordId": "9010158",
+        "result": "SiC 多型层数不匹配"
+      },
+      {
+        "recordId": "9011661",
+        "result": "SiC 多型层数不匹配"
+      }
+    ],
+    "broadQueryResults": 29,
+    "broadQueryUrl": "https://www.crystallography.net/cod/result?el1=C&el2=Si&strictmin=2&strictmax=2&format=json",
+    "category": "共价与半导体",
+    "conceptId": "crystal-silicon-carbide-moissanite-4h",
+    "crystalSystem": "unknown",
+    "expectedGroups": [
+      186
+    ],
+    "formula": "SiC",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Silicon carbide moissanite 4H",
+    "nameZh": "4H-SiC",
+    "phase": "4H",
+    "prototype": "unknown",
+    "queryResults": 22,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C+Si&format=json",
+    "reason": "官方检索后尚无通过组成、晶型及晶胞核验的代表记录；详见尝试记录。",
+    "sourceNumbers": [
+      80
+    ],
+    "status": "pending",
+    "structureId": null
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "6H-SiC",
+      "Silicon carbide moissanite 6H",
+      "SiC"
+    ],
+    "assetPath": "structures/cod-9010158.json",
+    "assetSha256": "50a7e8ee1635773171ace19fde8975ae44976ac745386ef02d0ea080c7a93101",
+    "attempts": [
+      {
+        "recordId": "2310932",
+        "result": "SiC 多型层数不匹配"
+      },
+      {
+        "recordId": "9008875",
+        "result": "SiC 多型层数不匹配"
+      },
+      {
+        "recordId": "9010158",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-silicon-carbide-moissanite-6h",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [
+      186
+    ],
+    "formula": "SiC",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Silicon carbide moissanite 6H",
+    "nameZh": "6H-SiC",
+    "phase": "6H · P 63 m c",
+    "prototype": "6H",
+    "queryResults": 22,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C+Si&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      81
+    ],
+    "status": "validated",
+    "structureId": "cod-9010158"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "立方 BN（c-BN）",
+      "Boron nitride cubic",
+      "BN",
+      "立方 BN（c-BN）"
+    ],
+    "assetPath": "structures/cod-9008834.json",
+    "assetSha256": "631b4a44ce01a77859c529ba7058a23df2c7f0cb63171de1f23a6cc2a0ac7c63",
+    "attempts": [
+      {
+        "recordId": "9008834",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-boron-nitride-cubic",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      216
+    ],
+    "formula": "BN",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Boron nitride cubic",
+    "nameZh": "立方 BN（c-BN）",
+    "phase": "c-BN · F -4 3 m",
+    "prototype": "c-BN",
+    "queryResults": 10,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=B+N&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      82,
+      13
+    ],
+    "status": "validated",
+    "structureId": "cod-9008834"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "六方 BN（h-BN）",
+      "Boron nitride hexagonal",
+      "BN",
+      "六方 BN（h-BN）"
+    ],
+    "assetPath": "structures/cod-9008997.json",
+    "assetSha256": "ab33694fca10163b318f5a7864b9713d309875ed1726b7d534131349c18a880d",
+    "attempts": [
+      {
+        "recordId": "5910079",
+        "result": "不对称单元包含未解释的重复位点"
+      },
+      {
+        "recordId": "9008997",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-boron-nitride-hexagonal",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [
+      194
+    ],
+    "formula": "BN",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Boron nitride hexagonal",
+    "nameZh": "六方 BN（h-BN）",
+    "phase": "h-BN · P 63/m m c",
+    "prototype": "h-BN",
+    "queryResults": 10,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=B+N&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      83,
+      14
+    ],
+    "status": "validated",
+    "structureId": "cod-9008997"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "BP 磷化硼",
+      "Boron phosphide",
+      "BP"
+    ],
+    "assetPath": "structures/cod-1541726.json",
+    "assetSha256": "1b6d0e8ea8a6af520526478083b67c9108b25a653c49e3f9032f3854d54ac35f",
+    "attempts": [
+      {
+        "recordId": "1541726",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-boron-phosphide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      216
+    ],
+    "formula": "BP",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Boron phosphide",
+    "nameZh": "BP 磷化硼",
+    "phase": "闪锌矿型 · F -4 3 m",
+    "prototype": "闪锌矿型",
+    "queryResults": 2,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=B+P&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      84
+    ],
+    "status": "validated",
+    "structureId": "cod-1541726"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "BAs 砷化硼",
+      "Boron arsenide",
+      "BAs"
+    ],
+    "assetPath": "structures/cod-9008833.json",
+    "assetSha256": "2720a1896821557e0d3106f0be0bb8a007c0619e687aac397889d4399eab9452",
+    "attempts": [
+      {
+        "recordId": "9008833",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-boron-arsenide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      216
+    ],
+    "formula": "BAs",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Boron arsenide",
+    "nameZh": "BAs 砷化硼",
+    "phase": "闪锌矿型 · F -4 3 m",
+    "prototype": "闪锌矿型",
+    "queryResults": 1,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=As+B&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      85
+    ],
+    "status": "validated",
+    "structureId": "cod-9008833"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "AlN 氮化铝",
+      "Aluminium nitride",
+      "AlN"
+    ],
+    "assetPath": "structures/cod-1010514.json",
+    "assetSha256": "5c64105ca6fc3dc824673fa44cb575037c646721bbd8ae6b56ce770a690cd513",
+    "attempts": [
+      {
+        "recordId": "cod-1010514",
+        "result": "verified existing"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-aluminium-nitride",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [
+      186
+    ],
+    "formula": "AlN",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-1010514"
+    ],
+    "nameEn": "Aluminium nitride",
+    "nameZh": "AlN 氮化铝",
+    "phase": "纤锌矿型 · P 63 m c",
+    "prototype": "纤锌矿型",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      86
+    ],
+    "status": "validated",
+    "structureId": "cod-1010514"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "GaN 氮化镓",
+      "Gallium nitride",
+      "GaN"
+    ],
+    "assetPath": "structures/cod-1010168.json",
+    "assetSha256": "e3810268713e12835513b04e858eaf16b7872846256bb3b06ce0b73480d4b04f",
+    "attempts": [
+      {
+        "recordId": "cod-1010168",
+        "result": "verified existing"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-gallium-nitride",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [
+      186
+    ],
+    "formula": "GaN",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-1010168"
+    ],
+    "nameEn": "Gallium nitride",
+    "nameZh": "GaN 氮化镓",
+    "phase": "纤锌矿型 · P 63 m c",
+    "prototype": "纤锌矿型",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      87
+    ],
+    "status": "validated",
+    "structureId": "cod-1010168"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "AlP 磷化铝",
+      "Aluminium phosphide",
+      "AlP"
+    ],
+    "assetPath": "structures/cod-1011301.json",
+    "assetSha256": "37dd12b66dda636c274cc99c6f24795335d07c41ee175588d511e3ce00ece9f8",
+    "attempts": [
+      {
+        "recordId": "1011301",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-aluminium-phosphide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      216
+    ],
+    "formula": "AlP",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Aluminium phosphide",
+    "nameZh": "AlP 磷化铝",
+    "phase": "闪锌矿型 · F -4 3 m",
+    "prototype": "闪锌矿型",
+    "queryResults": 2,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Al+P&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      88
+    ],
+    "status": "validated",
+    "structureId": "cod-1011301"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "AlAs 砷化铝",
+      "Aluminium arsenide",
+      "AlAs"
+    ],
+    "assetPath": "structures/cod-1540257.json",
+    "assetSha256": "31e3ba102718bf801688d1c990cc98142e19ce10af0a8b9c93a01a2737bfc404",
+    "attempts": [
+      {
+        "recordId": "1540257",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-aluminium-arsenide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      216
+    ],
+    "formula": "AlAs",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Aluminium arsenide",
+    "nameZh": "AlAs 砷化铝",
+    "phase": "闪锌矿型 · F -4 3 m",
+    "prototype": "闪锌矿型",
+    "queryResults": 2,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Al+As&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      89
+    ],
+    "status": "validated",
+    "structureId": "cod-1540257"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "AlSb 锑化铝",
+      "Aluminium antimonide",
+      "AlSb"
+    ],
+    "assetPath": "structures/cod-1010152.json",
+    "assetSha256": "0b36b0524c50d53f9160a198061c4f1f9adc143ee222b150c0a8a348c745e108",
+    "attempts": [
+      {
+        "recordId": "1010152",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-aluminium-antimonide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      216
+    ],
+    "formula": "AlSb",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Aluminium antimonide",
+    "nameZh": "AlSb 锑化铝",
+    "phase": "闪锌矿型 · F -4 3 m",
+    "prototype": "闪锌矿型",
+    "queryResults": 3,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Al+Sb&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      90
+    ],
+    "status": "validated",
+    "structureId": "cod-1010152"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "GaP 磷化镓",
+      "Gallium phosphide",
+      "GaP"
+    ],
+    "assetPath": "structures/cod-9008846.json",
+    "assetSha256": "9d3583414c1547583aea299be4f6be1a32b4ec1feccccb1f397a2b15594fb72f",
+    "attempts": [
+      {
+        "recordId": "9008846",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-gallium-phosphide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      216
+    ],
+    "formula": "GaP",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Gallium phosphide",
+    "nameZh": "GaP 磷化镓",
+    "phase": "闪锌矿型 · F -4 3 m",
+    "prototype": "闪锌矿型",
+    "queryResults": 1,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ga+P&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      91
+    ],
+    "status": "validated",
+    "structureId": "cod-9008846"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "GaAs 砷化镓",
+      "Gallium arsenide",
+      "GaAs"
+    ],
+    "assetPath": "structures/cod-9008845.json",
+    "assetSha256": "2e689b3d8a00a38394331b1c78007e37c75b5cf2d63bbfc417baaed209a735f6",
+    "attempts": [
+      {
+        "recordId": "9008845",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-gallium-arsenide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      216
+    ],
+    "formula": "GaAs",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Gallium arsenide",
+    "nameZh": "GaAs 砷化镓",
+    "phase": "闪锌矿型 · F -4 3 m",
+    "prototype": "闪锌矿型",
+    "queryResults": 1,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=As+Ga&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      92
+    ],
+    "status": "validated",
+    "structureId": "cod-9008845"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "GaSb 锑化镓",
+      "Gallium antimonide",
+      "GaSb"
+    ],
+    "assetPath": "structures/cod-9008847.json",
+    "assetSha256": "93947f1ddfb65a8f9e9b153198e4752b3cb1efd733b3e2fbbee18ded1950a7c9",
+    "attempts": [
+      {
+        "recordId": "9008847",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-gallium-antimonide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      216
+    ],
+    "formula": "GaSb",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Gallium antimonide",
+    "nameZh": "GaSb 锑化镓",
+    "phase": "闪锌矿型 · F -4 3 m",
+    "prototype": "闪锌矿型",
+    "queryResults": 2,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ga+Sb&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      93
+    ],
+    "status": "validated",
+    "structureId": "cod-9008847"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "InP 磷化铟",
+      "Indium phosphide",
+      "InP"
+    ],
+    "assetPath": "structures/cod-1010146.json",
+    "assetSha256": "503b604d20c7b3609bfe706f71e2fe530db06e0a813ac23c535b3e7d03a078b3",
+    "attempts": [
+      {
+        "recordId": "cod-1010146",
+        "result": "verified existing"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-indium-phosphide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      216
+    ],
+    "formula": "InP",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-1010146"
+    ],
+    "nameEn": "Indium phosphide",
+    "nameZh": "InP 磷化铟",
+    "phase": "闪锌矿型 · F -4 3 m",
+    "prototype": "闪锌矿型",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      94
+    ],
+    "status": "validated",
+    "structureId": "cod-1010146"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "InAs 砷化铟",
+      "Indium arsenide",
+      "InAs"
+    ],
+    "assetPath": "structures/cod-1011353.json",
+    "assetSha256": "a89dc9df6e8f56463855b13cef54eb95f29f5a980a5559353ce6512e99be4f69",
+    "attempts": [
+      {
+        "recordId": "1011353",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-indium-arsenide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      216
+    ],
+    "formula": "InAs",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Indium arsenide",
+    "nameZh": "InAs 砷化铟",
+    "phase": "闪锌矿型 · F -4 3 m",
+    "prototype": "闪锌矿型",
+    "queryResults": 4,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=As+In&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      95
+    ],
+    "status": "validated",
+    "structureId": "cod-1011353"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "ZnSe 硒化锌",
+      "Zinc selenide",
+      "ZnSe",
+      "ZnSe"
+    ],
+    "assetPath": "structures/cod-1538613.json",
+    "assetSha256": "d0b9673cd1c2a847592c456d9715cc33fbf08bd5bc3d2898cc45250ed53702d7",
+    "attempts": [
+      {
+        "recordId": "1538613",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-zinc-selenide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "ZnSe",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Zinc selenide",
+    "nameZh": "ZnSe 硒化锌",
+    "phase": "代表晶型 · F -4 3 m",
+    "prototype": "unknown",
+    "queryResults": 4,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Se+Zn&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      96,
+      23
+    ],
+    "status": "validated",
+    "structureId": "cod-1538613"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "ZnTe 碲化锌",
+      "Zinc telluride",
+      "ZnTe"
+    ],
+    "assetPath": "structures/cod-1010535.json",
+    "assetSha256": "b9902a465bfc90d694d52656e76f62b220227a429c92e553e3e849c83e2cd57d",
+    "attempts": [
+      {
+        "recordId": "1010535",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-zinc-telluride",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "ZnTe",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Zinc telluride",
+    "nameZh": "ZnTe 碲化锌",
+    "phase": "代表晶型 · F m -3 m",
+    "prototype": "unknown",
+    "queryResults": 7,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Te+Zn&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      97
+    ],
+    "status": "validated",
+    "structureId": "cod-1010535"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "CdS 硫化镉",
+      "Cadmium sulfide greenockite hawleyite",
+      "CdS"
+    ],
+    "assetPath": "structures/cod-1011054.json",
+    "assetSha256": "f2555f15ca23e7dd9957dd92794f7485d251c8d3adf1cd6fc37fac222ad64d76",
+    "attempts": [
+      {
+        "recordId": "cod-1011054",
+        "result": "verified existing"
+      },
+      {
+        "recordId": "cod-1011251",
+        "result": "verified existing"
+      },
+      {
+        "recordId": "cod-1011260",
+        "result": "verified existing"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-cadmium-sulfide-greenockite-hawleyite",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [],
+    "formula": "CdS",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-1011054",
+      "cod-1011251",
+      "cod-1011260"
+    ],
+    "nameEn": "Cadmium sulfide greenockite hawleyite",
+    "nameZh": "CdS 硫化镉",
+    "phase": "代表晶型 · P 63 m c",
+    "prototype": "unknown",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      98
+    ],
+    "status": "validated",
+    "structureId": "cod-1011054"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CdSe 硒化镉",
+      "Cadmium selenide",
+      "CdSe"
+    ],
+    "assetPath": "structures/cod-9008863.json",
+    "assetSha256": "ed065e99d504acced9dae871d82b824cc587569a3ae2d1c3af540ed6c2a9e7f9",
+    "attempts": [
+      {
+        "recordId": "9008863",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-cadmium-selenide",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [],
+    "formula": "CdSe",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Cadmium selenide",
+    "nameZh": "CdSe 硒化镉",
+    "phase": "代表晶型 · P 63 m c",
+    "prototype": "unknown",
+    "queryResults": 3,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Cd+Se&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      99
+    ],
+    "status": "validated",
+    "structureId": "cod-9008863"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CdTe 碲化镉",
+      "Cadmium telluride",
+      "CdTe"
+    ],
+    "assetPath": "structures/cod-1010536.json",
+    "assetSha256": "f7cc179a723c5b1c68936e2d4fbe6adae79e41270a988ec413a02f7818f2c71d",
+    "attempts": [
+      {
+        "recordId": "1010536",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-cadmium-telluride",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "CdTe",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Cadmium telluride",
+    "nameZh": "CdTe 碲化镉",
+    "phase": "代表晶型 · F m -3 m",
+    "prototype": "unknown",
+    "queryResults": 5,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Cd+Te&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      100
+    ],
+    "status": "validated",
+    "structureId": "cod-1010536"
+  },
+  {
+    "action": "pending",
+    "aliases": [
+      "CdSnAs₂",
+      "Cadmium tin arsenide",
+      "CdSnAs2",
+      "CdSnAs₂"
+    ],
+    "assetPath": null,
+    "attempts": [],
+    "broadQueryResults": 0,
+    "broadQueryUrl": "https://www.crystallography.net/cod/result?el1=As&el2=Cd&el3=Sn&strictmin=3&strictmax=3&format=json",
+    "category": "共价与半导体",
+    "conceptId": "crystal-cadmium-tin-arsenide",
+    "crystalSystem": "unknown",
+    "expectedGroups": [],
+    "formula": "CdSnAs2",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Cadmium tin arsenide",
+    "nameZh": "CdSnAs₂",
+    "phase": "代表晶型",
+    "prototype": "unknown",
+    "queryResults": 0,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=As2+Cd+Sn&format=json",
+    "reason": "官方检索后尚无通过组成、晶型及晶胞核验的代表记录；详见尝试记录。",
+    "sourceNumbers": [
+      101,
+      24
+    ],
+    "status": "pending",
+    "structureId": null
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Si₃N₄",
+      "Silicon nitride",
+      "Si3N4"
+    ],
+    "assetPath": "structures/cod-2102550.json",
+    "assetSha256": "853f015493e125724d74dbadb91112a5cca914c716ae1eb087073fac27a8e336",
+    "attempts": [
+      {
+        "recordId": "2102550",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-silicon-nitride",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [],
+    "formula": "Si3N4",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Silicon nitride",
+    "nameZh": "Si₃N₄",
+    "phase": "代表晶型 · P 63/m",
+    "prototype": "unknown",
+    "queryResults": 26,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=N4+Si3&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      102
+    ],
+    "status": "limited",
+    "structureId": "cod-2102550"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "B₄C 碳化硼",
+      "Boron carbide",
+      "B4C"
+    ],
+    "assetPath": "structures/cod-4124697.json",
+    "assetSha256": "375a172815405769b0dbecd9c18b9fdb0ab2ffffb1f7d305499ba9750aaef3fe",
+    "attempts": [
+      {
+        "recordId": "4124697",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-boron-carbide",
+    "crystalSystem": "trigonal",
+    "expectedGroups": [],
+    "formula": "B4C",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Boron carbide",
+    "nameZh": "B₄C 碳化硼",
+    "phase": "代表晶型 · R -3 m:H",
+    "prototype": "unknown",
+    "queryResults": 1,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C+B4&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      103
+    ],
+    "status": "validated",
+    "structureId": "cod-4124697"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "TiC",
+      "Titanium carbide",
+      "TiC"
+    ],
+    "assetPath": "structures/cod-1011320.json",
+    "assetSha256": "c79a2dd29cf6c172307ea005d60febbadf82eed768ddc73e1ceb77b78f0f25af",
+    "attempts": [
+      {
+        "recordId": "1011320",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-titanium-carbide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "TiC",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Titanium carbide",
+    "nameZh": "TiC",
+    "phase": "代表晶型 · F m -3 m",
+    "prototype": "unknown",
+    "queryResults": 5,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C+Ti&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      104
+    ],
+    "status": "validated",
+    "structureId": "cod-1011320"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "ZrC",
+      "Zirconium carbide",
+      "ZrC"
+    ],
+    "assetPath": "structures/cod-1562921.json",
+    "assetSha256": "3dcff16ac93561071364733cb35711c36c8a86dea31e6a21869e6ab9b574679f",
+    "attempts": [
+      {
+        "recordId": "1562921",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-zirconium-carbide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "ZrC",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Zirconium carbide",
+    "nameZh": "ZrC",
+    "phase": "代表晶型 · F m -3 m",
+    "prototype": "unknown",
+    "queryResults": 4,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C+Zr&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      105
+    ],
+    "status": "validated",
+    "structureId": "cod-1562921"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "WC",
+      "Tungsten carbide",
+      "WC"
+    ],
+    "assetPath": "structures/cod-2102244.json",
+    "assetSha256": "b14b61f628899882186223e8d9b7686c2a11c5082d16f4e97086237f35019b55",
+    "attempts": [
+      {
+        "recordId": "2102244",
+        "result": "verified"
+      }
+    ],
+    "category": "共价与半导体",
+    "conceptId": "crystal-tungsten-carbide",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [],
+    "formula": "WC",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Tungsten carbide",
+    "nameZh": "WC",
+    "phase": "代表晶型 · P -6 m 2",
+    "prototype": "unknown",
+    "queryResults": 88,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C+W&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      106
+    ],
+    "status": "validated",
+    "structureId": "cod-2102244"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "FeS₂ 黄铁矿",
+      "Iron disulfide pyrite",
+      "FeS2",
+      "FeS₂ 黄铁矿"
+    ],
+    "assetPath": "structures/cod-7700358.json",
+    "assetSha256": "9b34c508b05b043b1c37ae86655942fc2d493587c9c0d0f47a90345f2c7e66e1",
+    "attempts": [
+      {
+        "recordId": "7700358",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-iron-disulfide-pyrite",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      205
+    ],
+    "formula": "FeS2",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Iron disulfide pyrite",
+    "nameZh": "FeS₂ 黄铁矿",
+    "phase": "黄铁矿 · P a -3",
+    "prototype": "黄铁矿",
+    "queryResults": 18,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Fe+S2&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      107,
+      18
+    ],
+    "status": "validated",
+    "structureId": "cod-7700358"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CuFeS₂ 黄铜矿",
+      "Copper iron sulfide chalcopyrite",
+      "CuFeS2",
+      "CuFeS₂ 黄铜矿"
+    ],
+    "assetPath": "structures/cod-1010940.json",
+    "assetSha256": "c0a66efac54a80c9f8915df16d07a30526eb336e4a141729e4fc578228efdac1",
+    "attempts": [
+      {
+        "recordId": "1010940",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-copper-iron-sulfide-chalcopyrite",
+    "crystalSystem": "tetragonal",
+    "expectedGroups": [
+      122
+    ],
+    "formula": "CuFeS2",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Copper iron sulfide chalcopyrite",
+    "nameZh": "CuFeS₂ 黄铜矿",
+    "phase": "黄铜矿 · I -4 2 d",
+    "prototype": "黄铜矿",
+    "queryResults": 7,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Cu+Fe+S2&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      108,
+      25
+    ],
+    "status": "validated",
+    "structureId": "cod-1010940"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "MoS₂",
+      "Molybdenum disulfide molybdenite",
+      "MoS2"
+    ],
+    "assetPath": "structures/cod-1010993.json",
+    "assetSha256": "98f932f1b741e4fd3c65ea41b89d03cba40eb230eee9085635d565c57eaeb0a3",
+    "attempts": [
+      {
+        "recordId": "1010993",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-molybdenum-disulfide-molybdenite",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [],
+    "formula": "MoS2",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Molybdenum disulfide molybdenite",
+    "nameZh": "MoS₂",
+    "phase": "代表晶型 · P 63/m m c",
+    "prototype": "unknown",
+    "queryResults": 9,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Mo+S2&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      109
+    ],
+    "status": "validated",
+    "structureId": "cod-1010993"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "WS₂",
+      "Tungsten disulfide",
+      "WS2"
+    ],
+    "assetPath": "structures/cod-5910003.json",
+    "assetSha256": "f3b5b59ce7f9720fd28afdb7b77724f69e14990b054207731e19a6c623c6b848",
+    "attempts": [
+      {
+        "recordId": "5910003",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-tungsten-disulfide",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [],
+    "formula": "WS2",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Tungsten disulfide",
+    "nameZh": "WS₂",
+    "phase": "代表晶型 · P 63/m m c",
+    "prototype": "unknown",
+    "queryResults": 4,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=S2+W&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      110
+    ],
+    "status": "validated",
+    "structureId": "cod-5910003"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CdI₂",
+      "Cadmium iodide",
+      "CdI2"
+    ],
+    "assetPath": "structures/cod-1539851.json",
+    "assetSha256": "3fa1d1295621394d11d300cdf731689dac185c3c906740bd4006f6d7c173c1a3",
+    "attempts": [
+      {
+        "recordId": "1539851",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-cadmium-iodide",
+    "crystalSystem": "trigonal",
+    "expectedGroups": [],
+    "formula": "CdI2",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Cadmium iodide",
+    "nameZh": "CdI₂",
+    "phase": "代表晶型 · P -3 m 1",
+    "prototype": "unknown",
+    "queryResults": 17,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Cd+I2&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      111
+    ],
+    "status": "validated",
+    "structureId": "cod-1539851"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "NiAs",
+      "Nickel arsenide",
+      "NiAs"
+    ],
+    "assetPath": "structures/cod-1011036.json",
+    "assetSha256": "012d4cf18fdf29a24fa01b1cf0531985789afbe68fcac75fc6b84814bd361c8a",
+    "attempts": [
+      {
+        "recordId": "1011036",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-nickel-arsenide",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [
+      194
+    ],
+    "formula": "NiAs",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Nickel arsenide",
+    "nameZh": "NiAs",
+    "phase": "NiAs型 · P 63/m m c",
+    "prototype": "NiAs型",
+    "queryResults": 5,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=As+Ni&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      112
+    ],
+    "status": "validated",
+    "structureId": "cod-1011036"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "TiO₂ 金红石",
+      "Titanium dioxide rutile",
+      "TiO2",
+      "TiO₂ 金红石"
+    ],
+    "assetPath": "structures/cod-4102355.json",
+    "assetSha256": "b1893904a783153fbb167ef32b3a8930f12bd87438b5ced31fb9db342638c2b3",
+    "attempts": [
+      {
+        "recordId": "cod-4102355",
+        "result": "verified existing"
+      },
+      {
+        "recordId": "cod-9007432",
+        "result": "verified existing"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-titanium-dioxide-rutile",
+    "crystalSystem": "tetragonal",
+    "expectedGroups": [
+      136
+    ],
+    "formula": "TiO2",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-4102355",
+      "cod-9007432"
+    ],
+    "nameEn": "Titanium dioxide rutile",
+    "nameZh": "TiO₂ 金红石",
+    "phase": "金红石 · P 42/m n m",
+    "prototype": "金红石",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      113,
+      19
+    ],
+    "status": "validated",
+    "structureId": "cod-4102355"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "SnO₂",
+      "Tin dioxide cassiterite",
+      "SnO2"
+    ],
+    "assetPath": "structures/cod-1000062.json",
+    "assetSha256": "1736cde965157c3f6a89539030e4dcc1774734a455a1db486727c4128c0829e7",
+    "attempts": [
+      {
+        "recordId": "1000062",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-tin-dioxide-cassiterite",
+    "crystalSystem": "tetragonal",
+    "expectedGroups": [
+      136
+    ],
+    "formula": "SnO2",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Tin dioxide cassiterite",
+    "nameZh": "SnO₂",
+    "phase": "金红石型 · P 42/m n m",
+    "prototype": "金红石型",
+    "queryResults": 9,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=O2+Sn&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      114
+    ],
+    "status": "validated",
+    "structureId": "cod-1000062"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "GeO₂",
+      "Germanium dioxide",
+      "GeO2"
+    ],
+    "assetPath": "structures/cod-2300365.json",
+    "assetSha256": "2d3d8f12b8e9738c03c246b3ab41686d17b5ba54a8d1c86f20a9dbacb252c2aa",
+    "attempts": [
+      {
+        "recordId": "2300365",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-germanium-dioxide",
+    "crystalSystem": "trigonal",
+    "expectedGroups": [],
+    "formula": "GeO2",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Germanium dioxide",
+    "nameZh": "GeO₂",
+    "phase": "代表晶型 · P 31 2 1",
+    "prototype": "unknown",
+    "queryResults": 33,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ge+O2&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      115
+    ],
+    "status": "validated",
+    "structureId": "cod-2300365"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Cu₂O",
+      "Copper oxide cuprite",
+      "Cu2O",
+      "Cu₂O 氧化亚铜"
+    ],
+    "assetPath": "structures/cod-1000063.json",
+    "assetSha256": "29309d199a5eae6eef4a8c5e3925a87c1e77162e1cf2170510ba307e78fb0b63",
+    "attempts": [
+      {
+        "recordId": "1000063",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-copper-oxide-cuprite",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      224
+    ],
+    "formula": "Cu2O",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Copper oxide cuprite",
+    "nameZh": "Cu₂O",
+    "phase": "赤铜矿型 · P n -3 m:1",
+    "prototype": "赤铜矿型",
+    "queryResults": 5,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Cu2+O&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      116,
+      17
+    ],
+    "status": "validated",
+    "structureId": "cod-1000063"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Fe₃O₄",
+      "Iron oxide magnetite",
+      "Fe3O4"
+    ],
+    "assetPath": "structures/cod-9009768.json",
+    "assetSha256": "24778d1f234536bcf0b8d4e3e73cbff51e8344ae83796f53027a1d6501f6ea52",
+    "attempts": [
+      {
+        "recordId": "9009768",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-iron-oxide-magnetite",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "Fe3O4",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Iron oxide magnetite",
+    "nameZh": "Fe₃O₄",
+    "phase": "磁铁矿 · F d -3 m:2",
+    "prototype": "磁铁矿",
+    "queryResults": 87,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Fe3+O4&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      117
+    ],
+    "status": "validated",
+    "structureId": "cod-9009768"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "α-Fe₂O₃",
+      "Iron oxide hematite",
+      "Fe2O3"
+    ],
+    "assetPath": "structures/cod-1011240.json",
+    "assetSha256": "37eeb7a5e00924318337a0b93ab2fd2755ee4bc9b13f91478cbb2f9c2410707c",
+    "attempts": [
+      {
+        "recordId": "cod-1011240",
+        "result": "verified existing"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-iron-oxide-hematite",
+    "crystalSystem": "trigonal",
+    "expectedGroups": [
+      167
+    ],
+    "formula": "Fe2O3",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-1011240"
+    ],
+    "nameEn": "Iron oxide hematite",
+    "nameZh": "α-Fe₂O₃",
+    "phase": "α-Fe2O3 · R -3 c:R",
+    "prototype": "α-Fe2O3",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      118
+    ],
+    "status": "limited",
+    "structureId": "cod-1011240"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "γ-Fe₂O₃",
+      "Iron oxide maghemite",
+      "Fe2O3"
+    ],
+    "assetPath": "structures/cod-2300617.json",
+    "assetSha256": "5c85482651d46dc6b5cdec8bd31ef3db0ccaa02c61ed8a89063e71b2e514a6ae",
+    "attempts": [
+      {
+        "recordId": "2300617",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-iron-oxide-maghemite",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      198,
+      212,
+      213,
+      227
+    ],
+    "formula": "Fe2O3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Iron oxide maghemite",
+    "nameZh": "γ-Fe₂O₃",
+    "phase": "γ-Fe2O3 · P 43 3 2",
+    "prototype": "γ-Fe2O3",
+    "queryResults": 25,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Fe2+O3&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      119
+    ],
+    "status": "limited",
+    "structureId": "cod-2300617"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "MnO₂",
+      "Manganese dioxide",
+      "MnO2"
+    ],
+    "assetPath": "structures/cod-1514101.json",
+    "assetSha256": "097bfb922ecc29c679656eb427f5efbf246784927cbf067198a3dc1af0e01480",
+    "attempts": [
+      {
+        "recordId": "1514101",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-manganese-dioxide",
+    "crystalSystem": "tetragonal",
+    "expectedGroups": [],
+    "formula": "MnO2",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Manganese dioxide",
+    "nameZh": "MnO₂",
+    "phase": "代表晶型 · P 42/m n m",
+    "prototype": "unknown",
+    "queryResults": 22,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Mn+O2&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      120
+    ],
+    "status": "validated",
+    "structureId": "cod-1514101"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "V₂O₅",
+      "Vanadium pentoxide",
+      "V2O5"
+    ],
+    "assetPath": "structures/cod-2102582.json",
+    "assetSha256": "192017e322279a715666fd86e7183be15be7c11faca6b4c0503f1a420199ff84",
+    "attempts": [
+      {
+        "recordId": "2102582",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-vanadium-pentoxide",
+    "crystalSystem": "monoclinic",
+    "expectedGroups": [],
+    "formula": "V2O5",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Vanadium pentoxide",
+    "nameZh": "V₂O₅",
+    "phase": "代表晶型 · P 1 21/m 1",
+    "prototype": "unknown",
+    "queryResults": 11,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=O5+V2&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      121
+    ],
+    "status": "validated",
+    "structureId": "cod-2102582"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "WO₃",
+      "Tungsten trioxide",
+      "WO3"
+    ],
+    "assetPath": "structures/cod-1004057.json",
+    "assetSha256": "ccf86b1d39c5b5b33b772f96bb3c969cd642934d3f52a5d405e3570a6411f447",
+    "attempts": [
+      {
+        "recordId": "1004057",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-tungsten-trioxide",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [],
+    "formula": "WO3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Tungsten trioxide",
+    "nameZh": "WO₃",
+    "phase": "代表晶型 · P 6/m m m",
+    "prototype": "unknown",
+    "queryResults": 11,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=O3+W&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      122
+    ],
+    "status": "validated",
+    "structureId": "cod-1004057"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "Al₂O₃ 刚玉",
+      "Aluminium oxide corundum",
+      "Al2O3"
+    ],
+    "assetPath": "structures/cod-1010914.json",
+    "assetSha256": "68e89fcfee0c330396e5b55f12bb7907f97d45edceb992c27fc0703b6854cf61",
+    "attempts": [
+      {
+        "recordId": "cod-1010914",
+        "result": "verified existing"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-aluminium-oxide-corundum",
+    "crystalSystem": "trigonal",
+    "expectedGroups": [
+      167
+    ],
+    "formula": "Al2O3",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-1010914"
+    ],
+    "nameEn": "Aluminium oxide corundum",
+    "nameZh": "Al₂O₃ 刚玉",
+    "phase": "刚玉 · R -3 c:R",
+    "prototype": "刚玉",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      123
+    ],
+    "status": "validated",
+    "structureId": "cod-1010914"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Cr₂O₃",
+      "Chromium oxide eskolaite",
+      "Cr2O3"
+    ],
+    "assetPath": "structures/cod-2104122.json",
+    "assetSha256": "8b8ce2a516e3965d119d788ba726cfe15b04dea110b2793264874ebcebfc73c4",
+    "attempts": [
+      {
+        "recordId": "2104122",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-chromium-oxide-eskolaite",
+    "crystalSystem": "trigonal",
+    "expectedGroups": [
+      167
+    ],
+    "formula": "Cr2O3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Chromium oxide eskolaite",
+    "nameZh": "Cr₂O₃",
+    "phase": "刚玉型 · R -3 c:H",
+    "prototype": "刚玉型",
+    "queryResults": 25,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Cr2+O3&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      124
+    ],
+    "status": "limited",
+    "structureId": "cod-2104122"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "MgAl₂O₄ 尖晶石",
+      "Magnesium aluminate spinel",
+      "MgAl2O4"
+    ],
+    "assetPath": "structures/cod-9002082.json",
+    "assetSha256": "fc17245c4c2d77c188e1d4c9893ba4c6b5d773bd810013efad52f4a1b06f937f",
+    "attempts": [
+      {
+        "recordId": "9002082",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-magnesium-aluminate-spinel",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      227
+    ],
+    "formula": "MgAl2O4",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Magnesium aluminate spinel",
+    "nameZh": "MgAl₂O₄ 尖晶石",
+    "phase": "尖晶石 · F d -3 m:2",
+    "prototype": "尖晶石",
+    "queryResults": 190,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Al2+Mg+O4&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      125
+    ],
+    "status": "limited",
+    "structureId": "cod-9002082"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "FeAl₂O₄",
+      "Iron aluminate hercynite",
+      "FeAl2O4"
+    ],
+    "assetPath": "structures/cod-9001970.json",
+    "assetSha256": "cff93123746dabec3743ec4f8a773cf5462c71ce4c1e743ed8c7855c0efef6af",
+    "attempts": [
+      {
+        "recordId": "9001970",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-iron-aluminate-hercynite",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      227
+    ],
+    "formula": "FeAl2O4",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Iron aluminate hercynite",
+    "nameZh": "FeAl₂O₄",
+    "phase": "尖晶石 · F d -3 m:2",
+    "prototype": "尖晶石",
+    "queryResults": 37,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Al2+Fe+O4&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      126
+    ],
+    "status": "limited",
+    "structureId": "cod-9001970"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "ZnAl₂O₄",
+      "Zinc aluminate gahnite",
+      "ZnAl2O4"
+    ],
+    "assetPath": "structures/cod-1011001.json",
+    "assetSha256": "baa1643cc2133eeb6d854b44b60bc14de78709ea8a130aada23dd5be473f7ccf",
+    "attempts": [
+      {
+        "recordId": "1011001",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-zinc-aluminate-gahnite",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      227
+    ],
+    "formula": "ZnAl2O4",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Zinc aluminate gahnite",
+    "nameZh": "ZnAl₂O₄",
+    "phase": "尖晶石 · F d -3 m:1",
+    "prototype": "尖晶石",
+    "queryResults": 61,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Al2+O4+Zn&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      127
+    ],
+    "status": "validated",
+    "structureId": "cod-1011001"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Co₃O₄",
+      "Cobalt oxide",
+      "Co3O4"
+    ],
+    "assetPath": "structures/cod-9005896.json",
+    "assetSha256": "b194bc82e6344639b1238c2982bd99ed67cef7e6445ee10fe873e526503325ae",
+    "attempts": [
+      {
+        "recordId": "9005896",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-cobalt-oxide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      227
+    ],
+    "formula": "Co3O4",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Cobalt oxide",
+    "nameZh": "Co₃O₄",
+    "phase": "尖晶石 · F d -3 m:2",
+    "prototype": "尖晶石",
+    "queryResults": 17,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Co3+O4&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      128
+    ],
+    "status": "validated",
+    "structureId": "cod-9005896"
+  },
+  {
+    "action": "pending",
+    "aliases": [
+      "NiFe₂O₄",
+      "Nickel ferrite",
+      "NiFe2O4"
+    ],
+    "assetPath": null,
+    "attempts": [
+      {
+        "recordId": "2300289",
+        "result": "展开后的占位组成与来源式不一致"
+      },
+      {
+        "recordId": "2300295",
+        "result": "展开后的占位组成与来源式不一致"
+      },
+      {
+        "recordId": "5910064",
+        "result": "展开后的占位组成与来源式不一致"
+      }
+    ],
+    "broadQueryResults": 4,
+    "broadQueryUrl": "https://www.crystallography.net/cod/result?el1=Fe&el2=Ni&el3=O&strictmin=3&strictmax=3&format=json",
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-nickel-ferrite",
+    "crystalSystem": "unknown",
+    "expectedGroups": [],
+    "formula": "NiFe2O4",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Nickel ferrite",
+    "nameZh": "NiFe₂O₄",
+    "phase": "代表晶型",
+    "prototype": "unknown",
+    "queryResults": 3,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Fe2+Ni+O4&format=json",
+    "reason": "官方检索后尚无通过组成、晶型及晶胞核验的代表记录；详见尝试记录。",
+    "sourceNumbers": [
+      129
+    ],
+    "status": "pending",
+    "structureId": null
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "ZnFe₂O₄",
+      "Zinc ferrite franklinite",
+      "ZnFe2O4"
+    ],
+    "assetPath": "structures/cod-2300615.json",
+    "assetSha256": "44c4838c3dea22219a93bacab797aa29dc86729423b30e62a366d092d2b066e5",
+    "attempts": [
+      {
+        "recordId": "2300615",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-zinc-ferrite-franklinite",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "ZnFe2O4",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Zinc ferrite franklinite",
+    "nameZh": "ZnFe₂O₄",
+    "phase": "代表晶型 · F d -3 m:2",
+    "prototype": "unknown",
+    "queryResults": 34,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Fe2+O4+Zn&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      130
+    ],
+    "status": "limited",
+    "structureId": "cod-2300615"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "MgSiO₃",
+      "Magnesium silicate enstatite",
+      "MgSiO3"
+    ],
+    "assetPath": "structures/cod-1548549.json",
+    "assetSha256": "390b402c182a6f7155555b3e3b915de41e5c244bca7a38998bd7befcfaa0ae3d",
+    "attempts": [
+      {
+        "recordId": "1548549",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-magnesium-silicate-enstatite",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "MgSiO3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Magnesium silicate enstatite",
+    "nameZh": "MgSiO₃",
+    "phase": "代表晶型 · P b c n",
+    "prototype": "unknown",
+    "queryResults": 73,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Mg+O3+Si&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      131
+    ],
+    "status": "validated",
+    "structureId": "cod-1548549"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Mg₂SiO₄",
+      "Magnesium silicate forsterite",
+      "Mg2SiO4"
+    ],
+    "assetPath": "structures/cod-9000319.json",
+    "assetSha256": "02054e27ffa51de922521d406655a9a26e3b5735d015dcd6f2a64863f625af53",
+    "attempts": [
+      {
+        "recordId": "9000319",
+        "result": "verified"
+      }
+    ],
+    "category": "矿物与氧化物",
+    "conceptId": "crystal-magnesium-silicate-forsterite",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "Mg2SiO4",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Magnesium silicate forsterite",
+    "nameZh": "Mg₂SiO₄",
+    "phase": "代表晶型 · P b n m",
+    "prototype": "unknown",
+    "queryResults": 68,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Mg2+O4+Si&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      132
+    ],
+    "status": "validated",
+    "structureId": "cod-9000319"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CaTiO₃",
+      "Calcium titanate perovskite",
+      "CaTiO3",
+      "CaTiO₃ 钙钛矿"
+    ],
+    "assetPath": "structures/cod-1567488.json",
+    "assetSha256": "960ccaeaebb0a94553be75d3652db59f6cf9b870e11555d87b05781a508cafe4",
+    "attempts": [
+      {
+        "recordId": "1567488",
+        "result": "verified"
+      }
+    ],
+    "category": "功能材料",
+    "conceptId": "crystal-calcium-titanate-perovskite",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "CaTiO3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Calcium titanate perovskite",
+    "nameZh": "CaTiO₃",
+    "phase": "代表晶型 · P b n m",
+    "prototype": "unknown",
+    "queryResults": 16,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ca+O3+Ti&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      133,
+      20
+    ],
+    "status": "validated",
+    "structureId": "cod-1567488"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "BaTiO₃",
+      "Barium titanate",
+      "BaTiO3"
+    ],
+    "assetPath": "structures/cod-1559963.json",
+    "assetSha256": "5ada1eccd08dbe665baba574dd8966c39f0c962ce6e39719faff33cdbb0ae832",
+    "attempts": [
+      {
+        "recordId": "1559963",
+        "result": "verified"
+      }
+    ],
+    "category": "功能材料",
+    "conceptId": "crystal-barium-titanate",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "BaTiO3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Barium titanate",
+    "nameZh": "BaTiO₃",
+    "phase": "代表晶型 · P m -3 m",
+    "prototype": "unknown",
+    "queryResults": 36,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ba+O3+Ti&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      134
+    ],
+    "status": "validated",
+    "structureId": "cod-1559963"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "SrTiO₃",
+      "Strontium titanate",
+      "SrTiO3"
+    ],
+    "assetPath": "structures/cod-1512124.json",
+    "assetSha256": "f19aa9e1f2692da370b6238abc88a55d69e7c25b6ffac18273f5fbb67524a800",
+    "attempts": [
+      {
+        "recordId": "1512124",
+        "result": "verified"
+      }
+    ],
+    "category": "功能材料",
+    "conceptId": "crystal-strontium-titanate",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "SrTiO3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Strontium titanate",
+    "nameZh": "SrTiO₃",
+    "phase": "代表晶型 · P m -3 m",
+    "prototype": "unknown",
+    "queryResults": 8,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=O3+Sr+Ti&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      135
+    ],
+    "status": "validated",
+    "structureId": "cod-1512124"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "BiFeO₃",
+      "Bismuth ferrite",
+      "BiFeO3",
+      "BiFeO₃ 铁酸铋"
+    ],
+    "assetPath": "structures/cod-2102909.json",
+    "assetSha256": "59ccbb4d358c61a4f39f3c423ab706e84b07f73d77c92d0dedcf7ad901ba5df3",
+    "attempts": [
+      {
+        "recordId": "2102909",
+        "result": "verified"
+      }
+    ],
+    "category": "功能材料",
+    "conceptId": "crystal-bismuth-ferrite",
+    "crystalSystem": "trigonal",
+    "expectedGroups": [],
+    "formula": "BiFeO3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Bismuth ferrite",
+    "nameZh": "BiFeO₃",
+    "phase": "代表晶型 · R 3 c:H",
+    "prototype": "unknown",
+    "queryResults": 18,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Bi+Fe+O3&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      136,
+      21
+    ],
+    "status": "validated",
+    "structureId": "cod-2102909"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "PbTiO₃",
+      "Lead titanate",
+      "PbTiO3"
+    ],
+    "assetPath": "structures/cod-2107521.json",
+    "assetSha256": "7f0ce60b70d520bc131266e8ec7e615c6cdd846ac8b61100bfa51d3eafed221a",
+    "attempts": [
+      {
+        "recordId": "2107521",
+        "result": "verified"
+      }
+    ],
+    "category": "功能材料",
+    "conceptId": "crystal-lead-titanate",
+    "crystalSystem": "tetragonal",
+    "expectedGroups": [],
+    "formula": "PbTiO3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Lead titanate",
+    "nameZh": "PbTiO₃",
+    "phase": "代表晶型 · P 4 m m",
+    "prototype": "unknown",
+    "queryResults": 22,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=O3+Pb+Ti&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      137
+    ],
+    "status": "validated",
+    "structureId": "cod-2107521"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "PbZrO₃",
+      "Lead zirconate",
+      "PbZrO3"
+    ],
+    "assetPath": "structures/cod-2003071.json",
+    "assetSha256": "289b176249a144b27c46e77fee3aef272832338c6705e92a24a7e3ec97e2ea35",
+    "attempts": [
+      {
+        "recordId": "2003071",
+        "result": "verified"
+      }
+    ],
+    "category": "功能材料",
+    "conceptId": "crystal-lead-zirconate",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "PbZrO3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Lead zirconate",
+    "nameZh": "PbZrO₃",
+    "phase": "代表晶型 · P b a m",
+    "prototype": "unknown",
+    "queryResults": 17,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=O3+Pb+Zr&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      138
+    ],
+    "status": "validated",
+    "structureId": "cod-2003071"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "LaMnO₃",
+      "Lanthanum manganite",
+      "LaMnO3"
+    ],
+    "assetPath": "structures/cod-1006141.json",
+    "assetSha256": "0a4898e5aceaa76e211d4806a01b4c1c3b3981bad6fc4cf66ac79880cece5a4f",
+    "attempts": [
+      {
+        "recordId": "1006141",
+        "result": "verified"
+      }
+    ],
+    "category": "功能材料",
+    "conceptId": "crystal-lanthanum-manganite",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "LaMnO3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Lanthanum manganite",
+    "nameZh": "LaMnO₃",
+    "phase": "代表晶型 · P b n m",
+    "prototype": "unknown",
+    "queryResults": 10,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=La+Mn+O3&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      139
+    ],
+    "status": "validated",
+    "structureId": "cod-1006141"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "LaCoO₃",
+      "Lanthanum cobaltite",
+      "LaCoO3"
+    ],
+    "assetPath": "structures/cod-1530874.json",
+    "assetSha256": "d81edad0b0c891f214f54d19e41952329da84df245f483b93636e8e3c7e5a316",
+    "attempts": [
+      {
+        "recordId": "1530874",
+        "result": "verified"
+      }
+    ],
+    "category": "功能材料",
+    "conceptId": "crystal-lanthanum-cobaltite",
+    "crystalSystem": "trigonal",
+    "expectedGroups": [],
+    "formula": "LaCoO3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Lanthanum cobaltite",
+    "nameZh": "LaCoO₃",
+    "phase": "代表晶型 · R -3 c:R",
+    "prototype": "unknown",
+    "queryResults": 3,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Co+La+O3&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      140
+    ],
+    "status": "validated",
+    "structureId": "cod-1530874"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "LaNiO₃",
+      "Lanthanum nickelate",
+      "LaNiO3"
+    ],
+    "assetPath": "structures/cod-2104129.json",
+    "assetSha256": "201bbc205ffeb709d69ab988bc3c870862dce6f980a5cfbfafdcca48fe9414c3",
+    "attempts": [
+      {
+        "recordId": "2104129",
+        "result": "verified"
+      }
+    ],
+    "category": "功能材料",
+    "conceptId": "crystal-lanthanum-nickelate",
+    "crystalSystem": "trigonal",
+    "expectedGroups": [],
+    "formula": "LaNiO3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Lanthanum nickelate",
+    "nameZh": "LaNiO₃",
+    "phase": "代表晶型 · R -3 c:H",
+    "prototype": "unknown",
+    "queryResults": 5,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=La+Ni+O3&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      141
+    ],
+    "status": "limited",
+    "structureId": "cod-2104129"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "LiFePO₄",
+      "Lithium iron phosphate triphylite",
+      "LiFePO4",
+      "LiFePO₄"
+    ],
+    "assetPath": "structures/cod-4001845.json",
+    "assetSha256": "31bc5ff6bbaaf9bb2db3cc65e071fc1724d5ce0457a485c201a587db2263fae6",
+    "attempts": [
+      {
+        "recordId": "4001845",
+        "result": "verified"
+      }
+    ],
+    "category": "功能材料",
+    "conceptId": "crystal-lithium-iron-phosphate-triphylite",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "LiFePO4",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Lithium iron phosphate triphylite",
+    "nameZh": "LiFePO₄",
+    "phase": "代表晶型 · P n m a",
+    "prototype": "unknown",
+    "queryResults": 11,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Fe+Li+O4+P&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      142,
+      22
+    ],
+    "status": "validated",
+    "structureId": "cod-4001845"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "LiCoO₂",
+      "Lithium cobalt oxide",
+      "LiCoO2"
+    ],
+    "assetPath": "structures/cod-4505482.json",
+    "assetSha256": "6007164855e247fac73dcefe09e96c189ea9ccf6d865a5ee56e56f097c160c0f",
+    "attempts": [
+      {
+        "recordId": "4505482",
+        "result": "verified"
+      }
+    ],
+    "category": "功能材料",
+    "conceptId": "crystal-lithium-cobalt-oxide",
+    "crystalSystem": "trigonal",
+    "expectedGroups": [],
+    "formula": "LiCoO2",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Lithium cobalt oxide",
+    "nameZh": "LiCoO₂",
+    "phase": "代表晶型 · R -3 m:H",
+    "prototype": "unknown",
+    "queryResults": 3,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Co+Li+O2&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      143
+    ],
+    "status": "validated",
+    "structureId": "cod-4505482"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "LiNiO₂",
+      "Lithium nickel oxide",
+      "LiNiO2"
+    ],
+    "assetPath": "structures/cod-1533770.json",
+    "assetSha256": "adff67952c39d33ba342412af12aae3f9f9757cd9219062162d6ba61b06280a3",
+    "attempts": [
+      {
+        "recordId": "1533770",
+        "result": "verified"
+      }
+    ],
+    "category": "功能材料",
+    "conceptId": "crystal-lithium-nickel-oxide",
+    "crystalSystem": "trigonal",
+    "expectedGroups": [],
+    "formula": "LiNiO2",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Lithium nickel oxide",
+    "nameZh": "LiNiO₂",
+    "phase": "代表晶型 · R -3 m:H",
+    "prototype": "unknown",
+    "queryResults": 1,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Li+Ni+O2&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      144
+    ],
+    "status": "limited",
+    "structureId": "cod-1533770"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "LiMn₂O₄",
+      "Lithium manganese oxide",
+      "LiMn2O4"
+    ],
+    "assetPath": "structures/cod-2203239.json",
+    "assetSha256": "9f89d8310e0cb9d5efd44e1efe9347daa5e790250634c49685f94062418b210f",
+    "attempts": [
+      {
+        "recordId": "2203239",
+        "result": "verified"
+      }
+    ],
+    "category": "功能材料",
+    "conceptId": "crystal-lithium-manganese-oxide",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "LiMn2O4",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Lithium manganese oxide",
+    "nameZh": "LiMn₂O₄",
+    "phase": "代表晶型 · F d d d:2",
+    "prototype": "unknown",
+    "queryResults": 31,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Li+Mn2+O4&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      145
+    ],
+    "status": "validated",
+    "structureId": "cod-2203239"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Li₄Ti₅O₁₂",
+      "Lithium titanium oxide",
+      "Li4Ti5O12"
+    ],
+    "assetPath": "structures/cod-4000741.json",
+    "assetSha256": "3dc73704639a272455da70cb1e45f7a302203d53771109544e23d46c2a967fbb",
+    "attempts": [
+      {
+        "recordId": "4000741",
+        "result": "verified"
+      }
+    ],
+    "broadQueryResults": 23,
+    "broadQueryUrl": "https://www.crystallography.net/cod/result?el1=Li&el2=O&el3=Ti&strictmin=3&strictmax=3&format=json",
+    "category": "功能材料",
+    "conceptId": "crystal-lithium-titanium-oxide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "Li4Ti5O12",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Lithium titanium oxide",
+    "nameZh": "Li₄Ti₅O₁₂",
+    "phase": "代表晶型 · F d -3 m:2",
+    "prototype": "unknown",
+    "queryResults": 0,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Li4+O12+Ti5&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      146
+    ],
+    "status": "limited",
+    "structureId": "cod-4000741"
+  },
+  {
+    "action": "pending",
+    "aliases": [
+      "NCM 三元正极材料",
+      "Nickel cobalt manganese cathode",
+      "NCM"
+    ],
+    "assetPath": null,
+    "attempts": [],
+    "category": "功能材料",
+    "conceptId": "crystal-nickel-cobalt-manganese-cathode",
+    "crystalSystem": "unknown",
+    "expectedGroups": [],
+    "formula": "NCM",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Nickel cobalt manganese cathode",
+    "nameZh": "NCM 三元正极材料",
+    "phase": "组成未指定",
+    "prototype": "unknown",
+    "reason": "NCM 的 Ni/Co/Mn 比例、锂含量与物相未指定，不能选择结构。",
+    "sourceNumbers": [
+      147
+    ],
+    "status": "pending",
+    "structureId": null
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CH₃NH₃PbI₃",
+      "Methylammonium lead iodide",
+      "CH3NH3PbI3"
+    ],
+    "assetPath": "structures/cod-4516749.json",
+    "assetSha256": "17cb765a03feaccda807cbc4ebeb31097a3a23d48640ddcc6990daaf7261c07b",
+    "attempts": [
+      {
+        "recordId": "4516749",
+        "result": "verified"
+      }
+    ],
+    "category": "功能材料",
+    "conceptId": "crystal-methylammonium-lead-iodide",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "CH3NH3PbI3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Methylammonium lead iodide",
+    "nameZh": "CH₃NH₃PbI₃",
+    "phase": "代表晶型 · I m -3",
+    "prototype": "unknown",
+    "queryResults": 12,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C+H6+I3+N+Pb&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      148
+    ],
+    "status": "limited",
+    "structureId": "cod-4516749"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CsPbBr₃",
+      "Cesium lead bromide",
+      "CsPbBr3"
+    ],
+    "assetPath": "structures/cod-4510745.json",
+    "assetSha256": "f798ed26129a9b7b4191f84904248dfc3c7020f281a332816c62c47abf6567b2",
+    "attempts": [
+      {
+        "recordId": "4510745",
+        "result": "verified"
+      }
+    ],
+    "category": "功能材料",
+    "conceptId": "crystal-cesium-lead-bromide",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "CsPbBr3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Cesium lead bromide",
+    "nameZh": "CsPbBr₃",
+    "phase": "代表晶型 · P n m a",
+    "prototype": "unknown",
+    "queryResults": 4,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Br3+Cs+Pb&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      149
+    ],
+    "status": "validated",
+    "structureId": "cod-4510745"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CsPbI₃",
+      "Cesium lead iodide",
+      "CsPbI3"
+    ],
+    "assetPath": "structures/cod-4127359.json",
+    "assetSha256": "20dce2b7c26430e37c5ff7954401c0a27831faf640c5a486e7ecb187b1445b5b",
+    "attempts": [
+      {
+        "recordId": "4127359",
+        "result": "verified"
+      }
+    ],
+    "category": "功能材料",
+    "conceptId": "crystal-cesium-lead-iodide",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "CsPbI3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Cesium lead iodide",
+    "nameZh": "CsPbI₃",
+    "phase": "代表晶型 · P n m a",
+    "prototype": "unknown",
+    "queryResults": 3,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Cs+I3+Pb&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      150
+    ],
+    "status": "validated",
+    "structureId": "cod-4127359"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "YBa₂Cu₃O₇",
+      "Yttrium barium copper oxide",
+      "YBa2Cu3O7"
+    ],
+    "assetPath": "structures/cod-1001452.json",
+    "assetSha256": "70eb5f0e9e885bf0211927871f9db7b5a6f1d29c4a502d9e545a0e51fa7cf4d6",
+    "attempts": [
+      {
+        "recordId": "1001452",
+        "result": "verified"
+      }
+    ],
+    "category": "功能材料",
+    "conceptId": "crystal-yttrium-barium-copper-oxide",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "YBa2Cu3O7",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Yttrium barium copper oxide",
+    "nameZh": "YBa₂Cu₃O₇",
+    "phase": "标称 O7 · P m m m",
+    "prototype": "unknown",
+    "queryResults": 13,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ba2+Cu3+O7+Y&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      151
+    ],
+    "status": "validated",
+    "structureId": "cod-1001452"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "CO₂ 干冰",
+      "Carbon dioxide dry ice",
+      "CO2",
+      "CO₂ 干冰"
+    ],
+    "assetPath": "structures/cod-1010060.json",
+    "assetSha256": "dbbea460dded943ba1b9ed2789cf0a1361262978da06afbf1788b7663a5e9879",
+    "attempts": [
+      {
+        "recordId": "cod-1010060",
+        "result": "verified existing"
+      },
+      {
+        "recordId": "cod-1010492",
+        "result": "verified existing"
+      }
+    ],
+    "category": "分子晶体",
+    "conceptId": "crystal-carbon-dioxide-dry-ice",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      205
+    ],
+    "formula": "CO2",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-1010060",
+      "cod-1010492"
+    ],
+    "nameEn": "Carbon dioxide dry ice",
+    "nameZh": "CO₂ 干冰",
+    "phase": "分子晶体 · P a -3",
+    "prototype": "unknown",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      152,
+      15
+    ],
+    "status": "validated",
+    "structureId": "cod-1010060"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "H₂O 冰晶体",
+      "Water ice",
+      "H2O",
+      "H₂O 冰晶体"
+    ],
+    "assetPath": "structures/cod-1567346.json",
+    "assetSha256": "71aa3b7e82dbc7ea043e2fbd074d9e9fcd5225c17eeb33d7fa32aff039c9dc92",
+    "attempts": [
+      {
+        "recordId": "1567346",
+        "result": "verified"
+      }
+    ],
+    "category": "分子晶体",
+    "conceptId": "crystal-water-ice",
+    "crystalSystem": "tetragonal",
+    "expectedGroups": [],
+    "formula": "H2O",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Water ice",
+    "nameZh": "H₂O 冰晶体",
+    "phase": "冰 VI · P 42/n m c:2",
+    "prototype": "代表冰晶型",
+    "queryResults": 35,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=H2+O&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      153,
+      16
+    ],
+    "status": "limited",
+    "structureId": "cod-1567346"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "I₂ 碘晶体",
+      "Iodine",
+      "I2"
+    ],
+    "assetPath": "structures/cod-4511285.json",
+    "assetSha256": "6f20526a4ba08582a4d2e8be2518ade01068ca8aea5f65a7c2547756a941e679",
+    "attempts": [
+      {
+        "recordId": "4511285",
+        "result": "verified"
+      }
+    ],
+    "category": "分子晶体",
+    "conceptId": "crystal-iodine",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "I2",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Iodine",
+    "nameZh": "I₂ 碘晶体",
+    "phase": "分子晶体 · C m c a",
+    "prototype": "unknown",
+    "queryResults": 4,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=I2&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      154
+    ],
+    "status": "validated",
+    "structureId": "cod-4511285"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "S₈ 硫晶体",
+      "Sulfur cyclooctasulfur",
+      "S8"
+    ],
+    "assetPath": "structures/cod-1557220.json",
+    "assetSha256": "64fa3521526c5712f9d7904f12f56a584b90310d52485f7bb39b6d4c7830a5c2",
+    "attempts": [
+      {
+        "recordId": "cod-1557220",
+        "result": "verified existing"
+      },
+      {
+        "recordId": "cod-2002079",
+        "result": "verified existing"
+      }
+    ],
+    "category": "分子晶体",
+    "conceptId": "crystal-sulfur-cyclooctasulfur",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "S8",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-1557220",
+      "cod-2002079"
+    ],
+    "nameEn": "Sulfur cyclooctasulfur",
+    "nameZh": "S₈ 硫晶体",
+    "phase": "S8 · F d d d:2",
+    "prototype": "S8",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      155
+    ],
+    "status": "validated",
+    "structureId": "cod-1557220"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "P₄ 白磷晶体",
+      "White phosphorus",
+      "P4"
+    ],
+    "assetPath": "structures/cod-9013110.json",
+    "assetSha256": "0a260d40844dc9e3e24efe271dd69d552cba7f48e7b17f381bbaaa92c00d4f6f",
+    "attempts": [
+      {
+        "recordId": "9013110",
+        "result": "verified"
+      }
+    ],
+    "category": "分子晶体",
+    "conceptId": "crystal-white-phosphorus",
+    "crystalSystem": "triclinic",
+    "expectedGroups": [],
+    "formula": "P4",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "White phosphorus",
+    "nameZh": "P₄ 白磷晶体",
+    "phase": "P4 · P -1",
+    "prototype": "P4",
+    "queryResults": 3,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=P4&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      156
+    ],
+    "status": "validated",
+    "structureId": "cod-9013110"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "C₆₀ 富勒烯",
+      "Buckminsterfullerene",
+      "C60"
+    ],
+    "assetPath": "structures/cod-9011073.json",
+    "assetSha256": "55f686d1403f8465479c64a9fc92b6ff80cdb3b3f8fe30fd3873a85f3c5f6949",
+    "attempts": [
+      {
+        "recordId": "9011073",
+        "result": "verified"
+      }
+    ],
+    "category": "分子晶体",
+    "conceptId": "crystal-buckminsterfullerene",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "C60",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Buckminsterfullerene",
+    "nameZh": "C₆₀ 富勒烯",
+    "phase": "C60 · F m -3",
+    "prototype": "C60",
+    "queryResults": 7,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C60&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      157
+    ],
+    "status": "validated",
+    "structureId": "cod-9011073"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "C₇₀ 富勒烯",
+      "Fullerene C70",
+      "C70"
+    ],
+    "assetPath": "structures/cod-1535012.json",
+    "assetSha256": "8ec4bb91378164e29bb17f78e979d57ebf462296460ba03992329c91b10fb15a",
+    "attempts": [
+      {
+        "recordId": "1535012",
+        "result": "verified"
+      }
+    ],
+    "category": "分子晶体",
+    "conceptId": "crystal-fullerene-c70",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "C70",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Fullerene C70",
+    "nameZh": "C₇₀ 富勒烯",
+    "phase": "C70 · C c m m",
+    "prototype": "C70",
+    "queryResults": 1,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C70&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      158
+    ],
+    "status": "validated",
+    "structureId": "cod-1535012"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "萘 C₁₀H₈",
+      "Naphthalene",
+      "C10H8"
+    ],
+    "assetPath": "structures/cod-2100603.json",
+    "assetSha256": "ed6e62080811927a7841762880884e2b637b1805a1e25ee27a87269d29f033a6",
+    "attempts": [
+      {
+        "recordId": "2100603",
+        "result": "verified"
+      }
+    ],
+    "category": "分子晶体",
+    "conceptId": "crystal-naphthalene",
+    "crystalSystem": "monoclinic",
+    "expectedGroups": [],
+    "formula": "C10H8",
+    "hydrate": "无水",
+    "legacyIds": [],
+    "nameEn": "Naphthalene",
+    "nameZh": "萘 C₁₀H₈",
+    "phase": "无水 · P 1 21/a 1",
+    "prototype": "unknown",
+    "queryResults": 8,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C10+H8&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      159
+    ],
+    "status": "validated",
+    "structureId": "cod-2100603"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "尿素 CO(NH₂)₂",
+      "Urea",
+      "CH4N2O"
+    ],
+    "assetPath": "structures/cod-1008785.json",
+    "assetSha256": "51a5f51e23a5f9c64eea2ffc629d9c4e0f044684391b5ff90e8f9623144ae0d9",
+    "attempts": [
+      {
+        "recordId": "1008785",
+        "result": "verified"
+      }
+    ],
+    "category": "分子晶体",
+    "conceptId": "crystal-urea",
+    "crystalSystem": "tetragonal",
+    "expectedGroups": [],
+    "formula": "CH4N2O",
+    "hydrate": "无水",
+    "legacyIds": [],
+    "nameEn": "Urea",
+    "nameZh": "尿素 CO(NH₂)₂",
+    "phase": "无水 · P -4 21 m",
+    "prototype": "unknown",
+    "queryResults": 39,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C+H4+N2+O&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      160
+    ],
+    "status": "validated",
+    "structureId": "cod-1008785"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "苯甲酸",
+      "Benzoic acid",
+      "C7H6O2"
+    ],
+    "assetPath": "structures/cod-7252065.json",
+    "assetSha256": "53500fd5c94e743c8ffa74c0eb95fdd145fa145882f0da0f5cf5cf375d1dd02a",
+    "attempts": [
+      {
+        "recordId": "7252065",
+        "result": "verified"
+      }
+    ],
+    "category": "分子晶体",
+    "conceptId": "crystal-benzoic-acid",
+    "crystalSystem": "monoclinic",
+    "expectedGroups": [],
+    "formula": "C7H6O2",
+    "hydrate": "无水",
+    "legacyIds": [],
+    "nameEn": "Benzoic acid",
+    "nameZh": "苯甲酸",
+    "phase": "无水 · P 1 21/n 1",
+    "prototype": "unknown",
+    "queryResults": 13,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C7+H6+O2&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      161
+    ],
+    "status": "limited",
+    "structureId": "cod-7252065"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "草酸",
+      "Oxalic acid",
+      "C2H2O4"
+    ],
+    "assetPath": "structures/cod-4116148.json",
+    "assetSha256": "4e8e6eb1777d7263769b894618eee634d629d6e344beab25960633ddb58ca1c5",
+    "attempts": [
+      {
+        "recordId": "4116148",
+        "result": "verified"
+      }
+    ],
+    "category": "分子晶体",
+    "conceptId": "crystal-oxalic-acid",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "C2H2O4",
+    "hydrate": "无水",
+    "legacyIds": [],
+    "nameEn": "Oxalic acid",
+    "nameZh": "草酸",
+    "phase": "无水 · P b c a",
+    "prototype": "unknown",
+    "queryResults": 14,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C2+H2+O4&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      162
+    ],
+    "status": "limited",
+    "structureId": "cod-4116148"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "草酸二水合物",
+      "Oxalic acid dihydrate",
+      "C2H2O4·2H2O"
+    ],
+    "assetPath": "structures/cod-2300356.json",
+    "assetSha256": "c2c300a4044d88f2c3dc279a14f57cbe565d067828b5d1fa6e2a1aafb907ea3a",
+    "attempts": [
+      {
+        "recordId": "2300356",
+        "result": "verified"
+      }
+    ],
+    "category": "分子晶体",
+    "conceptId": "crystal-oxalic-acid-dihydrate",
+    "crystalSystem": "monoclinic",
+    "expectedGroups": [],
+    "formula": "C2H2O4·2H2O",
+    "hydrate": "二水合物",
+    "legacyIds": [],
+    "nameEn": "Oxalic acid dihydrate",
+    "nameZh": "草酸二水合物",
+    "phase": "二水合物 · P 1 21/n 1",
+    "prototype": "unknown",
+    "queryResults": 20,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C2+H6+O6&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      163
+    ],
+    "status": "validated",
+    "structureId": "cod-2300356"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "蔗糖",
+      "Sucrose",
+      "C12H22O11"
+    ],
+    "assetPath": "structures/cod-2300557.json",
+    "assetSha256": "35f038ca93e7cdbe1e35e6b4d1283df5a9582007a2022d675b2b60360a649eb9",
+    "attempts": [
+      {
+        "recordId": "2300557",
+        "result": "verified"
+      }
+    ],
+    "category": "分子晶体",
+    "conceptId": "crystal-sucrose",
+    "crystalSystem": "monoclinic",
+    "expectedGroups": [],
+    "formula": "C12H22O11",
+    "hydrate": "无水",
+    "legacyIds": [],
+    "nameEn": "Sucrose",
+    "nameZh": "蔗糖",
+    "phase": "无水 · P 1 21 1",
+    "prototype": "unknown",
+    "queryResults": 14,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C12+H22+O11&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      164
+    ],
+    "status": "validated",
+    "structureId": "cod-2300557"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "葡萄糖",
+      "Glucose",
+      "C6H12O6"
+    ],
+    "assetPath": "structures/cod-1557298.json",
+    "assetSha256": "c3ae73d060db9b5ee97014672b90d4b7de96392d604ff6b47420ce9ddee892cb",
+    "attempts": [
+      {
+        "recordId": "1557298",
+        "result": "verified"
+      }
+    ],
+    "category": "分子晶体",
+    "conceptId": "crystal-glucose",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "C6H12O6",
+    "hydrate": "无水",
+    "legacyIds": [],
+    "nameEn": "Glucose",
+    "nameZh": "葡萄糖",
+    "phase": "无水 · P 21 21 21",
+    "prototype": "unknown",
+    "queryResults": 83,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C6+H12+O6&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      165
+    ],
+    "status": "validated",
+    "structureId": "cod-1557298"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CaCO₃ 方解石",
+      "Calcium carbonate calcite",
+      "CaCO3"
+    ],
+    "assetPath": "structures/cod-7020139.json",
+    "assetSha256": "52f3aac848abaca8239528de07b67af146686e9642e65759e473745ef3e32cfc",
+    "attempts": [
+      {
+        "recordId": "7020139",
+        "result": "verified"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-calcium-carbonate-calcite",
+    "crystalSystem": "trigonal",
+    "expectedGroups": [
+      167
+    ],
+    "formula": "CaCO3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Calcium carbonate calcite",
+    "nameZh": "CaCO₃ 方解石",
+    "phase": "方解石 · R -3 c:H",
+    "prototype": "方解石",
+    "queryResults": 110,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C+Ca+O3&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      166
+    ],
+    "status": "validated",
+    "structureId": "cod-7020139"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CaCO₃ 霰石",
+      "Calcium carbonate aragonite",
+      "CaCO3"
+    ],
+    "assetPath": "structures/cod-2100187.json",
+    "assetSha256": "86575229e443116fee5d6dbe6f57a29f7995d83b00fa3f489fed603a3794e6df",
+    "attempts": [
+      {
+        "recordId": "2100187",
+        "result": "verified"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-calcium-carbonate-aragonite",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [
+      62
+    ],
+    "formula": "CaCO3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Calcium carbonate aragonite",
+    "nameZh": "CaCO₃ 霰石",
+    "phase": "霰石 · P m c n",
+    "prototype": "霰石",
+    "queryResults": 110,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C+Ca+O3&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      167
+    ],
+    "status": "validated",
+    "structureId": "cod-2100187"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "MgCO₃ 菱镁矿",
+      "Magnesium carbonate magnesite",
+      "MgCO3"
+    ],
+    "assetPath": "structures/cod-9000971.json",
+    "assetSha256": "1af2ae46c1eddff88fc4b2883d554140430581c8632c7a9c8023187157cfb67f",
+    "attempts": [
+      {
+        "recordId": "9000971",
+        "result": "verified"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-magnesium-carbonate-magnesite",
+    "crystalSystem": "trigonal",
+    "expectedGroups": [
+      167
+    ],
+    "formula": "MgCO3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Magnesium carbonate magnesite",
+    "nameZh": "MgCO₃ 菱镁矿",
+    "phase": "菱镁矿 · R -3 c:H",
+    "prototype": "菱镁矿",
+    "queryResults": 29,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C+Mg+O3&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      168
+    ],
+    "status": "validated",
+    "structureId": "cod-9000971"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "BaCO₃",
+      "Barium carbonate witherite",
+      "BaCO3"
+    ],
+    "assetPath": "structures/cod-9010928.json",
+    "assetSha256": "b280ae4c1ab983ac167a55c2ffa0507fc528c0b247c8afb71ed7b96758a65b02",
+    "attempts": [
+      {
+        "recordId": "9010928",
+        "result": "verified"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-barium-carbonate-witherite",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "BaCO3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Barium carbonate witherite",
+    "nameZh": "BaCO₃",
+    "phase": "代表晶型 · P m c n",
+    "prototype": "unknown",
+    "queryResults": 28,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C+Ba+O3&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      169
+    ],
+    "status": "validated",
+    "structureId": "cod-9010928"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "NaNO₃",
+      "Sodium nitrate nitratine",
+      "NaNO3"
+    ],
+    "assetPath": "structures/cod-9007554.json",
+    "assetSha256": "08d02835c7f5751ea666ad9efeafea7dc039df24bc2204d67e4369f5923e85a7",
+    "attempts": [
+      {
+        "recordId": "9007554",
+        "result": "verified"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-sodium-nitrate-nitratine",
+    "crystalSystem": "trigonal",
+    "expectedGroups": [],
+    "formula": "NaNO3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Sodium nitrate nitratine",
+    "nameZh": "NaNO₃",
+    "phase": "代表晶型 · R -3 c:H",
+    "prototype": "unknown",
+    "queryResults": 19,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=N+Na+O3&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      170
+    ],
+    "status": "validated",
+    "structureId": "cod-9007554"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "KNO₃",
+      "Potassium nitrate niter",
+      "KNO3"
+    ],
+    "assetPath": "structures/cod-2104621.json",
+    "assetSha256": "c5799f919509310cc1b2a8baaa131da07271a0d068c644f00c684917c2400626",
+    "attempts": [
+      {
+        "recordId": "2104621",
+        "result": "verified"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-potassium-nitrate-niter",
+    "crystalSystem": "trigonal",
+    "expectedGroups": [],
+    "formula": "KNO3",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Potassium nitrate niter",
+    "nameZh": "KNO₃",
+    "phase": "代表晶型 · R 3 m:H",
+    "prototype": "unknown",
+    "queryResults": 9,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=K+N+O3&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      171
+    ],
+    "status": "validated",
+    "structureId": "cod-2104621"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CaSO₄·2H₂O 石膏",
+      "Gypsum",
+      "CaSO4·2H2O"
+    ],
+    "assetPath": "structures/cod-2300258.json",
+    "assetSha256": "0b29e81837bad7db599cc54d95c9be4053d794c169d03a1c7612325b3e6777b1",
+    "attempts": [
+      {
+        "recordId": "2300258",
+        "result": "verified"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-gypsum",
+    "crystalSystem": "monoclinic",
+    "expectedGroups": [],
+    "formula": "CaSO4·2H2O",
+    "hydrate": "二水合物",
+    "legacyIds": [],
+    "nameEn": "Gypsum",
+    "nameZh": "CaSO₄·2H₂O 石膏",
+    "phase": "二水合物 · C 1 2/c 1",
+    "prototype": "unknown",
+    "queryResults": 16,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ca+H4+O6+S&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      172
+    ],
+    "status": "validated",
+    "structureId": "cod-2300258"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CaSO₄·0.5H₂O 半水石膏",
+      "Bassanite hemihydrate",
+      "CaSO4·0.5H2O"
+    ],
+    "assetPath": "structures/cod-2105042.json",
+    "assetSha256": "9774f5c19f44885586390ea9709e131a54118475b1bc3902b4cce061ffe9c0cb",
+    "attempts": [
+      {
+        "recordId": "2105042",
+        "result": "verified"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-bassanite-hemihydrate",
+    "crystalSystem": "monoclinic",
+    "expectedGroups": [],
+    "formula": "CaSO4·0.5H2O",
+    "hydrate": "半水合物",
+    "legacyIds": [],
+    "nameEn": "Bassanite hemihydrate",
+    "nameZh": "CaSO₄·0.5H₂O 半水石膏",
+    "phase": "半水合物 · C 1 2 1",
+    "prototype": "unknown",
+    "queryResults": 7,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ca+H+O4.5+S&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      173
+    ],
+    "status": "validated",
+    "structureId": "cod-2105042"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "CuSO₄·5H₂O 胆矾",
+      "Chalcanthite copper sulfate pentahydrate",
+      "CuSO4·5H2O"
+    ],
+    "assetPath": "structures/cod-1565849.json",
+    "assetSha256": "6418b9559107ce95dafa999632f27edb81392dfde699f28e6bd3bff486e90b12",
+    "attempts": [
+      {
+        "recordId": "1565849",
+        "result": "verified"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-chalcanthite-copper-sulfate-pentahydrate",
+    "crystalSystem": "triclinic",
+    "expectedGroups": [],
+    "formula": "CuSO4·5H2O",
+    "hydrate": "五水合物",
+    "legacyIds": [],
+    "nameEn": "Chalcanthite copper sulfate pentahydrate",
+    "nameZh": "CuSO₄·5H₂O 胆矾",
+    "phase": "五水合物 · P -1",
+    "prototype": "unknown",
+    "queryResults": 8,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Cu+H10+O9+S&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      174
+    ],
+    "status": "validated",
+    "structureId": "cod-1565849"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "FeSO₄·7H₂O 绿矾",
+      "Melanterite iron sulfate heptahydrate",
+      "FeSO4·7H2O"
+    ],
+    "assetPath": "structures/cod-2200090.json",
+    "assetSha256": "1b76927df953ef3493864464c50ee71e8f94945c1874f5abf28a9423be11b7f2",
+    "attempts": [
+      {
+        "recordId": "2200090",
+        "result": "verified"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-melanterite-iron-sulfate-heptahydrate",
+    "crystalSystem": "monoclinic",
+    "expectedGroups": [],
+    "formula": "FeSO4·7H2O",
+    "hydrate": "七水合物",
+    "legacyIds": [],
+    "nameEn": "Melanterite iron sulfate heptahydrate",
+    "nameZh": "FeSO₄·7H₂O 绿矾",
+    "phase": "七水合物 · P 1 21/c 1",
+    "prototype": "unknown",
+    "queryResults": 4,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Fe+H14+O11+S&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      175
+    ],
+    "status": "validated",
+    "structureId": "cod-2200090"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "MgSO₄·7H₂O",
+      "Epsomite magnesium sulfate heptahydrate",
+      "MgSO4·7H2O"
+    ],
+    "assetPath": "structures/cod-1100089.json",
+    "assetSha256": "1c0c743f66f7243daaa06f1032746e7389a42cf1e0310f4afbfd012fad517b0b",
+    "attempts": [
+      {
+        "recordId": "1100089",
+        "result": "verified"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-epsomite-magnesium-sulfate-heptahydrate",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "MgSO4·7H2O",
+    "hydrate": "七水合物",
+    "legacyIds": [],
+    "nameEn": "Epsomite magnesium sulfate heptahydrate",
+    "nameZh": "MgSO₄·7H₂O",
+    "phase": "七水合物 · P 21 21 21",
+    "prototype": "unknown",
+    "queryResults": 4,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=H14+Mg+O11+S&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      176
+    ],
+    "status": "validated",
+    "structureId": "cod-1100089"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "KAl(SO₄)₂·12H₂O 明矾",
+      "Potassium alum",
+      "KAl(SO4)2·12H2O"
+    ],
+    "assetPath": "structures/cod-2102035.json",
+    "assetSha256": "beff9352aaf3e3faf2ab64f4a2bd66b6e2c4276cc8e914022213c4542a0ac335",
+    "attempts": [
+      {
+        "recordId": "2102035",
+        "result": "verified"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-potassium-alum",
+    "crystalSystem": "cubic",
+    "expectedGroups": [],
+    "formula": "KAl(SO4)2·12H2O",
+    "hydrate": "十二水合物",
+    "legacyIds": [],
+    "nameEn": "Potassium alum",
+    "nameZh": "KAl(SO₄)₂·12H₂O 明矾",
+    "phase": "十二水合物 · P a -3",
+    "prototype": "unknown",
+    "queryResults": 5,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Al+H24+K+O20+S2&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      177
+    ],
+    "status": "limited",
+    "structureId": "cod-2102035"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Na₂CO₃·10H₂O",
+      "Natron sodium carbonate decahydrate",
+      "Na2CO3·10H2O"
+    ],
+    "assetPath": "structures/cod-1532817.json",
+    "assetSha256": "f0fcf9d6cb3e70906a5ccefadb9bac82b1626fe31aa951befcda4f1f569f80d9",
+    "attempts": [
+      {
+        "recordId": "1532817",
+        "result": "verified"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-natron-sodium-carbonate-decahydrate",
+    "crystalSystem": "monoclinic",
+    "expectedGroups": [],
+    "formula": "Na2CO3·10H2O",
+    "hydrate": "十水合物",
+    "legacyIds": [],
+    "nameEn": "Natron sodium carbonate decahydrate",
+    "nameZh": "Na₂CO₃·10H₂O",
+    "phase": "十水合物 · C 1 c 1",
+    "prototype": "unknown",
+    "queryResults": 2,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=C+H20+Na2+O13&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      178
+    ],
+    "status": "validated",
+    "structureId": "cod-1532817"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Na₂S₂O₃·5H₂O",
+      "Sodium thiosulfate pentahydrate",
+      "Na2S2O3·5H2O"
+    ],
+    "assetPath": "structures/cod-2200375.json",
+    "assetSha256": "e34a4c6249e02737211d0256facce4f168e61be5e41a62c71414026302a82379",
+    "attempts": [
+      {
+        "recordId": "2200375",
+        "result": "verified"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-sodium-thiosulfate-pentahydrate",
+    "crystalSystem": "monoclinic",
+    "expectedGroups": [],
+    "formula": "Na2S2O3·5H2O",
+    "hydrate": "五水合物",
+    "legacyIds": [],
+    "nameEn": "Sodium thiosulfate pentahydrate",
+    "nameZh": "Na₂S₂O₃·5H₂O",
+    "phase": "五水合物 · P 1 21/c 1",
+    "prototype": "unknown",
+    "queryResults": 5,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=H10+Na2+O8+S2&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      179
+    ],
+    "status": "validated",
+    "structureId": "cod-2200375"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "KMnO₄",
+      "Potassium permanganate",
+      "KMnO4"
+    ],
+    "assetPath": "structures/cod-1521179.json",
+    "assetSha256": "04f11027db359bb7936223ee6f7ad7e62e379f096995a75a8c977dbd77d350d7",
+    "attempts": [
+      {
+        "recordId": "1521179",
+        "result": "verified"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-potassium-permanganate",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "KMnO4",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Potassium permanganate",
+    "nameZh": "KMnO₄",
+    "phase": "代表晶型 · P n m a",
+    "prototype": "unknown",
+    "queryResults": 3,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=K+Mn+O4&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      180
+    ],
+    "status": "validated",
+    "structureId": "cod-1521179"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "K₂Cr₂O₇",
+      "Potassium dichromate",
+      "K2Cr2O7"
+    ],
+    "assetPath": "structures/cod-2102643.json",
+    "assetSha256": "20d2bbabcbcab72a57191109b91fe77eef1699b82d8c3941a6c2d10b722cb63f",
+    "attempts": [
+      {
+        "recordId": "2102643",
+        "result": "verified"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-potassium-dichromate",
+    "crystalSystem": "triclinic",
+    "expectedGroups": [],
+    "formula": "K2Cr2O7",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Potassium dichromate",
+    "nameZh": "K₂Cr₂O₇",
+    "phase": "代表晶型 · P -1",
+    "prototype": "unknown",
+    "queryResults": 5,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Cr2+K2+O7&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      181
+    ],
+    "status": "validated",
+    "structureId": "cod-2102643"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "K₂CrO₄",
+      "Potassium chromate",
+      "K2CrO4"
+    ],
+    "assetPath": "structures/cod-1011186.json",
+    "assetSha256": "897e4b7c2eea33311dfa26d57dc9b86878d1eef33692e63ca5a1cef62d139cbd",
+    "attempts": [
+      {
+        "recordId": "1011186",
+        "result": "verified"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-potassium-chromate",
+    "crystalSystem": "orthorhombic",
+    "expectedGroups": [],
+    "formula": "K2CrO4",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Potassium chromate",
+    "nameZh": "K₂CrO₄",
+    "phase": "代表晶型 · P m c n",
+    "prototype": "unknown",
+    "queryResults": 3,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Cr+K2+O4&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      182
+    ],
+    "status": "validated",
+    "structureId": "cod-1011186"
+  },
+  {
+    "action": "pending",
+    "aliases": [
+      "NH₄Fe(SO₄)₂·12H₂O",
+      "Ammonium iron alum",
+      "NH4Fe(SO4)2·12H2O"
+    ],
+    "assetPath": null,
+    "attempts": [
+      {
+        "recordId": "1010532",
+        "result": "未知元素"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-ammonium-iron-alum",
+    "crystalSystem": "unknown",
+    "expectedGroups": [],
+    "formula": "NH4Fe(SO4)2·12H2O",
+    "hydrate": "十二水合物",
+    "legacyIds": [],
+    "nameEn": "Ammonium iron alum",
+    "nameZh": "NH₄Fe(SO₄)₂·12H₂O",
+    "phase": "十二水合物",
+    "prototype": "unknown",
+    "queryResults": 1,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Fe+H28+N+O20+S2&format=json",
+    "reason": "官方检索后尚无通过组成、晶型及晶胞核验的代表记录；详见尝试记录。",
+    "sourceNumbers": [
+      183
+    ],
+    "status": "pending",
+    "structureId": null
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "(NH₄)₂Fe(SO₄)₂·6H₂O",
+      "Mohr salt ammonium iron sulfate",
+      "(NH4)2Fe(SO4)2·6H2O"
+    ],
+    "assetPath": "structures/cod-2310448.json",
+    "assetSha256": "ab15ec2aa5ba1d976c0ce774c3ddbe7ea69b63afba117fdf40a2afdfd888c5c0",
+    "attempts": [
+      {
+        "recordId": "2310448",
+        "result": "verified"
+      }
+    ],
+    "category": "无机盐与水合物",
+    "conceptId": "crystal-mohr-salt-ammonium-iron-sulfate",
+    "crystalSystem": "monoclinic",
+    "expectedGroups": [],
+    "formula": "(NH4)2Fe(SO4)2·6H2O",
+    "hydrate": "六水合物",
+    "legacyIds": [],
+    "nameEn": "Mohr salt ammonium iron sulfate",
+    "nameZh": "(NH₄)₂Fe(SO₄)₂·6H₂O",
+    "phase": "六水合物 · P 1 21/a 1",
+    "prototype": "unknown",
+    "queryResults": 2,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Fe+H20+N2+O14+S2&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      184
+    ],
+    "status": "validated",
+    "structureId": "cod-2310448"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Po 简单立方（SC）",
+      "Polonium alpha",
+      "Po"
+    ],
+    "assetPath": "structures/cod-1509138.json",
+    "assetSha256": "13f7b2cd702b23c2ae61eb34f209b03c5ed0c330c912bdb3d77c7d2694ee60ed",
+    "attempts": [
+      {
+        "recordId": "1509138",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-polonium-alpha",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      221
+    ],
+    "formula": "Po",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Polonium alpha",
+    "nameZh": "Po 简单立方（SC）",
+    "phase": "SC · P m -3 m",
+    "prototype": "SC",
+    "queryResults": 3,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Po&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      185
+    ],
+    "status": "validated",
+    "structureId": "cod-1509138"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "α-Fe 体心立方（BCC）",
+      "Iron alpha ferrite",
+      "Fe"
+    ],
+    "assetPath": "structures/cod-9006587.json",
+    "assetSha256": "9fec5c296989461d826914ad8ec12d0997a854f622590fea09d9a6271e26aa36",
+    "attempts": [
+      {
+        "recordId": "9006587",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-iron-alpha-ferrite",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      229
+    ],
+    "formula": "Fe",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Iron alpha ferrite",
+    "nameZh": "α-Fe 体心立方（BCC）",
+    "phase": "BCC · I m -3 m",
+    "prototype": "BCC",
+    "queryResults": 128,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Fe&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      186
+    ],
+    "status": "validated",
+    "structureId": "cod-9006587"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Cr 体心立方",
+      "Chromium",
+      "Cr"
+    ],
+    "assetPath": "structures/cod-5000220.json",
+    "assetSha256": "7c29d4e9fa18e3d0db958e5d0de20ebfc3cfb5091f695d05c45395449d58450c",
+    "attempts": [
+      {
+        "recordId": "5000220",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-chromium",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      229
+    ],
+    "formula": "Cr",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Chromium",
+    "nameZh": "Cr 体心立方",
+    "phase": "BCC · I m -3 m",
+    "prototype": "BCC",
+    "queryResults": 8,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Cr&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      187
+    ],
+    "status": "validated",
+    "structureId": "cod-5000220"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "W 体心立方",
+      "Tungsten",
+      "W"
+    ],
+    "assetPath": "structures/cod-9006486.json",
+    "assetSha256": "09b07fc3b7a63e82c3c0a67e4cd0745a1300dc84729d592ca4c90e3319cf916d",
+    "attempts": [
+      {
+        "recordId": "9006486",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-tungsten",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      229
+    ],
+    "formula": "W",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Tungsten",
+    "nameZh": "W 体心立方",
+    "phase": "BCC · I m -3 m",
+    "prototype": "BCC",
+    "queryResults": 44,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=W&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      188
+    ],
+    "status": "validated",
+    "structureId": "cod-9006486"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Mo 体心立方",
+      "Molybdenum",
+      "Mo"
+    ],
+    "assetPath": "structures/cod-9012432.json",
+    "assetSha256": "5259a441c93942948ed0dfbec8d9a32b0816d03fde17c013f1fd8b0189546ae5",
+    "attempts": [
+      {
+        "recordId": "9012432",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-molybdenum",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      229
+    ],
+    "formula": "Mo",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Molybdenum",
+    "nameZh": "Mo 体心立方",
+    "phase": "BCC · I m -3 m",
+    "prototype": "BCC",
+    "queryResults": 8,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Mo&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      189
+    ],
+    "status": "validated",
+    "structureId": "cod-9012432"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Na 体心立方",
+      "Sodium",
+      "Na"
+    ],
+    "assetPath": "structures/cod-9008545.json",
+    "assetSha256": "e02dd2196825d7af57d37d4165c0edf5159079b6f33e44bd3160296c836c58ed",
+    "attempts": [
+      {
+        "recordId": "9008545",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-sodium",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      229
+    ],
+    "formula": "Na",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Sodium",
+    "nameZh": "Na 体心立方",
+    "phase": "BCC · I m -3 m",
+    "prototype": "BCC",
+    "queryResults": 5,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Na&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      190
+    ],
+    "status": "validated",
+    "structureId": "cod-9008545"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "K 体心立方",
+      "Potassium",
+      "K"
+    ],
+    "assetPath": "structures/cod-9011007.json",
+    "assetSha256": "7cf29a78fc7936a60a875906cc0a5b4ec2b41f821830323687fe2335338796ae",
+    "attempts": [
+      {
+        "recordId": "9011007",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-potassium",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      229
+    ],
+    "formula": "K",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Potassium",
+    "nameZh": "K 体心立方",
+    "phase": "BCC · I m -3 m",
+    "prototype": "BCC",
+    "queryResults": 25,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=K&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      191
+    ],
+    "status": "validated",
+    "structureId": "cod-9011007"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Li 体心立方",
+      "Lithium",
+      "Li"
+    ],
+    "assetPath": "structures/cod-9012447.json",
+    "assetSha256": "2013f2712c9bbd7231211727eaa0070c6444557a565dfc21e765373fab5fcca7",
+    "attempts": [
+      {
+        "recordId": "9012447",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-lithium",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      229
+    ],
+    "formula": "Li",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Lithium",
+    "nameZh": "Li 体心立方",
+    "phase": "BCC · I m -3 m",
+    "prototype": "BCC",
+    "queryResults": 21,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Li&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      192
+    ],
+    "status": "validated",
+    "structureId": "cod-9012447"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Nb 体心立方",
+      "Niobium",
+      "Nb"
+    ],
+    "assetPath": "structures/cod-1539041.json",
+    "assetSha256": "6844a25de319541abc29a0c0f0e7b7e1cbe1a67b2be1c00c056e0e0e5f459685",
+    "attempts": [
+      {
+        "recordId": "1539041",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-niobium",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      229
+    ],
+    "formula": "Nb",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Niobium",
+    "nameZh": "Nb 体心立方",
+    "phase": "BCC · I m -3 m",
+    "prototype": "BCC",
+    "queryResults": 7,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Nb&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      193
+    ],
+    "status": "validated",
+    "structureId": "cod-1539041"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Ta 体心立方",
+      "Tantalum",
+      "Ta"
+    ],
+    "assetPath": "structures/cod-1541266.json",
+    "assetSha256": "05dc7fa5b55379e7af0918b5f35c262f137688285272d6d6322fc664a4a91d87",
+    "attempts": [
+      {
+        "recordId": "1541266",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-tantalum",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      229
+    ],
+    "formula": "Ta",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Tantalum",
+    "nameZh": "Ta 体心立方",
+    "phase": "BCC · I m -3 m",
+    "prototype": "BCC",
+    "queryResults": 10,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ta&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      194
+    ],
+    "status": "validated",
+    "structureId": "cod-1541266"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Cu 面心立方（FCC）",
+      "Copper",
+      "Cu"
+    ],
+    "assetPath": "structures/cod-9013014.json",
+    "assetSha256": "cbe346feca56d74b8f735e6c99094f2808a841beccf8db574ffdd54ee5d4a70d",
+    "attempts": [
+      {
+        "recordId": "9013014",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-copper",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "Cu",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Copper",
+    "nameZh": "Cu 面心立方（FCC）",
+    "phase": "FCC · F m -3 m",
+    "prototype": "FCC",
+    "queryResults": 22,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Cu&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      195
+    ],
+    "status": "validated",
+    "structureId": "cod-9013014"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Ag 面心立方",
+      "Silver",
+      "Ag"
+    ],
+    "assetPath": "structures/cod-9012431.json",
+    "assetSha256": "6d7e8b0173cc76ada1b1ded68baf9ee580d0f68aa74469de70b824485f3f81cf",
+    "attempts": [
+      {
+        "recordId": "9012431",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-silver",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "Ag",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Silver",
+    "nameZh": "Ag 面心立方",
+    "phase": "FCC · F m -3 m",
+    "prototype": "FCC",
+    "queryResults": 18,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ag&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      196
+    ],
+    "status": "validated",
+    "structureId": "cod-9012431"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Au 面心立方",
+      "Gold",
+      "Au"
+    ],
+    "assetPath": "structures/cod-9012430.json",
+    "assetSha256": "a5d8740352e8c307f6d653ba952cf27c84a3f281fae8aaacedef45d0d829f2e6",
+    "attempts": [
+      {
+        "recordId": "9012430",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-gold",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "Au",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Gold",
+    "nameZh": "Au 面心立方",
+    "phase": "FCC · F m -3 m",
+    "prototype": "FCC",
+    "queryResults": 17,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Au&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      197
+    ],
+    "status": "validated",
+    "structureId": "cod-9012430"
+  },
+  {
+    "action": "correct",
+    "aliases": [
+      "Al 面心立方",
+      "Aluminium",
+      "Al"
+    ],
+    "assetPath": "structures/cod-1502689.json",
+    "assetSha256": "a5b14a0ccfcda5c0b378bbd9a4d9bec070c69c8f88903ab94c7638897ae010f7",
+    "attempts": [
+      {
+        "recordId": "cod-1502689",
+        "result": "verified existing"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-aluminium",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "Al",
+    "hydrate": "anhydrous",
+    "legacyIds": [
+      "cod-1502689"
+    ],
+    "nameEn": "Aluminium",
+    "nameZh": "Al 面心立方",
+    "phase": "FCC · F m -3 m",
+    "prototype": "FCC",
+    "reason": "复用已有 CIF，修正命中记录的化学式/晶型/名称及晶胞视图",
+    "sourceNumbers": [
+      198
+    ],
+    "status": "validated",
+    "structureId": "cod-1502689"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Ni 面心立方",
+      "Nickel",
+      "Ni"
+    ],
+    "assetPath": "structures/cod-2102245.json",
+    "assetSha256": "32c0935a7915e2c728ccc98a0cc7a29314e1f280e8750119b15fc0c76008e890",
+    "attempts": [
+      {
+        "recordId": "2102245",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-nickel",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "Ni",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Nickel",
+    "nameZh": "Ni 面心立方",
+    "phase": "FCC · F m -3 m",
+    "prototype": "FCC",
+    "queryResults": 100,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ni&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      199
+    ],
+    "status": "validated",
+    "structureId": "cod-2102245"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Pb 面心立方",
+      "Lead",
+      "Pb"
+    ],
+    "assetPath": "structures/cod-9012004.json",
+    "assetSha256": "a06a593f7f62e958219336773d52d6028eebf90a0847e18e9a785ca1b6303807",
+    "attempts": [
+      {
+        "recordId": "9012004",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-lead",
+    "crystalSystem": "cubic",
+    "expectedGroups": [
+      225
+    ],
+    "formula": "Pb",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Lead",
+    "nameZh": "Pb 面心立方",
+    "phase": "FCC · F m -3 m",
+    "prototype": "FCC",
+    "queryResults": 8,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Pb&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      200
+    ],
+    "status": "validated",
+    "structureId": "cod-9012004"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Mg 六方最密堆积（HCP）",
+      "Magnesium",
+      "Mg"
+    ],
+    "assetPath": "structures/cod-9012001.json",
+    "assetSha256": "a12f020154741c1ac96b27d289abbac2cf03975e9beb410772eacb5354cb6e97",
+    "attempts": [
+      {
+        "recordId": "9012001",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-magnesium",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [
+      194
+    ],
+    "formula": "Mg",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Magnesium",
+    "nameZh": "Mg 六方最密堆积（HCP）",
+    "phase": "HCP · P 63/m m c",
+    "prototype": "HCP",
+    "queryResults": 15,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Mg&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      201
+    ],
+    "status": "validated",
+    "structureId": "cod-9012001"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Zn 六方最密堆积",
+      "Zinc",
+      "Zn"
+    ],
+    "assetPath": "structures/cod-9012435.json",
+    "assetSha256": "97e9892fa79cd44835f906c31509dd235bd59ddb0bb6f5e9d969809baac5aee9",
+    "attempts": [
+      {
+        "recordId": "9012435",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-zinc",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [
+      194
+    ],
+    "formula": "Zn",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Zinc",
+    "nameZh": "Zn 六方最密堆积",
+    "phase": "HCP · P 63/m m c",
+    "prototype": "HCP",
+    "queryResults": 3,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Zn&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      202
+    ],
+    "status": "validated",
+    "structureId": "cod-9012435"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "α-Ti 六方最密堆积",
+      "Titanium alpha",
+      "Ti"
+    ],
+    "assetPath": "structures/cod-1532765.json",
+    "assetSha256": "eb3f1e794173eb96ac43d5daf05ac60cbb0244f0da11ba87f4857e6bdd4f0e2f",
+    "attempts": [
+      {
+        "recordId": "1532765",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-titanium-alpha",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [
+      194
+    ],
+    "formula": "Ti",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Titanium alpha",
+    "nameZh": "α-Ti 六方最密堆积",
+    "phase": "HCP · P 63/m m c",
+    "prototype": "HCP",
+    "queryResults": 9,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Ti&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      203
+    ],
+    "status": "validated",
+    "structureId": "cod-1532765"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Co 六方最密堆积",
+      "Cobalt",
+      "Co"
+    ],
+    "assetPath": "structures/cod-9012950.json",
+    "assetSha256": "454b5fcfe63f3313e3850ccd3ff719e9a0defadab8c23f4bb7e4d98fd735b9c0",
+    "attempts": [
+      {
+        "recordId": "9012950",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-cobalt",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [
+      194
+    ],
+    "formula": "Co",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Cobalt",
+    "nameZh": "Co 六方最密堆积",
+    "phase": "HCP · P 63/m m c",
+    "prototype": "HCP",
+    "queryResults": 45,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Co&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      204
+    ],
+    "status": "validated",
+    "structureId": "cod-9012950"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Cd 六方最密堆积",
+      "Cadmium",
+      "Cd"
+    ],
+    "assetPath": "structures/cod-9012436.json",
+    "assetSha256": "eb788ae33c0e2a0441eedef569e790b2c0306f4f3425a0db55edf3ab33daccc7",
+    "attempts": [
+      {
+        "recordId": "9012436",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-cadmium",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [
+      194
+    ],
+    "formula": "Cd",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Cadmium",
+    "nameZh": "Cd 六方最密堆积",
+    "phase": "HCP · P 63/m m c",
+    "prototype": "HCP",
+    "queryResults": 2,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Cd&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      205
+    ],
+    "status": "validated",
+    "structureId": "cod-9012436"
+  },
+  {
+    "action": "add",
+    "aliases": [
+      "Zr 六方最密堆积",
+      "Zirconium",
+      "Zr"
+    ],
+    "assetPath": "structures/cod-9008523.json",
+    "assetSha256": "ab2b7798450050939fc7c64d7d8cf258af183123b3fc0cdad903e61527a21282",
+    "attempts": [
+      {
+        "recordId": "9008523",
+        "result": "verified"
+      }
+    ],
+    "category": "金属晶体",
+    "conceptId": "crystal-zirconium",
+    "crystalSystem": "hexagonal",
+    "expectedGroups": [
+      194
+    ],
+    "formula": "Zr",
+    "hydrate": "anhydrous",
+    "legacyIds": [],
+    "nameEn": "Zirconium",
+    "nameZh": "Zr 六方最密堆积",
+    "phase": "HCP · P 63/m m c",
+    "prototype": "HCP",
+    "queryResults": 4,
+    "queryUrl": "https://www.crystallography.net/cod/result?formula=Zr&format=json",
+    "reason": "按组成、指定晶型、展开计数与来源条件核验",
+    "sourceNumbers": [
+      206
+    ],
+    "status": "validated",
+    "structureId": "cod-9008523"
+  }
+]

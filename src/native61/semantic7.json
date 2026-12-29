@@ -1,0 +1,3676 @@
+{
+  "experiment:electrolytes": {
+    "title": "电解质",
+    "origin": "src/reactions/expansion/electrolytes/ElectrolyteWorkbench.tsx",
+    "concepts": [
+      "电解质"
+    ],
+    "conditions": [
+      "保持同温与同倍数继续稀释，核对两杯 pH 向中性水靠近。强弱表示电离和酸性平衡，浓稀表示给定体积中酸的投料。"
+    ],
+    "phenomena": [
+      "将时间轴拖到 0%、50%、100%，并记录 α、[CH₃COO⁻] 与 pH。酸族总投料固定，增大的体积可使浓度下降。",
+      "微粒按酸族比例归一化，省略溶剂和水自电离产生的离子；图示不代表导电率或真实分子运动。"
+    ],
+    "objectives": [
+      "在 0% 进度观察等分析浓度的两杯。先预测哪杯 pH 更低、哪杯酸族以未电离分子为主。",
+      "暂停后用物种表核对 H₃O⁺、Cl⁻ 与 CH₃COO⁻。说明盐酸栏 100% 来自理想完全电离设定。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "保持同温与同倍数继续稀释，核对两杯 pH 向中性水靠近。强弱表示电离和酸性平衡，浓稀表示给定体积中酸的投料。",
+        "src/reactions/expansion/electrolytes/electrolyteModel.ts#L42"
+      ],
+      [
+        "将时间轴拖到 0%、50%、100%，并记录 α、[CH₃COO⁻] 与 pH。酸族总投料固定，增大的体积可使浓度下降。",
+        "src/reactions/expansion/electrolytes/electrolyteModel.ts#L46"
+      ],
+      [
+        "微粒按酸族比例归一化，省略溶剂和水自电离产生的离子；图示不代表导电率或真实分子运动。",
+        "src/reactions/expansion/electrolytes/electrolyteDrawing.ts#L180"
+      ],
+      [
+        "在 0% 进度观察等分析浓度的两杯。先预测哪杯 pH 更低、哪杯酸族以未电离分子为主。",
+        "src/reactions/expansion/electrolytes/electrolyteModel.ts#L40"
+      ],
+      [
+        "暂停后用物种表核对 H₃O⁺、Cl⁻ 与 CH₃COO⁻。说明盐酸栏 100% 来自理想完全电离设定。",
+        "src/reactions/expansion/electrolytes/electrolyteModel.ts#L41"
+      ],
+      [
+        "水的自电离计入数值。电离比例 α 用酸族组成计算，浓度表中的 H₃O⁺ 包含水平衡贡献。",
+        "src/reactions/expansion/electrolytes/ElectrolyteWorkbench.tsx#L151"
+      ],
+      [
+        "稀释过程中乙酸根所占的比例升高，其绝对浓度降低。pH 向中性靠近，极稀区水的自电离不可省略。",
+        "src/reactions/expansion/electrolytes/ElectrolyteWorkbench.tsx#L162"
+      ],
+      [
+        "归一化酸族粒子动画及平衡曲线，准确浓度见下方物种表",
+        "src/reactions/expansion/electrolytes/ElectrolyteWorkbench.tsx#L133"
+      ],
+      [
+        "Relative Strength of Acids: HCl 与乙酸的电离式，乙酸 Kₐ = 1.8 × 10⁻⁵；Percent Ionization",
+        "src/reactions/expansion/electrolytes/electrolyteModel.ts#L12"
+      ],
+      [
+        "Table H1：acetic，25 °C 的 Kₐ = 1.8 × 10⁻⁵",
+        "src/reactions/expansion/electrolytes/electrolyteModel.ts#L22"
+      ]
+    ]
+  },
+  "experiment:carbonate": {
+    "title": "碳酸盐逐步酸化",
+    "origin": "src/reactions/expansion/chemistry/CarbonateWorkbench.tsx",
+    "concepts": [
+      "碳酸盐逐步酸化"
+    ],
+    "conditions": [
+      "假定单一均匀水相，碳酸钠与强酸按分析量完全解离，采用浓度近似活度。扫描顺序表示加酸当量的变化。温度固定，开放边界给定外界分压，气相可接收或补给 CO₂。起始分析量指与气相接触前的投料，零当量时也可能发生净吸收。模型未求气液传质、真实气泡和达到平衡所需时间。"
+    ],
+    "phenomena": [
+      "净计量两步为 CO₃²⁻ + H₃O⁺ ⇌ HCO₃⁻ + H₂O 与 HCO₃⁻ + H₃O⁺ ⇌ CO₂(aq) + 2 H₂O。CO₂* 合计溶解 CO₂ 和水合的 H₂CO₃。",
+      "假定单一均匀水相，碳酸钠与强酸按分析量完全解离，采用浓度近似活度。扫描顺序表示加酸当量的变化。温度固定，开放边界给定外界分压，气相可接收或补给 CO₂。起始分析量指与气相接触前的投料，零当量时也可能发生净吸收。模型未求气液传质、真实气泡和达到平衡所需时间。",
+      "与给定 CO₂ 分压气相达到平衡。将 25 °C 分子 CO₂ 的亨利溶解度近似用于水合总量 CO₂*，忽略两者的小差。净交换量由起始碳与当前水相的差给出。体积固定。"
+    ],
+    "objectives": [
+      "逐步增加强酸分析当量，比较 pH、无机碳形态和气相边界。",
+      "与给定 CO₂ 分压气相达到平衡。将 25 °C 分子 CO₂ 的亨利溶解度近似用于水合总量 CO₂*，忽略两者的小差。净交换量由起始碳与当前水相的差给出。体积固定。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "假定单一均匀水相，碳酸钠与强酸按分析量完全解离，采用浓度近似活度。扫描顺序表示加酸当量的变化。温度固定，开放边界给定外界分压，气相可接收或补给 CO₂。起始分析量指与气相接触前的投料，零当量时也可能发生净吸收。模型未求气液传质、真实气泡和达到平衡所需时间。",
+        "src/reactions/expansion/chemistry/CarbonateWorkbench.tsx#L166"
+      ],
+      [
+        "净计量两步为 CO₃²⁻ + H₃O⁺ ⇌ HCO₃⁻ + H₂O 与 HCO₃⁻ + H₃O⁺ ⇌ CO₂(aq) + 2 H₂O。CO₂* 合计溶解 CO₂ 和水合的 H₂CO₃。",
+        "src/reactions/expansion/chemistry/CarbonateWorkbench.tsx#L165"
+      ],
+      [
+        "与给定 CO₂ 分压气相达到平衡。将 25 °C 分子 CO₂ 的亨利溶解度近似用于水合总量 CO₂*，忽略两者的小差。净交换量由起始碳与当前水相的差给出。体积固定。",
+        "src/reactions/expansion/chemistry/carbonateCurves.ts#L15"
+      ],
+      [
+        "逐步增加强酸分析当量，比较 pH、无机碳形态和气相边界。",
+        "src/reactions/expansion/chemistry/CarbonateWorkbench.tsx#L80"
+      ],
+      [
+        "Henry’s Law data，298.15 K 下取 0.034 mol/(kg·bar)，按水密度约 1 kg/L 换算",
+        "src/reactions/expansion/chemistry/carbonate.ts#L24"
+      ],
+      [
+        "气相边界和给定分析量超出求根范围。",
+        "src/reactions/expansion/chemistry/carbonate.ts#L75"
+      ],
+      [
+        "封闭水相模型，全量无机碳留在水中，忽略气相空间。体积固定，输入为每摩尔起始碳酸盐的强酸分析当量。",
+        "src/reactions/expansion/chemistry/carbonateCurves.ts#L14"
+      ],
+      [
+        "二元碳酸族 Kₐ₁ = 4.3e-7，Kₐ₂ = 4.7e-11。OpenStax Chemistry 2e §14.2、§14.5。",
+        "src/reactions/expansion/chemistry/carbonateCurves.ts#L29"
+      ],
+      [
+        "亨利常数源自 NIST Chemistry WebBook，Carbon dioxide。",
+        "src/reactions/expansion/chemistry/carbonateCurves.ts#L30"
+      ],
+      [
+        "净逸出碳，负值为吸收",
+        "src/reactions/expansion/chemistry/carbonateCurves.ts#L40"
+      ]
+    ]
+  },
+  "experiment:limewater": {
+    "title": "CO₂ 与石灰水",
+    "origin": "src/reactions/expansion/limewater/LimewaterWorkbench.tsx",
+    "concepts": [
+      "CO₂ 与石灰水"
+    ],
+    "conditions": [
+      "印刷页 F19 表 6、298.15 K 与 1 atm 标准条件。CO₂(aq)、HCO₃⁻ 解离与方解石溶解三行"
+    ],
+    "phenomena": [
+      "跟踪总投碳、碳酸钙和水相钙，比较析出与再溶解。",
+      "印刷页 F19 表 6、298.15 K 与 1 atm 标准条件。CO₂(aq)、HCO₃⁻ 解离与方解石溶解三行"
+    ],
+    "objectives": [
+      "跟踪总投碳、碳酸钙和水相钙，比较析出与再溶解。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "印刷页 F19 表 6、298.15 K 与 1 atm 标准条件。CO₂(aq)、HCO₃⁻ 解离与方解石溶解三行",
+        "src/reactions/expansion/limewater/limewaterModel.ts#L4"
+      ],
+      [
+        "跟踪总投碳、碳酸钙和水相钙，比较析出与再溶解。",
+        "src/reactions/expansion/limewater/LimewaterWorkbench.tsx#L70"
+      ],
+      [
+        "25 °C 理想固定体积、单一方解石相。中性 CO₂ 作为总无机碳投料，随后碳守在水相与固相。用 c/c° 近似活度，c° 为 1 mol/L。",
+        "src/reactions/expansion/limewater/limewaterCurves.ts#L18"
+      ]
+    ]
+  },
+  "experiment:carbonateOpenSystem": {
+    "title": "方解石与开放二氧化碳气库",
+    "origin": "src/reactions/expansion/carbonate-open-system/CarbonateOpenSystemWorkbench.tsx",
+    "concepts": [
+      "方解石与开放二氧化碳气库"
+    ],
+    "conditions": [],
+    "phenomena": [],
+    "objectives": [
+      "从同一份初始库存出发，比较固定分压与有限碳投料的平衡结果。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "从同一份初始库存出发，比较固定分压与有限碳投料的平衡结果。",
+        "src/reactions/expansion/carbonate-open-system/CarbonateOpenSystemWorkbench.tsx#L131"
+      ],
+      [
+        "开放气库净输入等于平衡水固总碳减去预装总碳。正值为吸收，负值为释放。",
+        "src/reactions/expansion/carbonate-open-system/CarbonateOpenSystemWorkbench.tsx#L201"
+      ],
+      [
+        "当前版本无法恢复此方解石开放气库课件。",
+        "src/reactions/expansion/carbonate-open-system/CarbonateOpenSystemWorkbench.tsx#L34"
+      ],
+      [
+        "所示点没有可分辨的净碳交换。",
+        "src/reactions/expansion/carbonate-open-system/CarbonateOpenSystemWorkbench.tsx#L126"
+      ],
+      [
+        "开放分支从气库净吸收 CO₂。",
+        "src/reactions/expansion/carbonate-open-system/CarbonateOpenSystemWorkbench.tsx#L127"
+      ],
+      [
+        "开放分支向气库净释放 CO₂。",
+        "src/reactions/expansion/carbonate-open-system/CarbonateOpenSystemWorkbench.tsx#L127"
+      ],
+      [
+        "phreeqc.dat。SOLUTION_SPECIES 的碳酸根逐级质子化，以及 PHASES 的 Calcite 和 CO₂(g) 条目",
+        "src/reactions/expansion/carbonate-open-system/carbonateOpenSystemModel.ts#L8"
+      ],
+      [
+        "25 °C、固定液体体积、单一方解石相，按稀溶液近似把活度换算为浓度，气体逸度近似取分压。封闭分支无头空间，预装无机碳限在水相和固相。开放分支连接恒分压气库，只交换中性 CO₂。忽略离子对、其他固相、盐度影响及气液传质速率。图中每点是独立平衡态。",
+        "src/reactions/expansion/carbonate-open-system/carbonateOpenSystemModel.ts#L14"
+      ],
+      [
+        "开放碳酸盐体系超出适用的求根范围。",
+        "src/reactions/expansion/carbonate-open-system/carbonateOpenSystemModel.ts#L55"
+      ],
+      [
+        "二氧化碳分压超出当前模型范围。",
+        "src/reactions/expansion/carbonate-open-system/carbonateOpenSystemModel.ts#L81"
+      ]
+    ]
+  },
+  "experiment:hydrolysis": {
+    "title": "盐水解",
+    "origin": "src/reactions/expansion/hydrolysis/HydrolysisWorkbench.tsx",
+    "concepts": [
+      "盐水解"
+    ],
+    "conditions": [
+      "25 °C · 在同一分析浓度下对照氯化钠、乙酸钠和氯化铵的理想水溶液。",
+      "把三杯同时稀释至 10⁻⁸ mol/L。对比乙酸钠与氯化铵的水解比例、产物绝对浓度和 pH。",
+      "盐水越稀，乙酸钠和氯化铵的 pH 越接近 7。水解比例可上升，同时水解产物浓度下降。极稀时水的自电离参与 pH 决定。"
+    ],
+    "phenomena": [
+      "盐水越稀，乙酸钠和氯化铵的 pH 越接近 7。水解比例可上升，同时水解产物浓度下降。极稀时水的自电离参与 pH 决定。",
+      "25 °C、完全溶解的稀水溶液。使用 c/c° 近似活度，c° = 1 mol/L。模型考虑水自电离，忽略外界 CO₂、挥发、活度系数与其他物质。每个采样点单独达到平衡，播放速度不是水解速率。",
+      "溶解的两个离子在模型中均视为旁观离子，无可计入的离子水解净式。"
+    ],
+    "objectives": [
+      "25 °C · 在同一分析浓度下对照氯化钠、乙酸钠和氯化铵的理想水溶液。",
+      "依据钠离子和氯离子的去向解释 NaCl 的读数。用残差查看酸族物料和电荷守恒。",
+      "请对照起点和终点，分别比较两杯的 |pH − 7|。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "25 °C · 在同一分析浓度下对照氯化钠、乙酸钠和氯化铵的理想水溶液。",
+        "src/reactions/expansion/hydrolysis/HydrolysisWorkbench.tsx#L88"
+      ],
+      [
+        "把三杯同时稀释至 10⁻⁸ mol/L。对比乙酸钠与氯化铵的水解比例、产物绝对浓度和 pH。",
+        "src/reactions/expansion/hydrolysis/HydrolysisWorkbench.tsx#L123"
+      ],
+      [
+        "盐水越稀，乙酸钠和氯化铵的 pH 越接近 7。水解比例可上升，同时水解产物浓度下降。极稀时水的自电离参与 pH 决定。",
+        "src/reactions/expansion/hydrolysis/HydrolysisWorkbench.tsx#L136"
+      ],
+      [
+        "25 °C、完全溶解的稀水溶液。使用 c/c° 近似活度，c° = 1 mol/L。模型考虑水自电离，忽略外界 CO₂、挥发、活度系数与其他物质。每个采样点单独达到平衡，播放速度不是水解速率。",
+        "src/reactions/expansion/hydrolysis/hydrolysisModel.ts#L8"
+      ],
+      [
+        "溶解的两个离子在模型中均视为旁观离子，无可计入的离子水解净式。",
+        "src/reactions/expansion/hydrolysis/hydrolysisModel.ts#L24"
+      ],
+      [
+        "依据钠离子和氯离子的去向解释 NaCl 的读数。用残差查看酸族物料和电荷守恒。",
+        "src/reactions/expansion/hydrolysis/HydrolysisWorkbench.tsx#L124"
+      ],
+      [
+        "请对照起点和终点，分别比较两杯的 |pH − 7|。",
+        "src/reactions/expansion/hydrolysis/HydrolysisWorkbench.tsx#L136"
+      ],
+      [
+        "先用盐的组成预测酸碱性，再在 10⁻² mol/L 检查三个杯子的读数和净式。",
+        "src/reactions/expansion/hydrolysis/HydrolysisWorkbench.tsx#L122"
+      ],
+      [
+        "分析浓度是投入盐的物质的量除以溶液体积。水解比例是转成中性产物的酸族或碱族份额。",
+        "src/reactions/expansion/hydrolysis/HydrolysisWorkbench.tsx#L137"
+      ],
+      [
+        "三组盐水解 pH 曲线，实线是氯化钠，长虚线是乙酸钠，短虚线是氯化铵",
+        "src/reactions/expansion/hydrolysis/HydrolysisWorkbench.tsx#L99"
+      ]
+    ]
+  },
+  "experiment:ammoniaBuffer": {
+    "title": "氨与铵根平衡",
+    "origin": "src/reactions/expansion/ammonia-buffer/AmmoniaBufferWorkbench.tsx",
+    "concepts": [
+      "氨与铵根平衡"
+    ],
+    "conditions": [
+      "NH₃(aq) 是溶解氨，NH₃(g) 是气相氨。两项分别计量。铵根保留在水相账目内。",
+      "水相总氨固定，与接受相同模型当量的纯水对照。",
+      "水相与气相的总氨固定，与无气相的同 pH 模型对照。"
+    ],
+    "phenomena": [
+      "NH₃(aq) 是溶解氨，NH₃(g) 是气相氨。两项分别计量。铵根保留在水相账目内。",
+      "在少量酸扰动下比较两杯相对自身起点的 pH 变化。用铵根与溶解氨的比例解释差异。",
+      "先预测 pH 上升时，封闭体系中的 NH₃(g) 会增加还是减少。"
+    ],
+    "objectives": [
+      "比较固定总氨下的共轭缓冲与封闭气液分配。",
+      "水相总氨固定，与接受相同模型当量的纯水对照。",
+      "水相与气相的总氨固定，与无气相的同 pH 模型对照。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "NH₃(aq) 是溶解氨，NH₃(g) 是气相氨。两项分别计量。铵根保留在水相账目内。",
+        "src/reactions/expansion/ammonia-buffer/AmmoniaBufferWorkbench.tsx#L181"
+      ],
+      [
+        "水相总氨固定，与接受相同模型当量的纯水对照。",
+        "src/reactions/expansion/ammonia-buffer/AmmoniaBufferWorkbench.tsx#L121"
+      ],
+      [
+        "水相与气相的总氨固定，与无气相的同 pH 模型对照。",
+        "src/reactions/expansion/ammonia-buffer/AmmoniaBufferWorkbench.tsx#L121"
+      ],
+      [
+        "在少量酸扰动下比较两杯相对自身起点的 pH 变化。用铵根与溶解氨的比例解释差异。",
+        "src/reactions/expansion/ammonia-buffer/AmmoniaBufferWorkbench.tsx#L189"
+      ],
+      [
+        "先预测 pH 上升时，封闭体系中的 NH₃(g) 会增加还是减少。",
+        "src/reactions/expansion/ammonia-buffer/AmmoniaBufferWorkbench.tsx#L193"
+      ],
+      [
+        "比较固定总氨下的共轭缓冲与封闭气液分配。",
+        "src/reactions/expansion/ammonia-buffer/AmmoniaBufferWorkbench.tsx#L93"
+      ],
+      [
+        "各自的 pH 变化以各自未扰动时的平衡为起点。初始份额是加入模型的组成，水相实际平衡会再分配。",
+        "src/reactions/expansion/ammonia-buffer/AmmoniaBufferWorkbench.tsx#L170"
+      ],
+      [
+        "改变总氨量、保持初始比例，观察两种总量下同一绝对扰动的变化。横轴的当量需乘总氨量才得到毫摩尔数。",
+        "src/reactions/expansion/ammonia-buffer/AmmoniaBufferWorkbench.tsx#L190"
+      ],
+      [
+        "将扫点移向两端，一种共轭形态减少时再判断缓冲作用。",
+        "src/reactions/expansion/ammonia-buffer/AmmoniaBufferWorkbench.tsx#L191"
+      ],
+      [
+        "在同一 pH 选择不同气液体积比。比较相同总氨下三种形态所占份额。",
+        "src/reactions/expansion/ammonia-buffer/AmmoniaBufferWorkbench.tsx#L194"
+      ]
+    ]
+  },
+  "experiment:phosphate": {
+    "title": "磷酸逐级电离",
+    "origin": "src/reactions/expansion/phosphate-equilibrium/PhosphateWorkbench.tsx",
+    "concepts": [
+      "磷酸逐级电离"
+    ],
+    "conditions": [],
+    "phenomena": [
+      "25 °C 理想稀溶液，计入水自电离，省略活度校正、沉淀及络合。每个样点表示一次独立平衡。"
+    ],
+    "objectives": [
+      "沿两种坐标观察四种磷酸形态何时占优势。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "25 °C 理想稀溶液，计入水自电离，省略活度校正、沉淀及络合。每个样点表示一次独立平衡。",
+        "src/reactions/expansion/phosphate-equilibrium/phosphateModel.ts#L12"
+      ],
+      [
+        "沿两种坐标观察四种磷酸形态何时占优势。",
+        "src/reactions/expansion/phosphate-equilibrium/PhosphateWorkbench.tsx#L97"
+      ],
+      [
+        "每个 pH 由模型背景电荷维持。pH 等于某一级 pKₐ 时，该步相邻两种形态的浓度相等。",
+        "src/reactions/expansion/phosphate-equilibrium/PhosphateWorkbench.tsx#L12"
+      ],
+      [
+        "模型把加入强碱的旁观阳离子纳入电荷守恒，按体积可加和求 pH 和所有形态。三个当量位置由投料确定。",
+        "src/reactions/expansion/phosphate-equilibrium/PhosphateWorkbench.tsx#L14"
+      ],
+      [
+        "Table H1 的 phosphoric 三行，25 °C 逐级电离常数",
+        "src/reactions/expansion/phosphate-equilibrium/phosphateModel.ts#L6"
+      ],
+      [
+        "设定 pH 必须在 0–14。",
+        "src/reactions/expansion/phosphate-equilibrium/phosphateModel.ts#L34"
+      ],
+      [
+        "虚拟体积、浓度与当量超出模型范围。",
+        "src/reactions/expansion/phosphate-equilibrium/phosphateModel.ts#L45"
+      ]
+    ]
+  },
+  "experiment:selective": {
+    "title": "选择性沉淀",
+    "origin": "src/reactions/expansion/selective/SelectivePrecipitationWorkbench.tsx",
+    "concepts": [
+      "选择性沉淀"
+    ],
+    "conditions": [
+      "第一种固相到来的临界游离 [Ag⁺] 由 Ksp 除以该物种初始阴离子浓度决定。两种阈值相同则同点达饱和。两相共存时分别满足各自 Ksp。",
+      "选择性沉淀参数、预设或已揭示的预判状态不一致。",
+      "只比较两种盐的 Ksp，较小的一定先到饱和。"
+    ],
+    "phenomena": [
+      "切换到碘离子极少的预设。判断较小的 Ksp 是否足以决定单独的沉淀次序。",
+      "当前版本无法恢复此选择性沉淀课件修订。",
+      "选择性沉淀参数、预设或已揭示的预判状态不一致。"
+    ],
+    "objectives": [
+      "25 °C · 固定体积理想平衡，从同一个 Ag⁺ 池观察 AgCl 与 AgI 的饱和和共存。",
+      "比较两种卤离子的初始浓度。先预测哪种盐较早达到饱和，再定位边界找证据。",
+      "比较边界前后 Qsp/Ksp。到达 1 表示饱和。只有进入后续区域才形成可计量固相。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "第一种固相到来的临界游离 [Ag⁺] 由 Ksp 除以该物种初始阴离子浓度决定。两种阈值相同则同点达饱和。两相共存时分别满足各自 Ksp。",
+        "src/reactions/expansion/selective/SelectivePrecipitationWorkbench.tsx#L251"
+      ],
+      [
+        "选择性沉淀参数、预设或已揭示的预判状态不一致。",
+        "src/reactions/expansion/selective/selectiveCheckpoint.ts#L24"
+      ],
+      [
+        "只比较两种盐的 Ksp，较小的一定先到饱和。",
+        "src/reactions/expansion/selective/selectiveModel.ts#L28"
+      ],
+      [
+        "切换到碘离子极少的预设。判断较小的 Ksp 是否足以决定单独的沉淀次序。",
+        "src/reactions/expansion/selective/SelectivePrecipitationWorkbench.tsx#L249"
+      ],
+      [
+        "当前版本无法恢复此选择性沉淀课件修订。",
+        "src/reactions/expansion/selective/SelectivePrecipitationWorkbench.tsx#L61"
+      ],
+      [
+        "25 °C · 固定体积理想平衡，从同一个 Ag⁺ 池观察 AgCl 与 AgI 的饱和和共存。",
+        "src/reactions/expansion/selective/SelectivePrecipitationWorkbench.tsx#L167"
+      ],
+      [
+        "比较两种卤离子的初始浓度。先预测哪种盐较早达到饱和，再定位边界找证据。",
+        "src/reactions/expansion/selective/SelectivePrecipitationWorkbench.tsx#L247"
+      ],
+      [
+        "比较边界前后 Qsp/Ksp。到达 1 表示饱和。只有进入后续区域才形成可计量固相。",
+        "src/reactions/expansion/selective/SelectivePrecipitationWorkbench.tsx#L248"
+      ],
+      [
+        "当前视图依据已应用的浓度和扫描范围。应用参数后更新。",
+        "src/reactions/expansion/selective/SelectivePrecipitationWorkbench.tsx#L193"
+      ],
+      [
+        "教师待复核 · 示意颜色与粒子归一化是否容易误读，及痕量场景与课程使用的适切性。",
+        "src/reactions/expansion/selective/SelectivePrecipitationWorkbench.tsx#L260"
+      ]
+    ]
+  },
+  "experiment:silverExchange": {
+    "title": "银盐固相转化",
+    "origin": "src/reactions/expansion/silver-exchange/SilverExchangeWorkbench.tsx",
+    "concepts": [
+      "银盐固相转化"
+    ],
+    "conditions": [],
+    "phenomena": [],
+    "objectives": [
+      "两种纯固相共存时，Q 与 K 相等。若一侧固相耗尽，只能按剩余固相与溶液的平衡状态判断，不能要求这个两固相净式的 Q 始终为 K。",
+      "先比较起点和终点的两种固相量，再拖动进度寻找两相共存的范围。检查固相耗尽前后，Q 是否一直等于 K。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "两种纯固相共存时，Q 与 K 相等。若一侧固相耗尽，只能按剩余固相与溶液的平衡状态判断，不能要求这个两固相净式的 Q 始终为 K。",
+        "src/reactions/expansion/silver-exchange/SilverExchangeWorkbench.tsx#L98"
+      ],
+      [
+        "先比较起点和终点的两种固相量，再拖动进度寻找两相共存的范围。检查固相耗尽前后，Q 是否一直等于 K。",
+        "src/reactions/expansion/silver-exchange/SilverExchangeWorkbench.tsx#L109"
+      ],
+      [
+        "从已投入 AgCl 固相的体系开始，追踪加入 I⁻ 后两种固相各留下多少。",
+        "src/reactions/expansion/silver-exchange/SilverExchangeWorkbench.tsx#L52"
+      ],
+      [
+        "25 °C、固定体积，初始只投 AgCl 固相，扫描中引入 I⁻，以等量 Na⁺ 做电荷记账。每个样点单独求解平衡。忽略活度修正、络合、光化学、固相动力学与其余相。",
+        "src/reactions/expansion/silver-exchange/silverExchangeModel.ts#L7"
+      ],
+      [
+        "；本净式由两条溶度积反应相加得到。",
+        "src/reactions/expansion/silver-exchange/silverExchangeModel.ts#L8"
+      ],
+      [
+        "初始总银量适用 0.1–3 mmol/L；碘离子供给适用 0–2 模型当量。",
+        "src/reactions/expansion/silver-exchange/silverExchangeModel.ts#L12"
+      ]
+    ]
+  },
+  "experiment:silverComplexation": {
+    "title": "银盐沉淀与配位竞争",
+    "origin": "src/reactions/expansion/silver-complexation/SilverComplexationWorkbench.tsx",
+    "concepts": [
+      "银盐沉淀与配位竞争"
+    ],
+    "conditions": [
+      "固定体积的理想水相。以 c/c° 近似各水相组分的活度（c° 为 1 mol/L），纯 AgCl 固相活度取 1。投入的氨只在游离 NH₃ 与银氨络合物之间分配。模型省略 NH₄⁺、pH、混合和其他配位物、离子强度、光化学及动力学。高氯端只展示所选常数下的定性趋势。"
+    ],
+    "phenomena": [
+      "表 K1 · Ag⁺ + 2 NH₃ 与 Ag⁺ + 2 Cl⁻ 的总生成常数。原表未列温度与离子强度。"
+    ],
+    "objectives": [
+      "比较 AgCl 固相、游离 Ag⁺ 和两种水相配合物，观察同一份银如何在各形态间分配。",
+      "先按默认基准找出 AgCl 固相存在的样点，再比较氯化物扫描的起点与终点。切换二氯合银选项，观察高氯端的变化。切换氨扫描后，哪些量能解释固相减少？"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "固定体积的理想水相。以 c/c° 近似各水相组分的活度（c° 为 1 mol/L），纯 AgCl 固相活度取 1。投入的氨只在游离 NH₃ 与银氨络合物之间分配。模型省略 NH₄⁺、pH、混合和其他配位物、离子强度、光化学及动力学。高氯端只展示所选常数下的定性趋势。",
+        "src/reactions/expansion/silver-complexation/silverComplexationModel.ts#L5"
+      ],
+      [
+        "表 K1 · Ag⁺ + 2 NH₃ 与 Ag⁺ + 2 Cl⁻ 的总生成常数。原表未列温度与离子强度。",
+        "src/reactions/expansion/silver-complexation/silverComplexationModel.ts#L12"
+      ],
+      [
+        "比较 AgCl 固相、游离 Ag⁺ 和两种水相配合物，观察同一份银如何在各形态间分配。",
+        "src/reactions/expansion/silver-complexation/SilverComplexationWorkbench.tsx#L81"
+      ],
+      [
+        "先按默认基准找出 AgCl 固相存在的样点，再比较氯化物扫描的起点与终点。切换二氯合银选项，观察高氯端的变化。切换氨扫描后，哪些量能解释固相减少？",
+        "src/reactions/expansion/silver-complexation/SilverComplexationWorkbench.tsx#L164"
+      ],
+      [
+        "每个样点独立求解。存在固相时，Qsp/Ksp 等于 1。固相耗尽时，溶液允许未饱和。电荷账目包含随银、氯化物投入的等量反号旁观电荷。",
+        "src/reactions/expansion/silver-complexation/SilverComplexationWorkbench.tsx#L148"
+      ]
+    ]
+  },
+  "experiment:bariumSulfate": {
+    "title": "硫酸钡沉淀",
+    "origin": "src/reactions/expansion/barium-sulfate/BariumSulfateWorkbench.tsx",
+    "concepts": [
+      "硫酸钡沉淀"
+    ],
+    "conditions": [
+      "先读重新平衡前的 Qsp/Ksp，再对照平衡后固体量。切到稀释扫描，找出仍有固体及固体全部消失的范围。",
+      "体积不变。各位置计算给定投料在没有预存固体时的离子积，再求达到平衡后的固体量。"
+    ],
+    "phenomena": [
+      "Qsp 大于 Ksp 时，模型会析出固体。平衡后若仍有固体，Qsp 等于 Ksp。",
+      "Qsp 小于 Ksp 且已有固体时，部分或全部固体可溶解。若固体用完，溶液仍可低于饱和。"
+    ],
+    "objectives": [
+      "先读重新平衡前的 Qsp/Ksp，再对照平衡后固体量。切到稀释扫描，找出仍有固体及固体全部消失的范围。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "先读重新平衡前的 Qsp/Ksp，再对照平衡后固体量。切到稀释扫描，找出仍有固体及固体全部消失的范围。",
+        "src/reactions/expansion/barium-sulfate/BariumSulfateWorkbench.tsx#L251"
+      ],
+      [
+        "体积不变。各位置计算给定投料在没有预存固体时的离子积，再求达到平衡后的固体量。",
+        "src/reactions/expansion/barium-sulfate/BariumSulfateWorkbench.tsx#L17"
+      ],
+      [
+        "Qsp 大于 Ksp 时，模型会析出固体。平衡后若仍有固体，Qsp 等于 Ksp。",
+        "src/reactions/expansion/barium-sulfate/BariumSulfateWorkbench.tsx#L256"
+      ],
+      [
+        "Qsp 小于 Ksp 且已有固体时，部分或全部固体可溶解。若固体用完，溶液仍可低于饱和。",
+        "src/reactions/expansion/barium-sulfate/BariumSulfateWorkbench.tsx#L257"
+      ],
+      [
+        "按起始体积折合。稀释扫描使用两项设定的总分析量作为起始物料。",
+        "src/reactions/expansion/barium-sulfate/BariumSulfateWorkbench.tsx#L199"
+      ],
+      [
+        "以投料终点的平衡样品为共同起点，每个位置单独增大体积。先求稀释瞬间的离子积，再求新的平衡。",
+        "src/reactions/expansion/barium-sulfate/BariumSulfateWorkbench.tsx#L18"
+      ],
+      [
+        "计算图，可拖动下方进度选点。",
+        "src/reactions/expansion/barium-sulfate/BariumSulfateWorkbench.tsx#L222"
+      ],
+      [
+        "USGS · PHREEQC Version 2，附录 B",
+        "src/reactions/expansion/barium-sulfate/bariumSulfateModel.ts#L9"
+      ],
+      [
+        "phreeqc.dat · PHASES · Barite，打印页 301 的 log_k = −9.970",
+        "src/reactions/expansion/barium-sulfate/bariumSulfateModel.ts#L11"
+      ],
+      [
+        "25 °C、理想稀水溶液，浓度除以标准浓度 1 mol/L 近似活度，纯 BaSO₄ 固相活度取 1。只考虑一种固相，略去络合与其他反应。",
+        "src/reactions/expansion/barium-sulfate/bariumSulfateModel.ts#L14"
+      ]
+    ]
+  },
+  "experiment:kinetics": {
+    "title": "温度与浓度影响速率",
+    "origin": "src/reactions/expansion/kinetics/KineticsWorkbench.tsx",
+    "concepts": [
+      "温度与浓度影响速率"
+    ],
+    "conditions": [
+      "播放倍率只改变读图速度。在同一模型时间，计算结果保持一致。",
+      "只升温时，正活化能假设使 k 增大，半衰期缩短。在同一非零初始浓度下，初始速率升高。",
+      "只增大初始浓度时，初始速率增大，k 与半衰期保持不变。"
+    ],
+    "phenomena": [],
+    "objectives": [
+      "先选择一个预设，预测改变的是 k、初始速率还是半衰期。再换成另一预设，在同一模型时间比较两条曲线。",
+      "升温的条件更快消耗反应物，后期瞬时速率可能低于较冷的条件。初始比较和同一后期时刻的比较应区分。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "播放倍率只改变读图速度。在同一模型时间，计算结果保持一致。",
+        "src/reactions/expansion/kinetics/KineticsWorkbench.tsx#L255"
+      ],
+      [
+        "只升温时，正活化能假设使 k 增大，半衰期缩短。在同一非零初始浓度下，初始速率升高。",
+        "src/reactions/expansion/kinetics/KineticsWorkbench.tsx#L270"
+      ],
+      [
+        "只增大初始浓度时，初始速率增大，k 与半衰期保持不变。",
+        "src/reactions/expansion/kinetics/KineticsWorkbench.tsx#L271"
+      ],
+      [
+        "先选择一个预设，预测改变的是 k、初始速率还是半衰期。再换成另一预设，在同一模型时间比较两条曲线。",
+        "src/reactions/expansion/kinetics/KineticsWorkbench.tsx#L265"
+      ],
+      [
+        "升温的条件更快消耗反应物，后期瞬时速率可能低于较冷的条件。初始比较和同一后期时刻的比较应区分。",
+        "src/reactions/expansion/kinetics/KineticsWorkbench.tsx#L272"
+      ],
+      [
+        "初始反应物为零，转化率未定义。",
+        "src/reactions/expansion/kinetics/KineticsWorkbench.tsx#L127"
+      ],
+      [
+        "恒容、恒温、均匀的不可逆一级模型。",
+        "src/reactions/expansion/kinetics/KineticsWorkbench.tsx#L45"
+      ],
+      [
+        "的关系，实线和虚线分别对应条件一和条件二。",
+        "src/reactions/expansion/kinetics/KineticsWorkbench.tsx#L228"
+      ],
+      [
+        "模型时间须为有限非负数。",
+        "src/reactions/expansion/kinetics/kineticsModel.ts#L58"
+      ]
+    ]
+  },
+  "experiment:gasCompetition": {
+    "title": "CO₂ 加氢竞争平衡",
+    "origin": "src/reactions/expansion/gas-competition/GasCompetitionWorkbench.tsx",
+    "concepts": [
+      "CO₂ 加氢竞争平衡"
+    ],
+    "conditions": [
+      "转化率是消耗的 CO₂ 占初始 CO₂ 的比例。甲烷碳选择性是甲烷中的碳占两种产物含碳总量的比例。对照固定 CO 通道反应进度为零。"
+    ],
+    "phenomena": [],
+    "objectives": [
+      "两条通道共享 CO₂、H₂ 和产物水。比较甲烷产量、CO₂ 转化率及甲烷选择性。",
+      "转化率是消耗的 CO₂ 占初始 CO₂ 的比例。甲烷碳选择性是甲烷中的碳占两种产物含碳总量的比例。对照固定 CO 通道反应进度为零。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "转化率是消耗的 CO₂ 占初始 CO₂ 的比例。甲烷碳选择性是甲烷中的碳占两种产物含碳总量的比例。对照固定 CO 通道反应进度为零。",
+        "src/reactions/expansion/gas-competition/GasCompetitionWorkbench.tsx#L130"
+      ],
+      [
+        "两条通道共享 CO₂、H₂ 和产物水。比较甲烷产量、CO₂ 转化率及甲烷选择性。",
+        "src/reactions/expansion/gas-competition/GasCompetitionWorkbench.tsx#L70"
+      ],
+      [
+        "PDF 第 2 页第 13 题主反应。",
+        "src/reactions/expansion/gas-competition/gasCompetitionModel.ts#L4"
+      ],
+      [
+        "第 13.2 节，反应商、计量幂和 Q = K。",
+        "src/reactions/expansion/gas-competition/gasCompetitionModel.ts#L10"
+      ],
+      [
+        "Water-gas shift reaction 小节，所列净式的逆向对应本模型 CO 通道。",
+        "src/reactions/expansion/gas-competition/gasCompetitionModel.ts#L16"
+      ],
+      [
+        "封闭定容理想气相，水始终按气相计。各物质的相对活度按模型量除以相对容积计算。K₁、K₂ 为无量纲教学参数。播放依次扫描各自独立的平衡状态，实际温压、速率、催化、相变和工艺转化率需另取证。",
+        "src/reactions/expansion/gas-competition/gasCompetitionModel.ts#L19"
+      ],
+      [
+        "在当前模型精度下无法核实平衡。",
+        "src/reactions/expansion/gas-competition/gasCompetitionModel.ts#L56"
+      ]
+    ]
+  },
+  "experiment:nitrogenDimer": {
+    "title": "二氧化氮二聚平衡",
+    "origin": "src/reactions/expansion/nitrogen-dimer/NitrogenDimerWorkbench.tsx",
+    "concepts": [
+      "二氧化氮二聚平衡"
+    ],
+    "conditions": [
+      "基准气体在 298.15 K、3 L 达到平衡。改变温度或体积的即刻，两种物质的量保持原值。",
+      "比较扰动即刻的 Q 和新条件下的 K。"
+    ],
+    "phenomena": [],
+    "objectives": [
+      "比较扰动即刻的 Q 和新条件下的 K。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "基准气体在 298.15 K、3 L 达到平衡。改变温度或体积的即刻，两种物质的量保持原值。",
+        "src/reactions/expansion/nitrogen-dimer/NitrogenDimerWorkbench.tsx#L106"
+      ],
+      [
+        "比较扰动即刻的 Q 和新条件下的 K。",
+        "src/reactions/expansion/nitrogen-dimer/NitrogenDimerWorkbench.tsx#L150"
+      ]
+    ]
+  },
+  "experiment:sulfurCatalysis": {
+    "title": "二氧化硫催化氧化",
+    "origin": "src/reactions/expansion/sulfur-catalysis/SulfurCatalysisWorkbench.tsx",
+    "concepts": [
+      "二氧化硫催化氧化"
+    ],
+    "conditions": [
+      "加快趋近速度会增加同一教学时刻的产物量。相同温度与库存对应同一个平衡量。",
+      "固定体积的单一理想气相，K 由文献热力学计算。动力学曲线用同一平衡终点的经验指数松弛表示，速率参数取教学值，时间轴为无量纲。曲线用于比较趋近平衡的快慢，与真实催化剂性能、反应速率及工艺条件分别记录。"
+    ],
+    "phenomena": [],
+    "objectives": [
+      "比较同一温度下的速率因子。共同平衡由热力学及气相库存确定。",
+      "固定体积的单一理想气相，K 由文献热力学计算。动力学曲线用同一平衡终点的经验指数松弛表示，速率参数取教学值，时间轴为无量纲。曲线用于比较趋近平衡的快慢，与真实催化剂性能、反应速率及工艺条件分别记录。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "加快趋近速度会增加同一教学时刻的产物量。相同温度与库存对应同一个平衡量。",
+        "src/reactions/expansion/sulfur-catalysis/SulfurCatalysisWorkbench.tsx#L147"
+      ],
+      [
+        "固定体积的单一理想气相，K 由文献热力学计算。动力学曲线用同一平衡终点的经验指数松弛表示，速率参数取教学值，时间轴为无量纲。曲线用于比较趋近平衡的快慢，与真实催化剂性能、反应速率及工艺条件分别记录。",
+        "src/reactions/expansion/sulfur-catalysis/sulfurCatalysisModel.ts#L53"
+      ],
+      [
+        "比较同一温度下的速率因子。共同平衡由热力学及气相库存确定。",
+        "src/reactions/expansion/sulfur-catalysis/SulfurCatalysisWorkbench.tsx#L112"
+      ],
+      [
+        "预测提高催化倍数后，读数和平衡水平各怎样变化。",
+        "src/reactions/expansion/sulfur-catalysis/SulfurCatalysisWorkbench.tsx#L142"
+      ],
+      [
+        "Chase 1998 Shomate 拟合，298–1200 K 段",
+        "src/reactions/expansion/sulfur-catalysis/sulfurCatalysisModel.ts#L14"
+      ],
+      [
+        "Shomate 拟合，100–700 K 和 700–2000 K 两段",
+        "src/reactions/expansion/sulfur-catalysis/sulfurCatalysisModel.ts#L16"
+      ],
+      [
+        "温度超出本专题模型范围。",
+        "src/reactions/expansion/sulfur-catalysis/sulfurCatalysisModel.ts#L42"
+      ],
+      [
+        "硫氧化模型输入超出范围。",
+        "src/reactions/expansion/sulfur-catalysis/sulfurCatalysisModel.ts#L58"
+      ]
+    ]
+  },
+  "experiment:formationEnthalpy": {
+    "title": "标准生成焓与盖斯定律",
+    "origin": "src/reactions/expansion/formation-enthalpy/FormationEnthalpyWorkbench.tsx",
+    "concepts": [
+      "标准生成焓与盖斯定律"
+    ],
+    "conditions": [],
+    "phenomena": [
+      "改变反应进度与指定产物，比较表列生成焓、按方程式计算的反应焓和本次总焓变。",
+      "表列 ΔfH° 对应标准态元素生成 1 mol 指定物态的物质。ΔrH° 按所写方程式计算，指定产物归一值还要除以其计量系数。",
+      "当前版本无法恢复标准生成焓课件。"
+    ],
+    "objectives": [
+      "改变反应进度与指定产物，比较表列生成焓、按方程式计算的反应焓和本次总焓变。",
+      "计算保留表列数字以便复算。多显示的小数位仅用于核对算术，不代表新增测量精度。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "改变反应进度与指定产物，比较表列生成焓、按方程式计算的反应焓和本次总焓变。",
+        "src/reactions/expansion/formation-enthalpy/FormationEnthalpyWorkbench.tsx#L34"
+      ],
+      [
+        "表列 ΔfH° 对应标准态元素生成 1 mol 指定物态的物质。ΔrH° 按所写方程式计算，指定产物归一值还要除以其计量系数。",
+        "src/reactions/expansion/formation-enthalpy/FormationEnthalpyWorkbench.tsx#L89"
+      ],
+      [
+        "当前版本无法恢复标准生成焓课件。",
+        "src/reactions/expansion/formation-enthalpy/FormationEnthalpyWorkbench.tsx#L20"
+      ],
+      [
+        "计算保留表列数字以便复算。多显示的小数位仅用于核对算术，不代表新增测量精度。",
+        "src/reactions/expansion/formation-enthalpy/formationEnthalpyModel.ts#L9"
+      ],
+      [
+        "ΔrH° = Σ（产物计量系数 × ΔfH°）− Σ（反应物计量系数 × ΔfH°）。当前总焓变为 ΔrH° 乘以反应进度。",
+        "src/reactions/expansion/formation-enthalpy/FormationEnthalpyWorkbench.tsx#L96"
+      ],
+      [
+        "热化学算例缺少已核对的资料。",
+        "src/reactions/expansion/formation-enthalpy/formationEnthalpyModel.ts#L19"
+      ],
+      [
+        "指定产物必须属于所选算例。",
+        "src/reactions/expansion/formation-enthalpy/formationEnthalpyModel.ts#L45"
+      ]
+    ]
+  },
+  "experiment:hypochlorousAcid": {
+    "title": "次氯酸形态与漂白证据",
+    "origin": "src/reactions/expansion/hypochlorous-acid/HypochlorousAcidWorkbench.tsx",
+    "concepts": [
+      "次氯酸形态与漂白证据"
+    ],
+    "conditions": [],
+    "phenomena": [
+      "改变模型指定的 pH，比较酸、共轭碱的比例，再判断什么证据可以支持褪色结论。",
+      "形态比例不足以推出褪色。",
+      "25 °C 理想稀水溶液，给定 pH。以浓度比近似活度比，比例以固定的 HClO 与 ClO⁻ 两形态总量为分母。各点是独立平衡。其他含氯物种、氧化动力学和漂白效果不在计算中。"
+    ],
+    "objectives": [
+      "改变模型指定的 pH，比较酸、共轭碱的比例，再判断什么证据可以支持褪色结论。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "改变模型指定的 pH，比较酸、共轭碱的比例，再判断什么证据可以支持褪色结论。",
+        "src/reactions/expansion/hypochlorous-acid/HypochlorousAcidWorkbench.tsx#L68"
+      ],
+      [
+        "形态比例不足以推出褪色。",
+        "src/reactions/expansion/hypochlorous-acid/HypochlorousAcidWorkbench.tsx#L121"
+      ],
+      [
+        "25 °C 理想稀水溶液，给定 pH。以浓度比近似活度比，比例以固定的 HClO 与 ClO⁻ 两形态总量为分母。各点是独立平衡。其他含氯物种、氧化动力学和漂白效果不在计算中。",
+        "src/reactions/expansion/hypochlorous-acid/hypochlorousAcidModel.ts#L22"
+      ],
+      [
+        "一分子 HClO 向水转移一个质子。左右两侧各有 3 个氢、1 个氯和 2 个氧原子，净电荷为零，氯的形式氧化数均为 +1。",
+        "src/reactions/expansion/hypochlorous-acid/HypochlorousAcidWorkbench.tsx#L83"
+      ],
+      [
+        "当前版本无法恢复这个次氯酸专题存档。",
+        "src/reactions/expansion/hypochlorous-acid/HypochlorousAcidWorkbench.tsx#L23"
+      ],
+      [
+        "形态预测与计算相符。",
+        "src/reactions/expansion/hypochlorous-acid/HypochlorousAcidWorkbench.tsx#L120"
+      ],
+      [
+        "形态预测与计算有差别。",
+        "src/reactions/expansion/hypochlorous-acid/HypochlorousAcidWorkbench.tsx#L120"
+      ],
+      [
+        "表 H1 的 hypochlorous 行，25 °C，Kₐ = 2.9×10⁻⁸",
+        "src/reactions/expansion/hypochlorous-acid/hypochlorousAcidModel.ts#L15"
+      ],
+      [
+        "pH 超出课例样点范围。",
+        "src/reactions/expansion/hypochlorous-acid/hypochlorousAcidModel.ts#L62"
+      ]
+    ]
+  },
+  "experiment:iceBrineCooling": {
+    "title": "盐水结冰与液相浓缩",
+    "origin": "src/reactions/expansion/ice-brine-cooling/IceBrineCoolingWorkbench.tsx",
+    "concepts": [
+      "盐水结冰与液相浓缩"
+    ],
+    "conditions": [],
+    "phenomena": [],
+    "objectives": [
+      "比较同一温度下两份 100 g 样品的冰、液相水及液相盐。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "比较同一温度下两份 100 g 样品的冰、液相水及液相盐。",
+        "src/reactions/expansion/ice-brine-cooling/IceBrineCoolingWorkbench.tsx#L77"
+      ]
+    ]
+  },
+  "experiment:sulfurDistribution": {
+    "title": "封闭体系中硫(IV)的气液分配",
+    "origin": "src/reactions/expansion/sulfur-distribution/SulfurDistributionWorkbench.tsx",
+    "concepts": [
+      "封闭体系中硫(IV)的气液分配"
+    ],
+    "conditions": [
+      "水相 pH 由外部理想条件指定。模型检查总硫守恒，背景离子和维持 pH 所需电荷不单独求解。",
+      "中性 SO₂⁰ 的溶解遵从 Henry 关系。两步酸解离分别用 Kₐ₁ = 0.0139、Kₐ₂ = 6.72×10⁻⁸ 的质量摩尔浓度数值。",
+      "298.15 K，封闭虚拟总硫，气体理想，稀水相取 1 kg/L。设定的 pH 代表理想外部条件。各样点是独立平衡。仅计入气相 SO₂、中性溶解 SO₂⁰、HSO₃⁻ 和 SO₃²⁻，省略焦亚硫酸根、氧化、动态传质和非理想性。"
+    ],
+    "phenomena": [
+      "中性 SO₂⁰ 的溶解遵从 Henry 关系。两步酸解离分别用 Kₐ₁ = 0.0139、Kₐ₂ = 6.72×10⁻⁸ 的质量摩尔浓度数值。",
+      "298.15 K，过程 (D) 的中性 SO₂⁰ 溶解，过程 (A) 与 (B) 的酸解离；式 (7) 的中性物种活度与气相逸度之比",
+      "298.15 K，封闭虚拟总硫，气体理想，稀水相取 1 kg/L。设定的 pH 代表理想外部条件。各样点是独立平衡。仅计入气相 SO₂、中性溶解 SO₂⁰、HSO₃⁻ 和 SO₃²⁻，省略焦亚硫酸根、氧化、动态传质和非理想性。"
+    ],
+    "objectives": [
+      "请比较水相的三种形态。",
+      "sulfur dioxide 条目的 Burkholder 等（2019）行，298.15 K"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "水相 pH 由外部理想条件指定。模型检查总硫守恒，背景离子和维持 pH 所需电荷不单独求解。",
+        "src/reactions/expansion/sulfur-distribution/SulfurDistributionWorkbench.tsx#L111"
+      ],
+      [
+        "中性 SO₂⁰ 的溶解遵从 Henry 关系。两步酸解离分别用 Kₐ₁ = 0.0139、Kₐ₂ = 6.72×10⁻⁸ 的质量摩尔浓度数值。",
+        "src/reactions/expansion/sulfur-distribution/SulfurDistributionWorkbench.tsx#L178"
+      ],
+      [
+        "298.15 K，封闭虚拟总硫，气体理想，稀水相取 1 kg/L。设定的 pH 代表理想外部条件。各样点是独立平衡。仅计入气相 SO₂、中性溶解 SO₂⁰、HSO₃⁻ 和 SO₃²⁻，省略焦亚硫酸根、氧化、动态传质和非理想性。",
+        "src/reactions/expansion/sulfur-distribution/sulfurDistributionModel.ts#L31"
+      ],
+      [
+        "298.15 K，过程 (D) 的中性 SO₂⁰ 溶解，过程 (A) 与 (B) 的酸解离；式 (7) 的中性物种活度与气相逸度之比",
+        "src/reactions/expansion/sulfur-distribution/sulfurDistributionModel.ts#L11"
+      ],
+      [
+        "请比较水相的三种形态。",
+        "src/reactions/expansion/sulfur-distribution/SulfurDistributionWorkbench.tsx#L140"
+      ],
+      [
+        "sulfur dioxide 条目的 Burkholder 等（2019）行，298.15 K",
+        "src/reactions/expansion/sulfur-distribution/sulfurDistributionModel.ts#L17"
+      ],
+      [
+        "追踪同一份总硫在气相和水相中的归属。",
+        "src/reactions/expansion/sulfur-distribution/SulfurDistributionWorkbench.tsx#L87"
+      ],
+      [
+        "当前版本无法恢复此气液分配课件。",
+        "src/reactions/expansion/sulfur-distribution/SulfurDistributionWorkbench.tsx#L25"
+      ],
+      [
+        "本模型采用 Goldberg 与 Parker 的中性溶解常数 1.23 ± 0.05 mol/(kg·bar)。在 1 kg/L 近似下等效为 0.0123 mol/(m³·Pa)，Sander 汇编的 Burkholder 等（2019）行为 0.013，约高 5.7%。两组值不混合。",
+        "src/reactions/expansion/sulfur-distribution/sulfurDistributionModel.ts#L32"
+      ],
+      [
+        "pH 样点索引超出模型范围。",
+        "src/reactions/expansion/sulfur-distribution/sulfurDistributionModel.ts#L57"
+      ]
+    ]
+  },
+  "experiment:sulfurAqueous": {
+    "title": "水相亚硫酸盐分配与氧化",
+    "origin": "src/reactions/expansion/sulfur-aqueous/SulfurAqueousWorkbench.tsx",
+    "concepts": [
+      "水相亚硫酸盐分配与氧化"
+    ],
+    "conditions": [
+      "独立的形式电子计数题。库存和可受入电子数为虚拟整数，横轴表示要求转化的硫原子数。模型由半式计量统一受入电子，省略真实受体、反应速率、平衡和实验条件。"
+    ],
+    "phenomena": [
+      "三种形态的硫都为 +4 价。SO₂* 合并水相中的中性溶解形态。",
+      "Sulfurous Acid 段，区分水中溶解态二氧化硫和形式酸式",
+      "25 °C，指定 pH，以浓度比近似活度比。总硫仅在三种水相 S(IV) 形态间分配。SO₂* 是合并的中性溶解形态。每点为独立平衡，省略气相、离子缔合和 S(IV) 氧化。"
+    ],
+    "objectives": [
+      "比较同一价态的水相分配，与硫价态改变时的电子账。",
+      "选定一个 pH，再判断哪种水相形态所占比例最高。",
+      "想象请求转化全部 S(IV)，再判断电子名额是否足够。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "独立的形式电子计数题。库存和可受入电子数为虚拟整数，横轴表示要求转化的硫原子数。模型由半式计量统一受入电子，省略真实受体、反应速率、平衡和实验条件。",
+        "src/reactions/expansion/sulfur-aqueous/sulfurAqueousModel.ts#L29"
+      ],
+      [
+        "三种形态的硫都为 +4 价。SO₂* 合并水相中的中性溶解形态。",
+        "src/reactions/expansion/sulfur-aqueous/SulfurAqueousWorkbench.tsx#L126"
+      ],
+      [
+        "Sulfurous Acid 段，区分水中溶解态二氧化硫和形式酸式",
+        "src/reactions/expansion/sulfur-aqueous/sulfurAqueousModel.ts#L20"
+      ],
+      [
+        "25 °C，指定 pH，以浓度比近似活度比。总硫仅在三种水相 S(IV) 形态间分配。SO₂* 是合并的中性溶解形态。每点为独立平衡，省略气相、离子缔合和 S(IV) 氧化。",
+        "src/reactions/expansion/sulfur-aqueous/sulfurAqueousModel.ts#L28"
+      ],
+      [
+        "比较同一价态的水相分配，与硫价态改变时的电子账。",
+        "src/reactions/expansion/sulfur-aqueous/SulfurAqueousWorkbench.tsx#L107"
+      ],
+      [
+        "选定一个 pH，再判断哪种水相形态所占比例最高。",
+        "src/reactions/expansion/sulfur-aqueous/SulfurAqueousWorkbench.tsx#L170"
+      ],
+      [
+        "想象请求转化全部 S(IV)，再判断电子名额是否足够。",
+        "src/reactions/expansion/sulfur-aqueous/SulfurAqueousWorkbench.tsx#L171"
+      ],
+      [
+        "起点为 SO₃²⁻。每个硫由 +4 价转为 +6 价，半式计为给出 2 个电子。",
+        "src/reactions/expansion/sulfur-aqueous/SulfurAqueousWorkbench.tsx#L137"
+      ],
+      [
+        "源表用 H₂SO₃ 表示第一步的形式酸。相邻两种形态在相应 pKₐ 处平衡比例相等。",
+        "src/reactions/expansion/sulfur-aqueous/SulfurAqueousWorkbench.tsx#L207"
+      ],
+      [
+        "当前版本无法恢复此水相硫课件。",
+        "src/reactions/expansion/sulfur-aqueous/SulfurAqueousWorkbench.tsx#L30"
+      ]
+    ]
+  },
+  "experiment:indicatorError": {
+    "title": "滴定指示剂",
+    "origin": "src/reactions/expansion/indicator-error/IndicatorErrorWorkbench.tsx",
+    "concepts": [
+      "滴定指示剂"
+    ],
+    "conditions": [
+      "选定酸模型和指示剂，预测达到参考变色区间的指定位置时，体积会比计量体积早、晚或刚好相同。换一个区间位置或指示剂再比较。"
+    ],
+    "phenomena": [
+      "比较参考变色区间、计量点和可能的终点偏差。",
+      "选定酸模型和指示剂，预测达到参考变色区间的指定位置时，体积会比计量体积早、晚或刚好相同。换一个区间位置或指示剂再比较。",
+      "25 °C 理想一元酸与强碱，体积可加和并使用统一守恒。指示剂 pH 区间取 IUPAC 表 6.1-1 的水相参考值。原表未单列测温。变色与光学判读为教学示意。"
+    ],
+    "objectives": [
+      "比较参考变色区间、计量点和可能的终点偏差。",
+      "选定酸模型和指示剂，预测达到参考变色区间的指定位置时，体积会比计量体积早、晚或刚好相同。换一个区间位置或指示剂再比较。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "选定酸模型和指示剂，预测达到参考变色区间的指定位置时，体积会比计量体积早、晚或刚好相同。换一个区间位置或指示剂再比较。",
+        "src/reactions/expansion/indicator-error/IndicatorErrorWorkbench.tsx#L234"
+      ],
+      [
+        "比较参考变色区间、计量点和可能的终点偏差。",
+        "src/reactions/expansion/indicator-error/IndicatorErrorWorkbench.tsx#L146"
+      ],
+      [
+        "25 °C 理想一元酸与强碱，体积可加和并使用统一守恒。指示剂 pH 区间取 IUPAC 表 6.1-1 的水相参考值。原表未单列测温。变色与光学判读为教学示意。",
+        "src/reactions/expansion/indicator-error/indicatorModel.ts#L11"
+      ],
+      [
+        "未找到匹配的指示剂。",
+        "src/reactions/expansion/indicator-error/IndicatorErrorWorkbench.tsx#L178"
+      ],
+      [
+        "每一步是计量体积的 0.1%。播放按模型体积推进，每一刻代表混合后的独立平衡。",
+        "src/reactions/expansion/indicator-error/IndicatorErrorWorkbench.tsx#L219"
+      ],
+      [
+        "当前版本无法恢复这个滴定指示剂专题存档。",
+        "src/reactions/expansion/indicator-error/IndicatorErrorWorkbench.tsx#L27"
+      ]
+    ]
+  },
+  "experiment:ironHydroxide": {
+    "title": "氢氧化亚铁氧化",
+    "origin": "src/reactions/expansion/iron-hydroxide/IronHydroxideWorkbench.tsx",
+    "concepts": [
+      "氢氧化亚铁氧化"
+    ],
+    "conditions": [
+      "水在模型内固定为过量。可用氧是计量假设。",
+      "只改变可用氧，预测谁先达到计量下限。再读理想终态，对照两方累计电子数及铁原子总量。",
+      "Introduction，PDF 第 3 页关于 Fe₃O₄ 与 α/γ-FeOOH 等已报道固相及条件差异"
+    ],
+    "phenomena": [
+      "第三章第一节，PDF 第 77 页的颜色观察、溶解氧说明与氢氧化亚铁氧化方程式"
+    ],
+    "objectives": [
+      "灰绿与红褐用于区分两类计量项。实际样品可有浅色、灰绿或褐色外观，色相不能鉴定固相。",
+      "Fe 从 +2 到 +3，每转化一个 Fe 转移一个电子。每消耗一个 O₂，氧一侧共计得到四个电子。半式中的电子仅用于配平账目。",
+      "只改变可用氧，预测谁先达到计量下限。再读理想终态，对照两方累计电子数及铁原子总量。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "水在模型内固定为过量。可用氧是计量假设。",
+        "src/reactions/expansion/iron-hydroxide/IronHydroxideWorkbench.tsx#L176"
+      ],
+      [
+        "只改变可用氧，预测谁先达到计量下限。再读理想终态，对照两方累计电子数及铁原子总量。",
+        "src/reactions/expansion/iron-hydroxide/IronHydroxideWorkbench.tsx#L213"
+      ],
+      [
+        "Introduction，PDF 第 3 页关于 Fe₃O₄ 与 α/γ-FeOOH 等已报道固相及条件差异",
+        "src/reactions/expansion/iron-hydroxide/ironHydroxideModel.ts#L22"
+      ],
+      [
+        "第三章第一节，PDF 第 77 页的颜色观察、溶解氧说明与氢氧化亚铁氧化方程式",
+        "src/reactions/expansion/iron-hydroxide/ironHydroxideModel.ts#L8"
+      ],
+      [
+        "灰绿与红褐用于区分两类计量项。实际样品可有浅色、灰绿或褐色外观，色相不能鉴定固相。",
+        "src/reactions/expansion/iron-hydroxide/IronHydroxideWorkbench.tsx#L86"
+      ],
+      [
+        "Fe 从 +2 到 +3，每转化一个 Fe 转移一个电子。每消耗一个 O₂，氧一侧共计得到四个电子。半式中的电子仅用于配平账目。",
+        "src/reactions/expansion/iron-hydroxide/IronHydroxideWorkbench.tsx#L93"
+      ],
+      [
+        "没有铁的起始投料，无法计算铁(Ⅲ)比例。",
+        "src/reactions/expansion/iron-hydroxide/IronHydroxideWorkbench.tsx#L85"
+      ],
+      [
+        "横轴为当前所选投料的计量进度，播放不对应实际反应时间。",
+        "src/reactions/expansion/iron-hydroxide/IronHydroxideWorkbench.tsx#L203"
+      ],
+      [
+        "缺少反应物，理想进度上限为零。",
+        "src/reactions/expansion/iron-hydroxide/IronHydroxideWorkbench.tsx#L205"
+      ],
+      [
+        "形式半式中第一式乘以 4 后与第二式相加，抵消 OH⁻ 及电子。按完整净式复核，整体电荷为零。",
+        "src/reactions/expansion/iron-hydroxide/IronHydroxideWorkbench.tsx#L225"
+      ]
+    ]
+  },
+  "experiment:ironRedoxCycle": {
+    "title": "二价铁与三价铁转化",
+    "origin": "src/reactions/expansion/iron-redox-cycle/IronRedoxCycleWorkbench.tsx",
+    "concepts": [
+      "二价铁与三价铁转化"
+    ],
+    "conditions": [
+      "两段分别按指定净式核算计量上限。中点只交接上一段的 Fe²⁺ 与 Fe³⁺ 数值；每段的其余物种保留在自身账内。"
+    ],
+    "phenomena": [
+      "总账覆盖两段明确列出的原子数和形式电荷；H₂O 仅计净生成量，省略溶剂背景和旁观离子。"
+    ],
+    "objectives": [
+      "跟踪同一份虚拟铁库存，比较两段转化的顺序与限量。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "两段分别按指定净式核算计量上限。中点只交接上一段的 Fe²⁺ 与 Fe³⁺ 数值；每段的其余物种保留在自身账内。",
+        "src/reactions/expansion/iron-redox-cycle/ironRedoxCycleModel.ts#L43"
+      ],
+      [
+        "总账覆盖两段明确列出的原子数和形式电荷；H₂O 仅计净生成量，省略溶剂背景和旁观离子。",
+        "src/reactions/expansion/iron-redox-cycle/ironRedoxCycleModel.ts#L46"
+      ],
+      [
+        "跟踪同一份虚拟铁库存，比较两段转化的顺序与限量。",
+        "src/reactions/expansion/iron-redox-cycle/IronRedoxCycleWorkbench.tsx#L90"
+      ],
+      [
+        "当前版本无法恢复此铁离子转化专题。",
+        "src/reactions/expansion/iron-redox-cycle/IronRedoxCycleWorkbench.tsx#L45"
+      ],
+      [
+        "铁离子转化的来源净式未登记。",
+        "src/reactions/expansion/iron-redox-cycle/ironRedoxCycleModel.ts#L8"
+      ],
+      [
+        "虚拟交接不代表可实验分离铁离子，也不描述试剂混合。H⁺ 为氧化净式的可用酸当量，不能由它推定 pH 或其他锰产物。",
+        "src/reactions/expansion/iron-redox-cycle/ironRedoxCycleModel.ts#L44"
+      ],
+      [
+        "还原段按题设采用 I₂(aq)；碘的三碘离子平衡、铁的水解配位、活度、动力学及真实产率未建模。",
+        "src/reactions/expansion/iron-redox-cycle/ironRedoxCycleModel.ts#L45"
+      ],
+      [
+        "全程图示进度须在 0–1 之间。",
+        "src/reactions/expansion/iron-redox-cycle/ironRedoxCycleModel.ts#L125"
+      ]
+    ]
+  },
+  "experiment:ironCorrosion": {
+    "title": "铁腐蚀与保护",
+    "origin": "src/reactions/expansion/iron-corrosion/IronCorrosionWorkbench.tsx",
+    "concepts": [
+      "铁腐蚀与保护"
+    ],
+    "conditions": [
+      "保持两组的铁和氧库存相同，比较露铁、牺牲锌和隔离屏障。",
+      "模型只核算氧化的金属、供给的氧和生成的形式离子。两组使用相同初始铁量和氧库存。时间轴按氧库存的理论需电子量逐级推进，横轴百分比表示计量位置。两组各自满足物料与电荷守恒。",
+      "同一湿润水相、过量水，仅使用所示氧还原半式。连通的牺牲锌优先供电子、用尽后才切换到铁，完整屏障假定完全隔离，破损组按与对照相同的可接触库存计算。这些是教学假设。显示的金属离子和 OH⁻ 是进入后续反应前的形式账目，模型不计算酸碱平衡、沉淀、锈层组成、真实腐蚀速率或保护寿命。"
+    ],
+    "phenomena": [
+      "模型只核算氧化的金属、供给的氧和生成的形式离子。两组使用相同初始铁量和氧库存。时间轴按氧库存的理论需电子量逐级推进，横轴百分比表示计量位置。两组各自满足物料与电荷守恒。",
+      "同一湿润水相、过量水，仅使用所示氧还原半式。连通的牺牲锌优先供电子、用尽后才切换到铁，完整屏障假定完全隔离，破损组按与对照相同的可接触库存计算。这些是教学假设。显示的金属离子和 OH⁻ 是进入后续反应前的形式账目，模型不计算酸碱平衡、沉淀、锈层组成、真实腐蚀速率或保护寿命。",
+      "铁作为电子来源；水相产生所列形式离子。"
+    ],
+    "objectives": [
+      "保持两组的铁和氧库存相同，比较露铁、牺牲锌和隔离屏障。",
+      "预测当前策略在计量终态能保全多少铁。再断开保护，比较两组终态。",
+      "同一湿润水相、过量水，仅使用所示氧还原半式。连通的牺牲锌优先供电子、用尽后才切换到铁，完整屏障假定完全隔离，破损组按与对照相同的可接触库存计算。这些是教学假设。显示的金属离子和 OH⁻ 是进入后续反应前的形式账目，模型不计算酸碱平衡、沉淀、锈层组成、真实腐蚀速率或保护寿命。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "保持两组的铁和氧库存相同，比较露铁、牺牲锌和隔离屏障。",
+        "src/reactions/expansion/iron-corrosion/IronCorrosionWorkbench.tsx#L67"
+      ],
+      [
+        "模型只核算氧化的金属、供给的氧和生成的形式离子。两组使用相同初始铁量和氧库存。时间轴按氧库存的理论需电子量逐级推进，横轴百分比表示计量位置。两组各自满足物料与电荷守恒。",
+        "src/reactions/expansion/iron-corrosion/ironCorrosionModel.ts#L28"
+      ],
+      [
+        "同一湿润水相、过量水，仅使用所示氧还原半式。连通的牺牲锌优先供电子、用尽后才切换到铁，完整屏障假定完全隔离，破损组按与对照相同的可接触库存计算。这些是教学假设。显示的金属离子和 OH⁻ 是进入后续反应前的形式账目，模型不计算酸碱平衡、沉淀、锈层组成、真实腐蚀速率或保护寿命。",
+        "src/reactions/expansion/iron-corrosion/ironCorrosionModel.ts#L29"
+      ],
+      [
+        "铁作为电子来源；水相产生所列形式离子。",
+        "src/reactions/expansion/iron-corrosion/ironCorrosionModel.ts#L46"
+      ],
+      [
+        "预测当前策略在计量终态能保全多少铁。再断开保护，比较两组终态。",
+        "src/reactions/expansion/iron-corrosion/IronCorrosionWorkbench.tsx#L133"
+      ],
+      [
+        "锌作为电子来源，受到保护的铁在这一步不进入净式。",
+        "src/reactions/expansion/iron-corrosion/ironCorrosionModel.ts#L47"
+      ],
+      [
+        "按教材所示金属氧化与附录 L 的含水氧还原半式相加；水过量，只核算第一步。",
+        "src/reactions/expansion/iron-corrosion/ironCorrosionModel.ts#L55"
+      ],
+      [
+        "虚拟腐蚀库存或计量进度超出范围。",
+        "src/reactions/expansion/iron-corrosion/ironCorrosionModel.ts#L87"
+      ]
+    ]
+  },
+  "experiment:amphoteric": {
+    "title": "氢氧化铝两性",
+    "origin": "src/reactions/expansion/aluminum-amphoteric/AluminumAmphotericWorkbench.tsx",
+    "concepts": [
+      "氢氧化铝两性"
+    ],
+    "conditions": [
+      "从相同固相出发各走一次，记录酸、碱侧刚好让固相消失时的当量差异。",
+      "氢氧化铝溶解与羟基络合相加所得的 Net 净式；例 15.15 对照纯水和酸性水相中的溶解度",
+      "此图为同一样本的理想分段计量。假设酸碱先折算净当量，固相和两端溶解形态以完全计量近似。数值无体积、活度、Ksp、络合分布或水解平衡输入，无法推断实际 pH、颗粒、沉淀相、反应速率或真实转折位置。"
+    ],
+    "phenomena": [
+      "比较两条路径越过固相基准后重新出现的水相物种，用两条净式解释。",
+      "每 1 mol Al(OH)₃，酸侧需要 3 mol H₃O⁺，碱侧需要 1 mol OH⁻。回到等净当量时模型有最大的固相量，继续向另一侧加料则开始再次溶解。",
+      "氢氧化铝溶解与羟基络合相加所得的 Net 净式；例 15.15 对照纯水和酸性水相中的溶解度"
+    ],
+    "objectives": [
+      "在初段加入足量酸后反向加碱，先观察过量酸减少，再观察固相回升。用另一条路线对比。",
+      "比较两条路径越过固相基准后重新出现的水相物种，用两条净式解释。",
+      "酸碱旁观离子各按一价记账。教材的平衡式支持趋势，模型的当量段用于课堂比较，边界与形式方程式的教学用法待教师复核。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "从相同固相出发各走一次，记录酸、碱侧刚好让固相消失时的当量差异。",
+        "src/reactions/expansion/aluminum-amphoteric/AluminumAmphotericWorkbench.tsx#L169"
+      ],
+      [
+        "氢氧化铝溶解与羟基络合相加所得的 Net 净式；例 15.15 对照纯水和酸性水相中的溶解度",
+        "src/reactions/expansion/aluminum-amphoteric/amphotericModel.ts#L13"
+      ],
+      [
+        "此图为同一样本的理想分段计量。假设酸碱先折算净当量，固相和两端溶解形态以完全计量近似。数值无体积、活度、Ksp、络合分布或水解平衡输入，无法推断实际 pH、颗粒、沉淀相、反应速率或真实转折位置。",
+        "src/reactions/expansion/aluminum-amphoteric/amphotericModel.ts#L15"
+      ],
+      [
+        "比较两条路径越过固相基准后重新出现的水相物种，用两条净式解释。",
+        "src/reactions/expansion/aluminum-amphoteric/AluminumAmphotericWorkbench.tsx#L171"
+      ],
+      [
+        "每 1 mol Al(OH)₃，酸侧需要 3 mol H₃O⁺，碱侧需要 1 mol OH⁻。回到等净当量时模型有最大的固相量，继续向另一侧加料则开始再次溶解。",
+        "src/reactions/expansion/aluminum-amphoteric/AluminumAmphotericWorkbench.tsx#L173"
+      ],
+      [
+        "在初段加入足量酸后反向加碱，先观察过量酸减少，再观察固相回升。用另一条路线对比。",
+        "src/reactions/expansion/aluminum-amphoteric/AluminumAmphotericWorkbench.tsx#L170"
+      ],
+      [
+        "酸碱旁观离子各按一价记账。教材的平衡式支持趋势，模型的当量段用于课堂比较，边界与形式方程式的教学用法待教师复核。",
+        "src/reactions/expansion/aluminum-amphoteric/AluminumAmphotericWorkbench.tsx#L178"
+      ],
+      [
+        "同一份初始 Al(OH)₃，连续加酸、加碱或反向加料。查看水相铝如何回到固相，再转入另一端水相。",
+        "src/reactions/expansion/aluminum-amphoteric/AluminumAmphotericWorkbench.tsx#L75"
+      ],
+      [
+        "当量以每 1 mol 总铝对应的模型酸或碱量计。反向当量调为 0 时，只演示首次加料。",
+        "src/reactions/expansion/aluminum-amphoteric/AluminumAmphotericWorkbench.tsx#L99"
+      ],
+      [
+        "Al³⁺ 是水相铝离子的常用简式。碱侧量化采用四羟基合铝酸根。",
+        "src/reactions/expansion/aluminum-amphoteric/AluminumAmphotericWorkbench.tsx#L152"
+      ]
+    ]
+  },
+  "experiment:redoxBridge": {
+    "title": "氧化还原双线桥",
+    "origin": "src/reactions/expansion/redox-bridge/RedoxBridgeWorkbench.tsx",
+    "concepts": [
+      "氧化还原双线桥"
+    ],
+    "conditions": [
+      "半反应物种与来源净式的身份或物态不一致。",
+      "形式氧化数、电子方向与来源半反应须一致。",
+      "专题需分别登记一条氧化半反应和一条还原半反应。"
+    ],
+    "phenomena": [],
+    "objectives": [
+      "在氧化还原双线桥中观察氧化半反应倍数"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "半反应物种与来源净式的身份或物态不一致。",
+        "src/reactions/expansion/redox-bridge/redoxBridgeModel.ts#L53"
+      ],
+      [
+        "形式氧化数、电子方向与来源半反应须一致。",
+        "src/reactions/expansion/redox-bridge/redoxBridgeModel.ts#L70"
+      ],
+      [
+        "专题需分别登记一条氧化半反应和一条还原半反应。",
+        "src/reactions/expansion/redox-bridge/redoxBridgeModel.ts#L80"
+      ],
+      [
+        "MnO₄⁻ 中 O 的指定形式氧化数为 −2。四个 O 与一个 Mn 的形式氧化数之和为 −1，推出 Mn 为 +7。",
+        "src/reactions/expansion/redox-bridge/RedoxBridgeWorkbench.tsx#L146"
+      ],
+      [
+        "电子完全相消。原子和电荷守恒。",
+        "src/reactions/expansion/redox-bridge/RedoxBridgeWorkbench.tsx#L167"
+      ],
+      [
+        "当前版本无法恢复此双线桥课件修订。",
+        "src/reactions/expansion/redox-bridge/RedoxBridgeWorkbench.tsx#L51"
+      ],
+      [
+        "以指定物种、物态及半反应追踪形式电子数。桥线连接同类元素的前后状态，账面电子从还原剂侧转给氧化剂侧。形式氧化数、配平与演示进度不提供反应机理、实际自由电子路径、速率或产率。",
+        "src/reactions/expansion/redox-bridge/redoxBridgeModel.ts#L21"
+      ],
+      [
+        "铁归中专题的来源方程式未登记。",
+        "src/reactions/expansion/redox-bridge/redoxBridgeModel.ts#L28"
+      ],
+      [
+        "此例的形式氧化数须由经核对的适用规则确定。",
+        "src/reactions/expansion/redox-bridge/redoxBridgeModel.ts#L41"
+      ],
+      [
+        "半反应须在专题中明确当前方向。",
+        "src/reactions/expansion/redox-bridge/redoxBridgeModel.ts#L49"
+      ]
+    ]
+  },
+  "experiment:permanganate": {
+    "title": "酸性高锰酸根计量",
+    "origin": "src/reactions/expansion/permanganate/PermanganateWorkbench.tsx",
+    "concepts": [
+      "酸性高锰酸根计量"
+    ],
+    "conditions": [
+      "电荷账目只追踪净式中物种，旁观离子同时省略。它不表示整杯溶液的净电荷。",
+      "分别用三项初始量除以净式中的系数 1、5、8。预测最小项，调整一个库存后再与上次读数比较。"
+    ],
+    "phenomena": [
+      "用 Mn²⁺ 水相产物的酸性净离子式核算理想计量上限。H⁺ 是此净式的可用酸当量，水读数是净生成量。"
+    ],
+    "objectives": [
+      "分别用三项初始量除以净式中的系数 1、5、8。预测最小项，调整一个库存后再与上次读数比较。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "电荷账目只追踪净式中物种，旁观离子同时省略。它不表示整杯溶液的净电荷。",
+        "src/reactions/expansion/permanganate/PermanganateWorkbench.tsx#L97"
+      ],
+      [
+        "分别用三项初始量除以净式中的系数 1、5、8。预测最小项，调整一个库存后再与上次读数比较。",
+        "src/reactions/expansion/permanganate/PermanganateWorkbench.tsx#L221"
+      ],
+      [
+        "用 Mn²⁺ 水相产物的酸性净离子式核算理想计量上限。H⁺ 是此净式的可用酸当量，水读数是净生成量。",
+        "src/reactions/expansion/permanganate/permanganateModel.ts#L24"
+      ],
+      [
+        "铁(Ⅱ) → 铁(Ⅲ) 每个铁计失 1 个电子。锰从 +7 变为 +2，每个锰计得 5 个电子。",
+        "src/reactions/expansion/permanganate/PermanganateWorkbench.tsx#L91"
+      ],
+      [
+        "当前库存下目标通道的计量上限为零。",
+        "src/reactions/expansion/permanganate/PermanganateWorkbench.tsx#L187"
+      ],
+      [
+        "横轴表示到达此组投料所允许计量上限的比例。播放不对应实际反应时间。",
+        "src/reactions/expansion/permanganate/PermanganateWorkbench.tsx#L215"
+      ],
+      [
+        "酸性高锰酸根与亚铁离子的已审方程式未登记。",
+        "src/reactions/expansion/permanganate/permanganateModel.ts#L6"
+      ],
+      [
+        "投料量不能判定实际 pH 或锰产物。酸量受限或介质改变时，可能竞争形成其他锰形态或固相；此模型未求竞争、动力学、旁观离子及真实终点。",
+        "src/reactions/expansion/permanganate/permanganateModel.ts#L25"
+      ],
+      [
+        "初始量超出模型范围。",
+        "src/reactions/expansion/permanganate/permanganateModel.ts#L60"
+      ],
+      [
+        "模型进度须在 0%–100%。",
+        "src/reactions/expansion/permanganate/permanganateModel.ts#L70"
+      ]
+    ]
+  },
+  "experiment:naclHydration": {
+    "title": "氯化钠溶解与水合",
+    "origin": "src/reactions/expansion/nacl-hydration/NaclHydrationWorkbench.tsx",
+    "concepts": [
+      "氯化钠溶解与水合"
+    ],
+    "conditions": [
+      "选择一个 Na⁺，拖动进度观察相同编号从晶格移到水相。换一个 Cl⁻，比较水分子朝向。",
+      "保持同一进度，改变晶格显示层数。检查每种离子的总摩尔数和水相电荷是否改变。"
+    ],
+    "phenomena": [
+      "终点可将投料完全溶解。",
+      "25 °C、纯水与氯化钠。终点按质量溶解度近似，中间进度为课堂计量示意。图中路径、离子间距、取向样本和水分子数量不代表真实分子动力学或配位数。"
+    ],
+    "objectives": [
+      "追踪岩盐中的 Na⁺、Cl⁻ 离开晶格，在水相中观察水分子取向与计量守恒。",
+      "选择一个 Na⁺，拖动进度观察相同编号从晶格移到水相。换一个 Cl⁻，比较水分子朝向。",
+      "把两组预设都播放到终点，比较剩余固盐，再解释为什么水较少的模型会保留晶格。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "选择一个 Na⁺，拖动进度观察相同编号从晶格移到水相。换一个 Cl⁻，比较水分子朝向。",
+        "src/reactions/expansion/nacl-hydration/NaclHydrationWorkbench.tsx#L178"
+      ],
+      [
+        "保持同一进度，改变晶格显示层数。检查每种离子的总摩尔数和水相电荷是否改变。",
+        "src/reactions/expansion/nacl-hydration/NaclHydrationWorkbench.tsx#L180"
+      ],
+      [
+        "终点可将投料完全溶解。",
+        "src/reactions/expansion/nacl-hydration/NaclHydrationWorkbench.tsx#L31"
+      ],
+      [
+        "25 °C、纯水与氯化钠。终点按质量溶解度近似，中间进度为课堂计量示意。图中路径、离子间距、取向样本和水分子数量不代表真实分子动力学或配位数。",
+        "src/reactions/expansion/nacl-hydration/naclHydrationModel.ts#L16"
+      ],
+      [
+        "追踪岩盐中的 Na⁺、Cl⁻ 离开晶格，在水相中观察水分子取向与计量守恒。",
+        "src/reactions/expansion/nacl-hydration/NaclHydrationWorkbench.tsx#L84"
+      ],
+      [
+        "把两组预设都播放到终点，比较剩余固盐，再解释为什么水较少的模型会保留晶格。",
+        "src/reactions/expansion/nacl-hydration/NaclHydrationWorkbench.tsx#L179"
+      ],
+      [
+        "δ 表示部分电荷。每个离子都可沿同一示意路径回溯，水合图标只显示方向。",
+        "src/reactions/expansion/nacl-hydration/NaclHydrationWorkbench.tsx#L153"
+      ],
+      [
+        "岩盐晶格中的离子由水合而分散。Na⁺ 与 Cl⁻ 按 1 : 1 进入水相，水作为溶剂。式中 aq 表示处于水溶液。",
+        "src/reactions/expansion/nacl-hydration/NaclHydrationWorkbench.tsx#L164"
+      ],
+      [
+        "水相 Na⁺ 与 Cl⁻ 的物质的量相等。图标数量随所显示层数变化，质量、物质的量和净电荷取决于输入与同一进度。",
+        "src/reactions/expansion/nacl-hydration/NaclHydrationWorkbench.tsx#L182"
+      ],
+      [
+        "终点达到所设水相容量。",
+        "src/reactions/expansion/nacl-hydration/NaclHydrationWorkbench.tsx#L31"
+      ]
+    ]
+  },
+  "experiment:molecularShapes": {
+    "title": "分子构型测量",
+    "origin": "src/reactions/expansion/molecular-shapes/MolecularShapesWorkbench.tsx",
+    "concepts": [
+      "分子构型测量"
+    ],
+    "conditions": [
+      "本地 XYZ 是教学用坐标。甲烷采用理想正四面体，氨与水采用圆整的近似构型。模型球体与棒代表原子与相邻关系。引用角保持原来源给出的位数，本地读数统一显示到 0.01°。"
+    ],
+    "phenomena": [],
+    "objectives": [
+      "三种分子的中心都有四个电子域。把孤电子对也算进去，电子域近似按四面体排布。只看原子核位置，构型依次为正四面体、三角锥和 V 形。孤电子对在中心附近占据较大的空间，可用于解释同组分子中键角减小的趋势。",
+      "水的 H–O–H 夹角可从任意方向测量。朝不同方向观察，屏幕上的投影角会变化，三维坐标计算的夹角不随视角变化。",
+      "选取同一分子的两个氢原子，测量它们与中心原子形成的三维键角。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "本地 XYZ 是教学用坐标。甲烷采用理想正四面体，氨与水采用圆整的近似构型。模型球体与棒代表原子与相邻关系。引用角保持原来源给出的位数，本地读数统一显示到 0.01°。",
+        "src/reactions/expansion/molecular-shapes/MolecularShapesWorkbench.tsx#L136"
+      ],
+      [
+        "三种分子的中心都有四个电子域。把孤电子对也算进去，电子域近似按四面体排布。只看原子核位置，构型依次为正四面体、三角锥和 V 形。孤电子对在中心附近占据较大的空间，可用于解释同组分子中键角减小的趋势。",
+        "src/reactions/expansion/molecular-shapes/MolecularShapesWorkbench.tsx#L60"
+      ],
+      [
+        "水的 H–O–H 夹角可从任意方向测量。朝不同方向观察，屏幕上的投影角会变化，三维坐标计算的夹角不随视角变化。",
+        "src/reactions/expansion/molecular-shapes/MolecularShapesWorkbench.tsx#L61"
+      ],
+      [
+        "选取同一分子的两个氢原子，测量它们与中心原子形成的三维键角。",
+        "src/reactions/expansion/molecular-shapes/MolecularShapesWorkbench.tsx#L94"
+      ],
+      [
+        "拖动模型可改变观察方向，原子按钮适合键盘选取。",
+        "src/reactions/expansion/molecular-shapes/MolecularShapesWorkbench.tsx#L120"
+      ],
+      [
+        "本地坐标读数支持你的排序。",
+        "src/reactions/expansion/molecular-shapes/MolecularShapesWorkbench.tsx#L40"
+      ]
+    ]
+  },
+  "experiment:waterElectrolysis": {
+    "title": "电解水",
+    "origin": "src/reactions/expansion/water-electrolysis/WaterElectrolysisWorkbench.tsx",
+    "concepts": [
+      "电解水"
+    ],
+    "conditions": [
+      "先把两条半反应的电子系数配到相同，预测每 4 mol 电子对应多少 H₂ 和 O₂。"
+    ],
+    "phenomena": [
+      "虚拟净计量模型。所有模型电荷都计入所示两条半反应，省略副反应、溶解、损耗以及能量和速率。氢气与氧气以物质的量计。播放时长仅控制画面。"
+    ],
+    "objectives": [
+      "拨动模型电荷，比较阳极和阴极的电子账目，逐项核对氢气、氧气与水的净计量。",
+      "在 1、2、4 mmol 电子三个模型点核对两边的守恒，观察物质的量如何变化。",
+      "拉到零点，判断为什么此时无法用两种产物的量计算比例。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "先把两条半反应的电子系数配到相同，预测每 4 mol 电子对应多少 H₂ 和 O₂。",
+        "src/reactions/expansion/water-electrolysis/WaterElectrolysisWorkbench.tsx#L130"
+      ],
+      [
+        "虚拟净计量模型。所有模型电荷都计入所示两条半反应，省略副反应、溶解、损耗以及能量和速率。氢气与氧气以物质的量计。播放时长仅控制画面。",
+        "src/reactions/expansion/water-electrolysis/waterElectrolysisModel.ts#L20"
+      ],
+      [
+        "拨动模型电荷，比较阳极和阴极的电子账目，逐项核对氢气、氧气与水的净计量。",
+        "src/reactions/expansion/water-electrolysis/WaterElectrolysisWorkbench.tsx#L70"
+      ],
+      [
+        "在 1、2、4 mmol 电子三个模型点核对两边的守恒，观察物质的量如何变化。",
+        "src/reactions/expansion/water-electrolysis/WaterElectrolysisWorkbench.tsx#L131"
+      ],
+      [
+        "拉到零点，判断为什么此时无法用两种产物的量计算比例。",
+        "src/reactions/expansion/water-electrolysis/WaterElectrolysisWorkbench.tsx#L132"
+      ],
+      [
+        "这里用 H₃O⁺ 表示水合氢离子。相加时，两侧各 4 e⁻、4 H₃O⁺ 和重合的水抵消。",
+        "src/reactions/expansion/water-electrolysis/WaterElectrolysisWorkbench.tsx#L103"
+      ],
+      [
+        "每 4 mol 电子对应 2 mol H₂ 和 1 mol O₂。电荷翻倍时，这两个理想产物量也翻倍；非零产物的摩尔比始终为 2 : 1。",
+        "src/reactions/expansion/water-electrolysis/WaterElectrolysisWorkbench.tsx#L134"
+      ],
+      [
+        "ξ（希腊字母 xi）表示反应进度。按总反应式推进一单位，转移 4 单位电子。",
+        "src/reactions/expansion/water-electrolysis/WaterElectrolysisWorkbench.tsx#L139"
+      ],
+      [
+        "从阳极到外电路以及从外电路到阴极的电子方向，以及三种物质的量条形图",
+        "src/reactions/expansion/water-electrolysis/WaterElectrolysisWorkbench.tsx#L81"
+      ],
+      [
+        "本图仅表示电子传递方向。溶液中通过离子迁移维持电荷平衡，电子不会沿溶液穿过两极。",
+        "src/reactions/expansion/water-electrolysis/waterElectrolysisDrawing.ts#L86"
+      ]
+    ]
+  },
+  "experiment:electroplatingLab": {
+    "title": "电镀与电子计量",
+    "origin": "src/reactions/expansion/electroplating-lab/ElectroplatingWorkbench.tsx",
+    "concepts": [
+      "电镀与电子计量"
+    ],
+    "conditions": [
+      "对照相同电荷下的铜和银，找出不同的沉积量与库存耗尽点。",
+      "两条曲线代表各自独立的理想阴极，各施加同一模型电荷和预设效率。模型按有限的初始金属离子库存记账。库存耗尽后多余电荷仍记在账上，其归宿未建模。厚度按单面均匀致密的体相金属估算，实际效率、厚度分布、析气、传质和阳极均未建模。"
+    ],
+    "phenomena": [],
+    "objectives": [
+      "对照相同电荷下的铜和银，找出不同的沉积量与库存耗尽点。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "对照相同电荷下的铜和银，找出不同的沉积量与库存耗尽点。",
+        "src/reactions/expansion/electroplating-lab/ElectroplatingWorkbench.tsx#L74"
+      ],
+      [
+        "两条曲线代表各自独立的理想阴极，各施加同一模型电荷和预设效率。模型按有限的初始金属离子库存记账。库存耗尽后多余电荷仍记在账上，其归宿未建模。厚度按单面均匀致密的体相金属估算，实际效率、厚度分布、析气、传质和阳极均未建模。",
+        "src/reactions/expansion/electroplating-lab/electroplatingModel.ts#L28"
+      ],
+      [
+        "由 Q/F 求电子物质的量，再用每摩尔金属所需的电子数换算沉积上限。理想膜厚等于沉积质量除以体相密度和单面面积。",
+        "src/reactions/expansion/electroplating-lab/ElectroplatingWorkbench.tsx#L145"
+      ],
+      [
+        "Fact box，室温密度、相对原子质量",
+        "src/reactions/expansion/electroplating-lab/electroplatingModel.ts#L9"
+      ],
+      [
+        "Electroplating 图 17.20 的银阴极半反应；Quantitative Aspects 与例 17.9 的电荷及质量换算",
+        "src/reactions/expansion/electroplating-lab/electroplatingModel.ts#L21"
+      ],
+      [
+        "取样进度须在 0–100% 范围内。",
+        "src/reactions/expansion/electroplating-lab/electroplatingModel.ts#L92"
+      ]
+    ]
+  },
+  "experiment:fuelCell": {
+    "title": "氢氧燃料电池",
+    "origin": "src/reactions/expansion/fuel-cell/FuelCellWorkbench.tsx",
+    "concepts": [
+      "氢氧燃料电池"
+    ],
+    "conditions": [
+      "酸性质子交换膜的虚拟净计量。只跟踪有限的氢、氧模型库存，产物按液态水计量。实际水相受条件影响。模型省略副反应、气体穿膜、动力学、热与能量输出。播放只表示推进模型账目。"
+    ],
+    "phenomena": [
+      "How Fuel Cells Work，阳极电子经外电路，质子经电解质，阴极生成水"
+    ],
+    "objectives": [
+      "在氢氧燃料电池中观察氢氧燃料电池工作台"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "酸性质子交换膜的虚拟净计量。只跟踪有限的氢、氧模型库存，产物按液态水计量。实际水相受条件影响。模型省略副反应、气体穿膜、动力学、热与能量输出。播放只表示推进模型账目。",
+        "src/reactions/expansion/fuel-cell/fuelCellModel.ts#L14"
+      ],
+      [
+        "How Fuel Cells Work，阳极电子经外电路，质子经电解质，阴极生成水",
+        "src/reactions/expansion/fuel-cell/fuelCellModel.ts#L7"
+      ],
+      [
+        "追踪电子与质子从阳极到阴极的两条路径，并核算产水和剩余气体。",
+        "src/reactions/expansion/fuel-cell/FuelCellWorkbench.tsx#L68"
+      ],
+      [
+        "这些物质的量是虚拟账目。预测哪一种气体会先用完，再到终态核对。",
+        "src/reactions/expansion/fuel-cell/FuelCellWorkbench.tsx#L91"
+      ],
+      [
+        "示意标记只显示迁移方向。H⁺ 代表膜内质子，外电路由电子传递电荷。",
+        "src/reactions/expansion/fuel-cell/FuelCellWorkbench.tsx#L113"
+      ],
+      [
+        "Polymer Electrolyte Membrane Fuel Cells，质子交换膜属于聚合物电解质膜",
+        "src/reactions/expansion/fuel-cell/fuelCellModel.ts#L9"
+      ],
+      [
+        "Fuel Cells，小节半反应、总反应和图 17.14",
+        "src/reactions/expansion/fuel-cell/fuelCellModel.ts#L11"
+      ],
+      [
+        "模型进度须在 0–1 之间。",
+        "src/reactions/expansion/fuel-cell/fuelCellModel.ts#L39"
+      ]
+    ]
+  },
+  "experiment:daniellCell": {
+    "title": "锌铜原电池与盐桥",
+    "origin": "src/reactions/expansion/daniell-cell/DaniellCellWorkbench.tsx",
+    "concepts": [
+      "锌铜原电池与盐桥"
+    ],
+    "conditions": [],
+    "phenomena": [],
+    "objectives": [
+      "比较电子和两种盐桥离子的迁移方向，核对两槽电中性。",
+      "图 17.3 及惰性盐桥段落，解释外路电子迁移与液相电荷补偿",
+      "固定方向的理想净计量。两槽原有硫酸根视为旁观离子，盐桥只跟踪净补偿的 K⁺ 与 NO₃⁻。库存用来推演理论上限，初始水相假定电中性。模型省略真实盐桥内的多种离子扩散、活度、电压、电流和反应速率。断开任一路时，稳态模型取净反应进度为零。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "比较电子和两种盐桥离子的迁移方向，核对两槽电中性。",
+        "src/reactions/expansion/daniell-cell/DaniellCellWorkbench.tsx#L86"
+      ],
+      [
+        "图 17.3 及惰性盐桥段落，解释外路电子迁移与液相电荷补偿",
+        "src/reactions/expansion/daniell-cell/daniellCellModel.ts#L7"
+      ],
+      [
+        "固定方向的理想净计量。两槽原有硫酸根视为旁观离子，盐桥只跟踪净补偿的 K⁺ 与 NO₃⁻。库存用来推演理论上限，初始水相假定电中性。模型省略真实盐桥内的多种离子扩散、活度、电压、电流和反应速率。断开任一路时，稳态模型取净反应进度为零。",
+        "src/reactions/expansion/daniell-cell/daniellCellModel.ts#L13"
+      ],
+      [
+        "每毫摩尔可迁移盐桥库存含 K⁺ 和 NO₃⁻ 各 1 mmol。锌槽初始含 2 mmol Zn²⁺。",
+        "src/reactions/expansion/daniell-cell/DaniellCellWorkbench.tsx#L108"
+      ],
+      [
+        "固定两个电极库存并降低盐桥库存后，三种迁移物质最多各能转移多少？哪一槽的原有正电荷会减少？",
+        "src/reactions/expansion/daniell-cell/DaniellCellWorkbench.tsx#L152"
+      ],
+      [
+        "外电路闭合，盐桥连通。",
+        "src/reactions/expansion/daniell-cell/DaniellCellWorkbench.tsx#L63"
+      ],
+      [
+        "盐桥已断开，水相失去持续补偿路径。",
+        "src/reactions/expansion/daniell-cell/DaniellCellWorkbench.tsx#L63"
+      ],
+      [
+        "外电路已断开，电子无法在两电极间持续传递。",
+        "src/reactions/expansion/daniell-cell/DaniellCellWorkbench.tsx#L64"
+      ],
+      [
+        "外电路与盐桥均已断开。",
+        "src/reactions/expansion/daniell-cell/DaniellCellWorkbench.tsx#L64"
+      ],
+      [
+        "当前净反应上限为 0 mmol。",
+        "src/reactions/expansion/daniell-cell/DaniellCellWorkbench.tsx#L158"
+      ]
+    ]
+  },
+  "experiment:copperRefining": {
+    "title": "铜电解精炼",
+    "origin": "src/reactions/expansion/copper-refining/CopperRefiningWorkbench.tsx",
+    "concepts": [
+      "铜电解精炼"
+    ],
+    "conditions": [
+      "假定阳极 Cu 和 Fe 按相同的已处理比例溶出。Ag 按该比例从阳极基体释放并以金属银计入阳极泥，阴极电荷只对应 Cu²⁺ 沉积。",
+      "这是给定分配规则下的电子与物料账目。实际杂质去向受电极状态和水相组成影响，银还可作为含银化合物进入阳极泥。本模型未求副反应、极化、实际纯度或任何操作条件。"
+    ],
+    "phenomena": [],
+    "objectives": [
+      "比较有铁与无铁时水相 Cu²⁺ 的变化。只改变银的初始量，再看哪些读数改变。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "假定阳极 Cu 和 Fe 按相同的已处理比例溶出。Ag 按该比例从阳极基体释放并以金属银计入阳极泥，阴极电荷只对应 Cu²⁺ 沉积。",
+        "src/reactions/expansion/copper-refining/copperRefiningModel.ts#L4"
+      ],
+      [
+        "这是给定分配规则下的电子与物料账目。实际杂质去向受电极状态和水相组成影响，银还可作为含银化合物进入阳极泥。本模型未求副反应、极化、实际纯度或任何操作条件。",
+        "src/reactions/expansion/copper-refining/copperRefiningModel.ts#L5"
+      ],
+      [
+        "比较有铁与无铁时水相 Cu²⁺ 的变化。只改变银的初始量，再看哪些读数改变。",
+        "src/reactions/expansion/copper-refining/CopperRefiningWorkbench.tsx#L161"
+      ],
+      [
+        "有铁参与氧化时，阴极沉积的铜可多于阳极溶出的铜，差额来自原有水相 Cu²⁺。",
+        "src/reactions/expansion/copper-refining/CopperRefiningWorkbench.tsx#L35"
+      ],
+      [
+        "无法导出当前示意图。",
+        "src/reactions/expansion/copper-refining/CopperRefiningWorkbench.tsx#L98"
+      ],
+      [
+        "铜电解精炼示意，显示两极电子方向、阳极铜、水相铜和铁、阴极净沉积及阳极泥中银",
+        "src/reactions/expansion/copper-refining/CopperRefiningWorkbench.tsx#L139"
+      ],
+      [
+        "播放进度须在 0%–100%。",
+        "src/reactions/expansion/copper-refining/copperRefiningModel.ts#L71"
+      ]
+    ]
+  },
+  "experiment:copperNitrate": {
+    "title": "铜与硝酸的条件差异",
+    "origin": "src/reactions/expansion/copper-nitrate/CopperNitrateWorkbench.tsx",
+    "concepts": [
+      "铜与硝酸的条件差异"
+    ],
+    "conditions": [
+      "用相同虚拟库存比较两条课本支路。读出各自的气体计量和电子数。",
+      "两条支路分别采用教材给出的净式。虚拟库存的单位是计量份，模型只核算该分支所能达到的计量上限。"
+    ],
+    "phenomena": [],
+    "objectives": [
+      "用相同虚拟库存比较两条课本支路。读出各自的气体计量和电子数。",
+      "先比较酸当量受限时两支各剩多少铜，再预测哪条支路每个氮获得的电子更多。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "用相同虚拟库存比较两条课本支路。读出各自的气体计量和电子数。",
+        "src/reactions/expansion/copper-nitrate/CopperNitrateWorkbench.tsx#L66"
+      ],
+      [
+        "两条支路分别采用教材给出的净式。虚拟库存的单位是计量份，模型只核算该分支所能达到的计量上限。",
+        "src/reactions/expansion/copper-nitrate/copperNitrateModel.ts#L9"
+      ],
+      [
+        "先比较酸当量受限时两支各剩多少铜，再预测哪条支路每个氮获得的电子更多。",
+        "src/reactions/expansion/copper-nitrate/CopperNitrateWorkbench.tsx#L133"
+      ],
+      [
+        "酸当量不是酸浓度，改变库存不会在两支间自动切换。两条支路不预测实际气体组成、颜色、速率和转化率。气相 NO 的后续氧化及 NO₂ 二聚也未求解。",
+        "src/reactions/expansion/copper-nitrate/copperNitrateModel.ts#L10"
+      ],
+      [
+        "铜与硝酸根的份数记录未登记。",
+        "src/reactions/expansion/copper-nitrate/copperNitrateModel.ts#L26"
+      ],
+      [
+        "虚拟进度须在 0% 至 100%。",
+        "src/reactions/expansion/copper-nitrate/copperNitrateModel.ts#L34"
+      ]
+    ]
+  },
+  "experiment:sodiumPeroxide": {
+    "title": "过氧化钠与水的计量",
+    "origin": "src/reactions/expansion/sodium-peroxide/SodiumPeroxideWorkbench.tsx",
+    "concepts": [
+      "过氧化钠与水的计量"
+    ],
+    "conditions": [],
+    "phenomena": [
+      "先算生成的 H₂O₂，再选择有多少 H₂O₂ 纳入第二步分解账目。"
+    ],
+    "objectives": [
+      "把题设净式与过氧化氢分解作为两套相继的虚拟账目。观察进度表示计量划分，分解份额由操作者给定。模型省略真实动力学、温度和气液交换。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "先算生成的 H₂O₂，再选择有多少 H₂O₂ 纳入第二步分解账目。",
+        "src/reactions/expansion/sodium-peroxide/SodiumPeroxideWorkbench.tsx#L74"
+      ],
+      [
+        "把题设净式与过氧化氢分解作为两套相继的虚拟账目。观察进度表示计量划分，分解份额由操作者给定。模型省略真实动力学、温度和气液交换。",
+        "src/reactions/expansion/sodium-peroxide/peroxideModel.ts#L11"
+      ],
+      [
+        "模型进度须在 0% 至 100%。",
+        "src/reactions/expansion/sodium-peroxide/peroxideModel.ts#L31"
+      ]
+    ]
+  },
+  "experiment:thermogravimetry": {
+    "title": "热重",
+    "origin": "src/reactions/expansion/thermogravimetry/ThermogravimetryWorkbench.tsx",
+    "concepts": [
+      "热重"
+    ],
+    "conditions": [
+      "样品只有惰性物质，移动读图游标时各质量保持不变。",
+      "理想计量模型，假设 CO₂ 逸出，惰性残留物质量恒定。"
+    ],
+    "phenomena": [],
+    "objectives": [
+      "横轴表示已转化的起始 CaCO₃ 比例。进度和播放倍率仅用于读图，与实验温度及时间没有对应关系。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "样品只有惰性物质，移动读图游标时各质量保持不变。",
+        "src/reactions/expansion/thermogravimetry/ThermogravimetryWorkbench.tsx#L213"
+      ],
+      [
+        "理想计量模型，假设 CO₂ 逸出，惰性残留物质量恒定。",
+        "src/reactions/expansion/thermogravimetry/ThermogravimetryWorkbench.tsx#L30"
+      ],
+      [
+        "横轴表示已转化的起始 CaCO₃ 比例。进度和播放倍率仅用于读图，与实验温度及时间没有对应关系。",
+        "src/reactions/expansion/thermogravimetry/ThermogravimetryWorkbench.tsx#L211"
+      ],
+      [
+        "先预测增加惰性杂质后相对失重怎样改变，再读终态。理想模型假定碳酸钙完全分解，且失重全部来自 CO₂。",
+        "src/reactions/expansion/thermogravimetry/ThermogravimetryWorkbench.tsx#L224"
+      ],
+      [
+        "留样固体、已逸出二氧化碳和总质量随理想分解进度变化的计算图。",
+        "src/reactions/expansion/thermogravimetry/ThermogravimetryWorkbench.tsx#L184"
+      ],
+      [
+        "表 1 的方解石分解式，图 2a 的方解石标准样品热重失重",
+        "src/reactions/expansion/thermogravimetry/thermogravimetryModel.ts#L31"
+      ],
+      [
+        "模型样品质量须为 5–100 mg。",
+        "src/reactions/expansion/thermogravimetry/thermogravimetryModel.ts#L54"
+      ],
+      [
+        "惰性杂质须为 0%–100%。",
+        "src/reactions/expansion/thermogravimetry/thermogravimetryModel.ts#L57"
+      ],
+      [
+        "理想分解进度须为 0%–100%。",
+        "src/reactions/expansion/thermogravimetry/thermogravimetryModel.ts#L67"
+      ]
+    ]
+  },
+  "experiment:thermogravimetryEvidence": {
+    "title": "方解石热重实测读图",
+    "origin": "src/reactions/expansion/thermogravimetry-evidence/ThermogravimetryEvidenceWorkbench.tsx",
+    "concepts": [
+      "方解石热重实测读图"
+    ],
+    "conditions": [
+      "30 °C 保持 10 min，30–500 °C 以 50 °C/min 升温，500–1000 °C 以 10 °C/min 升温"
+    ],
+    "phenomena": [],
+    "objectives": [
+      "图读值保留一位小数，陡降区按约 1 个百分点的读图尺度解释。连线用于帮助定位。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "30 °C 保持 10 min，30–500 °C 以 50 °C/min 升温，500–1000 °C 以 10 °C/min 升温",
+        "src/reactions/expansion/thermogravimetry-evidence/calciteEvidence.ts#L12"
+      ],
+      [
+        "图读值保留一位小数，陡降区按约 1 个百分点的读图尺度解释。连线用于帮助定位。",
+        "src/reactions/expansion/thermogravimetry-evidence/calciteEvidence.ts#L19"
+      ],
+      [
+        "沿论文的热重轨迹读取留样质量，区分气体信号峰与全程失重。",
+        "src/reactions/expansion/thermogravimetry-evidence/ThermogravimetryEvidenceWorkbench.tsx#L61"
+      ],
+      [
+        "当前版本无法恢复方解石实测热重课件。",
+        "src/reactions/expansion/thermogravimetry-evidence/ThermogravimetryEvidenceWorkbench.tsx#L38"
+      ],
+      [
+        "图 2a 黑色 TGA 实测轨迹，第 4.1 节升温程序，以及第 5.1 节方解石标准的失重报告",
+        "src/reactions/expansion/thermogravimetry-evidence/calciteEvidence.ts#L5"
+      ],
+      [
+        "英国地质调查局标准库的爱尔兰方解石，称样约 75 mg，研磨后粒径小于 0.125 mm",
+        "src/reactions/expansion/thermogravimetry-evidence/calciteEvidence.ts#L10"
+      ],
+      [
+        "流动 N₂，40 mL/min",
+        "src/reactions/expansion/thermogravimetry-evidence/calciteEvidence.ts#L11"
+      ],
+      [
+        "本组点来自论文矢量图的黑色曲线。按共享时间轴和两段升温程序换算温度，以图示 43.97% 失重标定纵轴。",
+        "src/reactions/expansion/thermogravimetry-evidence/calciteEvidence.ts#L18"
+      ],
+      [
+        "这一尺度描述数字化图读的分辨范围。论文仅给出该图的约略称样量，应用按相对质量呈现。",
+        "src/reactions/expansion/thermogravimetry-evidence/calciteEvidence.ts#L20"
+      ],
+      [
+        "图读温度须在 30–1000 °C 之间。",
+        "src/reactions/expansion/thermogravimetry-evidence/calciteEvidence.ts#L35"
+      ]
+    ]
+  },
+  "experiment:crystallization": {
+    "title": "结晶与溶解度",
+    "origin": "src/reactions/expansion/crystallization/CrystallizationWorkbench.tsx",
+    "concepts": [
+      "结晶与溶解度"
+    ],
+    "conditions": [
+      "两条路径投料相同，因此终点析晶一定相同。",
+      "结晶课例预判、揭示和证据核对的状态不一致。"
+    ],
+    "phenomena": [
+      "播放或单步到终点，用剩余水、平衡溶解度和饱和容量解释观察，再核对水与 KCl 质量账。",
+      "冷却改变平衡溶解度，蒸发减少水量，需要比较两条路径的终点饱和容量。"
+    ],
+    "objectives": [
+      "固定 KCl 总投料，比较降低温度与减少溶剂的效果。",
+      "在共同起点设置投料，先独立预测固定水量冷却与恒温蒸发的终点新析晶量大小，说明依据。",
+      "播放或单步到终点，用剩余水、平衡溶解度和饱和容量解释观察，再核对水与 KCl 质量账。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "两条路径投料相同，因此终点析晶一定相同。",
+        "src/reactions/expansion/crystallization/crystallizationCheckpoint.ts#L12"
+      ],
+      [
+        "结晶课例预判、揭示和证据核对的状态不一致。",
+        "src/reactions/expansion/crystallization/crystallizationCheckpoint.ts#L38"
+      ],
+      [
+        "播放或单步到终点，用剩余水、平衡溶解度和饱和容量解释观察，再核对水与 KCl 质量账。",
+        "src/reactions/expansion/crystallization/CrystallizationWorkbench.tsx#L241"
+      ],
+      [
+        "冷却改变平衡溶解度，蒸发减少水量，需要比较两条路径的终点饱和容量。",
+        "src/reactions/expansion/crystallization/crystallizationCheckpoint.ts#L10"
+      ],
+      [
+        "固定 KCl 总投料，比较降低温度与减少溶剂的效果。",
+        "src/reactions/expansion/crystallization/CrystallizationWorkbench.tsx#L145"
+      ],
+      [
+        "在共同起点设置投料，先独立预测固定水量冷却与恒温蒸发的终点新析晶量大小，说明依据。",
+        "src/reactions/expansion/crystallization/CrystallizationWorkbench.tsx#L240"
+      ],
+      [
+        "质量条示意 · 深色为水相 KCl，余段为固态。",
+        "src/reactions/expansion/crystallization/CrystallizationWorkbench.tsx#L41"
+      ],
+      [
+        "只改变一个终点参数重新预判，比较结论是否改变。查阅原表，再区分实测、拟合和插值。",
+        "src/reactions/expansion/crystallization/CrystallizationWorkbench.tsx#L242"
+      ],
+      [
+        "当前版本无法恢复此结晶课件修订。",
+        "src/reactions/expansion/crystallization/CrystallizationWorkbench.tsx#L56"
+      ],
+      [
+        "原表和 IUPAC–NIST 转录都记录 39.94 °C、25.50%。该点比原文同温拟合值 28.48% 低约 3 个百分点。原值保留在实测表中，课堂插值跨过该点。",
+        "src/reactions/expansion/crystallization/crystallization.ts#L12"
+      ]
+    ]
+  },
+  "experiment:extraction": {
+    "title": "萃取与反萃",
+    "origin": "src/reactions/expansion/liquid-extraction/LiquidExtractionWorkbench.tsx",
+    "concepts": [
+      "萃取与反萃"
+    ],
+    "conditions": [],
+    "phenomena": [],
+    "objectives": [
+      "用同样总量的有机相比较一次与分次萃取，追踪溶质如何回到新的水相。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "用同样总量的有机相比较一次与分次萃取，追踪溶质如何回到新的水相。",
+        "src/reactions/expansion/liquid-extraction/LiquidExtractionWorkbench.tsx#L71"
+      ],
+      [
+        "HA 表示中性弱酸。D 是有机相溶质总浓度与水相溶质总浓度之比。水相 pH 升高时，中性 HA 的占比降低，D 随之降低。",
+        "src/reactions/expansion/liquid-extraction/LiquidExtractionWorkbench.tsx#L142"
+      ],
+      [
+        "D = K ÷ (1 + 10^(pH − pKa))。单次接触后，水相占参与接触溶质的比例为水相体积 ÷ (水相体积 + D × 有机相体积)。每份新鲜有机相只取走原水相中剩余的一部分。",
+        "src/reactions/expansion/liquid-extraction/LiquidExtractionWorkbench.tsx#L143"
+      ],
+      [
+        "第 7.7 节，图 7.7.1／7.7.3 和例 7.7.1／7.7.2，分配比、串联萃取及一元弱酸的水相电离",
+        "src/reactions/expansion/liquid-extraction/extractionModel.ts#L4"
+      ],
+      [
+        "理想稀溶液，水相与有机相完全不互溶、体积固定，每次接触到达平衡。水相 pH 由外部给定，只有中性 HA 进入有机相。相的容器位置不表示密度，播放进度仅表示操作阶段。",
+        "src/reactions/expansion/liquid-extraction/extractionModel.ts#L7"
+      ]
+    ]
+  },
+  "experiment:industrialMaterialFlow": {
+    "title": "岩盐提纯与元素流向",
+    "origin": "src/reactions/expansion/industrial-material-flow/IndustrialMaterialFlowWorkbench.tsx",
+    "concepts": [
+      "岩盐提纯与元素流向"
+    ],
+    "conditions": [
+      "纯度按同时收集槽中全部固形物计算。回收率按固形物 NaCl 与进料 NaCl 之比计算。",
+      "模拟含砂岩盐的物理分离。以石英代表不溶颗粒，忽略硅的溶解和其它杂质。卤水按恒定 25 °C 的近似饱和比例计，水量减少后的过饱和盐计入固形物。滤液收集、砂截留、移水比例与各阶段进度均为教学量。工业资料用于对照流程；实际厂线的净化反应、加热、真空、分离设备和晶体夹带均未建模。"
+    ],
+    "phenomena": [
+      "分离残渣含其截留的卤水。未转移进结晶槽的溶解盐仍计入残渣。槽中新结晶的 NaCl 与携入的干固体分开计算。",
+      "Separating sand and salt by filtering and evaporation，课堂实验与学生问题。依据溶解性差异分离砂和盐。",
+      "溶解度数据用于纯水近似。25 °C，每 100 g 水可溶约 36.0 g NaCl。"
+    ],
+    "objectives": [
+      "追踪除杂前后的硅、氯和钠。在同一批进料下比较固体纯度和盐回收率。",
+      "溶解度数据用于纯水近似。25 °C，每 100 g 水可溶约 36.0 g NaCl。",
+      "模拟含砂岩盐的物理分离。以石英代表不溶颗粒，忽略硅的溶解和其它杂质。卤水按恒定 25 °C 的近似饱和比例计，水量减少后的过饱和盐计入固形物。滤液收集、砂截留、移水比例与各阶段进度均为教学量。工业资料用于对照流程；实际厂线的净化反应、加热、真空、分离设备和晶体夹带均未建模。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "纯度按同时收集槽中全部固形物计算。回收率按固形物 NaCl 与进料 NaCl 之比计算。",
+        "src/reactions/expansion/industrial-material-flow/IndustrialMaterialFlowWorkbench.tsx#L137"
+      ],
+      [
+        "模拟含砂岩盐的物理分离。以石英代表不溶颗粒，忽略硅的溶解和其它杂质。卤水按恒定 25 °C 的近似饱和比例计，水量减少后的过饱和盐计入固形物。滤液收集、砂截留、移水比例与各阶段进度均为教学量。工业资料用于对照流程；实际厂线的净化反应、加热、真空、分离设备和晶体夹带均未建模。",
+        "src/reactions/expansion/industrial-material-flow/industrialMaterialFlowModel.ts#L31"
+      ],
+      [
+        "分离残渣含其截留的卤水。未转移进结晶槽的溶解盐仍计入残渣。槽中新结晶的 NaCl 与携入的干固体分开计算。",
+        "src/reactions/expansion/industrial-material-flow/IndustrialMaterialFlowWorkbench.tsx#L143"
+      ],
+      [
+        "Separating sand and salt by filtering and evaporation，课堂实验与学生问题。依据溶解性差异分离砂和盐。",
+        "src/reactions/expansion/industrial-material-flow/industrialMaterialFlowModel.ts#L7"
+      ],
+      [
+        "溶解度数据用于纯水近似。25 °C，每 100 g 水可溶约 36.0 g NaCl。",
+        "src/reactions/expansion/industrial-material-flow/industrialMaterialFlowModel.ts#L17"
+      ],
+      [
+        "追踪除杂前后的硅、氯和钠。在同一批进料下比较固体纯度和盐回收率。",
+        "src/reactions/expansion/industrial-material-flow/IndustrialMaterialFlowWorkbench.tsx#L64"
+      ],
+      [
+        "无法恢复岩盐提纯课件。",
+        "src/reactions/expansion/industrial-material-flow/IndustrialMaterialFlowWorkbench.tsx#L25"
+      ],
+      [
+        "White Salt Production 下的 Solution Mining 与 Vacuum Evaporation Refinement。卤水先净化，再蒸发结晶并把固体与液体分开。",
+        "src/reactions/expansion/industrial-material-flow/industrialMaterialFlowModel.ts#L12"
+      ],
+      [
+        "石英模型按 SiO₂ 化学式单位换算，式量为 60.084 g/mol。",
+        "src/reactions/expansion/industrial-material-flow/industrialMaterialFlowModel.ts#L21"
+      ],
+      [
+        "水的分子量为 18.0153 g/mol。",
+        "src/reactions/expansion/industrial-material-flow/industrialMaterialFlowModel.ts#L26"
+      ]
+    ]
+  },
+  "experiment:conversionEvidence": {
+    "title": "平衡转化率与实际转化率",
+    "origin": "src/reactions/expansion/actual-conversion/ActualConversionWorkbench.tsx",
+    "concepts": [
+      "平衡转化率与实际转化率"
+    ],
+    "conditions": [],
+    "phenomena": [],
+    "objectives": [
+      "观察时刻超出该组资料的图示范围。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "观察时刻超出该组资料的图示范围。",
+        "src/reactions/expansion/actual-conversion/conversionModel.ts#L103"
+      ],
+      [
+        "用葡萄糖水溶液的旋光读数追踪 α 型与 β 型互变。",
+        "src/reactions/expansion/actual-conversion/ActualConversionWorkbench.tsx#L67"
+      ],
+      [
+        "水溶液 3.9 g/100 mL，仪器管长 4 dm，读数单位为糖度计度数（°S）。每个散点是原文表中多次读数的平均。",
+        "src/reactions/expansion/actual-conversion/ActualConversionWorkbench.tsx#L86"
+      ],
+      [
+        "点为表 10 记录，实线是原文给出的拟合，虚线标出表中 ∞ 行。折算转化率采用同一温度下两种起始晶型的拟合初值作为参考。",
+        "src/reactions/expansion/actual-conversion/ActualConversionWorkbench.tsx#L91"
+      ],
+      [
+        "当你到达最后一个实测点，离平衡还差多少个百分点？",
+        "src/reactions/expansion/actual-conversion/ActualConversionWorkbench.tsx#L126"
+      ],
+      [
+        "用表中换算系数把 °S 转为比旋光度。按两晶型线性加和，转化率为（起始晶型比旋光度 − 当时比旋光度）÷（起始晶型比旋光度 − 另一晶型比旋光度）× 100%。忽略微量中间形态，故转化率是折算量。拟合曲线以该组数据为依据，兼用表中平衡读数。",
+        "src/reactions/expansion/actual-conversion/ActualConversionWorkbench.tsx#L141"
+      ],
+      [
+        "先选择一个实测点，再用平衡折算转化率减去该点的折算转化率。图中的平衡线有独立的实测读数。",
+        "src/reactions/expansion/actual-conversion/ActualConversionWorkbench.tsx#L134"
+      ],
+      [
+        "个百分点。温度不同的数据组各有独立的记录与平衡读数。",
+        "src/reactions/expansion/actual-conversion/ActualConversionWorkbench.tsx#L135"
+      ],
+      [
+        "表 10，印刷页 179（PDF 第 39 页），α-d-Glucose 与 β-d-Glucose 的 Observed reading 列和 ∞ 行",
+        "src/reactions/expansion/actual-conversion/conversionModel.ts#L5"
+      ]
+    ]
+  },
+  "experiment:organicPathways": {
+    "title": "卤代烃取代与消去",
+    "origin": "src/reactions/expansion/organic-pathways/OrganicPathwaysWorkbench.tsx",
+    "concepts": [
+      "卤代烃取代与消去"
+    ],
+    "conditions": [
+      "两侧是独立支路，中间画面用来核对相同原子在两个端点的位置。虚线和移动轨迹为对照示意，不表示基元过程、过渡态或时间。"
+    ],
+    "phenomena": [],
+    "objectives": [
+      "两侧是独立支路，中间画面用来核对相同原子在两个端点的位置。虚线和移动轨迹为对照示意，不表示基元过程、过渡态或时间。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "两侧是独立支路，中间画面用来核对相同原子在两个端点的位置。虚线和移动轨迹为对照示意，不表示基元过程、过渡态或时间。",
+        "src/reactions/expansion/organic-pathways/OrganicPathwaysWorkbench.tsx#L12"
+      ],
+      [
+        "两条支路从同一个碳骨架出发。选择原子，核对它在两侧的邻接关系。",
+        "src/reactions/expansion/organic-pathways/OrganicPathwaysWorkbench.tsx#L101"
+      ],
+      [
+        "取代支路在原骨架形成 C2—O。消去支路保留原骨架上的碳，并将 C2—C3 单键改为双键。H31 改与乙氧基物种的氧连接。",
+        "src/reactions/expansion/organic-pathways/OrganicPathwaysWorkbench.tsx#L147"
+      ],
+      [
+        "取代与消去资料编号未登记。",
+        "src/reactions/expansion/organic-pathways/organicPathwayModel.ts#L50"
+      ],
+      [
+        "SN2 表示双分子亲核取代。这个实例的 C2 发生构型反转，教材给出的端点构型为 S 和 R。二维图表示连接关系，端点标签给出立体构型。",
+        "src/reactions/expansion/organic-pathways/organicPathwayModel.ts#L59"
+      ],
+      [
+        "E2 表示双分子消去。图中 E1、E2 是乙氧基的两个碳编号。选取形成丁-2-烯的一条支路，C2 和 C3 成为双键碳。产物的 E/Z 构型和支路比例另行研究。",
+        "src/reactions/expansion/organic-pathways/organicPathwayModel.ts#L65"
+      ]
+    ]
+  },
+  "experiment:esterEquilibrium": {
+    "title": "乙酸乙酯的酯化与水解",
+    "origin": "src/reactions/expansion/ester-equilibrium/EsterEquilibriumWorkbench.tsx",
+    "concepts": [
+      "乙酸乙酯的酯化与水解"
+    ],
+    "conditions": [
+      "单一均相理想液体的可逆净式。活度取摩尔分数，反应前后分子计量总数相同，摩尔分数分母在 Q 中约去。K 是教学输入。相分离、非理想性、速率和催化机理均不进入计算。"
+    ],
+    "phenomena": [
+      "Esters 小节，乙酸与乙醇生成乙酸乙酯的结构反应图"
+    ],
+    "objectives": [
+      "在乙酸乙酯的酯化与水解中观察乙酸乙酯的酯化与水解工作台"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "单一均相理想液体的可逆净式。活度取摩尔分数，反应前后分子计量总数相同，摩尔分数分母在 Q 中约去。K 是教学输入。相分离、非理想性、速率和催化机理均不进入计算。",
+        "src/reactions/expansion/ester-equilibrium/esterEquilibriumModel.ts#L30"
+      ],
+      [
+        "Esters 小节，乙酸与乙醇生成乙酸乙酯的结构反应图",
+        "src/reactions/expansion/ester-equilibrium/esterEquilibriumModel.ts#L27"
+      ],
+      [
+        "横轴改变加入量。每一个点都独立求解两次平衡，中间一列代表加入后尚未发生净反应的状态。",
+        "src/reactions/expansion/ester-equilibrium/EsterEquilibriumWorkbench.tsx#L101"
+      ]
+    ]
+  },
+  "experiment:ethanolOxidation": {
+    "title": "乙醇分步氧化",
+    "origin": "src/reactions/expansion/ethanol-oxidation/EthanolOxidationWorkbench.tsx",
+    "concepts": [
+      "乙醇分步氧化"
+    ],
+    "conditions": [],
+    "phenomena": [
+      "跟踪同一碳骨架，比较停在乙醛和继续生成乙酸的两种理想账目。"
+    ],
+    "objectives": [
+      "跟踪同一碳骨架，比较停在乙醛和继续生成乙酸的两种理想账目。",
+      "两条净式把氧化剂统一为 O₂ 当量，用于原子与形式电子的等效计量。观察进度是理想物料账目的播放位置。路线由用户指定，供氧量本身不能推断真实选择性。模型省略催化、介质、速率、中间体、并行反应和氧同位素归属。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "跟踪同一碳骨架，比较停在乙醛和继续生成乙酸的两种理想账目。",
+        "src/reactions/expansion/ethanol-oxidation/EthanolOxidationWorkbench.tsx#L103"
+      ],
+      [
+        "两条净式把氧化剂统一为 O₂ 当量，用于原子与形式电子的等效计量。观察进度是理想物料账目的播放位置。路线由用户指定，供氧量本身不能推断真实选择性。模型省略催化、介质、速率、中间体、并行反应和氧同位素归属。",
+        "src/reactions/expansion/ethanol-oxidation/ethanolOxidationModel.ts#L40"
+      ],
+      [
+        "重新核对两步消耗的氧当量。",
+        "src/reactions/expansion/ethanol-oxidation/EthanolOxidationWorkbench.tsx#L193"
+      ],
+      [
+        "未知的乙醇氧化路线。",
+        "src/reactions/expansion/ethanol-oxidation/ethanolOxidationModel.ts#L88"
+      ],
+      [
+        "模型进度须在 0% 至 100%。",
+        "src/reactions/expansion/ethanol-oxidation/ethanolOxidationModel.ts#L99"
+      ]
+    ]
+  },
+  "experiment:polymerModel": {
+    "title": "加聚与缩聚",
+    "origin": "src/reactions/expansion/polymer-model/PolymerWorkbench.tsx",
+    "concepts": [
+      "加聚与缩聚"
+    ],
+    "conditions": [
+      "画面按选定结构逐段组装，两侧共用比例尺。进度表达教学顺序，物料只在完成一格后更新。实际速率、分子量分布、成环和立构均在模型范围之外。",
+      "设缩聚侧的起始份数为 n。先预测，再播放至终态，对照水量和两端基团。"
+    ],
+    "phenomena": [],
+    "objectives": [
+      "沿两条链追踪单体、新连接和水，比较重复单元与有限链的区别。",
+      "设缩聚侧的起始份数为 n。先预测，再播放至终态，对照水量和两端基团。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "画面按选定结构逐段组装，两侧共用比例尺。进度表达教学顺序，物料只在完成一格后更新。实际速率、分子量分布、成环和立构均在模型范围之外。",
+        "src/reactions/expansion/polymer-model/PolymerWorkbench.tsx#L134"
+      ],
+      [
+        "设缩聚侧的起始份数为 n。先预测，再播放至终态，对照水量和两端基团。",
+        "src/reactions/expansion/polymer-model/PolymerWorkbench.tsx#L174"
+      ],
+      [
+        "沿两条链追踪单体、新连接和水，比较重复单元与有限链的区别。",
+        "src/reactions/expansion/polymer-model/PolymerWorkbench.tsx#L91"
+      ],
+      [
+        "表中总式是重复片段的合计。片段两端各留一个开放价键，真实端基取决于引发与终止过程。",
+        "src/reactions/expansion/polymer-model/PolymerWorkbench.tsx#L147"
+      ],
+      [
+        "缩聚侧初态以一个游离分子作为第一段。交替接成长链是示意路径，教材所述逐步聚合还可连接已有的低聚链。",
+        "src/reactions/expansion/polymer-model/PolymerWorkbench.tsx#L166"
+      ],
+      [
+        "用主链连接数复核预测。",
+        "src/reactions/expansion/polymer-model/PolymerWorkbench.tsx#L189"
+      ],
+      [
+        "肽键、氨基端和羧基端的结构规则。用该规则构建同一甘氨酸的虚拟低聚肽",
+        "src/reactions/expansion/polymer-model/polymerModel.ts#L55"
+      ],
+      [
+        "离散步骤，横坐标为示意进度",
+        "src/reactions/expansion/polymer-model/polymerModel.ts#L147"
+      ]
+    ]
+  },
+  "experiment:unknownReaction": {
+    "title": "陌生反应读图",
+    "origin": "src/reactions/expansion/unknown-reaction/UnknownReactionWorkbench.tsx",
+    "concepts": [
+      "陌生反应读图"
+    ],
+    "conditions": [
+      "公开试卷副本 PDF 第 2 页。净式见试卷，库存、投料对照及读图任务为教学改编",
+      "净式含组成、相态相同的物种。请合并同类项，并消去两侧旁观物种。",
+      "单向理论净计量。批式路径按理论反应进度取样；逐步投料路径假设每个点的可用反应物立即达到该库存允许的计量上限。横轴是模型进度。真实条件、产率、选择性和速率须凭独立证据核对。"
+    ],
+    "phenomena": [],
+    "objectives": [
+      "公开试卷副本 PDF 第 2 页。净式见试卷，库存、投料对照及读图任务为教学改编",
+      "给定教学库存，比较等比例推进和分批加入二氧化锰。观察锌何时成为限量物，再解释两条路径的终态。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "公开试卷副本 PDF 第 2 页。净式见试卷，库存、投料对照及读图任务为教学改编",
+        "src/reactions/expansion/unknown-reaction/unknownReactionModel.ts#L9"
+      ],
+      [
+        "净式含组成、相态相同的物种。请合并同类项，并消去两侧旁观物种。",
+        "src/reactions/expansion/unknown-reaction/unknownReactionModel.ts#L49"
+      ],
+      [
+        "单向理论净计量。批式路径按理论反应进度取样；逐步投料路径假设每个点的可用反应物立即达到该库存允许的计量上限。横轴是模型进度。真实条件、产率、选择性和速率须凭独立证据核对。",
+        "src/reactions/expansion/unknown-reaction/unknownReactionModel.ts#L90"
+      ],
+      [
+        "给定教学库存，比较等比例推进和分批加入二氧化锰。观察锌何时成为限量物，再解释两条路径的终态。",
+        "src/reactions/expansion/unknown-reaction/unknownReactionModel.ts#L31"
+      ],
+      [
+        "输入题设和净式，用守恒与计量核对曲线。",
+        "src/reactions/expansion/unknown-reaction/UnknownReactionWorkbench.tsx#L96"
+      ],
+      [
+        "题设文件超过 32 KiB。",
+        "src/reactions/expansion/unknown-reaction/UnknownReactionWorkbench.tsx#L110"
+      ],
+      [
+        "读图模型支持两侧各至多六项的单向净式。可逆平衡需要独立模型。",
+        "src/reactions/expansion/unknown-reaction/unknownReactionModel.ts#L42"
+      ],
+      [
+        "请先用完整净式消去外路电子。",
+        "src/reactions/expansion/unknown-reaction/unknownReactionModel.ts#L47"
+      ],
+      [
+        "题设的库存或选择项与当前净式不匹配。",
+        "src/reactions/expansion/unknown-reaction/unknownReactionModel.ts#L60"
+      ]
+    ]
+  },
+  "experiment:organicRoute": {
+    "title": "官能团合成路线",
+    "origin": "src/reactions/expansion/organic-route/OrganicRouteWorkbench.tsx",
+    "concepts": [
+      "官能团合成路线"
+    ],
+    "conditions": [
+      "先按当前库存推断下一步，再对照结构与来源。拖动计量条可逐点读数。确认后才更新下一步库存。",
+      "按分步净式计算理论物料上限。每一步视为单独完成的课堂计量关卡，只有该步库存允许的上限进入下一步。酸碱背景、分离和传质条件另由来源核对，未模拟平衡、动力学、实际收率或一锅可行性。",
+      "图 21.9 给出一般酸催化酯水解与 Fischer 酯化的逆向关系。具体乙酸乙酯结构由 Chemistry 2e §20.3 对照。"
+    ],
+    "phenomena": [
+      "Elimination reactions 的乙醇脱水结构图，酸催化生成乙烯和水"
+    ],
+    "objectives": [
+      "先按当前库存推断下一步，再对照结构与来源。拖动计量条可逐点读数。确认后才更新下一步库存。",
+      "图 21.9 给出一般酸催化酯水解与 Fischer 酯化的逆向关系。具体乙酸乙酯结构由 Chemistry 2e §20.3 对照。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "先按当前库存推断下一步，再对照结构与来源。拖动计量条可逐点读数。确认后才更新下一步库存。",
+        "src/reactions/expansion/organic-route/OrganicRouteWorkbench.tsx#L121"
+      ],
+      [
+        "按分步净式计算理论物料上限。每一步视为单独完成的课堂计量关卡，只有该步库存允许的上限进入下一步。酸碱背景、分离和传质条件另由来源核对，未模拟平衡、动力学、实际收率或一锅可行性。",
+        "src/reactions/expansion/organic-route/organicRouteModel.ts#L41"
+      ],
+      [
+        "图 21.9 给出一般酸催化酯水解与 Fischer 酯化的逆向关系。具体乙酸乙酯结构由 Chemistry 2e §20.3 对照。",
+        "src/reactions/expansion/organic-route/organicRouteModel.ts#L56"
+      ],
+      [
+        "Elimination reactions 的乙醇脱水结构图，酸催化生成乙烯和水",
+        "src/reactions/expansion/organic-route/organicRouteModel.ts#L52"
+      ],
+      [
+        "每条路线的水初始库存为起始有机物的 1.5 倍。",
+        "src/reactions/expansion/organic-route/OrganicRouteWorkbench.tsx#L120"
+      ],
+      [
+        "该步骤不能承接当前路线。检查库存中的中间体和净式方向。",
+        "src/reactions/expansion/organic-route/OrganicRouteWorkbench.tsx#L144"
+      ],
+      [
+        "C=C 降为单键，新添 C–O 键，得到羟基。",
+        "src/reactions/expansion/organic-route/organicRouteModel.ts#L15"
+      ],
+      [
+        "移去羟基和邻碳上的 H，重新建立 C=C。",
+        "src/reactions/expansion/organic-route/organicRouteModel.ts#L16"
+      ],
+      [
+        "羟基氧与另一物种的酰基碳建立 C–O 单键，得到酯基。",
+        "src/reactions/expansion/organic-route/organicRouteModel.ts#L17"
+      ],
+      [
+        "酰基碳与乙氧基氧间的净连接解除，乙氧基片段得到羟基。",
+        "src/reactions/expansion/organic-route/organicRouteModel.ts#L18"
+      ]
+    ]
+  },
+  "experiment:crystalEvidence": {
+    "title": "晶体结构与堆积对照",
+    "origin": "src/reactions/expansion/crystal-evidence/CrystalEvidenceWorkbench.tsx",
+    "concepts": [
+      "晶体结构与堆积对照"
+    ],
+    "conditions": [],
+    "phenomena": [
+      "两个模型的总数均为 4 Na⁺ 和 4 Cl⁻。来源的原点选择影响哪种离子出现于角点，封闭边界的球数也随显示改变。"
+    ],
+    "objectives": [
+      "先猜两种碳结构第一壳层的邻位数，再用距离与夹角解释几何差别。",
+      "比较第一壳。金刚石的四个位点近似四面体排列，石墨 3R 的三个位点角度接近 120°。转动晶胞可以检视空间取向。",
+      "层面指标只适用于此石墨 3R 原设定。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "两个模型的总数均为 4 Na⁺ 和 4 Cl⁻。来源的原点选择影响哪种离子出现于角点，封闭边界的球数也随显示改变。",
+        "src/reactions/expansion/crystal-evidence/CrystalEvidenceWorkbench.tsx#L149"
+      ],
+      [
+        "先猜两种碳结构第一壳层的邻位数，再用距离与夹角解释几何差别。",
+        "src/reactions/expansion/crystal-evidence/CrystalEvidenceWorkbench.tsx#L142"
+      ],
+      [
+        "比较第一壳。金刚石的四个位点近似四面体排列，石墨 3R 的三个位点角度接近 120°。转动晶胞可以检视空间取向。",
+        "src/reactions/expansion/crystal-evidence/CrystalEvidenceWorkbench.tsx#L148"
+      ],
+      [
+        "层面指标只适用于此石墨 3R 原设定。",
+        "src/reactions/expansion/crystal-evidence/crystalEvidenceModel.ts#L96"
+      ],
+      [
+        "从晶格坐标量出距离与几何夹角，再按占位和共享规则核对晶胞中的粒子数。",
+        "src/reactions/expansion/crystal-evidence/CrystalEvidenceWorkbench.tsx#L74"
+      ],
+      [
+        "内置 NaCl 常规晶胞，来源为 Microchem cell-sites-5.0.0。晶格边长取 1。",
+        "src/reactions/expansion/crystal-evidence/CrystalEvidenceWorkbench.tsx#L98"
+      ],
+      [
+        "距离相差小于 0.0001 晶格长度单位归入同壳。显示末位是计算精度。配位含义、导电性和结合能另需证据。",
+        "src/reactions/expansion/crystal-evidence/CrystalEvidenceWorkbench.tsx#L124"
+      ],
+      [
+        "先用角、面、棱、体心的共享分数计算理想模型，再切到实测晶胞核对两种离子的总数。",
+        "src/reactions/expansion/crystal-evidence/CrystalEvidenceWorkbench.tsx#L143"
+      ],
+      [
+        "未找到所选晶格位点。",
+        "src/reactions/expansion/crystal-evidence/crystalEvidenceModel.ts#L65"
+      ]
+    ]
+  },
+  "experiment:structureProperty": {
+    "title": "结构、性质与证据",
+    "origin": "src/reactions/expansion/structure-property/StructurePropertyWorkbench.tsx",
+    "concepts": [
+      "结构、性质与证据"
+    ],
+    "conditions": [
+      "你的预测与模型一致。",
+      "直线形，两侧配体相同",
+      "气相条目 D∞h，NSRDS-NBS 10。零值与反演对称性一致。"
+    ],
+    "phenomena": [],
+    "objectives": [
+      "先判断完整分子的键偶极是否相消，再用独立气相数据检验结论。",
+      "当前方位沿合成矢量观察，屏幕投影重合。旋转视角可重新看到合成箭头。",
+      "两侧配体不同，直线形本身不能推出抵消。NIST 条目的气相测量支持永久偶极矩非零。"
+    ],
+    "relatedIds": [
+      "tab:experiments"
+    ],
+    "evidence": [
+      [
+        "你的预测与模型一致。",
+        "src/reactions/expansion/structure-property/StructurePropertyWorkbench.tsx#L134"
+      ],
+      [
+        "直线形，两侧配体相同",
+        "src/reactions/expansion/structure-property/structurePropertyModel.ts#L68"
+      ],
+      [
+        "气相条目 D∞h，NSRDS-NBS 10。零值与反演对称性一致。",
+        "src/reactions/expansion/structure-property/structurePropertyModel.ts#L71"
+      ],
+      [
+        "先判断完整分子的键偶极是否相消，再用独立气相数据检验结论。",
+        "src/reactions/expansion/structure-property/StructurePropertyWorkbench.tsx#L69"
+      ],
+      [
+        "当前方位沿合成矢量观察，屏幕投影重合。旋转视角可重新看到合成箭头。",
+        "src/reactions/expansion/structure-property/StructurePropertyWorkbench.tsx#L132"
+      ],
+      [
+        "两侧配体不同，直线形本身不能推出抵消。NIST 条目的气相测量支持永久偶极矩非零。",
+        "src/reactions/expansion/structure-property/structurePropertyModel.ts#L76"
+      ],
+      [
+        "课件中的偶极模型版本不兼容。",
+        "src/reactions/expansion/structure-property/StructurePropertyWorkbench.tsx#L24"
+      ],
+      [
+        "核对你的预测和完整分子中的矢量和。",
+        "src/reactions/expansion/structure-property/StructurePropertyWorkbench.tsx#L134"
+      ],
+      [
+        "键箭头从局部 δ⁺ 指向 δ⁻。方向取理想几何或注明的参考角度，长度是课堂设定的相对量。当前分步构造和视角投影不改变真实分子。资料列出的气相偶极矩以 D（德拜，电偶极矩单位）表示，独立于示意计算。",
+        "src/reactions/expansion/structure-property/structurePropertyModel.ts#L25"
+      ],
+      [
+        "两个等长箭头反向，完整矢量和为零。中心反演对称性要求永久偶极矩为零。",
+        "src/reactions/expansion/structure-property/structurePropertyModel.ts#L70"
+      ]
+    ]
+  },
+  "reasoning:vsepr-ch4": {
+    "moduleId": "molecular-geometry",
+    "subject": "CH₄",
+    "title": "结构推演 · CH₄：正四面体",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "从电子域怎样推出构型、键角与极性？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "分子空间结构推演器"
+    ],
+    "relatedIds": [
+      "reasoning:vsepr-nh3",
+      "reasoning:vsepr-h2o",
+      "reasoning:vsepr-co2",
+      "reasoning:vsepr-bf3",
+      "reasoning:vsepr-pcl5",
+      "reasoning:vsepr-sf6"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#vsepr-ch4"
+      ]
+    ]
+  },
+  "reasoning:vsepr-nh3": {
+    "moduleId": "molecular-geometry",
+    "subject": "NH₃",
+    "title": "结构推演 · NH₃：从孤电子对到极性",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "从电子域怎样推出构型、键角与极性？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "分子空间结构推演器"
+    ],
+    "relatedIds": [
+      "reasoning:vsepr-ch4",
+      "reasoning:vsepr-h2o",
+      "reasoning:vsepr-co2",
+      "reasoning:vsepr-bf3",
+      "reasoning:vsepr-pcl5",
+      "reasoning:vsepr-sf6"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#vsepr-nh3"
+      ]
+    ]
+  },
+  "reasoning:vsepr-h2o": {
+    "moduleId": "molecular-geometry",
+    "subject": "H₂O",
+    "title": "结构推演 · H₂O：V 形与分子极性",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "从电子域怎样推出构型、键角与极性？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "分子空间结构推演器"
+    ],
+    "relatedIds": [
+      "reasoning:vsepr-ch4",
+      "reasoning:vsepr-nh3",
+      "reasoning:vsepr-co2",
+      "reasoning:vsepr-bf3",
+      "reasoning:vsepr-pcl5",
+      "reasoning:vsepr-sf6"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#vsepr-h2o"
+      ]
+    ]
+  },
+  "reasoning:vsepr-co2": {
+    "moduleId": "molecular-geometry",
+    "subject": "CO₂",
+    "title": "结构推演 · CO₂：线形与偶极抵消",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "从电子域怎样推出构型、键角与极性？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "分子空间结构推演器"
+    ],
+    "relatedIds": [
+      "reasoning:vsepr-ch4",
+      "reasoning:vsepr-nh3",
+      "reasoning:vsepr-h2o",
+      "reasoning:vsepr-bf3",
+      "reasoning:vsepr-pcl5",
+      "reasoning:vsepr-sf6"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#vsepr-co2"
+      ]
+    ]
+  },
+  "reasoning:vsepr-bf3": {
+    "moduleId": "molecular-geometry",
+    "subject": "BF₃",
+    "title": "结构推演 · BF₃：平面三角形",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "从电子域怎样推出构型、键角与极性？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "分子空间结构推演器"
+    ],
+    "relatedIds": [
+      "reasoning:vsepr-ch4",
+      "reasoning:vsepr-nh3",
+      "reasoning:vsepr-h2o",
+      "reasoning:vsepr-co2",
+      "reasoning:vsepr-pcl5",
+      "reasoning:vsepr-sf6"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#vsepr-bf3"
+      ]
+    ]
+  },
+  "reasoning:vsepr-pcl5": {
+    "moduleId": "molecular-geometry",
+    "subject": "PCl₅",
+    "title": "结构推演 · PCl₅：三角双锥",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "从电子域怎样推出构型、键角与极性？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "分子空间结构推演器"
+    ],
+    "relatedIds": [
+      "reasoning:vsepr-ch4",
+      "reasoning:vsepr-nh3",
+      "reasoning:vsepr-h2o",
+      "reasoning:vsepr-co2",
+      "reasoning:vsepr-bf3",
+      "reasoning:vsepr-sf6"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#vsepr-pcl5"
+      ]
+    ]
+  },
+  "reasoning:vsepr-sf6": {
+    "moduleId": "molecular-geometry",
+    "subject": "SF₆",
+    "title": "结构推演 · SF₆：八面体",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "从电子域怎样推出构型、键角与极性？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "分子空间结构推演器"
+    ],
+    "relatedIds": [
+      "reasoning:vsepr-ch4",
+      "reasoning:vsepr-nh3",
+      "reasoning:vsepr-h2o",
+      "reasoning:vsepr-co2",
+      "reasoning:vsepr-bf3",
+      "reasoning:vsepr-pcl5"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#vsepr-sf6"
+      ]
+    ]
+  },
+  "reasoning:cell-sc": {
+    "moduleId": "unit-cell",
+    "subject": "A",
+    "title": "结构推演 · 简单立方完整常规晶胞",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "角点粒子究竟应该算几个？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "晶胞拆解器"
+    ],
+    "relatedIds": [
+      "reasoning:cell-bcc",
+      "reasoning:cell-fcc",
+      "reasoning:cell-cscl",
+      "reasoning:cell-nacl",
+      "reasoning:cell-diamond",
+      "reasoning:cell-caf2",
+      "reasoning:cell-zns"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#cell-sc"
+      ]
+    ]
+  },
+  "reasoning:cell-bcc": {
+    "moduleId": "unit-cell",
+    "subject": "A",
+    "title": "结构推演 · 体心立方完整常规晶胞",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "角点粒子究竟应该算几个？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "晶胞拆解器"
+    ],
+    "relatedIds": [
+      "reasoning:cell-sc",
+      "reasoning:cell-fcc",
+      "reasoning:cell-cscl",
+      "reasoning:cell-nacl",
+      "reasoning:cell-diamond",
+      "reasoning:cell-caf2",
+      "reasoning:cell-zns"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#cell-bcc"
+      ]
+    ]
+  },
+  "reasoning:cell-fcc": {
+    "moduleId": "unit-cell",
+    "subject": "A",
+    "title": "结构推演 · 面心立方完整常规晶胞",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "角点粒子究竟应该算几个？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "晶胞拆解器"
+    ],
+    "relatedIds": [
+      "reasoning:cell-sc",
+      "reasoning:cell-bcc",
+      "reasoning:cell-cscl",
+      "reasoning:cell-nacl",
+      "reasoning:cell-diamond",
+      "reasoning:cell-caf2",
+      "reasoning:cell-zns"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#cell-fcc"
+      ]
+    ]
+  },
+  "reasoning:cell-cscl": {
+    "moduleId": "unit-cell",
+    "subject": "CsCl",
+    "title": "结构推演 · CsCl 完整常规晶胞",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "角点粒子究竟应该算几个？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "晶胞拆解器"
+    ],
+    "relatedIds": [
+      "reasoning:cell-sc",
+      "reasoning:cell-bcc",
+      "reasoning:cell-fcc",
+      "reasoning:cell-nacl",
+      "reasoning:cell-diamond",
+      "reasoning:cell-caf2",
+      "reasoning:cell-zns"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#cell-cscl"
+      ]
+    ]
+  },
+  "reasoning:cell-nacl": {
+    "moduleId": "unit-cell",
+    "subject": "NaCl",
+    "title": "结构推演 · NaCl 完整常规晶胞拆解",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "角点粒子究竟应该算几个？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "晶胞拆解器"
+    ],
+    "relatedIds": [
+      "reasoning:cell-sc",
+      "reasoning:cell-bcc",
+      "reasoning:cell-fcc",
+      "reasoning:cell-cscl",
+      "reasoning:cell-diamond",
+      "reasoning:cell-caf2",
+      "reasoning:cell-zns"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#cell-nacl"
+      ]
+    ]
+  },
+  "reasoning:cell-diamond": {
+    "moduleId": "unit-cell",
+    "subject": "C",
+    "title": "结构推演 · 金刚石完整常规立方晶胞",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "角点粒子究竟应该算几个？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "晶胞拆解器"
+    ],
+    "relatedIds": [
+      "reasoning:cell-sc",
+      "reasoning:cell-bcc",
+      "reasoning:cell-fcc",
+      "reasoning:cell-cscl",
+      "reasoning:cell-nacl",
+      "reasoning:cell-caf2",
+      "reasoning:cell-zns"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#cell-diamond"
+      ]
+    ]
+  },
+  "reasoning:cell-caf2": {
+    "moduleId": "unit-cell",
+    "subject": "CaF2",
+    "title": "结构推演 · CaF₂ 萤石型常规晶胞",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "角点粒子究竟应该算几个？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "晶胞拆解器"
+    ],
+    "relatedIds": [
+      "reasoning:cell-sc",
+      "reasoning:cell-bcc",
+      "reasoning:cell-fcc",
+      "reasoning:cell-cscl",
+      "reasoning:cell-nacl",
+      "reasoning:cell-diamond",
+      "reasoning:cell-zns"
+    ],
+    "evidence": [
+      [
+        "AFLOW AB2_cF12_225_a_c-001；https://aflow.org/p/AB2_cF12_225_a_c-001/；常规立方教学坐标",
+        "src/workbench/lessons.ts#cell-caf2"
+      ]
+    ]
+  },
+  "reasoning:cell-zns": {
+    "moduleId": "unit-cell",
+    "subject": "ZnS",
+    "title": "结构推演 · ZnS 立方闪锌矿型常规晶胞",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "角点粒子究竟应该算几个？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "晶胞拆解器"
+    ],
+    "relatedIds": [
+      "reasoning:cell-sc",
+      "reasoning:cell-bcc",
+      "reasoning:cell-fcc",
+      "reasoning:cell-cscl",
+      "reasoning:cell-nacl",
+      "reasoning:cell-diamond",
+      "reasoning:cell-caf2"
+    ],
+    "evidence": [
+      [
+        "AFLOW AB_cF8_216_a_c-001；https://aflow.org/p/AB_cF8_216_a_c-001/；S 位于 4a，Zn 位于 4c，常规立方教学坐标",
+        "src/workbench/lessons.ts#cell-zns"
+      ]
+    ]
+  },
+  "reasoning:packing-sc": {
+    "moduleId": "crystal-packing",
+    "subject": "SC",
+    "title": "结构推演 · SC 逐层堆积",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "第二层到底压在哪里？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "晶体堆积模拟器"
+    ],
+    "relatedIds": [
+      "reasoning:packing-bcc",
+      "reasoning:packing-fcc",
+      "reasoning:packing-hcp"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#packing-sc"
+      ]
+    ]
+  },
+  "reasoning:packing-bcc": {
+    "moduleId": "crystal-packing",
+    "subject": "BCC",
+    "title": "结构推演 · BCC 逐层堆积",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "第二层到底压在哪里？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "晶体堆积模拟器"
+    ],
+    "relatedIds": [
+      "reasoning:packing-sc",
+      "reasoning:packing-fcc",
+      "reasoning:packing-hcp"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#packing-bcc"
+      ]
+    ]
+  },
+  "reasoning:packing-fcc": {
+    "moduleId": "crystal-packing",
+    "subject": "FCC",
+    "title": "结构推演 · FCC 逐层堆积",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "第二层到底压在哪里？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "晶体堆积模拟器"
+    ],
+    "relatedIds": [
+      "reasoning:packing-sc",
+      "reasoning:packing-bcc",
+      "reasoning:packing-hcp"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#packing-fcc"
+      ]
+    ]
+  },
+  "reasoning:packing-hcp": {
+    "moduleId": "crystal-packing",
+    "subject": "HCP",
+    "title": "结构推演 · HCP 逐层堆积",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "第二层到底压在哪里？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "晶体堆积模拟器"
+    ],
+    "relatedIds": [
+      "reasoning:packing-sc",
+      "reasoning:packing-bcc",
+      "reasoning:packing-fcc"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#packing-hcp"
+      ]
+    ]
+  },
+  "reasoning:organic-ethene": {
+    "moduleId": "organic-geometry",
+    "subject": "C₂H₄",
+    "title": "结构推演 · 乙烯空间约束",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "“当前共面”和“一定共面”有何不同？"
+    ],
+    "conditions": [
+      "乙烯：两个 C 和四个 H 在理想模型中共面；C=C 不可自由旋转。",
+      "一定：仅在理想教学模型及允许变化范围内；不否认真实分子振动。待教师审核。"
+    ],
+    "concepts": [
+      "有机空间几何分析器"
+    ],
+    "relatedIds": [
+      "reasoning:organic-ethyne",
+      "reasoning:organic-benzene",
+      "reasoning:organic-butadiene",
+      "reasoning:organic-toluene",
+      "reasoning:organic-cis-trans"
+    ],
+    "evidence": [
+      [
+        "OpenStax Organic Chemistry §§1.8–1.9、7.4、14.1、15.2；理想 sp/sp²/sp³ 教学坐标（Å 单位示意），非数据库实测或能量优化结果。",
+        "src/workbench/lessons.ts#organic-ethene"
+      ]
+    ]
+  },
+  "reasoning:organic-ethyne": {
+    "moduleId": "organic-geometry",
+    "subject": "C₂H₂",
+    "title": "结构推演 · 乙炔空间约束",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "“当前共面”和“一定共面”有何不同？"
+    ],
+    "conditions": [
+      "乙炔：四个原子一定共线，因此也共面；共线点不能确定唯一平面。",
+      "一定：仅在理想教学模型及允许变化范围内；不否认真实分子振动。待教师审核。"
+    ],
+    "concepts": [
+      "有机空间几何分析器"
+    ],
+    "relatedIds": [
+      "reasoning:organic-ethene",
+      "reasoning:organic-benzene",
+      "reasoning:organic-butadiene",
+      "reasoning:organic-toluene",
+      "reasoning:organic-cis-trans"
+    ],
+    "evidence": [
+      [
+        "OpenStax Organic Chemistry §§1.8–1.9、7.4、14.1、15.2；理想 sp/sp²/sp³ 教学坐标（Å 单位示意），非数据库实测或能量优化结果。",
+        "src/workbench/lessons.ts#organic-ethyne"
+      ]
+    ]
+  },
+  "reasoning:organic-benzene": {
+    "moduleId": "organic-geometry",
+    "subject": "C₆H₆",
+    "title": "结构推演 · 苯空间约束",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "“当前共面”和“一定共面”有何不同？"
+    ],
+    "conditions": [
+      "苯：六 C 六 H 的芳香环平面；六条芳香 C—C 键用实线加内侧虚线表示等价离域，不是可折叠的单键链。",
+      "一定：仅在理想教学模型及允许变化范围内；不否认真实分子振动。待教师审核。"
+    ],
+    "concepts": [
+      "有机空间几何分析器"
+    ],
+    "relatedIds": [
+      "reasoning:organic-ethene",
+      "reasoning:organic-ethyne",
+      "reasoning:organic-butadiene",
+      "reasoning:organic-toluene",
+      "reasoning:organic-cis-trans"
+    ],
+    "evidence": [
+      [
+        "OpenStax Organic Chemistry §§1.8–1.9、7.4、14.1、15.2；理想 sp/sp²/sp³ 教学坐标（Å 单位示意），非数据库实测或能量优化结果。",
+        "src/workbench/lessons.ts#organic-benzene"
+      ]
+    ]
+  },
+  "reasoning:organic-butadiene": {
+    "moduleId": "organic-geometry",
+    "subject": "C₄H₆",
+    "title": "结构推演 · 1,3-丁二烯空间约束",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "“当前共面”和“一定共面”有何不同？"
+    ],
+    "conditions": [
+      "1,3-丁二烯：初始 s-trans 平面；调节中间单键改变两个局部平面，不保证全分子始终共面。旋转是几何演示，有能量代价；不计算能量或热平衡。",
+      "一定：仅在理想教学模型及允许变化范围内；不否认真实分子振动。待教师审核。"
+    ],
+    "concepts": [
+      "有机空间几何分析器"
+    ],
+    "relatedIds": [
+      "reasoning:organic-ethene",
+      "reasoning:organic-ethyne",
+      "reasoning:organic-benzene",
+      "reasoning:organic-toluene",
+      "reasoning:organic-cis-trans"
+    ],
+    "evidence": [
+      [
+        "OpenStax Organic Chemistry §§1.8–1.9、7.4、14.1、15.2；理想 sp/sp²/sp³ 教学坐标（Å 单位示意），非数据库实测或能量优化结果。",
+        "src/workbench/lessons.ts#organic-butadiene"
+      ]
+    ]
+  },
+  "reasoning:organic-toluene": {
+    "moduleId": "organic-geometry",
+    "subject": "C₇H₈",
+    "title": "结构推演 · 甲苯空间约束",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "“当前共面”和“一定共面”有何不同？"
+    ],
+    "conditions": [
+      "甲苯：环 C、环 H 与甲基碳由环上 sp² 键方向保证共面；三个甲基 H 不全部共面。只旋转甲基内部片段。",
+      "一定：仅在理想教学模型及允许变化范围内；不否认真实分子振动。待教师审核。"
+    ],
+    "concepts": [
+      "有机空间几何分析器"
+    ],
+    "relatedIds": [
+      "reasoning:organic-ethene",
+      "reasoning:organic-ethyne",
+      "reasoning:organic-benzene",
+      "reasoning:organic-butadiene",
+      "reasoning:organic-cis-trans"
+    ],
+    "evidence": [
+      [
+        "OpenStax Organic Chemistry §§1.8–1.9、7.4、14.1、15.2；理想 sp/sp²/sp³ 教学坐标（Å 单位示意），非数据库实测或能量优化结果。",
+        "src/workbench/lessons.ts#organic-toluene"
+      ]
+    ]
+  },
+  "reasoning:organic-cis-trans": {
+    "moduleId": "organic-geometry",
+    "subject": "C₄H₈",
+    "title": "结构推演 · 顺/反-2-丁烯空间约束",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "“当前共面”和“一定共面”有何不同？"
+    ],
+    "conditions": [
+      "顺/反-2-丁烯：g1、g2 是明确的甲基碳，带三个真实 H；同侧/异侧指双键两侧甲基。切换是加载另一异构体，不是绕 C=C 旋转；整体转动不会改变顺反。",
+      "一定：仅在理想教学模型及允许变化范围内；不否认真实分子振动。待教师审核。"
+    ],
+    "concepts": [
+      "有机空间几何分析器"
+    ],
+    "relatedIds": [
+      "reasoning:organic-ethene",
+      "reasoning:organic-ethyne",
+      "reasoning:organic-benzene",
+      "reasoning:organic-butadiene",
+      "reasoning:organic-toluene"
+    ],
+    "evidence": [
+      [
+        "OpenStax Organic Chemistry §§1.8–1.9、7.4、14.1、15.2；理想 sp/sp²/sp³ 教学坐标（Å 单位示意），非数据库实测或能量优化结果。",
+        "src/workbench/lessons.ts#organic-cis-trans"
+      ]
+    ]
+  },
+  "reasoning:property-h2o": {
+    "moduleId": "structure-property",
+    "subject": "",
+    "title": "结构推演 · H₂O：从结构到沸点",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "宏观性质怎样由有条件的结构证据支持？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "结构—性质因果图"
+    ],
+    "relatedIds": [
+      "reasoning:property-nacl-molecular"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#property-h2o"
+      ]
+    ]
+  },
+  "reasoning:property-nacl-molecular": {
+    "moduleId": "structure-property",
+    "subject": "",
+    "title": "结构推演 · NaCl 与分子晶体比较",
+    "origin": "src/workbench/lessons.ts",
+    "objectives": [
+      "宏观性质怎样由有条件的结构证据支持？"
+    ],
+    "conditions": [
+      "未获真实化学教师签署，保持待审核；超出列明范围不自动作结论。"
+    ],
+    "concepts": [
+      "结构—性质因果图"
+    ],
+    "relatedIds": [
+      "reasoning:property-h2o"
+    ],
+    "evidence": [
+      [
+        "内置确定性结构数据 v5.0.0；高中化学常用教学模型。",
+        "src/workbench/lessons.ts#property-nacl-molecular"
+      ]
+    ]
+  },
+  "tab:library": {
+    "title": "反应中心",
+    "origin": "src/reactions/ui/ReactionCenter.tsx",
+    "objectives": [
+      "按反应物、产物和净式查找已有反应"
+    ],
+    "concepts": [
+      "反应中心"
+    ],
+    "conditions": [],
+    "relatedIds": [],
+    "evidence": [
+      [
+        "按反应物、产物和净式查找已有反应",
+        "src/reactions/ui/ReactionCenter.tsx#library"
+      ]
+    ]
+  },
+  "tab:textbooks": {
+    "title": "课本章节",
+    "origin": "src/reactions/ui/ReactionCenter.tsx",
+    "objectives": [
+      "按课本章节定位反应专题"
+    ],
+    "concepts": [
+      "课本章节"
+    ],
+    "conditions": [],
+    "relatedIds": [],
+    "evidence": [
+      [
+        "按课本章节定位反应专题",
+        "src/reactions/ui/ReactionCenter.tsx#textbooks"
+      ]
+    ]
+  },
+  "tab:jiangsu": {
+    "title": "江苏专题",
+    "origin": "src/reactions/ui/ReactionCenter.tsx",
+    "objectives": [
+      "按江苏专题定位读图题设与反应"
+    ],
+    "concepts": [
+      "江苏专题"
+    ],
+    "conditions": [],
+    "relatedIds": [],
+    "evidence": [
+      [
+        "按江苏专题定位读图题设与反应",
+        "src/reactions/ui/ReactionCenter.tsx#jiangsu"
+      ]
+    ]
+  },
+  "tab:review": {
+    "title": "反应审核",
+    "origin": "src/reactions/ui/ReactionCenter.tsx",
+    "objectives": [
+      "核对反应来源和教师审核状态"
+    ],
+    "concepts": [
+      "反应审核"
+    ],
+    "conditions": [],
+    "relatedIds": [],
+    "evidence": [
+      [
+        "核对反应来源和教师审核状态",
+        "src/reactions/ui/ReactionCenter.tsx#review"
+      ]
+    ]
+  },
+  "tab:thermal": {
+    "title": "热化学",
+    "origin": "src/reactions/ui/ReactionCenter.tsx",
+    "objectives": [
+      "对照热化学反应与焓变"
+    ],
+    "concepts": [
+      "热化学"
+    ],
+    "conditions": [],
+    "relatedIds": [],
+    "evidence": [
+      [
+        "对照热化学反应与焓变",
+        "src/reactions/ui/ReactionCenter.tsx#thermal"
+      ]
+    ]
+  },
+  "tab:experiments": {
+    "title": "反应专题实验",
+    "origin": "src/reactions/ui/ReactionCenter.tsx",
+    "objectives": [
+      "选择实验，调节原生控件并保存实验快照"
+    ],
+    "concepts": [
+      "反应专题实验"
+    ],
+    "conditions": [],
+    "relatedIds": [
+      "experiment:electrolytes",
+      "experiment:carbonate",
+      "experiment:limewater",
+      "experiment:carbonateOpenSystem",
+      "experiment:hydrolysis",
+      "experiment:ammoniaBuffer",
+      "experiment:phosphate",
+      "experiment:selective",
+      "experiment:silverExchange",
+      "experiment:silverComplexation",
+      "experiment:bariumSulfate",
+      "experiment:kinetics",
+      "experiment:gasCompetition",
+      "experiment:nitrogenDimer",
+      "experiment:sulfurCatalysis",
+      "experiment:formationEnthalpy",
+      "experiment:hypochlorousAcid",
+      "experiment:iceBrineCooling",
+      "experiment:sulfurDistribution",
+      "experiment:sulfurAqueous",
+      "experiment:indicatorError",
+      "experiment:ironHydroxide",
+      "experiment:ironRedoxCycle",
+      "experiment:ironCorrosion",
+      "experiment:amphoteric",
+      "experiment:redoxBridge",
+      "experiment:permanganate",
+      "experiment:naclHydration",
+      "experiment:molecularShapes",
+      "experiment:waterElectrolysis",
+      "experiment:electroplatingLab",
+      "experiment:fuelCell",
+      "experiment:daniellCell",
+      "experiment:copperRefining",
+      "experiment:copperNitrate",
+      "experiment:sodiumPeroxide",
+      "experiment:thermogravimetry",
+      "experiment:thermogravimetryEvidence",
+      "experiment:crystallization",
+      "experiment:extraction",
+      "experiment:industrialMaterialFlow",
+      "experiment:conversionEvidence",
+      "experiment:organicPathways",
+      "experiment:esterEquilibrium",
+      "experiment:ethanolOxidation",
+      "experiment:polymerModel",
+      "experiment:unknownReaction",
+      "experiment:organicRoute",
+      "experiment:crystalEvidence",
+      "experiment:structureProperty"
+    ],
+    "evidence": [
+      [
+        "选择实验，调节原生控件并保存实验快照",
+        "src/reactions/ui/ReactionCenter.tsx#experiments"
+      ]
+    ]
+  },
+  "tab:equation": {
+    "title": "新建方程式",
+    "origin": "src/reactions/ui/ReactionCenter.tsx",
+    "objectives": [
+      "输入反应式后检查元素与电荷守恒"
+    ],
+    "concepts": [
+      "新建方程式"
+    ],
+    "conditions": [],
+    "relatedIds": [],
+    "evidence": [
+      [
+        "输入反应式后检查元素与电荷守恒",
+        "src/reactions/ui/ReactionCenter.tsx#equation"
+      ]
+    ]
+  },
+  "tab:network": {
+    "title": "物质转化",
+    "origin": "src/reactions/ui/ReactionCenter.tsx",
+    "objectives": [
+      "沿物质转化关系打开关联反应"
+    ],
+    "concepts": [
+      "物质转化"
+    ],
+    "conditions": [],
+    "relatedIds": [],
+    "evidence": [
+      [
+        "沿物质转化关系打开关联反应",
+        "src/reactions/ui/ReactionCenter.tsx#network"
+      ]
+    ]
+  },
+  "tab:elements": {
+    "title": "周期表",
+    "origin": "src/reactions/ui/ReactionCenter.tsx",
+    "objectives": [
+      "从元素定位相关反应"
+    ],
+    "concepts": [
+      "周期表"
+    ],
+    "conditions": [],
+    "relatedIds": [],
+    "evidence": [
+      [
+        "从元素定位相关反应",
+        "src/reactions/ui/ReactionCenter.tsx#elements"
+      ]
+    ]
+  },
+  "tab:charts": {
+    "title": "化学图像",
+    "origin": "src/reactions/ui/ReactionCenter.tsx",
+    "objectives": [
+      "选择化学图像并核对曲线信息"
+    ],
+    "concepts": [
+      "化学图像"
+    ],
+    "conditions": [],
+    "relatedIds": [],
+    "evidence": [
+      [
+        "选择化学图像并核对曲线信息",
+        "src/reactions/ui/ReactionCenter.tsx#charts"
+      ]
+    ]
+  }
+}

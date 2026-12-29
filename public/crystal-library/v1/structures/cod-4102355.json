@@ -1,0 +1,225 @@
+{
+  "aliases": [
+    "TiO₂ 金红石",
+    "Titanium dioxide rutile",
+    "TiO2",
+    "TiO₂ 金红石"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Ti",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Ti1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.30233,
+        0.30233,
+        0.0
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Ti",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Ti1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ti1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ti",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Ti1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ti1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.19767,
+        0.80233,
+        0.5
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.30233,
+        0.30233,
+        0.0
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.69767,
+        0.69767,
+        0.0
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.80233,
+        0.19767,
+        0.5
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "矿物与氧化物",
+  "cell": {
+    "a": 4.58878,
+    "alpha": 90.0,
+    "b": 4.58878,
+    "beta": 90.0,
+    "c": 2.95756,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        4.58878,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.58878,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        2.95756
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 42/m n m",
+    "spaceGroup": "P 42/m n m",
+    "spaceGroupNumber": 136,
+    "symmetryOperations": [
+      "x,y,z",
+      "-y+1/2,x+1/2,z+1/2",
+      "-x,-y,z",
+      "y+1/2,-x+1/2,z+1/2",
+      "-x+1/2,y+1/2,z+1/2",
+      "y,x,z",
+      "x+1/2,-y+1/2,z+1/2",
+      "-y,-x,z",
+      "-x,-y,-z",
+      "y+1/2,-x+1/2,-z+1/2",
+      "x,y,-z",
+      "-y+1/2,x+1/2,-z+1/2",
+      "x+1/2,-y+1/2,-z+1/2",
+      "-y,-x,-z",
+      "-x+1/2,y+1/2,-z+1/2",
+      "y,x,-z"
+    ],
+    "unit": "angstrom",
+    "volume": 62.2770507490563
+  },
+  "conceptId": "crystal-titanium-dioxide-rutile",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "O": 4.0,
+    "Ti": 2.0
+  },
+  "crystalSystem": "tetragonal",
+  "formula": "TiO2",
+  "hydrate": "anhydrous",
+  "id": "cod-4102355",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Titanium dioxide rutile",
+  "nameZh": "TiO₂ 金红石",
+  "originalComposition": "O2 Ti",
+  "phase": "金红石 · P 42/m n m",
+  "prototype": "金红石",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Eugen Dorolti",
+      "Laurent Cario",
+      "Beno\\^it Corraze",
+      "Etienne Janod",
+      "Cristian Vaju",
+      "Hyun-Joo Koo",
+      "Erjun Kan",
+      "Myung-Hwan Whangbo"
+    ],
+    "database": "COD",
+    "doi": "10.1021/ja908128b",
+    "inputSha256": "e413a840c91df1751a5e482ae841d8cade27a3537f84ec13bbe3944b62e09371",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "ce43ea4ce693ad6c85a8efbec77bcd040fd0bfaa33f11a797c530ee7b2c1507d",
+    "rawSha256": "ce43ea4ce693ad6c85a8efbec77bcd040fd0bfaa33f11a797c530ee7b2c1507d",
+    "recordId": "4102355",
+    "reportedZ": 2.0,
+    "revision": "176467",
+    "title": "\r\n Half-Metallic Ferromagnetism and Large Negative Magnetoresistance in the\r\n New Lacunar Spinel GaTi3VS8",
+    "url": "https://www.crystallography.net/cod/4102355.html",
+    "year": "2010"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    113,
+    19
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

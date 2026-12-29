@@ -1,0 +1,164 @@
+{
+  "aliases": [
+    "Zn 六方最密堆积",
+    "Zinc",
+    "Zn"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.33333,
+        0.66667,
+        0.25
+      ],
+      "id": "Zn",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.33333,
+        0.66667,
+        0.25
+      ],
+      "id": "Zn:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Zn"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Zn",
+      "fractional": [
+        0.66667,
+        0.33334,
+        0.75
+      ],
+      "id": "Zn:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Zn"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "金属晶体",
+  "cell": {
+    "a": 2.6594,
+    "alpha": 90.0,
+    "b": 2.6594,
+    "beta": 90.0,
+    "c": 4.9368,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        2.6594,
+        -1.3297,
+        0.0
+      ],
+      [
+        0.0,
+        2.303107958824,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        4.9368
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P 63/m m c",
+    "spaceGroup": "P 63/m m c",
+    "spaceGroupNumber": 194,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,-x+y,z+1/2",
+      "x,x-y,-z+1/2",
+      "-x+y,-x,-z+1/2",
+      "x-y,x,z+1/2",
+      "-y,-x,z",
+      "y,x,-z",
+      "y,-x+y,-z",
+      "-y,x-y,z",
+      "x-y,-y,z+1/2",
+      "-x+y,y,-z+1/2",
+      "x,y,-z+1/2",
+      "-x,-y,z+1/2",
+      "x,x-y,z",
+      "-x,-x+y,-z",
+      "x-y,x,-z",
+      "-x+y,-x,z",
+      "y,x,z+1/2",
+      "-y,-x,-z+1/2",
+      "-y,x-y,-z+1/2",
+      "y,-x+y,z+1/2",
+      "-x+y,y,z",
+      "x-y,-y,-z",
+      "-x,-y,-z"
+    ],
+    "unit": "angstrom",
+    "volume": 30.237333777167127
+  },
+  "conceptId": "crystal-zinc",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": 298.15
+  },
+  "connections": [],
+  "counts": {
+    "Zn": 2.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "Zn",
+  "hydrate": "anhydrous",
+  "id": "cod-9012435",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Zinc",
+  "nameZh": "Zn 六方最密堆积",
+  "originalComposition": "Zn",
+  "phase": "HCP · P 63/m m c",
+  "prototype": "HCP",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Jette, E. R.",
+      "Foote, F."
+    ],
+    "database": "COD",
+    "doi": "10.1063/1.1749562",
+    "inputSha256": "4a3ceccb4d0bcac6262bb41af1b54eef73a7e88b8490659b125267b6e3c53586",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "4a3ceccb4d0bcac6262bb41af1b54eef73a7e88b8490659b125267b6e3c53586",
+    "rawSha256": "4a3ceccb4d0bcac6262bb41af1b54eef73a7e88b8490659b125267b6e3c53586",
+    "recordId": "9012435",
+    "reportedZ": 2.0,
+    "revision": "282067",
+    "title": "\n Precision determination of lattice constants\n Sample: at T = 25 C\n Note: lattice parameter is average of three samples",
+    "url": "https://www.crystallography.net/cod/9012435.html",
+    "year": "1935"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    202
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

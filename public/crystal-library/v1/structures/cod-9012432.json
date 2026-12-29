@@ -1,0 +1,236 @@
+{
+  "aliases": [
+    "Mo 体心立方",
+    "Molybdenum",
+    "Mo"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Mo",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Mo",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Mo",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Mo:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mo"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Mo",
+      "fractional": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "id": "Mo:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Mo"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "金属晶体",
+  "cell": {
+    "a": 3.141,
+    "alpha": 90.0,
+    "b": 3.141,
+    "beta": 90.0,
+    "c": 3.141,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        3.141,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.141,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        3.141
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "I m -3 m",
+    "spaceGroup": "I m -3 m",
+    "spaceGroupNumber": 229,
+    "symmetryOperations": [
+      "x,y,z",
+      "x+1/2,y+1/2,z+1/2",
+      "z,-x,y",
+      "z+1/2,-x+1/2,y+1/2",
+      "-y,z,-x",
+      "-y+1/2,z+1/2,-x+1/2",
+      "x,-y,z",
+      "x+1/2,-y+1/2,z+1/2",
+      "-z,x,-y",
+      "-z+1/2,x+1/2,-y+1/2",
+      "y,-z,x",
+      "y+1/2,-z+1/2,x+1/2",
+      "-x,y,-z",
+      "-x+1/2,y+1/2,-z+1/2",
+      "x,-z,-y",
+      "x+1/2,-z+1/2,-y+1/2",
+      "-z,y,x",
+      "-z+1/2,y+1/2,x+1/2",
+      "y,-x,-z",
+      "y+1/2,-x+1/2,-z+1/2",
+      "-x,z,y",
+      "-x+1/2,z+1/2,y+1/2",
+      "z,-y,-x",
+      "z+1/2,-y+1/2,-x+1/2",
+      "-y,x,z",
+      "-y+1/2,x+1/2,z+1/2",
+      "x,z,y",
+      "x+1/2,z+1/2,y+1/2",
+      "-z,-y,-x",
+      "-z+1/2,-y+1/2,-x+1/2",
+      "y,x,z",
+      "y+1/2,x+1/2,z+1/2",
+      "-x,-z,-y",
+      "-x+1/2,-z+1/2,-y+1/2",
+      "z,y,x",
+      "z+1/2,y+1/2,x+1/2",
+      "-y,-x,-z",
+      "-y+1/2,-x+1/2,-z+1/2",
+      "z,x,-y",
+      "z+1/2,x+1/2,-y+1/2",
+      "-y,-z,x",
+      "-y+1/2,-z+1/2,x+1/2",
+      "x,y,-z",
+      "x+1/2,y+1/2,-z+1/2",
+      "-z,-x,y",
+      "-z+1/2,-x+1/2,y+1/2",
+      "y,z,-x",
+      "y+1/2,z+1/2,-x+1/2",
+      "-x,-y,z",
+      "-x+1/2,-y+1/2,z+1/2",
+      "-z,x,y",
+      "-z+1/2,x+1/2,y+1/2",
+      "y,-z,-x",
+      "y+1/2,-z+1/2,-x+1/2",
+      "-x,y,z",
+      "-x+1/2,y+1/2,z+1/2",
+      "z,-x,-y",
+      "z+1/2,-x+1/2,-y+1/2",
+      "-y,z,x",
+      "-y+1/2,z+1/2,x+1/2",
+      "x,-y,-z",
+      "x+1/2,-y+1/2,-z+1/2",
+      "-x,z,-y",
+      "-x+1/2,z+1/2,-y+1/2",
+      "z,-y,x",
+      "z+1/2,-y+1/2,x+1/2",
+      "-y,x,-z",
+      "-y+1/2,x+1/2,-z+1/2",
+      "x,-z,y",
+      "x+1/2,-z+1/2,y+1/2",
+      "-z,y,-x",
+      "-z+1/2,y+1/2,-x+1/2",
+      "y,-x,z",
+      "y+1/2,-x+1/2,z+1/2",
+      "-x,-z,y",
+      "-x+1/2,-z+1/2,y+1/2",
+      "z,y,-x",
+      "z+1/2,y+1/2,-x+1/2",
+      "-y,-x,z",
+      "-y+1/2,-x+1/2,z+1/2",
+      "x,z,-y",
+      "x+1/2,z+1/2,-y+1/2",
+      "-z,-y,x",
+      "-z+1/2,-y+1/2,x+1/2",
+      "y,x,-z",
+      "y+1/2,x+1/2,-z+1/2",
+      "-z,-x,-y",
+      "-z+1/2,-x+1/2,-y+1/2",
+      "y,z,x",
+      "y+1/2,z+1/2,x+1/2",
+      "-x,-y,-z",
+      "-x+1/2,-y+1/2,-z+1/2",
+      "z,x,y",
+      "z+1/2,x+1/2,y+1/2",
+      "-y,-z,-x",
+      "-y+1/2,-z+1/2,-x+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 30.988732221
+  },
+  "conceptId": "crystal-molybdenum",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": 298.15
+  },
+  "connections": [],
+  "counts": {
+    "Mo": 2.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "Mo",
+  "hydrate": "anhydrous",
+  "id": "cod-9012432",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Molybdenum",
+  "nameZh": "Mo 体心立方",
+  "originalComposition": "Mo",
+  "phase": "BCC · I m -3 m",
+  "prototype": "BCC",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Jette, E. R.",
+      "Foote, F."
+    ],
+    "database": "COD",
+    "doi": "10.1063/1.1749562",
+    "inputSha256": "77a3972af5a0955258c89dd12d907e763510ab262050833028de87ccfa2829fa",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "77a3972af5a0955258c89dd12d907e763510ab262050833028de87ccfa2829fa",
+    "rawSha256": "77a3972af5a0955258c89dd12d907e763510ab262050833028de87ccfa2829fa",
+    "recordId": "9012432",
+    "reportedZ": 2.0,
+    "revision": "282067",
+    "title": "\n Precision determination of lattice constants\n Sample: at T = 25 C\n Note: lattice parameter is average of two samples",
+    "url": "https://www.crystallography.net/cod/9012432.html",
+    "year": "1935"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    189
+  ],
+  "validation": "validated",
+  "z": 2.0
+}

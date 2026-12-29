@@ -1,0 +1,233 @@
+{
+  "aliases": [
+    "I₂ 碘晶体",
+    "Iodine",
+    "I2"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.0,
+        0.154003,
+        0.117423
+      ],
+      "id": "I(1)",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.0,
+        0.154003,
+        0.117423
+      ],
+      "id": "I(1):0",
+      "occupancy": 1.0,
+      "sourceSiteId": "I(1)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.0,
+        0.345997,
+        0.617423
+      ],
+      "id": "I(1):1",
+      "occupancy": 1.0,
+      "sourceSiteId": "I(1)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.0,
+        0.654003,
+        0.382577
+      ],
+      "id": "I(1):2",
+      "occupancy": 1.0,
+      "sourceSiteId": "I(1)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.0,
+        0.845997,
+        0.882577
+      ],
+      "id": "I(1):3",
+      "occupancy": 1.0,
+      "sourceSiteId": "I(1)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.5,
+        0.154003,
+        0.382577
+      ],
+      "id": "I(1):4",
+      "occupancy": 1.0,
+      "sourceSiteId": "I(1)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.5,
+        0.345997,
+        0.882577
+      ],
+      "id": "I(1):5",
+      "occupancy": 1.0,
+      "sourceSiteId": "I(1)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.5,
+        0.654003,
+        0.117423
+      ],
+      "id": "I(1):6",
+      "occupancy": 1.0,
+      "sourceSiteId": "I(1)"
+    },
+    {
+      "disorderGroup": null,
+      "element": "I",
+      "fractional": [
+        0.5,
+        0.845997,
+        0.617423
+      ],
+      "id": "I(1):7",
+      "occupancy": 1.0,
+      "sourceSiteId": "I(1)"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "分子晶体",
+  "cell": {
+    "a": 7.1589,
+    "alpha": 90.0,
+    "b": 4.6915,
+    "beta": 90.0,
+    "c": 9.8014,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        7.1589,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.6915,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        9.8014
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "C m c a",
+    "spaceGroup": "C m c a",
+    "spaceGroupNumber": 64,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x,-y+1/2,z+1/2",
+      "-x,y+1/2,-z+1/2",
+      "x,-y,-z",
+      "x+1/2,y+1/2,z",
+      "-x+1/2,-y+1,z+1/2",
+      "-x+1/2,y+1,-z+1/2",
+      "x+1/2,-y+1/2,-z",
+      "-x,-y,-z",
+      "x,y-1/2,-z-1/2",
+      "x,-y-1/2,z-1/2",
+      "-x,y,z",
+      "-x+1/2,-y+1/2,-z",
+      "x+1/2,y,-z-1/2",
+      "x+1/2,-y,z-1/2",
+      "-x+1/2,y+1/2,z"
+    ],
+    "unit": "angstrom",
+    "volume": 329.1896180010899
+  },
+  "conceptId": "crystal-iodine",
+  "conditions": {
+    "cellTemperatureK": 100.0,
+    "pressureKPa": null,
+    "temperatureK": 100.0
+  },
+  "connections": [],
+  "counts": {
+    "I": 8.0
+  },
+  "crystalSystem": "orthorhombic",
+  "formula": "I2",
+  "hydrate": "anhydrous",
+  "id": "cod-4511285",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。",
+    "展示原始三维晶体排列；分子分组尚未验证。"
+  ],
+  "nameEn": "Iodine",
+  "nameZh": "I₂ 碘晶体",
+  "originalComposition": "I2",
+  "phase": "分子晶体 · C m c a",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Bertolotti, Federica",
+      "Shishkina, Anastasia V.",
+      "Forni, Alessandra",
+      "Gervasio, Giuliana",
+      "Stash, Adam I.",
+      "Tsirelson, Vladimir G."
+    ],
+    "database": "COD",
+    "doi": "10.1021/cg5005159",
+    "inputSha256": "66df6f952074c947a569dbb2ce2010e0e3138ec22d749a4074ab07fd8cbe2a82",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "66df6f952074c947a569dbb2ce2010e0e3138ec22d749a4074ab07fd8cbe2a82",
+    "rawSha256": "66df6f952074c947a569dbb2ce2010e0e3138ec22d749a4074ab07fd8cbe2a82",
+    "recordId": "4511285",
+    "reportedZ": 4.0,
+    "revision": "301843",
+    "title": "\n Intermolecular Bonding Features in Solid Iodine",
+    "url": "https://www.crystallography.net/cod/4511285.html",
+    "year": "2014"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    154
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

@@ -1,0 +1,403 @@
+{
+  "aliases": [
+    "CaCO₃ 霰石",
+    "Calcium carbonate aragonite",
+    "CaCO3"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.25,
+        0.41502,
+        0.75985
+      ],
+      "id": "Ca",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.25,
+        0.76194,
+        -0.0824
+      ],
+      "id": "C",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.92238,
+        -0.09453
+      ],
+      "id": "O1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.47499,
+        0.68012,
+        -0.08725
+      ],
+      "id": "O2",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.25,
+        0.08498,
+        0.25985
+      ],
+      "id": "Ca:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.25,
+        0.41502,
+        0.75985
+      ],
+      "id": "Ca:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.75,
+        0.58498,
+        0.24015
+      ],
+      "id": "Ca:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca"
+    },
+    {
+      "disorderGroup": null,
+      "element": "Ca",
+      "fractional": [
+        0.75,
+        0.91502,
+        0.74015
+      ],
+      "id": "Ca:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "Ca"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.25,
+        0.73806,
+        0.4176
+      ],
+      "id": "C:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.25,
+        0.76194,
+        0.9176
+      ],
+      "id": "C:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.75,
+        0.23806,
+        0.0824
+      ],
+      "id": "C:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.75,
+        0.26194,
+        0.5824
+      ],
+      "id": "C:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "C"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.57762,
+        0.40547
+      ],
+      "id": "O1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.25,
+        0.92238,
+        0.90547
+      ],
+      "id": "O1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.07762,
+        0.09453
+      ],
+      "id": "O1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.75,
+        0.42238,
+        0.59453
+      ],
+      "id": "O1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.02501,
+        0.68012,
+        0.91275
+      ],
+      "id": "O2:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.02501,
+        0.81988,
+        0.41275
+      ],
+      "id": "O2:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.47499,
+        0.68012,
+        0.91275
+      ],
+      "id": "O2:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.47499,
+        0.81988,
+        0.41275
+      ],
+      "id": "O2:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.52501,
+        0.18012,
+        0.58725
+      ],
+      "id": "O2:4",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.52501,
+        0.31988,
+        0.08725
+      ],
+      "id": "O2:5",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.97499,
+        0.18012,
+        0.58725
+      ],
+      "id": "O2:6",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    },
+    {
+      "disorderGroup": null,
+      "element": "O",
+      "fractional": [
+        0.97499,
+        0.31988,
+        0.08725
+      ],
+      "id": "O2:7",
+      "occupancy": 1.0,
+      "sourceSiteId": "O2"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "无机盐与水合物",
+  "cell": {
+    "a": 4.96183,
+    "alpha": 90.0,
+    "b": 7.96914,
+    "beta": 90.0,
+    "c": 5.742852,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        4.96183,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        7.96914,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.742852
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P m c n",
+    "spaceGroup": "P m c n",
+    "spaceGroupNumber": 62,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x+1/2,y,z",
+      "x,-y+1/2,z+1/2",
+      "-x+1/2,-y+1/2,z+1/2",
+      "-x,-y,-z",
+      "x+1/2,-y,-z",
+      "-x,y+1/2,-z+1/2",
+      "x+1/2,y+1/2,-z+1/2"
+    ],
+    "unit": "angstrom",
+    "volume": 227.08108530551354
+  },
+  "conceptId": "crystal-calcium-carbonate-aragonite",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "C": 4.0,
+    "Ca": 4.0,
+    "O": 12.0
+  },
+  "crystalSystem": "orthorhombic",
+  "formula": "CaCO3",
+  "hydrate": "anhydrous",
+  "id": "cod-2100187",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Calcium carbonate aragonite",
+  "nameZh": "CaCO₃ 霰石",
+  "originalComposition": "C Ca O3",
+  "phase": "霰石 · P m c n",
+  "prototype": "霰石",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Caspi, El'ad N.",
+      "Pokroy, Boaz",
+      "Lee, Peter L.",
+      "Quintana, John P.",
+      "Zolotoyabko, Emil"
+    ],
+    "database": "COD",
+    "doi": "10.1107/S0108768105005240",
+    "inputSha256": "5abe45c0d63dd168c6507911c47bc0277571c5e8a762bf68ff07850b29eca061",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "5abe45c0d63dd168c6507911c47bc0277571c5e8a762bf68ff07850b29eca061",
+    "rawSha256": "5abe45c0d63dd168c6507911c47bc0277571c5e8a762bf68ff07850b29eca061",
+    "recordId": "2100187",
+    "reportedZ": 4.0,
+    "revision": "303130",
+    "title": "\n On the structure of aragonite",
+    "url": "https://www.crystallography.net/cod/2100187.html",
+    "year": "2005"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    167
+  ],
+  "validation": "validated",
+  "z": 4.0
+}

@@ -1,0 +1,165 @@
+{
+  "aliases": [
+    "WC",
+    "Tungsten carbide",
+    "WC"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "W",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "W",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.66667,
+        0.33333,
+        0.5
+      ],
+      "id": "C",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "W",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "W:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "W"
+    },
+    {
+      "disorderGroup": null,
+      "element": "C",
+      "fractional": [
+        0.66667,
+        0.33333,
+        0.5
+      ],
+      "id": "C:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "C"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 2.9005,
+    "alpha": 90.0,
+    "b": 2.9005,
+    "beta": 90.0,
+    "c": 2.829,
+    "convention": "source-setting",
+    "gamma": 120.0,
+    "matrix": [
+      [
+        2.9005,
+        -1.45025,
+        0.0
+      ],
+      [
+        0.0,
+        2.511906683677,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        2.829
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "P -6 m 2",
+    "spaceGroup": "P -6 m 2",
+    "spaceGroupNumber": 187,
+    "symmetryOperations": [
+      "x,y,z",
+      "-x+y,-x,-z",
+      "-y,x-y,z",
+      "x,y,-z",
+      "-x+y,-x,z",
+      "-y,x-y,-z",
+      "-x+y,y,z",
+      "x,x-y,-z",
+      "-y,-x,z",
+      "-x+y,y,-z",
+      "x,x-y,z",
+      "-y,-x,-z"
+    ],
+    "unit": "angstrom",
+    "volume": 20.61148671555661
+  },
+  "conceptId": "crystal-tungsten-carbide",
+  "conditions": {
+    "cellTemperatureK": 298.0,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "C": 1.0,
+    "W": 1.0
+  },
+  "crystalSystem": "hexagonal",
+  "formula": "WC",
+  "hydrate": "anhydrous",
+  "id": "cod-2102244",
+  "limits": [
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Tungsten carbide",
+  "nameZh": "WC",
+  "originalComposition": "C W",
+  "phase": "代表晶型 · P -6 m 2",
+  "prototype": "unknown",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Angel, R. J.",
+      "Bismayer, U.",
+      "Marshall, W. G."
+    ],
+    "database": "COD",
+    "doi": "10.1107/S0108768103026582",
+    "inputSha256": "c85dbed934139840e33585b2faba7ad1e4c85af942a7bbd7ae7ef1d63f5039d0",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "c85dbed934139840e33585b2faba7ad1e4c85af942a7bbd7ae7ef1d63f5039d0",
+    "rawSha256": "c85dbed934139840e33585b2faba7ad1e4c85af942a7bbd7ae7ef1d63f5039d0",
+    "recordId": "2102244",
+    "reportedZ": 1.0,
+    "revision": "176768",
+    "title": "\n Local and long-range order in ferroelastic lead phosphate at high\n pressure",
+    "url": "https://www.crystallography.net/cod/2102244.html",
+    "year": "2004"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    106
+  ],
+  "validation": "validated",
+  "z": 1.0
+}

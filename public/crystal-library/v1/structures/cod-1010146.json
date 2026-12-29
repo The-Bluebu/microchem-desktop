@@ -1,0 +1,320 @@
+{
+  "aliases": [
+    "InP 磷化铟",
+    "Indium phosphide",
+    "InP"
+  ],
+  "asymmetricUnit": [
+    {
+      "disorderGroup": null,
+      "element": "In",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "In1",
+      "occupancy": 1.0
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "P1",
+      "occupancy": 1.0
+    }
+  ],
+  "basis": [
+    {
+      "disorderGroup": null,
+      "element": "In",
+      "fractional": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "In1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "In1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "In",
+      "fractional": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "id": "In1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "In1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "In",
+      "fractional": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "id": "In1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "In1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "In",
+      "fractional": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "id": "In1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "In1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "id": "P1:0",
+      "occupancy": 1.0,
+      "sourceSiteId": "P1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.25,
+        0.75,
+        0.75
+      ],
+      "id": "P1:1",
+      "occupancy": 1.0,
+      "sourceSiteId": "P1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.75,
+        0.25,
+        0.75
+      ],
+      "id": "P1:2",
+      "occupancy": 1.0,
+      "sourceSiteId": "P1"
+    },
+    {
+      "disorderGroup": null,
+      "element": "P",
+      "fractional": [
+        0.75,
+        0.75,
+        0.25
+      ],
+      "id": "P1:3",
+      "occupancy": 1.0,
+      "sourceSiteId": "P1"
+    }
+  ],
+  "capabilities": {
+    "atomLimit": 4000,
+    "bonds": false,
+    "coordination": false,
+    "exportPng": true,
+    "hydrogenBonds": false,
+    "molecularGroups": false,
+    "selection": true,
+    "supercell": true,
+    "view": true
+  },
+  "category": "共价与半导体",
+  "cell": {
+    "a": 5.861,
+    "alpha": 90.0,
+    "b": 5.861,
+    "beta": 90.0,
+    "c": 5.861,
+    "convention": "source-setting",
+    "gamma": 90.0,
+    "matrix": [
+      [
+        5.861,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.861,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.861
+      ]
+    ],
+    "origin": "source CIF origin; not transformed",
+    "setting": "F -4 3 m",
+    "spaceGroup": "F -4 3 m",
+    "spaceGroupNumber": 216,
+    "symmetryOperations": [
+      "x,y,z",
+      "y,z,x",
+      "z,x,y",
+      "x,z,y",
+      "y,x,z",
+      "z,y,x",
+      "x,-y,-z",
+      "y,-z,-x",
+      "z,-x,-y",
+      "x,-z,-y",
+      "y,-x,-z",
+      "z,-y,-x",
+      "-x,y,-z",
+      "-y,z,-x",
+      "-z,x,-y",
+      "-x,z,-y",
+      "-y,x,-z",
+      "-z,y,-x",
+      "-x,-y,z",
+      "-y,-z,x",
+      "-z,-x,y",
+      "-x,-z,y",
+      "-y,-x,z",
+      "-z,-y,x",
+      "x,y+1/2,z+1/2",
+      "x+1/2,y,z+1/2",
+      "x+1/2,y+1/2,z",
+      "y,z+1/2,x+1/2",
+      "y+1/2,z,x+1/2",
+      "y+1/2,z+1/2,x",
+      "z,x+1/2,y+1/2",
+      "z+1/2,x,y+1/2",
+      "z+1/2,x+1/2,y",
+      "x,z+1/2,y+1/2",
+      "x+1/2,z,y+1/2",
+      "x+1/2,z+1/2,y",
+      "y,x+1/2,z+1/2",
+      "y+1/2,x,z+1/2",
+      "y+1/2,x+1/2,z",
+      "z,y+1/2,x+1/2",
+      "z+1/2,y,x+1/2",
+      "z+1/2,y+1/2,x",
+      "x,-y+1/2,-z+1/2",
+      "x+1/2,-y,-z+1/2",
+      "x+1/2,-y+1/2,-z",
+      "y,-z+1/2,-x+1/2",
+      "y+1/2,-z,-x+1/2",
+      "y+1/2,-z+1/2,-x",
+      "z,-x+1/2,-y+1/2",
+      "z+1/2,-x,-y+1/2",
+      "z+1/2,-x+1/2,-y",
+      "x,-z+1/2,-y+1/2",
+      "x+1/2,-z,-y+1/2",
+      "x+1/2,-z+1/2,-y",
+      "y,-x+1/2,-z+1/2",
+      "y+1/2,-x,-z+1/2",
+      "y+1/2,-x+1/2,-z",
+      "z,-y+1/2,-x+1/2",
+      "z+1/2,-y,-x+1/2",
+      "z+1/2,-y+1/2,-x",
+      "-x,y+1/2,-z+1/2",
+      "-x+1/2,y,-z+1/2",
+      "-x+1/2,y+1/2,-z",
+      "-y,z+1/2,-x+1/2",
+      "-y+1/2,z,-x+1/2",
+      "-y+1/2,z+1/2,-x",
+      "-z,x+1/2,-y+1/2",
+      "-z+1/2,x,-y+1/2",
+      "-z+1/2,x+1/2,-y",
+      "-x,z+1/2,-y+1/2",
+      "-x+1/2,z,-y+1/2",
+      "-x+1/2,z+1/2,-y",
+      "-y,x+1/2,-z+1/2",
+      "-y+1/2,x,-z+1/2",
+      "-y+1/2,x+1/2,-z",
+      "-z,y+1/2,-x+1/2",
+      "-z+1/2,y,-x+1/2",
+      "-z+1/2,y+1/2,-x",
+      "-x,-y+1/2,z+1/2",
+      "-x+1/2,-y,z+1/2",
+      "-x+1/2,-y+1/2,z",
+      "-y,-z+1/2,x+1/2",
+      "-y+1/2,-z,x+1/2",
+      "-y+1/2,-z+1/2,x",
+      "-z,-x+1/2,y+1/2",
+      "-z+1/2,-x,y+1/2",
+      "-z+1/2,-x+1/2,y",
+      "-x,-z+1/2,y+1/2",
+      "-x+1/2,-z,y+1/2",
+      "-x+1/2,-z+1/2,y",
+      "-y,-x+1/2,z+1/2",
+      "-y+1/2,-x,z+1/2",
+      "-y+1/2,-x+1/2,z",
+      "-z,-y+1/2,x+1/2",
+      "-z+1/2,-y,x+1/2",
+      "-z+1/2,-y+1/2,x"
+    ],
+    "unit": "angstrom",
+    "volume": 201.33309238099997
+  },
+  "conceptId": "crystal-indium-phosphide",
+  "conditions": {
+    "cellTemperatureK": null,
+    "pressureKPa": null,
+    "temperatureK": null
+  },
+  "connections": [],
+  "counts": {
+    "In": 4.0,
+    "P": 4.0
+  },
+  "crystalSystem": "cubic",
+  "formula": "InP",
+  "hydrate": "anhydrous",
+  "id": "cod-1010146",
+  "limits": [
+    "来源未提供明确温度。",
+    "来源未提供明确压力。",
+    "示意半径；距离邻近不等于化学键或化学配位，当前未启用成键、配位和氢键。"
+  ],
+  "nameEn": "Indium phosphide",
+  "nameZh": "InP 磷化铟",
+  "originalComposition": "In P",
+  "phase": "闪锌矿型 · F -4 3 m",
+  "prototype": "闪锌矿型",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "authors": [
+      "Iandelli, A"
+    ],
+    "database": "COD",
+    "doi": null,
+    "inputSha256": "9b285ad9c1fdcc2b82c8ac7c2915a7a8cc196716caa195b36657bdcdf1b8e050",
+    "license": "CC0 1.0",
+    "normalizedCifSha256": "dae92a9da8c000121f86e0f5c0f133d39f65cb94ccfb005410f2c213532afb42",
+    "rawSha256": "dae92a9da8c000121f86e0f5c0f133d39f65cb94ccfb005410f2c213532afb42",
+    "recordId": "1010146",
+    "reportedZ": 4.0,
+    "revision": "130149",
+    "title": "\r\nSulla struttura dei composti In P, In As e In Sb",
+    "url": "https://www.crystallography.net/cod/1010146.html",
+    "year": "1940"
+  },
+  "sourceKind": "experimental",
+  "sourceNumbers": [
+    94
+  ],
+  "validation": "validated",
+  "z": 4.0
+}
