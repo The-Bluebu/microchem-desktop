@@ -1,4 +1,6 @@
-# Windows x64 · 候选包待审，尚未开放下载
+# Windows x64 · ZIP · Public Preview
+
+[下载 Windows x64 压缩包](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5/Microchem-6.1.0-ui2.preview.5-win-x64.zip) · [SHA-256](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5/SHA256SUMS.txt)
 
 非商业使用免费，无需申请。商业使用须另获书面授权。经典工作区无需 API。教学助手、按需动画与智能结构生成需要自备 API，调用费用由服务商收取。
 
@@ -14,7 +16,7 @@ DeepSeek Flash 已实测。自定义兼容端点使用 /chat/completions，要�
 Get-FileHash .\Microchem-6.1.0-ui2.preview.5-win-x64.zip -Algorithm SHA256
 ```
 
-# Windows x64 · Download pending review
+# Windows x64 · ZIP · Public Preview
 
 Free for noncommercial use without application. Commercial use requires separate written permission. Classic tools work without an API. Bring your own API key for the agent, on-demand animations and assisted structure generation. Provider fees apply.
 
@@ -30,3 +32,7 @@ Unsigned. Use only a verified release. Compare SHA256SUMS.txt before extraction 
 Get-FileHash .\Microchem-6.1.0-ui2.preview.5-win-x64.zip -Algorithm SHA256
 ```
 
+
+> 第三方科研数据适用各自的许可条款。对于聚合数据库中的部分资料，我们无法保证每位贡献者均已授权所有用途。再分发或商业使用前，请核对原始记录及适用授权。 [科研数据来源](https://github.com/The-Bluebu/microchem-desktop/blob/v6.1.0-ui2.preview.5/licenses/structure-sources.tsv)
+
+> Third-party scientific data retain their own terms. We cannot guarantee that every contributor to an aggregated database has authorised every form of reuse. Check the original records and applicable permissions before redistribution or commercial use. [Data sources](https://github.com/The-Bluebu/microchem-desktop/blob/v6.1.0-ui2.preview.5/licenses/structure-sources.tsv)

@@ -8,9 +8,9 @@
 
 A chemistry workbench for teachers. Ask a question in plain language. The teaching agent calls scientific tools to build a demonstration you can rotate, pause and measure.
 
-[☉ Website](https://the-bluebu.github.io/microchem-desktop/en.html)　·　[Windows ↓](DOWNLOAD.md)　·　[GitHub Releases](https://github.com/The-Bluebu/microchem-desktop/releases)
+[☉ Website](https://the-bluebu.github.io/microchem-desktop/en.html)　·　[Download Windows x64 ZIP](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5/Microchem-6.1.0-ui2.preview.5-win-x64.zip) · [Windows Guide](DOWNLOAD.md)　·　[GitHub Releases](https://github.com/The-Bluebu/microchem-desktop/releases/tag/v6.1.0-ui2.preview.5)
 
-> Windows x64 · Download pending review · Free for noncommercial use without application. Commercial use requires separate written permission. Classic tools work without an API. Bring your own API key for the agent, on-demand animations and assisted structure generation. Provider fees apply.
+> Windows x64 · ZIP · Public Preview · Free for noncommercial use without application. Commercial use requires separate written permission. Classic tools work without an API. Bring your own API key for the agent, on-demand animations and assisted structure generation. Provider fees apply.
 
 ![Microchem UI.2](docs/home.png)
 
@@ -84,3 +84,5 @@ Original work is source available for noncommercial teaching, study, research, m
 ## Why Microchem
 
 “Without animation, it feels abstract.” That teacher feedback led Bluebu, a creator with a computer science background, from collecting models to building tools teachers can direct in the moment.
+
+> Third-party scientific data retain their own terms. We cannot guarantee that every contributor to an aggregated database has authorised every form of reuse. Check the original records and applicable permissions before redistribution or commercial use. [Data sources](https://github.com/The-Bluebu/microchem-desktop/blob/v6.1.0-ui2.preview.5/licenses/structure-sources.tsv)

@@ -2,7 +2,7 @@
 
 Copyright © 2026 Bluebu and respective contributors. Original work is licensed for noncommercial use under LicenseRef-Microchem-NC-1.0. Commercial use requires separate written permission. See LICENSE. Third-party materials retain their own terms.
 
-The previous v5 release and its images retain their [historical terms](https://github.com/The-Bluebu/microchem-desktop/blob/a5ff64b/LICENSE.md). The v5 screenshot is used here for historical comparison only, subject to rights confirmation.
+The previous v5 release and its images retain their [historical terms](https://github.com/The-Bluebu/microchem-desktop/blob/a5ff64b/LICENSE.md). The v5 screenshot is used here for historical comparison only under the historical terms.
 
 See THIRD_PARTY_DATA_NOTICES.md and AUTHORITY_DATA_SOURCES.md for COD, ChEBI, PubChem, RCSB and individual citations. Paclitaxel coordinates in the exhibit were generated with RDKit from PubChem CID 36314. Site artwork and code do not relicense the underlying data.
 
