@@ -54,8 +54,39 @@ function move(from){
  }
  step(start)
 }
+// One camera pass over the same coordinates. The surface gives way to the bond model.
+const hero=root.classList.contains('hero')
+let intro=hero && !motion.matches && !location.hash, elapsed=0, previous=0
+function holdView(){
+ if(intro){
+  intro=false
+  requestedZoom=zoom
+  space=fill>=.5
+  $('[data-k=space]').setAttribute('aria-pressed',String(space))
+ }
+}
+function endIntro(){
+ if(!intro)return
+ intro=false
+ yaw=.6;pitch=.3;zoom=requestedZoom=1;fill=Number(space)
+ draw()
+}
+function fly(t){
+ if(previous)elapsed+=Math.min(70,t-previous)
+ previous=t
+ const u=Math.min(1,elapsed/2700)
+ const smooth=x=>x*x*(3-2*x)
+ const ease=smooth(u)
+ yaw=.6-1.85*(1-ease)-.2*u*(1-u)
+ pitch=.3-.84*(1-ease)
+ zoom=1+.72*(1-smooth(Math.min(1,u*1.18)))
+ fill=1-smooth(Math.min(1,Math.max(0,(u-.22)/.57)))
+ draw()
+ if(u===1){intro=false;last=t}
+}
 function draw(){
 if(!g)return
+if(hero)c.classList.toggle('closeup',zoom>1.13)
 const {sin,cos,min}=Math,k=zoom*min(c.width,c.height)/22
 const P=atoms.map(([x,y,z,e])=>{
 let a=x*cos(yaw)+z*sin(yaw),b=z*cos(yaw)-x*sin(yaw)
@@ -77,28 +108,40 @@ let r=k*(fill*{C:1.7,H:1.2,N:1.55,O:1.52}[e]+(1-fill)*(e==='H'?.26:.46))
 let f=g.createRadialGradient(x-r*.35,y-r*.43,0,x,y,r)
 f.addColorStop(0,'#fff');f.addColorStop(.37,{C:'#586568',O:'#ef5546',N:'#397ccb',H:'#f9fcff'}[e]);f.addColorStop(1,{C:'#11191c',O:'#871d16',N:'#15305c',H:'#9aa9ac'}[e])
 g.fillStyle=f;g.beginPath();g.arc(x,y,r,0,7);g.fill()}}
-if(g){c.hidden=false;$('.fallback').hidden=true;draw()}
+if(g){c.hidden=false;$('.fallback').hidden=true;intro?fly(0):draw()}
 let last=0,frame=0
 const spin=$('[data-k=motion]')
 function schedule(){
+ previous=0
  cancelAnimationFrame(frame)
  spin.textContent=auto?spin.dataset.stop:spin.dataset.run
  spin.setAttribute('aria-pressed',String(auto))
  if(auto&&visible&&!document.hidden)frame=requestAnimationFrame(tick)
 }
 auto=!motion.matches && !focus.update
-motion.addEventListener("change",()=>{auto=false;schedule();settle()})
+motion.addEventListener("change",()=>{auto=false;endIntro();schedule();settle()})
 document.addEventListener('visibilitychange',schedule)
 if(!g){auto=false;$('.controls').hidden=true}
 function tick(t){if(!auto||!visible||document.hidden)return
-if(!tween&&t-last>40){yaw+=.003;draw();last=t}frame=requestAnimationFrame(tick)}
+if(intro)fly(t)
+else if(!tween&&t-last>40){yaw+=.003;draw();last=t}frame=requestAnimationFrame(tick)}
 new IntersectionObserver(([e])=>{visible=e.isIntersecting;schedule()}).observe(c)
-c.onpointerdown=e=>{auto=false;schedule();settle();c.setPointerCapture(e.pointerId);drag=e}
-c.onlostpointercapture=()=>drag=null
+c.onpointerdown=e=>{auto=false;schedule();holdView();cancelAnimationFrame(tween);tween=0;requestedZoom=zoom;c.setPointerCapture(e.pointerId);drag=e}
+c.onlostpointercapture=()=>{drag=null;if(fill!==Number(space))move(view())}
 c.onpointermove=e=>{if(drag){yaw+=(e.clientX-drag.clientX)*.012;pitch+=(e.clientY-drag.clientY)*.012;drag=e;draw()}}
 function act(key){
+if(key==='replay'){
+ if(motion.matches)return
+ cancelAnimationFrame(tween);tween=0
+ elapsed=0;intro=auto=true;space=false;requestedZoom=1
+ $('[data-k=space]').setAttribute('aria-pressed','false')
+ schedule()
+ return
+}
 if(key==='motion'){auto=!auto;schedule();return}
 auto=false;schedule()
+if(key==='space'||key==='Home'){intro=false;requestedZoom=zoom}
+else holdView()
 const from=view()
 if(key==='Home'){
  const angle=d=>Math.atan2(Math.sin(d),Math.cos(d))
@@ -110,6 +153,15 @@ if(key==='+'||key==='-')zoom=requestedZoom=Math.min(2,Math.max(.65,requestedZoom
 if(key==='space'){space=!space;$('[data-k=space]').setAttribute('aria-pressed',space)}
 move(from)}
 c.onkeydown=e=>{if(/^(Arrow\w+|Home|\+|-)$/.test(e.key)){e.preventDefault();act(e.key)}}
+if(hero && g){
+ const replay=document.createElement('button')
+ replay.dataset.k='replay'
+ replay.title=document.documentElement.lang.startsWith('zh')?'重放镜头':'Replay intro'
+ replay.setAttribute('aria-label',replay.title)
+ replay.innerHTML='<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8"/><path d="m10 9 5 3-5 3z"/></svg><span></span>'
+ replay.lastChild.textContent=replay.title
+ $('.controls').append(replay)
+}
 root.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>act(b.dataset.k))
 return draw
 }
@@ -171,6 +223,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)seek(range.
 render()
 const model=$('.hero figure').cloneNode(true)
 model.querySelector('details').remove()
+model.querySelector('[data-k=replay]')?.remove()
 model.querySelector('canvas').hidden=true
 model.querySelector('img').hidden=false
 tax.append(...model.children)

@@ -151,3 +151,19 @@ canvas:active{cursor:grabbing}
 @media(max-height:520px){
   body:has(#product) nav{position:relative}
 }
+
+@media(prefers-reduced-motion:reduce){[data-k=replay]{display:none}}
+
+.hero canvas.closeup{
+  mask-image:linear-gradient(transparent,#000 12% 88%,transparent),
+    linear-gradient(90deg,transparent,#000 9% 91%,transparent);
+  mask-composite:intersect;
+}
+[data-k=replay] svg{vertical-align:-3px}
+[data-k=replay] span{margin-inline-start:6px}
+.hero figure{container-type:inline-size}
+@container (max-width:560px){
+  .hero [data-k=replay] span{display:none}
+  .hero .controls{gap:5px}
+  .hero .controls button{padding-inline:9px;min-width:36px}
+}
