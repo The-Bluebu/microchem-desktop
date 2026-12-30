@@ -44,8 +44,6 @@ video{aspect-ratio:16/9;background:#111}
 .hero canvas{display:block;max-width:100%}
 .hero canvas[hidden]{display:none}
 
-.lens{aspect-ratio:820/462;overflow:hidden;border-radius:12px;outline:1px solid var(--line)}
-.lens div{height:100%;background-repeat:no-repeat}
 .transport input{flex:1;min-width:0;accent-color:var(--accent);height:32px}
 .transport output{font-variant-numeric:tabular-nums}
 .stages button,.elements button,.crops button{padding:8px 12px}
@@ -132,7 +130,6 @@ canvas:active{cursor:grabbing}
 .transport output{min-width:7ch;text-align:right}
 .transport input{cursor:pointer}
 [data-k=motion]{min-width:6.5em}
-.lens div{transition:transform 280ms var(--ease)}
 @media(prefers-reduced-motion:no-preference){
   html{scroll-behavior:smooth}
 }
@@ -171,7 +168,6 @@ canvas:active{cursor:grabbing}
 .exhibit .score{display:none}
 .exhibit.manual .score{visibility:hidden}
 @media(prefers-reduced-motion:no-preference){
- .exhibit:not(.manual) .lens div{transition:none}
  .exhibit .score{
    display:block;position:relative;margin-top:32px;padding-top:12px;
    border-top:1px solid var(--line);color:var(--sub);font-size:14px
@@ -198,3 +194,18 @@ canvas:active{cursor:grabbing}
 }
 
 @media(pointer:coarse){#tax canvas{touch-action:pan-y pinch-zoom}}
+#rx canvas{display:block;aspect-ratio:auto;touch-action:pan-y pinch-zoom;cursor:pointer}
+#rx .lens{border-radius:12px;overflow:hidden;outline:1px solid var(--line);background:#f1f7f7}
+#rx .crops{margin-top:0}
+#rx .crops button:last-child{margin-left:auto}
+#rx .readings{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+#rx .readings button{font-size:15px;padding:8px 2px;font-variant-numeric:tabular-nums}
+#rx .evidence{min-height:0;margin:12px 0;font-variant-numeric:tabular-nums;font-weight:600;color:var(--accent)}
+#rx .stages{gap:6px}
+#rx button:disabled{opacity:.56}
+@media(max-width:540px){
+ #rx .readings{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #rx .controls{gap:4px}
+ #rx .controls button{padding-inline:7px;font-size:13px}
+ #rx .evidence{font-size:14px}
+}

@@ -211,59 +211,121 @@ return draw
 mount($('.hero'),{})
 const tr=(zh,en)=>document.documentElement.lang.startsWith('zh')?zh:en
 const rx=$('#rx'),tax=$('#tax')
-rx.innerHTML=`<div class="lens" role="img"><div></div></div>
-<div class="controls transport"><button></button><input type="range" min="0" max="29" value="10" aria-label="${tr('实录帧','Recorded frame')}"><output></output></div>
-<div class="controls stages"></div><div class="controls crops"></div><p class="evidence"></p>
-<small>${tr('前两帧为提问与工具结果，其余 28 帧取自桌面包回放。帧序不代表反应时间。','Two stills show the request and tool result. The next 28 frames sample desktop playback. Frame order does not measure reaction time.')}</small>`
-const range=$('#rx input'),play=$('#rx button'),lens=$('.lens'),sheet=$('.lens div')
-const stages=[
- [0,tr('提问','Request'),tr('在酸性条件下演示高锰酸根与过氧化氢的反应，突出气泡与电子收支。','Show peroxide reacting with permanganate in acid. Highlight gas evolution and electron accounting.')],
- [1,tr('工具','Tools'),tr('reaction.play 打开演示，reaction.control 在 50% 处暂停。这个百分比是播放位置。','reaction.play opened the demonstration. reaction.control paused it at 50% of playback.')],
- [2,tr('守恒','Balance'),tr('按下方程式计数，两侧各有 2 Mn、18 O、16 H，净电荷均为 +4。','Count both sides of the displayed equation. Each has 2 Mn, 18 O and 16 H with net charge +4.')],
- [9,tr('观察','Observe'),tr('对照气泡与 O₂ 读数。紫色变浅时，留意 MnO₄⁻ 的量如何变化。','Compare bubbles with the O₂ reading. Track the amount of MnO₄⁻ as the purple fades.')],
- [24,tr('收支','Electrons'),tr('每个 Mn 形式上得 5 e⁻，两个共得 10 e⁻。过氧化氢中十个氧共失 10 e⁻。','Each Mn formally gains 5 e⁻. The two gain 10 e⁻ in total, matching the loss from ten peroxide oxygen atoms.')]
-]
-function button(parent,label,action){
+const button=(parent,label,action)=>{
  const b=document.createElement('button')
  b.textContent=label
  b.onclick=action
  $(parent).append(b)
  return b
 }
-let timer,crop=0
-const marks=stages.map(([n,label])=>button('.stages',label,()=>seek(n)))
-const crops=[tr('全景','Full view'),tr('溶液','Solution'),tr('微观','Particles')].map((label,i)=>button('.crops',label,()=>{crop=i;render()}))
-function render(){
- const n=+range.value,i=stages.findLastIndex(([start])=>start<=n)
- marks.forEach((b,j)=>b.setAttribute('aria-current',i===j))
- crops.forEach((b,j)=>{b.disabled=n<2;b.setAttribute('aria-pressed',(n<2?0:crop)===j)})
- const note=$('.evidence')
- if(note.textContent!==stages[i][2]){
-  if(note.textContent)reveal(note)
-  note.textContent=stages[i][2]
+rx.innerHTML='<img src="rx.png" alt="'+tr('反应演示静态预览','Reaction preview')+'">'
+function startReaction(engine){
+ const line=new engine.SimulationTimeline()
+ const canvas=document.createElement('canvas')
+ const ctx=canvas.getContext('2d')
+ if(!ctx)throw Error('Canvas unavailable')
+ // Localize only text painted on this canvas. Coordinates and values come from the native renderer.
+ if(document.documentElement.lang==='en'){
+  const labels={
+   '反应示意':'Solution','微观与计量':'Particles and amounts',
+   '反应物    ↓    生成物':'Reactants    ↓    Products',
+   '稀溶液示意 · 不预测实际颜色、速率或平衡':'Illustration only · No prediction of colour, rate or equilibrium',
+   '构型投影 / 化学式卡片 · 近零时淡显':'Projected models / formula labels · Faded near zero'
+  }
+  const paint=ctx.fillText.bind(ctx)
+  ctx.fillText=(s,...args)=>paint(labels[s]??s.replace('形式收支 / 每式','Formal balance').replace('净变化','net').replace('失','loses ').replace('得','gains '),...args)
  }
- range.setAttribute('aria-valuetext',stages[i][1]+' · '+(n+1)+' / 30')
- lens.setAttribute('aria-label',stages[i][1]+' · '+stages[i][2])
- $('#rx output').textContent=(n+1)+' / 30'
- const j=n-2
- sheet.style.background=n<2?'url(stage'+(n?9:2)+'.webp) center / cover':`url(reel.webp) ${j%4*100/3}% ${Math.floor(j/4)*100/6}% / 400% 700%`
- sheet.style.transform=n<2||!crop?'none':`scale(1.95) translate(${crop===1?30:-5}%, -4%)`
- play.textContent=timer?tr('暂停','Pause'):tr('播放','Play')
+ const panel=document.createElement('div')
+ panel.innerHTML=`<div class="controls crops"></div><div class="lens"></div>
+ <div class="controls transport"><button></button><input aria-label="${tr('演示进度','Playback position')}" type="range" min="0" max="1000" step="1"><output></output></div>
+ <div class="controls stages"></div><div class="readings"></div>
+ <p class="evidence"></p>
+ <small>${tr('桌面版引擎实时绘制 · 点击粒子或化学式查看物质的量。播放进度不代表真实时间。','Live desktop engine · Select a particle or formula to track its amount. Playback does not measure reaction time.')}</small>`
+ const box=panel.querySelector('.lens')
+ box.append(canvas)
+ canvas.setAttribute('role','img')
+ const control=panel.querySelector('input'),play=panel.querySelector('button'),out=panel.querySelector('output')
+ const names=['MnO₄⁻','H₂O₂','H⁺','Mn²⁺','O₂','H₂O']
+ const ids=Object.keys(engine.sample(0).amounts)
+ const stops=[[0,tr('起始','Start')],[.23,tr('气泡','Bubbles')],[.5,tr('中点','Halfway')],[.78,tr('生成物','Products')],[1,tr('终点','End')]]
+ let layer=rx.clientWidth<540?1:0,selected=0,hits=[],resume
+ const note=panel.querySelector('.evidence')
+ const draw=({progress,playing})=>{
+  const width=layer?960:1920
+  if(canvas.width!==width){canvas.width=width;canvas.height=760}
+  const state=engine.draw(canvas,progress,layer,motion.matches,ids[selected])
+  hits=state.hits
+  control.value=Math.round(progress*1000)
+  const percent=Math.round(progress*100)+'%'
+  if(out.textContent!==percent)out.textContent=percent
+  control.setAttribute('aria-valuetext',percent)
+  const label=playing?tr('暂停','Pause'):progress===1?tr('重播','Replay'):tr('播放','Play')
+  if(play.textContent!==label)play.textContent=label
+  const current=stops.findLastIndex(([p])=>progress>=p)
+  marks.forEach((b,i)=>b.setAttribute('aria-current',current===i))
+  layers.forEach((b,i)=>b.setAttribute('aria-pressed',layer===i))
+  picks.forEach((b,i)=>b.setAttribute('aria-pressed',selected===i))
+  const amount=state.amounts[ids[selected]]
+  note.textContent=names[selected]+'   '+amount.toFixed(3)+' mol  ·  '+tr('反应进度 ξ','Extent ξ')+'  '+state.extent.toFixed(3)+' mol'
+  canvas.setAttribute('aria-label',note.textContent)
+ }
+ const refresh=()=>draw(line.snapshot)
+ const add=(selector,text,fn)=>{
+  const b=document.createElement('button')
+  b.textContent=text;b.onclick=fn
+  panel.querySelector(selector).append(b)
+  return b
+ }
+ const layers=[tr('双视图','Both'),tr('溶液','Solution'),tr('微观','Particles')].map((text,i)=>add('.crops',text,()=>{layer=i;refresh()}))
+ const marks=stops.map(([p,text])=>add('.stages',text,()=>{line.pause();line.seek(p)}))
+ const picks=names.map((name,i)=>add('.readings',name,()=>{selected=i;refresh()}))
+ canvas.onclick=e=>{
+  const rect=canvas.getBoundingClientRect()
+  const x=(e.clientX-rect.left)*canvas.width/rect.width,y=(e.clientY-rect.top)*canvas.height/rect.height
+  const hit=hits.find(h=>Math.hypot(h.x-x,h.y-y)<=h.radius)
+  if(hit){selected=ids.indexOf(hit.speciesId);refresh()}
+ }
+ play.onclick=()=>line.snapshot.playing?line.pause():line.play()
+ control.oninput=()=>{const value=+control.value;line.pause();line.seek(value/1000)}
+ control.onpointerdown=()=>line.pause()
+ line.seek(.5)
+ line.subscribe(draw)
+ rx.replaceChildren(...panel.children)
+ const rejoin=button('#rx .crops',tr('恢复滚动','Follow scroll'),()=>{line.pause();resume()})
+ rejoin.disabled=true
+ rejoin.hidden=motion.matches
+ // Wheel notches can skip large distances. Interpolate playback position only,
+ // sampling the real engine for every displayed frame. Never blend pixels.
+ let pending=0,first=true
+ function follow(p){
+  cancelAnimationFrame(pending)
+  const from=line.snapshot.progress
+  if(first || Math.abs(from-p)<.008 || document.hidden){
+   first=false
+   line.seek(p)
+   return
+  }
+  const start=performance.now()
+  function step(t){
+   const u=Math.max(0,Math.min(1,(t-start)/125))
+   line.seek(u===1?p:from+(p-from)*(1-(1-u)**3))
+   if(u<1)pending=requestAnimationFrame(step)
+  }
+  pending=requestAnimationFrame(step)
+ }
+ resume=exhibit(rx,tr('实时演示　/　滚动控制进度','Live rendering　/　Scroll to scrub'),p=>{
+  rejoin.disabled=true
+  follow(p)
+ },reset=>{
+  cancelAnimationFrame(pending)
+  if(reset)line.seek(.5)
+  rejoin.disabled=motion.matches
+ })
+ motion.addEventListener('change',()=>{line.pause();refresh();rejoin.hidden=motion.matches;rejoin.disabled=motion.matches||!rx.closest('section').classList.contains('manual')})
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)line.pause()})
+ new IntersectionObserver(([entry])=>{if(!entry.isIntersecting)line.pause()}).observe(canvas)
+ scrollScene()
 }
-function seek(n){clearInterval(timer);timer=null;range.value=n;render()}
-range.oninput=()=>seek(range.value)
-play.onclick=()=>{
- if(timer)return seek(range.value)
- if(+range.value===29)range.value=0
- timer=setInterval(()=>{
-  range.stepUp()
-  if(+range.value===29)seek(29)
-  else render()
- },500)
- render()
-}
-document.addEventListener('visibilitychange',()=>{if(document.hidden)seek(range.value)})
-render()
 const model=$('.hero figure').cloneNode(true)
 model.querySelector('details').remove()
 model.querySelector('[data-k=replay]')?.remove()
@@ -338,21 +400,13 @@ function exhibit(root,caption,update,release){
   line.style.setProperty('--step',p)
   update(p)
  })
+ return ()=>{
+  manual=false
+  prev=-1
+  section.classList.remove('manual')
+  scrollScene()
+ }
 }
-exhibit(rx,tr('实录回放　/　随滚动观察','Recorded frames　/　Scroll to inspect'),p=>{
- const n=2+Math.round(27*p)
- if(+range.value!==n){range.value=n;render()}
- // Visit the solution, pan toward particle counts, then restore the whole frame.
- const amount=smooth(p/.34)*(1-smooth((p-.65)/.35))
- const across=smooth((p-.38)/.34)
- const scale=1+.79*amount
- sheet.style.transform='scale('+scale+') translate('+((21-26*across)*amount)+'%,'+(-3*amount)+'%)'
- lens.style.clipPath='inset(0 '+(12*(1-smooth(p/.32)))+'% round 12px)'
-},reset=>{
- lens.style.clipPath=''
- if(reset)range.value=10
- render()
-})
 if(focus.camera)exhibit(tax,tr('构象观察　/　定位氮原子','Conformer　/　Locate nitrogen'),focus.camera,focus.release)
 let queued=false
 function scrollScene(){
@@ -365,3 +419,20 @@ window.addEventListener('resize',scrollScene)
 motion.addEventListener('change',scrollScene)
 new ResizeObserver(scrollScene).observe(document.body)
 scrollScene()
+
+// Keep the optional simulation independent of the molecular exhibit.
+const loader=new IntersectionObserver(([entry])=>{
+ if(!entry.isIntersecting)return
+ loader.disconnect()
+ const script=document.createElement('script')
+ const fallback=()=>{
+  const msg=document.createElement('small')
+  msg.textContent=tr('实时画布未加载，可展开下方实录。','Live view unavailable. Open the recording below.')
+  rx.append(msg)
+ }
+ script.src='reaction.js'
+ script.onload=()=>{try{startReaction(window.MicrochemReaction)}catch(error){console.error(error);fallback()}}
+ script.onerror=fallback
+ document.head.append(script)
+},{rootMargin:'1200px'})
+loader.observe(rx)
