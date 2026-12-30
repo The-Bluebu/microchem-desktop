@@ -14,6 +14,43 @@ A chemistry workbench for teachers. Ask a question in plain language. The teachi
 
 ![Microchem UI.2](docs/home.png)
 
+## What Microchem Can Do
+
+**Manual · No AI API required**　Choose lessons, structures or experiments in the classic workspace. Local resources work offline. External database searches require a connection.
+
+| Classroom question | Try this | What students can inspect |
+| --- | --- | --- |
+| Where can a lesson start? | Browse textbook chapters, Jiangsu topics or concepts. Search for water and open a guided demonstration. | Step through geometry, lone pairs and bond angles, then try a building exercise. |
+| Why do water and ammonia look different? | Load H₂O and NH₃ side by side. Switch between ball-and-stick and space filling. Select three atoms. | Compare shapes and read 104.5° in the teaching model of water. |
+| How many particles belong to a unit cell? | Check the source of NaCl coordinates, repeat the cell and measure across a boundary. Explore cell sharing and packing. | Distinguish periodic neighbors, fractional contributions and gaps between layers. |
+| How does structure inform properties? | Explore electron domains in NH₃ or compare coplanarity in ethene and ethyne. | Follow observations, reasoning and conclusions, or switch to student mode. |
+| Can I prepare my own structure? | Inspect sources and review status in the library, or draw in 2D and generate a conformer. | Rotate, annotate and measure. Displayable structures can enter a lesson draft. Auto-grading has separate review requirements. |
+| Which bonds change? | Pause ethene hydrogenation, step forward and switch between particle and symbolic layers. | Trace the double bond becoming single and new C—H bonds. Balance and charge checks on custom equations cannot establish feasibility. |
+| What transformations can one element undergo? | Explore the periodic table or filter a conversion network by conditions and open a branch. | Compare equations, conditions and sources. Filter and export review records. Only entries marked playable have scenes. |
+| Where does a plotted value come from? | Adjust model parameters in the chart workspace and select a sample on the curve. | Inspect calculations and conservation residuals at that point and export the data. |
+| Does a different path change the enthalpy difference? | Compare direct and stepwise paths in the Hess’s law model. Reverse or scale an equation. | Compare relative enthalpy and the change per equation as written. Discuss direction and stoichiometry. |
+| How does the dose affect the curve? | Change CO₂ input in limewater, switch between calcium distribution and pH, and export CSV. | Compare simulated solid CaCO₃ and dissolved Ca²⁺. Explore stepwise phosphoric acid dissociation, salt hydrolysis and equilibrium as well. |
+| How can I teach this again? | Arrange steps and exercises, preview as a student, save and reopen the project in presentation mode. | Keep editing the lesson. Supported canvases offer PNG export or WebM recording. |
+
+![Windows preview showing a periodic distance in sodium chloride beside diamond](docs/crystal.webp)
+
+### Continue with the teaching assistant
+
+**Requires your own AI API**　These examples summarize Preview 5 acceptance runs. Screenshots show saved projects reopened in the Windows release, including the assistant state at reopening.
+
+1. **From a measurement to a comparison.** “Label water and measure H—O—H.” Then ask to keep water on the left, add ammonia on the right and turn both space-filling models to a side view. The earlier angle remains visible.
+
+![Water and ammonia with the water angle retained at bottom left](docs/pair.webp)
+
+2. **From one variable to two runs.** “Compare two CO₂ doses with other conditions fixed.” The assistant finds the limewater experiment, checks its parameters and sets up a comparison. Open either run to inspect the curve or adjust the input. One run is shown below.
+
+![Simulated calcium distribution and dose controls for one limewater run](docs/lab2.webp)
+
+3. **From a template to an editable lesson.** “Pair the bent water molecule demonstration with the water building exercise.” The assistant searches both collections and assembles a presentation for the teacher to review.
+4. **From a request to a specific frame.** “Play ethene hydrogenation and pause halfway.” The assistant locates the native animation, opens it and seeks. The acid reaction below takes another route, composing a stoichiometric demonstration from the stated conditions.
+
+**Teacher review**　These examples were exercised in actual runs. Arbitrary combinations across tools, complex mechanisms and unrestricted experimental conditions remain insufficiently tested. Clarify the medium when needed and check sources, assumptions and results before saving.
+
 ## As the purple fades, what gains electrons?
 
 A prepared clip covers the planned lesson. When a student asks about peroxide and permanganate in acid, the class needs a way to pause and account for each coefficient. Move between the solution, the particles and the balanced net ionic equation.

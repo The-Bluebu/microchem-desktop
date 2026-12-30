@@ -43,3 +43,15 @@ footer{padding:48px 0}
 video{aspect-ratio:16/9;background:#111}
 .hero canvas{display:block;max-width:100%}
 .hero canvas[hidden]{display:none}
+
+.lens{aspect-ratio:820/462;overflow:hidden;border-radius:12px;outline:1px solid var(--line)}
+.lens div{height:100%;background-repeat:no-repeat}
+.transport input{flex:1;min-width:0;accent-color:var(--accent);height:32px}
+.transport output{font-variant-numeric:tabular-nums}
+.stages button,.elements button,.crops button{padding:8px 12px}
+.evidence,#tax p{min-height:5em}
+#tax canvas{background:var(--paper)}
+#tax .controls{justify-content:center}
+.crops button:disabled{opacity:.55;cursor:default}
+.record video{margin-top:16px}
+@media(max-width:600px){.stages button{padding:8px 10px}.evidence{min-height:7em}}

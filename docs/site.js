@@ -1,4 +1,6 @@
-const $=s=>document.querySelector(s), c=$('canvas'),g=c.getContext('2d'), motion=matchMedia('(prefers-reduced-motion: reduce)')
+const $=s=>document.querySelector(s), motion=matchMedia('(prefers-reduced-motion: reduce)')
+function mount(root,focus){
+const $=s=>root.querySelector(s), c=$('canvas'),g=c.getContext('2d')
 let yaw=.6,pitch=.3,zoom=1,space=false,drag,auto=true,visible=true
 function draw(){
 if(!g)return
@@ -13,6 +15,7 @@ let a=P[i-1],b=P[j-1]
 scene.push([(a[2]+b[2])/2,a,b,n])}
 scene.sort((a,b)=>a[0]-b[0])
 for(let [z,[x,y,,e],b,n] of scene){
+g.globalAlpha=focus.value && (b || e!==focus.value) ? .13 : 1
 if(b){g.strokeStyle='#869798';g.lineWidth=k*.115
 let t=Math.atan2(b[1]-y,b[0]-x)
 for(let i=0;i<n;i++){let o=(i-(n-1)/2)*.21*k,u=o*sin(t),v=-o*cos(t)
@@ -31,10 +34,10 @@ function schedule(){
  spin.setAttribute('aria-pressed',String(auto))
  if(auto&&visible&&!document.hidden)frame=requestAnimationFrame(tick)
 }
-auto=!motion.matches
-motion.onchange=()=>{auto=false;schedule()}
+auto=!motion.matches && !focus.update
+motion.addEventListener("change",()=>{auto=false;schedule()})
 document.addEventListener('visibilitychange',schedule)
-if(!g){auto=false;$('.hero .controls').hidden=true}
+if(!g){auto=false;$('.controls').hidden=true}
 function tick(t){if(!auto||!visible||document.hidden)return
 if(t-last>40){yaw+=.003;draw();last=t}frame=requestAnimationFrame(tick)}
 new IntersectionObserver(([e])=>{visible=e.isIntersecting;schedule()}).observe(c)
@@ -51,8 +54,75 @@ if(key==='+'||key==='-')zoom=Math.min(2,Math.max(.65,zoom*(key==='+'?1.12:.89)))
 if(key==='space'){space=!space;$('[data-k=space]').setAttribute('aria-pressed',space)}
 draw()}
 c.onkeydown=e=>{if(/^(Arrow\w+|Home|\+|-)$/.test(e.key)){e.preventDefault();act(e.key)}}
-document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>act(b.dataset.k))
-const v=$('video'),steps=[...document.querySelectorAll('[data-sec]')]
-function sync(){let current=steps.filter(b=>+b.dataset.sec<=v.currentTime).pop();steps.forEach(b=>b.setAttribute('aria-current',b===current));$('#explain').textContent=current.title}
-steps.forEach(b=>b.onclick=()=>{v.pause();v.currentTime=+b.dataset.sec;sync()})
-v.ontimeupdate=sync;sync()
+root.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>act(b.dataset.k))
+return draw
+}
+mount($('.hero'),{})
+const tr=(zh,en)=>document.documentElement.lang.startsWith('zh')?zh:en
+const rx=$('#rx'),tax=$('#tax')
+rx.innerHTML=`<div class="lens" role="img"><div></div></div>
+<div class="controls transport"><button></button><input type="range" min="0" max="29" value="10" aria-label="${tr('实录帧','Recorded frame')}"><output></output></div>
+<div class="controls stages"></div><p class="evidence"></p><div class="controls crops"></div>
+<small>${tr('前两帧为提问与工具结果，其余 28 帧取自桌面包回放。帧序不代表反应时间。','Two stills show the request and tool result. The next 28 frames sample desktop playback. Frame order does not measure reaction time.')}</small>`
+const range=$('#rx input'),play=$('#rx button'),lens=$('.lens'),sheet=$('.lens div')
+const stages=[
+ [0,tr('提问','Request'),tr('在酸性条件下演示高锰酸根与过氧化氢的反应，突出气泡与电子收支。','Show peroxide reacting with permanganate in acid. Highlight gas evolution and electron accounting.')],
+ [1,tr('工具','Tools'),tr('reaction.play 打开演示，reaction.control 在 50% 处暂停。这个百分比是播放位置。','reaction.play opened the demonstration. reaction.control paused it at 50% of playback.')],
+ [2,tr('守恒','Balance'),tr('按下方程式计数，两侧各有 2 Mn、18 O、16 H，净电荷均为 +4。','Count both sides of the displayed equation. Each has 2 Mn, 18 O and 16 H with net charge +4.')],
+ [9,tr('观察','Observe'),tr('对照气泡与 O₂ 读数。紫色变浅时，留意 MnO₄⁻ 的量如何变化。','Compare bubbles with the O₂ reading. Track the amount of MnO₄⁻ as the purple fades.')],
+ [24,tr('收支','Electrons'),tr('每个 Mn 形式上得 5 e⁻，两个共得 10 e⁻。过氧化氢中十个氧共失 10 e⁻。','Each Mn formally gains 5 e⁻. The two gain 10 e⁻ in total, matching the loss from ten peroxide oxygen atoms.')]
+]
+function button(parent,label,action){
+ const b=document.createElement('button')
+ b.textContent=label
+ b.onclick=action
+ $(parent).append(b)
+ return b
+}
+let timer,crop=0
+const marks=stages.map(([n,label])=>button('.stages',label,()=>seek(n)))
+const crops=[tr('全景','Full view'),tr('溶液','Solution'),tr('微观','Particles')].map((label,i)=>button('.crops',label,()=>{crop=i;render()}))
+function render(){
+ const n=+range.value,i=stages.findLastIndex(([start])=>start<=n)
+ marks.forEach((b,j)=>b.setAttribute('aria-current',i===j))
+ crops.forEach((b,j)=>{b.disabled=n<2;b.setAttribute('aria-pressed',(n<2?0:crop)===j)})
+ $('.evidence').textContent=stages[i][2]
+ lens.setAttribute('aria-label',stages[i][1]+' · '+stages[i][2])
+ $('#rx output').textContent=(n+1)+' / 30'
+ const j=n-2
+ sheet.style.background=n<2?'url(stage'+(n?9:2)+'.webp) center / cover':`url(reel.webp) ${j%4*100/3}% ${Math.floor(j/4)*100/6}% / 400% 700%`
+ sheet.style.transform=n<2||!crop?'none':`scale(1.95) translate(${crop===1?30:-5}%, -4%)`
+ play.textContent=timer?tr('暂停','Pause'):tr('播放','Play')
+}
+function seek(n){clearInterval(timer);timer=null;range.value=n;render()}
+range.oninput=()=>seek(range.value)
+play.onclick=()=>{
+ if(timer)return seek(range.value)
+ if(+range.value===29)range.value=0
+ timer=setInterval(()=>{
+  range.stepUp()
+  if(+range.value===29)seek(29)
+  else render()
+ },500)
+ render()
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)seek(range.value)})
+render()
+const model=$('.hero figure').cloneNode(true)
+model.querySelector('details').remove()
+model.querySelector('canvas').hidden=true
+model.querySelector('img').hidden=false
+tax.append(...model.children)
+tax.insertAdjacentHTML('beforeend','<div class="controls elements"></div><p aria-live="polite"></p>')
+const focus={update:true,value:''},redraw=mount(tax,focus)
+function highlight(e){
+ focus.value=e
+ tax.querySelectorAll('.elements button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.element===e))
+ $('#tax p').textContent=e?tr('高亮显示','Highlighted')+' · '+e+' × '+atoms.filter(a=>a[3]===e).length+' / '+atoms.length:tr('拖动旋转，选择元素定位原子。模型取自同一化学身份的独立计算构象。','Drag to rotate. Select an element to locate its atoms in a separately computed conformer of the same compound.')
+ redraw()
+}
+for(const e of ['', 'O','N','C','H'])button('.elements',e||tr('全部元素','All elements'),()=>highlight(e)).dataset.element=e
+highlight('')
+tax.querySelector('[data-k=Home]').addEventListener('click',()=>highlight(''))
+if(tax.querySelector('canvas').hidden)$('.elements').hidden=true
+document.querySelectorAll('.record').forEach(d=>{d.open=false;d.ontoggle=()=>{if(!d.open)d.querySelector('video').pause()}})
