@@ -84,6 +84,30 @@ function fly(t){
  draw()
  if(u===1){intro=false;last=t}
 }
+let marker=0
+const nitrogen=atoms.findIndex(a=>a[3]==='N')
+if(!hero && g){
+ focus.camera=p=>{
+  const arc=smooth(p)
+  yaw=-1.48+2.08*arc
+  pitch=-.36+.66*arc+.38*Math.sin(arc*Math.PI)
+  // Fit the projected atoms throughout the arc, including narrow screens.
+  const limit=atoms.reduce((fit,[x,y,z])=>{
+   const a=x*Math.cos(yaw)+z*Math.sin(yaw)
+   const b=z*Math.cos(yaw)-x*Math.sin(yaw)
+   const v=y*Math.cos(pitch)-b*Math.sin(pitch)
+   return Math.min(fit,13/(Math.abs(a)+.5),10/(Math.abs(v)+.5))
+  },1.45)
+  requestedZoom=zoom=Math.min(limit,1+.45*Math.sin(arc*Math.PI))
+  marker=smooth((p-.48)/.32)
+  draw()
+ }
+ focus.release=reset=>{
+  marker=0
+  if(reset){yaw=.6;pitch=.3;requestedZoom=zoom=1}
+  draw()
+ }
+}
 function draw(){
 if(!g)return
 if(hero)c.classList.toggle('closeup',zoom>1.13)
@@ -107,7 +131,26 @@ continue}
 let r=k*(fill*{C:1.7,H:1.2,N:1.55,O:1.52}[e]+(1-fill)*(e==='H'?.26:.46))
 let f=g.createRadialGradient(x-r*.35,y-r*.43,0,x,y,r)
 f.addColorStop(0,'#fff');f.addColorStop(.37,{C:'#586568',O:'#ef5546',N:'#397ccb',H:'#f9fcff'}[e]);f.addColorStop(1,{C:'#11191c',O:'#871d16',N:'#15305c',H:'#9aa9ac'}[e])
-g.fillStyle=f;g.beginPath();g.arc(x,y,r,0,7);g.fill()}}
+g.fillStyle=f;g.beginPath();g.arc(x,y,r,0,7);g.fill()}
+if(marker && nitrogen>=0){
+ const [x,y]=P[nitrogen]
+ const side=x<c.width/2?-1:1
+ const end=side<0?100:c.width-100
+ const dy=y>c.height/2?-110:110
+ g.save()
+ g.globalAlpha=1
+ g.strokeStyle=getComputedStyle(c).getPropertyValue('--accent')
+ g.lineWidth=3
+ g.beginPath();g.arc(x,y,k*.72,0,Math.PI*2*marker);g.stroke()
+ g.beginPath();g.moveTo(x+side*k*.72,y)
+ const elbow=x+side*90
+ g.lineTo(elbow,y+dy*marker)
+ g.lineTo(elbow+(end-elbow)*marker,y+dy*marker);g.stroke()
+ g.fillStyle=g.strokeStyle;g.font='600 44px system-ui';g.textAlign='center'
+ g.globalAlpha=marker;g.fillText('N',end+side*40,y+dy*marker+15)
+ g.restore()
+}
+}
 if(g){c.hidden=false;$('.fallback').hidden=true;intro?fly(0):draw()}
 let last=0,frame=0
 const spin=$('[data-k=motion]')
@@ -241,3 +284,84 @@ highlight('')
 tax.querySelector('[data-k=Home]').addEventListener('click',()=>highlight(''))
 if(tax.querySelector('canvas').hidden)$('.elements').hidden=true
 document.querySelectorAll('.record').forEach(d=>{d.open=false;d.ontoggle=()=>{if(!d.open)d.querySelector('video').pause()}})
+
+// Scroll controls the view, never the chemistry. Manual input owns the view thereafter.
+const smooth=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x)}
+const exhibits=[]
+function exhibit(root,caption,update,release){
+ const section=root.closest('section')
+ section.classList.add('exhibit')
+ const rail=document.createElement('div')
+ rail.className='rail'
+ const deck=document.createElement('div')
+ deck.className='deck'
+ deck.append(...root.children)
+ rail.append(deck)
+ root.append(rail)
+ const line=document.createElement('div')
+ line.className='score'
+ line.textContent=caption
+ section.firstElementChild.append(line)
+ let manual=false,prev=-1
+ function stop(){
+  if(manual)return
+  manual=true
+  release()
+  section.classList.add('manual')
+ }
+ // A vertical swipe over a figure should keep scrolling the page.
+ root.addEventListener('pointerdown',event=>{
+  if(event.target.closest('button,input') || (event.target.tagName==='CANVAS' && event.pointerType!=='touch'))stop()
+ },true)
+ root.addEventListener('pointermove',event=>{
+  if(event.target.tagName==='CANVAS' && event.buttons && Math.abs(event.movementX)>Math.abs(event.movementY))stop()
+ },true)
+ root.addEventListener('keydown',event=>{
+  if(event.key!=='Tab' && event.target.matches('button,input,canvas'))stop()
+ },true)
+ root.addEventListener('click',event=>{
+  if(event.target.closest('button,input,canvas'))stop()
+ },true)
+ exhibits.push(()=>{
+  if(manual)return
+  if(motion.matches){
+   if(prev!==-1){release(true);prev=-1}
+   return
+  }
+  const box=rail.getBoundingClientRect()
+  const travel=rail.offsetHeight-deck.offsetHeight
+  const top=bar+24
+  const start=innerHeight*.85
+  const p=Math.min(1,Math.max(0,(start-box.top)/(start-top+travel)))
+  if(p===prev)return
+  prev=p
+  line.style.setProperty('--step',p)
+  update(p)
+ })
+}
+exhibit(rx,tr('实录回放　/　随滚动观察','Recorded frames　/　Scroll to inspect'),p=>{
+ const n=2+Math.round(27*p)
+ if(+range.value!==n){range.value=n;render()}
+ // Visit the solution, pan toward particle counts, then restore the whole frame.
+ const amount=smooth(p/.34)*(1-smooth((p-.65)/.35))
+ const across=smooth((p-.38)/.34)
+ const scale=1+.79*amount
+ sheet.style.transform='scale('+scale+') translate('+((21-26*across)*amount)+'%,'+(-3*amount)+'%)'
+ lens.style.clipPath='inset(0 '+(12*(1-smooth(p/.32)))+'% round 12px)'
+},reset=>{
+ lens.style.clipPath=''
+ if(reset)range.value=10
+ render()
+})
+if(focus.camera)exhibit(tax,tr('构象观察　/　定位氮原子','Conformer　/　Locate nitrogen'),focus.camera,focus.release)
+let queued=false
+function scrollScene(){
+ if(queued)return
+ queued=true
+ requestAnimationFrame(()=>{queued=false;exhibits.forEach(run=>run())})
+}
+window.addEventListener('scroll',scrollScene,{passive:true})
+window.addEventListener('resize',scrollScene)
+motion.addEventListener('change',scrollScene)
+new ResizeObserver(scrollScene).observe(document.body)
+scrollScene()
