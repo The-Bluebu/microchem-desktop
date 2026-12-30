@@ -55,3 +55,42 @@ video{aspect-ratio:16/9;background:#111}
 .crops button:disabled{opacity:.55;cursor:default}
 .record video{margin-top:16px}
 @media(max-width:600px){.stages button{padding:8px 10px}.evidence{min-height:7em}}
+
+/* Keep both sides anchored while the specimen notes grow. */
+@media(min-width:901px){
+  .hero{align-items:start}
+  .hero>div{padding-top:clamp(0px,calc(27vw - 242px),120px)}
+}
+main details{padding:0;--ease-out:cubic-bezier(.22,.68,.25,1)}
+main summary{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;min-height:52px;padding:14px 4px;list-style:none;
+  transition:color 150ms ease;
+}
+main summary::-webkit-details-marker{display:none}
+main summary::after{
+  content:"";flex:none;width:8px;height:8px;margin:0 8px 4px;
+  border:solid var(--accent);border-width:0 1.8px 1.8px 0;
+  transform:rotate(45deg);transition:transform 220ms var(--ease-out);
+}
+main details[open]>summary::after{transform:translateY(4px) rotate(225deg)}
+main summary:is(:hover,:focus-visible),main details[open]>summary{color:var(--accent)}
+main details[open]{padding-bottom:16px}
+@supports (interpolate-size:allow-keywords) and selector(details::details-content){
+  main details[open]{padding-bottom:0}
+  main details::details-content{
+    interpolate-size:allow-keywords;
+    display:flow-root;overflow:clip;height:0;opacity:0;
+    transition:height 220ms var(--ease-out),opacity 140ms ease,
+      content-visibility 220ms allow-discrete,padding-bottom 220ms var(--ease-out);
+  }
+  main details::details-content{box-sizing:content-box}
+  main details[open]::details-content{
+    height:auto;opacity:1;padding-bottom:16px;transition-duration:300ms,200ms,300ms,300ms;
+  }
+  main details>summary+*{margin-top:0}
+  main details>:last-child{margin-bottom:0}
+}
+@media(prefers-reduced-motion:reduce){
+  main details::details-content,main summary::after{transition:none!important}
+}
