@@ -1,7 +1,59 @@
 const $=s=>document.querySelector(s), motion=matchMedia('(prefers-reduced-motion: reduce)')
+// Keep native anchors, browser history and keyboard navigation.
+const nav=$('nav')
+const links=[...nav.querySelectorAll('a[href^="#"]')]
+const units=links.map(a=>$(a.hash))
+let bar=0, active=-1
+function track(){
+ const bottom=innerHeight+scrollY>=document.documentElement.scrollHeight-2
+ const next=bottom?units.length-1:Math.max(0,units.findLastIndex(s=>s.getBoundingClientRect().top<=bar+innerHeight*.25))
+ if(next===active)return
+ active=next
+ links.forEach((a,i)=>{
+  if(i===active)a.setAttribute('aria-current','location')
+  else a.removeAttribute('aria-current')
+ })
+ nav.lastElementChild.hash=active?links[active].hash:''
+}
+function measure(){
+ bar=getComputedStyle(nav).position==='sticky'?nav.offsetHeight:0
+ document.documentElement.style.setProperty('--nav-height',bar+'px')
+ track()
+}
+new ResizeObserver(measure).observe(nav)
+window.addEventListener('resize',measure)
+window.addEventListener('scroll',track,{passive:true})
+measure()
+function reveal(el){
+ if(!motion.matches)el.animate([{opacity:.5,transform:'translateY(3px)'},{opacity:1,transform:'none'}],{duration:180,easing:'ease-out'})
+}
+
 function mount(root,focus){
 const $=s=>root.querySelector(s), c=$('canvas'),g=c.getContext('2d')
 let yaw=.6,pitch=.3,zoom=1,space=false,drag,auto=true,visible=true
+let fill=0, tween=0, requestedZoom=1
+const view=()=>[yaw,pitch,zoom,fill]
+function settle(){
+ cancelAnimationFrame(tween)
+ tween=0
+ requestedZoom=zoom
+ fill=Number(space)
+ draw()
+}
+function move(from){
+ const to=view()
+ to[3]=Number(space)
+ cancelAnimationFrame(tween)
+ if(motion.matches)return settle()
+ const start=performance.now()
+ function step(now){
+  const t=Math.min(1,Math.max(0,(now-start)/240))
+  ;[yaw,pitch,zoom,fill]=from.map((v,i)=>to[i]+(v-to[i])*(1-t)**3)
+  draw()
+  tween=t<1?requestAnimationFrame(step):0
+ }
+ step(start)
+}
 function draw(){
 if(!g)return
 const {sin,cos,min}=Math,k=zoom*min(c.width,c.height)/22
@@ -10,18 +62,18 @@ let a=x*cos(yaw)+z*sin(yaw),b=z*cos(yaw)-x*sin(yaw)
 return [c.width/2+a*k,c.height/2+(y*cos(pitch)-b*sin(pitch))*k,b*cos(pitch)+y*sin(pitch),e]})
 g.clearRect(0,0,c.width,c.height)
 const scene=P.map(p=>[p[2],p])
-if(!space)for(let [i,j,n] of bonds){
+if(fill<1)for(let [i,j,n] of bonds){
 let a=P[i-1],b=P[j-1]
 scene.push([(a[2]+b[2])/2,a,b,n])}
 scene.sort((a,b)=>a[0]-b[0])
 for(let [z,[x,y,,e],b,n] of scene){
 g.globalAlpha=focus.value && (b || e!==focus.value) ? .13 : 1
-if(b){g.strokeStyle='#869798';g.lineWidth=k*.115
+if(b){g.globalAlpha*=1-fill;g.strokeStyle='#869798';g.lineWidth=k*.115
 let t=Math.atan2(b[1]-y,b[0]-x)
 for(let i=0;i<n;i++){let o=(i-(n-1)/2)*.21*k,u=o*sin(t),v=-o*cos(t)
 g.beginPath();g.moveTo(x+u,y+v);g.lineTo(b[0]+u,b[1]+v);g.stroke()}
 continue}
-let r=k*(space?{C:1.7,H:1.2,N:1.55,O:1.52}[e]:e==='H'?.26:.46)
+let r=k*(fill*{C:1.7,H:1.2,N:1.55,O:1.52}[e]+(1-fill)*(e==='H'?.26:.46))
 let f=g.createRadialGradient(x-r*.35,y-r*.43,0,x,y,r)
 f.addColorStop(0,'#fff');f.addColorStop(.37,{C:'#586568',O:'#ef5546',N:'#397ccb',H:'#f9fcff'}[e]);f.addColorStop(1,{C:'#11191c',O:'#871d16',N:'#15305c',H:'#9aa9ac'}[e])
 g.fillStyle=f;g.beginPath();g.arc(x,y,r,0,7);g.fill()}}
@@ -35,24 +87,28 @@ function schedule(){
  if(auto&&visible&&!document.hidden)frame=requestAnimationFrame(tick)
 }
 auto=!motion.matches && !focus.update
-motion.addEventListener("change",()=>{auto=false;schedule()})
+motion.addEventListener("change",()=>{auto=false;schedule();settle()})
 document.addEventListener('visibilitychange',schedule)
 if(!g){auto=false;$('.controls').hidden=true}
 function tick(t){if(!auto||!visible||document.hidden)return
-if(t-last>40){yaw+=.003;draw();last=t}frame=requestAnimationFrame(tick)}
+if(!tween&&t-last>40){yaw+=.003;draw();last=t}frame=requestAnimationFrame(tick)}
 new IntersectionObserver(([e])=>{visible=e.isIntersecting;schedule()}).observe(c)
-c.onpointerdown=e=>{auto=false;schedule();c.setPointerCapture(e.pointerId);drag=e}
+c.onpointerdown=e=>{auto=false;schedule();settle();c.setPointerCapture(e.pointerId);drag=e}
 c.onlostpointercapture=()=>drag=null
 c.onpointermove=e=>{if(drag){yaw+=(e.clientX-drag.clientX)*.012;pitch+=(e.clientY-drag.clientY)*.012;drag=e;draw()}}
 function act(key){
 if(key==='motion'){auto=!auto;schedule();return}
 auto=false;schedule()
-if(key==='Home'){yaw=.6;pitch=.3;zoom=1}
+const from=view()
+if(key==='Home'){
+ const angle=d=>Math.atan2(Math.sin(d),Math.cos(d))
+ yaw+=angle(.6-yaw);pitch+=angle(.3-pitch);zoom=requestedZoom=1
+}
 if(key==='ArrowLeft')yaw-=.18;if(key==='ArrowRight')yaw+=.18
 if(key==='ArrowUp')pitch-=.18;if(key==='ArrowDown')pitch+=.18
-if(key==='+'||key==='-')zoom=Math.min(2,Math.max(.65,zoom*(key==='+'?1.12:.89)))
+if(key==='+'||key==='-')zoom=requestedZoom=Math.min(2,Math.max(.65,requestedZoom*(key==='+'?1.12:.89)))
 if(key==='space'){space=!space;$('[data-k=space]').setAttribute('aria-pressed',space)}
-draw()}
+move(from)}
 c.onkeydown=e=>{if(/^(Arrow\w+|Home|\+|-)$/.test(e.key)){e.preventDefault();act(e.key)}}
 root.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>act(b.dataset.k))
 return draw
@@ -62,7 +118,7 @@ const tr=(zh,en)=>document.documentElement.lang.startsWith('zh')?zh:en
 const rx=$('#rx'),tax=$('#tax')
 rx.innerHTML=`<div class="lens" role="img"><div></div></div>
 <div class="controls transport"><button></button><input type="range" min="0" max="29" value="10" aria-label="${tr('实录帧','Recorded frame')}"><output></output></div>
-<div class="controls stages"></div><p class="evidence"></p><div class="controls crops"></div>
+<div class="controls stages"></div><div class="controls crops"></div><p class="evidence"></p>
 <small>${tr('前两帧为提问与工具结果，其余 28 帧取自桌面包回放。帧序不代表反应时间。','Two stills show the request and tool result. The next 28 frames sample desktop playback. Frame order does not measure reaction time.')}</small>`
 const range=$('#rx input'),play=$('#rx button'),lens=$('.lens'),sheet=$('.lens div')
 const stages=[
@@ -86,7 +142,12 @@ function render(){
  const n=+range.value,i=stages.findLastIndex(([start])=>start<=n)
  marks.forEach((b,j)=>b.setAttribute('aria-current',i===j))
  crops.forEach((b,j)=>{b.disabled=n<2;b.setAttribute('aria-pressed',(n<2?0:crop)===j)})
- $('.evidence').textContent=stages[i][2]
+ const note=$('.evidence')
+ if(note.textContent!==stages[i][2]){
+  if(note.textContent)reveal(note)
+  note.textContent=stages[i][2]
+ }
+ range.setAttribute('aria-valuetext',stages[i][1]+' · '+(n+1)+' / 30')
  lens.setAttribute('aria-label',stages[i][1]+' · '+stages[i][2])
  $('#rx output').textContent=(n+1)+' / 30'
  const j=n-2
@@ -116,6 +177,7 @@ tax.append(...model.children)
 tax.insertAdjacentHTML('beforeend','<div class="controls elements"></div><p aria-live="polite"></p>')
 const focus={update:true,value:''},redraw=mount(tax,focus)
 function highlight(e){
+ if(focus.value!==e)reveal($("#tax p"))
  focus.value=e
  tax.querySelectorAll('.elements button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.element===e))
  $('#tax p').textContent=e?tr('高亮显示','Highlighted')+' · '+e+' × '+atoms.filter(a=>a[3]===e).length+' / '+atoms.length:tr('拖动旋转，选择元素定位原子。模型取自同一化学身份的独立计算构象。','Drag to rotate. Select an element to locate its atoms in a separately computed conformer of the same compound.')

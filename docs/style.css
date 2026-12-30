@@ -49,12 +49,12 @@ video{aspect-ratio:16/9;background:#111}
 .transport input{flex:1;min-width:0;accent-color:var(--accent);height:32px}
 .transport output{font-variant-numeric:tabular-nums}
 .stages button,.elements button,.crops button{padding:8px 12px}
-.evidence,#tax p{min-height:5em}
+.evidence,#tax p{min-height:5.1em}
 #tax canvas{background:var(--paper)}
 #tax .controls{justify-content:center}
 .crops button:disabled{opacity:.55;cursor:default}
 .record video{margin-top:16px}
-@media(max-width:600px){.stages button{padding:8px 10px}.evidence{min-height:7em}}
+@media(max-width:600px){.stages button{padding:8px 10px}.evidence{min-height:6.8em}}
 
 /* Keep both sides anchored while the specimen notes grow. */
 @media(min-width:901px){
@@ -93,4 +93,61 @@ main details[open]{padding-bottom:16px}
 }
 @media(prefers-reduced-motion:reduce){
   main details::details-content,main summary::after{transition:none!important}
+}
+
+/* Navigation and control feedback */
+:root{--ease:cubic-bezier(.22,.7,.28,1);--nav-height:0px;scroll-padding-top:var(--nav-height)}
+body:has(#product) nav{
+  position:sticky;top:0;z-index:3;background:var(--bg);
+  box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax);
+}
+nav a{position:relative;padding:6px 0;transition:color 150ms}
+nav a::after{
+  content:"";position:absolute;inset:auto 0 0;height:2px;
+  background:currentColor;border-radius:2px;transform:scaleX(0);
+  transition:transform 190ms var(--ease)
+}
+nav a:is([aria-current=location],:focus-visible)::after{transform:scaleX(1)}
+nav a[aria-current=location]{background:none;color:var(--ink)}
+nav a:hover,.cta:hover{text-decoration:none}
+button,.cta{
+  transition:background-color 160ms,color 160ms,border-color 160ms,
+    box-shadow 170ms var(--ease),transform 110ms var(--ease);
+  touch-action:manipulation;
+}
+button:not([aria-pressed=true],[aria-current=true]){
+  background:var(--paper);color:var(--ink)
+}
+button:disabled{cursor:default}
+@media(hover:hover){
+  nav a:hover::after{transform:scaleX(1)}
+  button:enabled:hover,.cta:hover{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 12%,transparent)}
+  button:enabled:not([aria-pressed=true],[aria-current=true]):hover{background:color-mix(in srgb,var(--accent) 8%,var(--paper))}
+  a:not(nav a,.cta):hover{text-decoration-color:currentColor}
+}
+a:not(nav a,.cta){text-decoration-color:color-mix(in srgb,currentColor 45%,transparent);transition:text-decoration-color 160ms}
+button:enabled:active,.cta:active{transform:scale(.975);box-shadow:none}
+canvas:active{cursor:grabbing}
+.transport button{min-width:6em}
+.transport output{min-width:7ch;text-align:right}
+.transport input{cursor:pointer}
+[data-k=motion]{min-width:6.5em}
+.lens div{transition:transform 280ms var(--ease)}
+@media(prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+}
+@media(prefers-reduced-motion:reduce){
+  nav a::after{transition:none}
+  button:enabled:active,.cta:active{transform:none}
+}
+@media(max-width:900px){
+  nav{padding:10px 0;gap:4px 14px}
+  nav strong{width:100%}
+  nav a:last-child{position:absolute;right:0;top:8px}
+  nav a{min-height:38px}
+  .controls button{min-height:42px}
+  .stages,.crops{margin-block:10px;gap:6px}
+}
+@media(max-height:520px){
+  body:has(#product) nav{position:relative}
 }
