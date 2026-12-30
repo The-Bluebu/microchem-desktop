@@ -249,9 +249,27 @@ function tick(t){if(!auto||!visible||document.hidden)return
 if(intro)fly(t)
 else if(!tween&&t-last>40){yaw+=.003;draw();last=t}frame=requestAnimationFrame(tick)}
 new IntersectionObserver(([e])=>{visible=e.isIntersecting;schedule()}).observe(c)
-c.onpointerdown=e=>{auto=false;schedule();holdView();cancelAnimationFrame(tween);tween=0;requestedZoom=zoom;c.setPointerCapture(e.pointerId);drag=e}
+let pendingTouch
+function grab(e){
+ auto=false;schedule();holdView();cancelAnimationFrame(tween)
+ tween=0;requestedZoom=zoom;c.setPointerCapture(e.pointerId);drag=e
+}
+c.onpointerdown=e=>{
+ if(e.pointerType==='touch'){pendingTouch=e;return}
+ grab(e)
+}
+c.onpointercancel=c.onpointerup=()=>{pendingTouch=null}
 c.onlostpointercapture=()=>{drag=null;if(fill!==Number(space))move(view())}
-c.onpointermove=e=>{if(drag){yaw+=(e.clientX-drag.clientX)*.012;pitch+=(e.clientY-drag.clientY)*.012;drag=e;draw()}}
+c.onpointermove=e=>{
+ if(pendingTouch && pendingTouch.pointerId===e.pointerId){
+  const dx=Math.abs(e.clientX-pendingTouch.clientX),dy=Math.abs(e.clientY-pendingTouch.clientY)
+  if(Math.max(dx,dy)<7)return
+  pendingTouch=null
+  if(dy>=dx)return
+  c.dispatchEvent(new Event('molecule-drag',{bubbles:true}))
+  grab(e)
+ }
+ if(drag){yaw+=(e.clientX-drag.clientX)*.012;pitch+=(e.clientY-drag.clientY)*.012;drag=e;draw()}}
 function act(key){
 if(key==='replay'){
  if(motion.matches)return
@@ -365,9 +383,9 @@ function startReaction(engine){
  const draw=({progress,playing})=>{
   // An iris reveals the second native layer at exactly the same sample.
   const iris=directing?smooth((progress-.29)/.29):0
-  const pullback=directing&&cssWidth>=540?smooth((progress-.81)/.19):0
+  const pullback=directing?smooth((progress-.81)/.19):0
   const view=directing?1:layer
-  box.classList.toggle('guided',directing||(!layer && cssWidth>=540))
+  box.classList.toggle('guided',directing||!layer)
   const section=rx.closest('section')
   section.style.setProperty('--gain',motion.matches?1:smooth((progress-.52)/.28))
   section.classList.toggle('ledger',progress>.65)
@@ -389,7 +407,7 @@ function startReaction(engine){
    detail.style.clipPath=iris===1?'none':'circle('+iris*86+'% at 50% 58%)'
    hits=engine.draw(detail,progress,2,false,ids[selected]).hits
   }
-  const split=directing?pullback:(!layer && cssWidth>=540?1:0)
+  const split=directing?pullback:(!layer?1:0)
   plot.hidden=split<.95
   if(!plot.hidden){
    const x=progress*300
@@ -433,6 +451,12 @@ function startReaction(engine){
   const rect=e.target.getBoundingClientRect()
   const x=(e.clientX-rect.left)*canvas.width/rect.width,y=(e.clientY-rect.top)*canvas.height/rect.height
   const hit=hits.find(h=>Math.hypot(h.x-x,h.y-y)<=h.radius)
+  if(!layer && cssWidth<540){
+   const side=directing?(e.target===detail?2:1):(x<canvas.width/2?1:2)
+   if(side===2 && hit)selected=ids.indexOf(hit.speciesId)
+   layers[side].click()
+   return
+  }
   if(hit && (e.target===detail||!directing))picks[ids.indexOf(hit.speciesId)].click()
  }
  play.onclick=()=>line.snapshot.playing?line.pause():line.play()
@@ -515,6 +539,7 @@ document.querySelectorAll('.record').forEach(d=>{d.open=false;d.ontoggle=()=>{if
 // Scroll controls the view, never the chemistry. Manual input owns the view thereafter.
 const smooth=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x)}
 const exhibits=[]
+const compact=matchMedia('(max-width:900px)')
 function exhibit(root,caption,update,release){
  const section=root.closest('section')
  section.classList.add('exhibit')
@@ -540,14 +565,12 @@ function exhibit(root,caption,update,release){
  root.addEventListener('pointerdown',event=>{
   if(event.target.closest('input') || (root!==rx && event.target.tagName==='CANVAS' && event.pointerType!=='touch'))stop()
  },true)
- root.addEventListener('pointermove',event=>{
-  if(root!==rx && event.target.tagName==='CANVAS' && event.buttons && Math.abs(event.movementX)>Math.abs(event.movementY))stop()
- },true)
+ root.addEventListener('molecule-drag',stop)
  root.addEventListener('keydown',event=>{
   if(event.key!=='Tab' && event.target.matches('button,input,canvas'))stop()
  },true)
  root.addEventListener('click',event=>{
-  if(root===rx && event.target.tagName==='CANVAS')return
+  if(event.target.tagName==='CANVAS')return
   if(event.target.closest('button,input,canvas'))stop()
  },true)
  exhibits.push(()=>{
@@ -559,8 +582,9 @@ function exhibit(root,caption,update,release){
   const box=rail.getBoundingClientRect()
   const travel=rail.offsetHeight-deck.offsetHeight
   const top=bar+24
-  const start=innerHeight*.85
-  const p=Math.min(1,Math.max(0,(start-box.top)/(start-top+travel)))
+  const narrow=compact.matches && travel>0
+  const start=innerHeight*(narrow ? .61 : .85)
+  const p=Math.min(1,Math.max(0,(start-box.top)/(start-top+travel*(narrow ? .86 : 1))))
   if(p===prev)return
   prev=p
   line.style.setProperty('--step',p)

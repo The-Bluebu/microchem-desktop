@@ -307,3 +307,33 @@ section p{line-height:1.8}
 #rx .traces small{grid-area:3/1}
 @media (max-width:900px){.hero .controls{margin-top:8px}}
 @media (prefers-reduced-motion:reduce){.explain-mn i{transform:none}}
+
+/* Small screens keep both camera passes and the final chart. */
+@media(max-width:900px){
+ .hero canvas,#tax canvas{touch-action:pan-y pinch-zoom}
+ .exhibit .rail{overflow-anchor:none}
+ #tax .controls{gap:5px}
+ #tax .controls button{padding-inline:10px}
+ #tax .controls [data-k=motion]{min-width:5em}
+ #rx .traces{inset:53% 5% 0 3%;gap:4px}
+ #rx .traces small{font-size:12px}
+}
+@media(max-width:620px){
+ .hero{display:grid;grid-template-columns:minmax(0,1fr);gap:0;padding-top:24px}
+ .hero>div{display:contents}
+ .hero figure{grid-column:1;grid-row:4;margin:0 0 20px}
+ .hero h1{font-size:clamp(44px,13vw,64px);margin-bottom:8px}
+ .hero h2{margin-bottom:4px}
+ .hero b{margin-bottom:12px}
+ .hero .cta{justify-self:start}
+ .hero .controls{margin-bottom:8px}
+ .hero figure::before{inset:0}
+ #rx .traces>div{white-space:nowrap;font-size:clamp(10px,3vw,13px)}
+ #rx .traces .axis{font-size:10px}
+}
+@media(max-width:900px) and (prefers-reduced-motion:no-preference){
+ .rail .deck{position:sticky;top:calc(var(--nav-height) + 8px);display:flow-root}
+ .rail::after{content:"";display:block;height:68vh;height:68svh}
+ #rx .rail::after{height:96vh;height:96svh}
+
+}
