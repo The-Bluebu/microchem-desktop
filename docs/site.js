@@ -218,7 +218,7 @@ const button=(parent,label,action)=>{
  $(parent).append(b)
  return b
 }
-rx.innerHTML='<img src="rx.png" alt="'+tr('反应演示静态预览','Reaction preview')+'">'
+rx.innerHTML='<div class="loading" role="status">'+tr('正在加载实时反应画布…','Loading the live reaction…')+'</div>'
 function startReaction(engine){
  const line=new engine.SimulationTimeline()
  const canvas=document.createElement('canvas')
@@ -250,9 +250,16 @@ function startReaction(engine){
  const stops=[[0,tr('起始','Start')],[.23,tr('气泡','Bubbles')],[.5,tr('中点','Halfway')],[.78,tr('生成物','Products')],[1,tr('终点','End')]]
  let layer=rx.clientWidth<540?1:0,selected=0,hits=[],resume
  const note=panel.querySelector('.evidence')
+ // Match the backing store to the physical pixels, including fractional Windows scaling.
+ let cssWidth=rx.getBoundingClientRect().width
  const draw=({progress,playing})=>{
-  const width=layer?960:1920
-  if(canvas.width!==width){canvas.width=width;canvas.height=760}
+  const width=Math.min(4096,Math.max(1,Math.round(cssWidth*devicePixelRatio)))
+  const height=Math.round(width*475/(layer?600:1200))
+  if(canvas.width!==width || canvas.height!==height){
+   canvas.style.aspectRatio=layer?'600 / 475':'1200 / 475'
+   canvas.width=width
+   canvas.height=height
+  }
   const state=engine.draw(canvas,progress,layer,motion.matches,ids[selected])
   hits=state.hits
   control.value=Math.round(progress*1000)
@@ -291,6 +298,19 @@ function startReaction(engine){
  line.seek(.5)
  line.subscribe(draw)
  rx.replaceChildren(...panel.children)
+ new ResizeObserver(([entry])=>{
+  if(entry.contentRect.width && entry.contentRect.width!==cssWidth){
+   cssWidth=entry.contentRect.width
+   refresh()
+  }
+ }).observe(rx)
+ function watchScale(){
+  matchMedia('(resolution: '+devicePixelRatio+'dppx)').addEventListener('change',()=>{
+   refresh()
+   watchScale()
+  },{once:true})
+ }
+ watchScale()
  const rejoin=button('#rx .crops',tr('恢复滚动','Follow scroll'),()=>{line.pause();resume()})
  rejoin.disabled=true
  rejoin.hidden=motion.matches
@@ -428,9 +448,9 @@ const loader=new IntersectionObserver(([entry])=>{
  const fallback=()=>{
   const msg=document.createElement('small')
   msg.textContent=tr('实时画布未加载，可展开下方实录。','Live view unavailable. Open the recording below.')
-  rx.append(msg)
+  rx.replaceChildren(msg)
  }
- script.src='reaction.js'
+ script.src='reaction.js?v=aa20c8c'
  script.onload=()=>{try{startReaction(window.MicrochemReaction)}catch(error){console.error(error);fallback()}}
  script.onerror=fallback
  document.head.append(script)

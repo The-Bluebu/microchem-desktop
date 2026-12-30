@@ -209,3 +209,6 @@ canvas:active{cursor:grabbing}
  #rx .controls button{padding-inline:7px;font-size:13px}
  #rx .evidence{font-size:14px}
 }
+
+#rx .loading{display:grid;place-items:center;aspect-ratio:16/9;color:var(--sub);font-size:15px}
+#rx canvas{max-height:none}
