@@ -14,7 +14,13 @@ A chemistry workbench for teachers. Ask a question in plain language. The teachi
 
 ![Microchem UI.2](docs/home.png)
 
-**Library 01** · Save with Ctrl+S, search lessons by formula, revisit local conversations and restore earlier versions as copies. Share a saved scene without chat history. [What changed](DOWNLOAD.md#library-01)
+### Library 01 · Conversation context & My Lessons
+
+**Conversation context**　Correct a concentration from 0.10 to 0.05 mol/L, then ask about it after reopening the lesson. The assistant uses recent turns, key corrections from longer chats and the current canvas. A new chat keeps the canvas but starts a separate conversation.
+
+**My Lessons**　Save with Ctrl+S and search by name, tag or formula. Restore earlier versions as copies, recover deleted lessons and share saved scenes without chats, notes or teaching steps.
+
+Local tests used a simulated model. The assistant can retry a truncated response. Check critical values and conditions before class. [Updates](https://the-bluebu.github.io/microchem-desktop/en.html#updates)
 
 ## What Microchem Can Do
 

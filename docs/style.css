@@ -338,5 +338,14 @@ section p{line-height:1.8}
 
 }
 
-#download .release-note{margin-bottom:24px;border-bottom:1px solid var(--line)}#download .release-note summary{display:flex;align-items:center;gap:12px}#download .release-note svg{color:var(--accent);flex:none}#download .release-note summary small{display:inline;margin:0;font:500 .8rem/1.4 system-ui;opacity:.8}#download .release-note p{font-size:1rem;line-height:1.75}
-#download .release-note summary{justify-content:flex-start}#download .release-note summary::after{margin-left:auto}
+#updates{padding:32px 0;align-items:start;row-gap:8px}
+#updates h2{grid-column:1/4;font-size:1.25rem;line-height:1.4;margin:12px 0;letter-spacing:0}
+#updates .releases{grid-column:4/-1}
+#updates details:first-child{border-top:0}
+#updates summary{justify-content:flex-start;gap:12px}
+#updates summary::after{margin-left:auto;flex:none}
+#updates svg{color:var(--accent);flex:none}
+#updates small{margin:0;font:500 .85rem/1.4 system-ui;white-space:nowrap}
+#updates .changes{padding:16px 4px 8px 38px}
+#updates p{font-size:1rem;line-height:1.75;margin:8px 0 20px;max-width:68ch}
+@media(max-width:760px){#updates h2,#updates .releases{grid-column:1/-1}#updates .changes{padding-left:4px}#updates summary{gap:8px;font-size:.95rem}}
