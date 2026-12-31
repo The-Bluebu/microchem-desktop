@@ -48,6 +48,7 @@ export interface P3PendingQuestion {
 }
 
 export interface P3Execution {
+  threadId?: string
   version: 1
   taskId: string
   goal: string

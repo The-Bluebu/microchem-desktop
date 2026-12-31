@@ -1,4 +1,4 @@
-import { Fragment, forwardRef, useEffect, useImperativeHandle, useRef, useState, type FormEvent, type KeyboardEvent } from 'react'
+import { useLayoutEffect, forwardRef, useEffect, useImperativeHandle, useRef, useState, type FormEvent, type KeyboardEvent } from 'react'
 import { AlertTriangle, ArrowUp, Check, ChevronDown, CircleStop, FileText, FlaskConical, RotateCcw, ShieldCheck, Sparkles, Wrench } from 'lucide-react'
 import { AiP3ModelPort, type P3ModelAvailability } from '../orchestration/model'
 import { P3Orchestrator } from '../orchestration/engine'
@@ -70,7 +70,12 @@ export const P3AssistantPanel = forwardRef<P3AssistantHandle, P3AssistantPanelPr
   const runningRef = useRef(onRunningChange); runningRef.current = onRunningChange
   const availabilityRef = useRef(onAvailability); availabilityRef.current = onAvailability
   const initialIdentity = useRef(identity)
+  initialIdentity.current = identity
+  const migration = useRef<Promise<void> | undefined>(undefined)
   const externalResearchEnabled = useRef(allowExternalChemistryResearch); externalResearchEnabled.current = allowExternalChemistryResearch
+  const scroll = useRef<HTMLDivElement>(null)
+  const follow = useRef(true)
+  const detached = useRef<string | undefined>(undefined)
   const [previous, setPrevious] = useState<{ id: string; input: string }>()
   const fresh = Boolean(previous && previous.id === snapshot.task?.taskId)
   const composingTeacherAnswer = snapshot.task?.status === 'waiting_teacher' && !fresh
@@ -91,7 +96,12 @@ export const P3AssistantPanel = forwardRef<P3AssistantHandle, P3AssistantPanelPr
         } : {}),
       }),
       onChange: next => {
+        if (cancelled) return
         setSnapshot(next)
+        if (detached.current && detached.current === next.task?.taskId) {
+          runningRef.current(next.running)
+          return
+        }
         previewRef.current(next.preview)
         runningRef.current(next.running)
       },
@@ -109,6 +119,8 @@ export const P3AssistantPanel = forwardRef<P3AssistantHandle, P3AssistantPanelPr
       try {
         const status = await engine.modelAvailability()
         if (!cancelled) { setAvailability(status); availabilityRef.current(status) }
+        await migration.current
+        if (cancelled) return
         await bridge.recoverTasksAfterRestart()
         if (!cancelled) await engine.loadLatestTask()
       } catch (error) {
@@ -129,8 +141,11 @@ export const P3AssistantPanel = forwardRef<P3AssistantHandle, P3AssistantPanelPr
 
   useImperativeHandle(ref, () => ({
     newChat() {
-      if (busy || snapshot.running) return
+      if (busy && !snapshot.running) return
+      follow.current = true
       if (!fresh && snapshot.task) {
+        detached.current = snapshot.task.taskId
+        if (snapshot.running) engineRef.current?.cancel()
         setPrevious({ id: snapshot.task.taskId, input: goal })
         setGoal('')
       }
@@ -138,7 +153,13 @@ export const P3AssistantPanel = forwardRef<P3AssistantHandle, P3AssistantPanelPr
       document.getElementById('ui2-p3-goal')?.focus()
     },
     manual: () => { if (!busy && !snapshot.running && snapshot.task) void handleHandoff() },
-    handoverScope: async (nextScopeId, lineageId) => { await engineRef.current?.handoverScope(nextScopeId, lineageId) },
+    handoverScope: async (nextScopeId, lineageId) => {
+      const pending = engineRef.current?.handoverScope(nextScopeId, lineageId)
+      migration.current = pending
+      try { await pending }
+      catch { setActionError('会话迁移未完成，请保留原工程及本机草稿。') }
+      finally { if (migration.current === pending) migration.current = undefined }
+    },
   }))
 
   // A homepage-submitted goal is started once, only for this new task and only
@@ -174,6 +195,7 @@ export const P3AssistantPanel = forwardRef<P3AssistantHandle, P3AssistantPanelPr
     await runAction('start', async () => {
       const base = fresh || p4Enabled ? workingRef.current : snapshot.preview?.sceneText ?? workingRef.current
       await engine.startTask(clean, {
+        newThread: fresh,
         ...(base ? { baseSceneText: base } : {}),
         ...(fresh ? {} : p4Enabled ? (snapshot.task?.taskId ? { parentTaskId: snapshot.task.taskId } : {}) : snapshot.preview ? { parentTaskId: snapshot.task?.taskId } : {}),
       })
@@ -240,6 +262,11 @@ export const P3AssistantPanel = forwardRef<P3AssistantHandle, P3AssistantPanelPr
   }
 
   const task = fresh ? undefined : snapshot.task
+  const chat = engineRef.current?.conversation.view(task?.taskId ?? '')
+  useLayoutEffect(() => {
+    const el = scroll.current
+    if (el && follow.current) el.scrollTop = el.scrollHeight
+  }, [snapshot, fresh, busy])
   const preview = snapshot.preview
   const tStatus = task?.status
   const running = snapshot.running
@@ -258,10 +285,24 @@ export const P3AssistantPanel = forwardRef<P3AssistantHandle, P3AssistantPanelPr
   const scienceArtifacts = artifacts.filter(item => item.kind !== 'note')
 
   return <div className="ui2-p3-panel">
-    <div className="ui2-p3-scroll" aria-live="polite">
+    <div className="ui2-p3-scroll" aria-live="polite" ref={scroll} data-thread={chat?.thread} onScroll={({ currentTarget: el }) => {
+      follow.current = el.scrollHeight - el.scrollTop - el.clientHeight < 32
+    }}>
+      {engineRef.current?.conversation.before && <button type="button" disabled={!!busy || running} onClick={() => {
+        follow.current = false
+        void runAction('load', async () => engineRef.current?.olderMessages())
+      }}>查看更早的对话</button>}
+      {chat && chat.archives.size > 0 && <details style={{ flexShrink: 0 }}>
+        <summary>以往对话（只读）</summary>
+        {[...chat.archives].map(([id, items]) => <details key={id}>
+          <summary>{items[0]?.text}</summary>
+          {items.map(item => <p key={item.id}>{item.role === 'user' ? '你' : '助手'} · {item.text}</p>)}
+        </details>)}
+      </details>}
       {!task && <section className="ui2-p3-welcome">
         <span className="ui2-p3-welcome-mark"><Sparkles size={18} /></span>
         {fresh && previous && <button type="button" disabled={!!busy} onClick={() => {
+          detached.current = undefined
           setGoal(previous.input)
           setPrevious(undefined)
           setActionError('')
@@ -275,15 +316,12 @@ export const P3AssistantPanel = forwardRef<P3AssistantHandle, P3AssistantPanelPr
         <p className="ui2-p3-boundary"><ShieldCheck size={13} /> 文件由你保存。遇到影响科学结果的歧义，我会先向你确认。</p>
       </section>}
 
-      {task && <section className="ui2-p3-task">
-        <div className="ui2-p3-user-goal"><span>你</span><p>{task.goal}</p></div>
-        {task.execution?.clarifications?.map(({ question, answer }, index) => (
-          <Fragment key={task.taskId + '-' + index}>
-            <p className="ui2-p3-clarification">{question}</p>
-            <div className="ui2-p3-user-goal"><span>你</span><p>{answer}</p></div>
-          </Fragment>
-        ))}
-        {(!pendingQuestion || running) && <div className={`ui2-p3-status-card ui2-p3-status-${tStatus}`}>
+      {task && <section className="ui2-p3-task" style={{ flexShrink: 0 }}>
+        {chat && [...chat.past, ...chat.current.filter(item => !item.id.endsWith(':reply') && item.id !== task.taskId + ':q' + (task.execution?.clarifications?.length ?? 0))].map(item =>
+          item.role === 'user'
+            ? <div key={item.id} data-message-id={item.id} className="ui2-p3-user-goal"><span>你</span><p>{item.text}</p></div>
+            : <p key={item.id} data-message-id={item.id} className="ui2-p3-clarification">{item.text}</p>)}
+        {(!pendingQuestion || running) && <div data-message-id={task.taskId + ":reply"} className={`ui2-p3-status-card ui2-p3-status-${tStatus}`}>
           <div className="ui2-p3-status-top"><span className="ui2-p3-status-dot" /><strong>{tStatus === 'succeeded' && !artifacts.length && !planned.length ? '已回答' : statusText[tStatus ?? ''] ?? '准备中'}</strong>{planned.length > 0 && <small>{doneCount}/{planned.length} 项已准备</small>}</div>
           {(!pendingQuestion || message !== pendingQuestion.question) && <p>{message}</p>}
           {recovery && reason && !message.includes(reason) && !reason.includes(message) && <p className="ui2-p3-result-message">{reason}</p>}
@@ -291,7 +329,7 @@ export const P3AssistantPanel = forwardRef<P3AssistantHandle, P3AssistantPanelPr
           {running && <div className="ui2-p3-progress" role="progressbar" aria-valuemin={0} aria-valuemax={Math.max(1, planned.length)} aria-valuenow={doneCount}><span style={{ width: `${planned.length ? Math.max(6, (doneCount / planned.length) * 100) : 8}%` }} /></div>}
         </div>}
 
-        {pendingQuestion && <div className="ui2-p3-question" role="alert">
+        {pendingQuestion && <div data-message-id={task.taskId + ":q" + (task.execution?.clarifications?.length ?? 0)} className="ui2-p3-question" role="alert">
 
           <p>{pendingQuestion.question}</p>
           {pendingQuestion.options?.length ? <div className="ui2-p3-options">{pendingQuestion.options.map(option => <button type="button" key={option} onClick={() => { setGoal(option); window.setTimeout(() => { void submitTeacherAnswer(option) }, 0) }}>{option}</button>)}</div> : null}

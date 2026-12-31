@@ -14,7 +14,7 @@ module.exports = {
     productName: 'Microchem 6.1 UI.2 Preview',
   },
   files: [
-    'main.cjs', 'preload.cjs', 'backup.cjs', 'project-store.cjs', 'ui2-project-store.cjs',
+    'main.cjs', 'preload.cjs', 'backup.cjs', 'project-store.cjs', 'ui2-project-store.cjs', 'lesson-library.cjs', 'lesson-recovery.cjs',
     'ai-provider.cjs', 'teaching-request-budget.cjs', 'reaction-agent.cjs', 'research-provider.cjs', 'package.json',
     '!node_modules{,/**/*}',
   ],

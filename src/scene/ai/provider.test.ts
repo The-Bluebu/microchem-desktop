@@ -483,3 +483,26 @@ it('rejects stale confirmations even when the destination stays the same and ret
   await enable({...settings,baseUrl:address+'/other'})
   expect((await api.state()).sessionSpent).toBe(23)
 })
+
+it('bounds the first route turn and respects the configured recovery ceiling', async () => {
+  await enable({ ...settings, maxTokens: 8192 })
+  respond = () => ({ value: { choices: [{ finish_reason: 'length', message: { content: '' } }] } })
+  const first = await api.complete(request(address, { mode: 'route' }))
+  expect(first.truncated).toBe(true)
+  await api.complete(request(address, { mode: 'route', recoverOutput: true }))
+  await enable({ ...settings, maxTokens: 512 })
+  await api.complete(request(address, { mode: 'route', recoverOutput: true }))
+  expect(events.map(event => event.body?.max_tokens)).toEqual([4096, 8192, 512])
+})
+
+it('never parses a locally clipped streamed decision as complete', async () => {
+  await enable({ ...settings, maxTokens: 8192, stream: true })
+  const stream = (size: number) => ({ events: [
+    'data: ' + JSON.stringify({ choices: [{ delta: { content: 'x'.repeat(size) }, finish_reason: 'stop' }] }) + '\n\n',
+    'data: [DONE]\n\n',
+  ] })
+  respond = () => stream(17000)
+  expect((await api.complete(request(address, { mode: 'route' }))).text).toHaveLength(17000)
+  respond = () => stream(33000)
+  await expect(api.complete(request(address, { mode: 'route' }))).resolves.toMatchObject({ truncated: true, text: '' })
+})

@@ -12,6 +12,7 @@ import './workbench/workbench.css'
 import './workbench/interactions.css'
 import './workbench/visual-fixes.css'
 import './workbench/feedback.css'
+import './styles/desktop-interaction.css'
 
 createRoot(document.getElementById('root')!).render(<StrictMode><AppErrorBoundary><TeacherSession /><App /></AppErrorBoundary></StrictMode>)
 

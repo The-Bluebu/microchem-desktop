@@ -15,6 +15,8 @@ export interface Ui2P1RecoveryEvent {
 }
 
 export interface Ui2P1ProjectResult {
+  coverSaved?: boolean
+  inLibrary?: boolean
   handle: string | null
   state: string
   coreText: string | null
@@ -40,21 +42,24 @@ export interface Ui2DraftReaderResult {
 }
 
 export interface Ui2P2Bridge {
+  library?(op: string, id?: string, value?: string | boolean): Promise<unknown>
   status(): Promise<{ enabled: boolean; protocolVersion: number; policy: Record<string, number> | null }>
   openProject(): Promise<Ui2P1ProjectResult | null>
-  createProject(coreText: string, options?: { companion?: unknown }): Promise<(Ui2P1ProjectResult & { generation: number; readbackVerified: boolean }) | null>
+  createProject(coreText: string, options?: { thumbnail?: string; companion?: unknown }): Promise<(Ui2P1ProjectResult & { generation: number; readbackVerified: boolean }) | null>
   openRecentProject(index: number): Promise<Ui2P1ProjectResult | null>
   listRecentProjects(): Promise<{ projects: Ui2RecentProject[] }>
-  saveProject(handle: string, coreText: string, options?: { companion?: unknown; expectedBaseDigest?: string }): Promise<{ generation: number; readbackVerified: boolean; coreDigest: string; lineageId: string; scopeId?: string; companionDigest: string }>
+  saveProject(handle: string, coreText: string, options?: { thumbnail?: string; companion?: unknown; expectedBaseDigest?: string }): Promise<{ coverSaved?: boolean; inLibrary?: boolean; generation: number; readbackVerified: boolean; coreDigest: string; lineageId: string; scopeId?: string; companionDigest: string }>
   closeProject(handle: string): Promise<boolean>
   forkCopiedProject(handle: string): Promise<{ lineageId: string; scopeId?: string; writable: boolean; state: string; revision: number; coreDigest: string }>
-  saveProjectAs(handle: string): Promise<({ handle: string } & { generation: number; readbackVerified: boolean; coreDigest: string; lineageId: string; scopeId?: string }) | null>
+  saveProjectAs(handle: string, working?: {coreText?:string; companion?:unknown}): Promise<({ handle: string; inLibrary?:boolean } & { generation: number; readbackVerified: boolean; coreDigest: string; lineageId: string; scopeId?: string }) | null>
   readDraft(draftId: string, revision?: number): Promise<Ui2DraftReaderResult | null>
   saveDraft(snapshot: ReviewDraft, expectedRevision: number): Promise<{ revision: number; snapshot: ReviewDraft }>
   listDrafts(projectId?: string): Promise<Array<Record<string, unknown>>>
   restoreDraftRevision(draftId: string, revision: number): Promise<{ revision: number }>
   recoverDraftHead(draftId: string): Promise<Ui2DraftReaderResult | null>
   pruneDraftHistory(draftId: string, keep?: number): Promise<{ removed: number[] }>
+  unsavedChats?(): Promise<{ projectId: string; scopeId: string; updatedAt: string }[]>
+  chatPage?(projectId: string, scopeId: string, before?: string): Promise<import('../orchestration/conversation').ChatPage>
   listTasks(projectId?: string): Promise<Array<Record<string, unknown>>>
   readTask(taskId: string): Promise<Record<string, unknown> | null>
   saveTask(task: Record<string, unknown>, expectedRevision: number): Promise<Record<string, unknown>>

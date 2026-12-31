@@ -132,7 +132,20 @@ export default function App() {
       {showSettings && <Suspense fallback={<p>正在读取设置…</p>}><AiSettingsPanel /></Suspense>}
     </dialog>}
     {surface === 'home' && <Suspense fallback={<div className="ui1-loading">Microchem 正在准备本地资源…</div>}>
-      <UI1Home onOpenAssistant={openAssistant} onOpenSettings={openAiSettings} onOpenClassic={() => openClassic()} onOpenScience={openScience} onStartTask={openTask}
+      <UI1Home onLibraryOpen={p2Enabled ? async id => {
+        if (id.startsWith('unsaved-')) {
+          const draft = (await ui2P1Bridge()?.unsavedChats?.())?.find(row=>row.scopeId===id)
+          if (!draft) throw new Error('对话已迁移，请重新打开课件库。')
+          const {createSceneDocument,encodeSceneDocument} = await import('./scene/core')
+          openUi2('', {handle:null,reason:null,scopeId:id,state:'unsaved',projectId:draft.projectId,
+            coreText:encodeSceneDocument({...createSceneDocument(),id:draft.projectId}),coreDigest:null,
+            title:'未命名工程',revision:0,lineageId:null,companion:null,readOnly:false,writable:true,forkable:false,recovery:[]})
+          return
+        }
+        const result = await ui2P1Bridge()?.library?.('open', id) as Ui2P1ProjectResult | undefined
+        if (result) openUi2('', result)
+      } : undefined} onOpenAssistant={openAssistant} onOpenSettings={openAiSettings} onOpenClassic={() => openClassic()} onOpenScience={openScience} onStartTask={openTask}
+        removeRecent={index=>void ui2P1Bridge()?.library?.('removeRecent',String(index),recentProjects[index]?.lastOpenedAt).then(rows=>setRecentProjects(rows as Ui2RecentProject[])).catch(()=>{})}
         recentProjects={p2Enabled ? recentProjects : []} onResumeRecent={p2Enabled ? resumeRecent : undefined} />
     </Suspense>}
     {p2Enabled && (surface === 'ui2' || (p6Enabled && surface === 'classic' && returnToTask)) && <div className="ui1-ui2-route-host" style={{ display: surface === 'ui2' ? 'contents' : 'none' }} aria-hidden={surface !== 'ui2'}>

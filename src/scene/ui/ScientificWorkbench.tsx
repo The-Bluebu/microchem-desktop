@@ -14,7 +14,8 @@ import { OfflineLibrary, MeasurementPanel, SourceDetails } from './Inspector'
 import { SceneTree } from './SceneTree'
 import { Notebook, StepEditor } from './SceneRecords'
 import { SceneViewer, type ViewerControl, type ViewerData } from './SceneViewer'
-import { classroomSources, loadSceneSources, type SourceRecord } from './sources'
+import { classroomSources, type SourceRecord } from './sources'
+import { loadWorkbenchSources } from './workbenchSources'
 import { claimAgentMeasurementDecision, createAgentMeasurementPreview, evaluateAgentMeasurementConfirmation, isDegeneratePeriodicMeasurement, type AgentMeasurementDispatch, type AgentMeasurementOutcome, type AgentMeasurementPreview } from '../../native61/agentMeasurement'
 import type { ProjectLifecycleEvent } from '../../native61/projectLifecycle'
 import type { Experiment } from '../../reactions/expansion/ExpansionWorkbench'
@@ -510,7 +511,7 @@ export function ScientificWorkbench({ onBack, startWithRecovery = false, prepare
 
   useEffect(() => {
     let mounted = true
-    void loadSceneSources().then((result) => {
+    void loadWorkbenchSources().then((result) => {
       if (!mounted) return
       setSources(result.records)
       setWarnings(result.warnings)

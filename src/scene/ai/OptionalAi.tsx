@@ -124,8 +124,8 @@ export function AiSettingsPanel() {
           <details className="ai-advanced"><summary>高级设置</summary><div>
           <label>超时秒数 <input type="number" min={5} max={120} value={settings.timeoutSeconds}
             onChange={(event) => update('timeoutSeconds', event.target.valueAsNumber || 5)} /></label>
-          <label>输出令牌上限 <input type="number" min={64} max={4096} value={settings.maxTokens}
-            onChange={(event) => update('maxTokens', event.target.valueAsNumber || 64)} /></label>
+          <label>输出令牌上限 <input type="number" min={64} max={8192} value={settings.maxTokens}
+            onChange={(event) => update('maxTokens', event.target.valueAsNumber || 64)} /><small>建议 4096。设为 8192 时，教学助手可在输出截断后提高重试上限。</small></label>
           <label>会话预算令牌 <input type="number" min={0} max={1_000_000} value={settings.sessionBudget}
             onChange={(event) => update('sessionBudget', event.target.valueAsNumber || 0)} />
             <small>0 为不限。预算为本机估算。</small></label>

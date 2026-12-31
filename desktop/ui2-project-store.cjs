@@ -508,13 +508,50 @@ function validateTaskRecord(task) {
   return task;
 }
 
+// Public transcript only. Never serialize model requests, reasoning, or tool payloads here.
+function chatTurn(task) {
+  const e = task.execution;
+  const thread = e.threadId || task.taskId;
+  validateSafeId(thread, 'threadId');
+  const messages = [];
+  function add(key, role, text) {
+    if (typeof text !== 'string' || !text) return;
+    const safe = /(?:\bsk-[\w-]{10,}|authorization\s*:|bearer\s+\S+|api[_ -]?key\s*[:=]|<think>)/i.test(text)
+      ? '（敏感内容已隐藏）' : text;
+    messages.push({ id: task.taskId + ':' + key, seq: messages.length + 1, role, text: safe,
+      time: task.chat?.messages?.find(m => m.id === task.taskId + ':' + key)?.time || task.updatedAt });
+  }
+  add('goal', 'user', task.goal);
+  const pairs = e.clarifications || [];
+  pairs.forEach(({question, answer}, i) => {
+    add('q' + i, 'assistant', question);
+    add('a' + i, 'user', answer);
+  });
+  if (e.pendingQuestion) add('q' + pairs.length, 'assistant', e.pendingQuestion.question);
+  else add('reply', 'assistant', e.resultMessage);
+  const objects = (e.plan || []).filter(n => n.status === 'done').flatMap(n =>
+    [n.output?.structureId, n.output?.reactionId, n.output?.experimentId, n.output?.clipId]).filter(id => typeof id === 'string' && /^[\w.-]{1,128}$/.test(id));
+  return { version: 1, thread, taskId: task.taskId, projectId: task.projectId, scopeId: task.scopeId,
+    started: e.startedAt || task.updatedAt, status: task.status, objects, messages,
+    complete: task.status === 'succeeded' && !!e.resultMessage && !e.pendingQuestion };
+}
+
 function createUi2TaskLedger(options = {}) {
   if (typeof options.profileRoot !== 'string' || !path.isAbsolute(options.profileRoot)) throw new Ui2StoreError('invalid-root', '任务账本根目录必须是绝对路径。');
   const tasksRoot = path.join(path.resolve(options.profileRoot), 'tasks');
   const clock = options.now || (() => new Date());
   const nowIso = () => nowDate(clock).toISOString();
   function taskFile(taskId) { validateSafeId(taskId, 'taskId'); return path.join(tasksRoot, `${taskId}.json`); }
+  const hiddenFile = id => path.join(tasksRoot, '.removed-' + sha256Hex(id))
+  async function hideThread(ids) {
+    for (const id of ids) {
+      validateSafeId(id,'taskId')
+      await atomicWriteFile(hiddenFile(id), Buffer.from('1'))
+    }
+  }
   async function readTask(taskId) {
+    validateSafeId(taskId, 'taskId')
+    if (await pathExists(hiddenFile(taskId))) return null
     let record;
     try { record = (await readJsonFile(taskFile(taskId))).value; } catch (error) {
       if (error.code === 'ENOENT') return null;
@@ -533,6 +570,7 @@ function createUi2TaskLedger(options = {}) {
       try { execution = JSON.parse(JSON.stringify(task.execution)); } catch { throw new Ui2StoreError('invalid-task', '任务执行账本必须可序列化。'); }
       if (Buffer.byteLength(JSON.stringify(execution), 'utf8') > 512 * 1024) throw new Ui2StoreError('invalid-task', '任务执行账本超过 512 KiB 上限。');
     }
+    if (await pathExists(hiddenFile(task.taskId))) throw new Ui2StoreError('removed','对话已删除，请新建对话。')
     const existing = await readTask(task.taskId);
     if (existing && existing.projectId !== task.projectId) throw new Ui2StoreError('task-conflict', '任务不能改绑到另一个项目。');
     const currentRevision = existing?.revision ?? 0;
@@ -547,6 +585,15 @@ function createUi2TaskLedger(options = {}) {
       ...(task.lineageId ? { lineageId: task.lineageId } : {}),
       ...(execution !== undefined ? { execution } : {}),
     };
+    if (execution?.startedAt && task.scopeId) {
+      if (execution.scopeId !== task.scopeId || execution.projectId !== task.projectId || execution.taskId !== task.taskId)
+        throw new Ui2StoreError('task-conflict', '会话与任务归属不一致。');
+      record.chat = chatTurn({ ...record, chat: existing?.chat });
+      // Only a ledger-observed first save can link the original unsaved history.
+      if (existing?.scopeId?.startsWith('unsaved-') && existing.scopeId !== task.scopeId && task.scopeId.startsWith('lineage-'))
+        record.chat.origin = existing.scopeId;
+      else if (existing?.scopeId === task.scopeId && existing.chat?.origin) record.chat.origin = existing.chat.origin;
+    }
     await atomicWriteFile(taskFile(task.taskId), Buffer.from(JSON.stringify(record), 'utf8'));
     return record;
   }
@@ -577,7 +624,39 @@ function createUi2TaskLedger(options = {}) {
     }
     return { tasks: recovered, interrupted, automaticActions: [] };
   }
-  return { tasksRoot, readTask, saveTask, listTasks, recoverTasksAfterRestart };
+  async function chatPage(projectId, scopeId, before) {
+    validateSafeId(projectId, 'projectId'); validateSafeId(scopeId, 'scopeId');
+    const records = (await listTasks({ projectId })).filter(t => t.projectId === projectId && t.execution &&
+      t.execution.projectId === projectId && t.execution.scopeId === t.scopeId);
+    const migrated = new Set(records.map(t => t.chat?.origin).filter(Boolean));
+    if (migrated.has(scopeId)) return { turns: [], facts: [] };
+    const origins = new Set(records.filter(t => t.scopeId === scopeId && t.chat?.origin).map(t => t.chat.origin));
+    const turns = records.filter(t => t.scopeId === scopeId || origins.has(t.scopeId))
+      .map(t => chatTurn(t)).sort((a,b) => a.started.localeCompare(b.started) || a.taskId.localeCompare(b.taskId));
+    const end = before ? turns.findIndex(t => t.taskId === before) : turns.length;
+    if (end < 0) throw new Ui2StoreError('task-conflict', '会话分页位置已变更。');
+    const start = Math.max(0, end - 12);
+    const facts = [];
+    if (!before) for (const t of turns.slice(0, start)) {
+      if (!t.complete) continue;
+      for (const m of t.messages) if (m.role === 'user' && /[0-9]|酸性|碱性|中性|改为|改成|更正|纠正|介质|过量|少量|加热|催化/.test(m.text))
+        facts.push({ thread: t.thread, id: m.id, text: m.text.slice(-200) });
+    }
+    return { turns: turns.slice(start,end), before: start ? turns[start].taskId : undefined, facts };
+  }
+  async function unsavedChats() {
+    const records = await listTasks();
+    const moved = new Set(records.map(t => t.chat?.origin).filter(Boolean));
+    const seen = new Set();
+    const result = [];
+    for (const t of records.sort((a,b) => String(b.updatedAt).localeCompare(String(a.updatedAt)))) {
+      if (!t.scopeId?.startsWith('unsaved-') || !t.execution || moved.has(t.scopeId) || seen.has(t.scopeId)) continue;
+      seen.add(t.scopeId);
+      result.push({ projectId: t.projectId, scopeId: t.scopeId, updatedAt: t.updatedAt });
+    }
+    return result;
+  }
+  return { tasksRoot, hideThread, unsavedChats, chatPage, readTask, saveTask, listTasks, recoverTasksAfterRestart };
 }
 
 // ── Paired project store (P1-C) ─────────────────────────────────────────────
@@ -1049,8 +1128,10 @@ function createUi2ProjectStore(options = {}) {
       const sameProject = validCandidates.filter((candidate) => candidate.gen.manifest.projectId === coreInfo.doc.id);
       if (sameProject.length === 1) return inspectLineage(key, coreInfo, sameProject[0].local.lineageId, sameProject[0].local.dir, 'local');
       if (sameProject.length > 1) return { state: 'ambiguous_binding', corePath: key, writable: false, readOnly: true, reason: '同目录存在多个同项目伴随血缘，需教师指定。' };
-      if (corruptCount || validCandidates.length) return { state: 'companion_corrupt', corePath: key, writable: false, readOnly: true, reason: '同目录存在损坏或失效的伴随层，已进入只读保护。' };
-      if (ignoredEmpty && !corruptCount) return { ...coreInfo, coreText: coreInfo.text, state: 'legacy_core', corePath: key, writable: true, readOnly: false };
+      // An intact sibling's metadata cannot own an unrelated v1 file. A stale
+      // binding at this path or an unreadable generation still requires review.
+      if (corruptCount || registry.some(entry => path.resolve(entry.corePath) === path.resolve(key))) return { state: 'companion_corrupt', corePath: key, writable: false, readOnly: true, reason: '同目录存在损坏或失效的伴随层，已进入只读保护。' };
+      if ((ignoredEmpty || validCandidates.length) && !corruptCount) return { ...coreInfo, coreText: coreInfo.text, state: 'legacy_core', corePath: key, writable: true, readOnly: false };
     }
 
     return { ...coreInfo, coreText: coreInfo.text, state: 'legacy_core', corePath: key, writable: true, readOnly: false };
@@ -1521,6 +1602,24 @@ function createUi2ProjectStore(options = {}) {
     return saveProject(targetKey, { lease, coreText: source.coreText, companion, expectedBaseDigest: null, hooks: { onCheckpoint: checkpoint } });
   }
 
+  async function committedVersions(file, wanted) {
+    const state = await inspectProject(file)
+    if (state.state !== 'paired_clean') return []
+    const result = []
+    let cursor = state.generation
+    while (Number.isSafeInteger(cursor) && cursor > 0) {
+      const loaded = await readGenerationSafe(state.companionDir, cursor)
+      if (!loaded.ok) break
+      const {manifest,coreSnapshot,companion} = loaded.value
+      if (manifest.lineageId !== state.lineageId || manifest.projectId !== state.projectId || manifest.generation !== cursor) break
+      if (cursor === wanted) return {doc: coreSnapshot.doc,companion}
+      result.push({number:cursor,title:coreSnapshot.doc.title,time:manifest.createdAt})
+      if (!(manifest.parentGeneration < cursor)) break
+      cursor = manifest.parentGeneration
+    }
+    return result
+  }
+
   async function pruneGenerationsUnlocked(corePath, { lease } = {}) {
     await assertLease(lease, corePath);
     const key = await canonicalExistingParentPath(corePath);
@@ -1564,7 +1663,7 @@ function createUi2ProjectStore(options = {}) {
     ...taskLedger,
     policy, profileRoot, registryRoot, locksRoot,
     acquireLease, releaseLease,
-    inspectProject, saveProject, recoverProject, forkCopy, saveAsFork, pruneGenerations,
+    committedVersions, readCoreInfo, inspectProject, saveProject, recoverProject, forkCopy, saveAsFork, pruneGenerations,
   };
 }
 

@@ -99,6 +99,79 @@ const aPlan: P3Decision = {
 }
 
 describe('P3 continuous orchestrator — controlled model + real local tools', () => {
+  it('keeps complete turns and clarification IDs inside their own thread', async () => {
+    const answer = (say: string): P3Decision => ({ type: 'answer', say })
+    const model = new ScriptedModel([answer('分子式 C47H51NO14'), { type: 'ask', say: '构象还是异构体？', reason: 'ambiguity' },
+      answer('未取得候选'), answer('继续核对'), answer('独立问题')])
+    const { engine } = makeEngine(createBridge(), model)
+    const first = await engine.startTask('画一下紫杉醇的结构')
+    const second = await engine.startTask('再画一个可能的结构')
+    expect(model.prompts[1]).toContain('紫杉醇')
+    expect(model.prompts[1]).toContain('C47H51NO14')
+    const id = second.task!.taskId
+    const q = engine.conversation.view(id).current[1]
+    await engine.resume('另一种构象')
+    expect(engine.conversation.view(id).current[1]).toEqual(q)
+    const third = await engine.startTask('接着讲')
+    const history = engine.conversation.view(third.task!.taskId).past
+    expect(history.map(m => m.text)).toEqual([first.task!.goal, '分子式 C47H51NO14', second.task!.goal, '构象还是异构体？', '另一种构象', '未取得候选'])
+    expect(model.prompts[3]).toContain('另一种构象')
+    const fresh = await engine.startTask('独立', { newThread: true })
+    expect(engine.conversation.view(fresh.task!.taskId).past).toEqual([])
+    expect(model.prompts[4]).not.toContain('紫杉醇')
+    expect(model.prompts.every(prompt => prompt.length <= 4000)).toBe(true)
+  })
+
+  it('does not accept a generated conformer without a structure result', async () => {
+    const model = new ScriptedModel([{ type: 'ask', say: '构象还是异构体？', reason: 'ambiguity' },
+      { type: 'answer', say: '已生成新的构象。' }])
+    const { engine } = makeEngine(createBridge(), model)
+    await engine.startTask('再构建一个结构')
+    const result = await engine.resume('另一种构象')
+    expect(model.prompts[1]).toContain('构象还是异构体？')
+    expect(result.task?.status).toBe('failed')
+    expect(result.preview).toBeNull()
+  })
+
+  it('reuses the same message identities after cancellation and retry', async () => {
+    const model = new ScriptedModel([{ type: 'answer', say: '迟到' }, { type: 'answer', say: '重试成功' }], 60)
+    const { engine } = makeEngine(createBridge(), model)
+    const pending = engine.startTask('请解释')
+    await vi.waitFor(() => expect(model.calls).toBe(1), { interval: 2 })
+    engine.cancel()
+    const id = (await pending).task!.taskId
+    const keys = engine.conversation.view(id).current.map(m => m.id)
+    await engine.resume()
+    const messages = engine.conversation.view(id).current
+    expect(messages.map(m => m.id)).toEqual(keys)
+    expect(messages.map(m => m.text)).toEqual(['请解释', '重试成功'])
+  })
+
+  it('keeps corrected values across long turns without inheriting hidden credentials', async () => {
+    const model = new ScriptedModel(Array.from({ length: 31 }, () => ({ type: 'answer' as const, say: '观察现象。'.repeat(80) })))
+    const { engine } = makeEngine(createBridge(), model)
+    await expect(engine.startTask('Authorization: Bearer fake-token')).rejects.toThrow('移除')
+    for (let i = 0; i < 30; i++) {
+      await engine.startTask(i === 0 ? '浓度为 0.10 mol·L⁻¹' : i === 9 ? '更正浓度为 0.05 mol·L⁻¹' : i === 27 ? '上次讨论的浓度是多少？' : '继续解释')
+    }
+    expect(model.calls).toBe(30)
+    expect(model.prompts[29]).toContain('0.05 mol·L⁻¹')
+    expect(model.prompts[29]).not.toContain('0.10')
+    expect(model.prompts[29]).toContain(':goal')
+    expect(model.prompts[29]!.length).toBeLessThanOrEqual(4000)
+    await engine.startTask('另一个问题', { newThread: true })
+    expect(model.prompts[30]).not.toContain('0.05')
+  })
+
+  it('rejects an incomplete JSON action without dispatching a tool', async () => {
+    const model = new ScriptedModel([])
+    model.decide = async () => ({ text: '{"type":"action","step":{"id":"broken"', usage: 1, requestId: 'broken' })
+    const result = await makeEngine(createBridge(), model).engine.startTask('请测量')
+    expect(result.task?.execution?.toolCalls).toBe(0)
+    expect(result.preview).toBeNull()
+    expect(result.task?.status).not.toBe('succeeded')
+  })
+
   it('does not accept a promise of animation as execution', async () => {
     const answer = parseP3Decision(JSON.stringify({type:'answer',say:'将播放该动画。'}))
     const run = async (goal:string) => {
@@ -175,6 +248,9 @@ describe('P3 continuous orchestrator — controlled model + real local tools', (
       }
       const undo = undoLatestP4Batch({ workingDocument: applied.document, workingCompanion: applied.companion, draft: applied.draft })
       expect(undo.document.experimentClips ?? []).toEqual([])
+      model.script.push({ type: 'answer', say: '已撤销。' })
+      await engine.startTask('当前实验有哪些？', { baseSceneText: encodeSceneDocument(undo.document) })
+      expect(model.prompts.at(-1)).not.toContain(applied.document.experimentClips![0]!.id)
     })
   it('runs a native experiment comparison through the Agent plan/tool executor and derives native evidence', async () => {
     const bridge = createBridge()
@@ -850,7 +926,7 @@ it('repairs truncated decisions without replaying the structure, and verifies th
   const model = Object.assign(new ScriptedModel([
     call('scene.add_structure',{query:'水',slot:'left'}),
     new P3ModelError('truncated','partial decision'),
-    call('measurement.angle',{structureId:'left',points:['O 1','H 2','H 3']}),
+    request => { expect(request.recoverOutput).toBe(true); return call('measurement.angle',{structureId:'left',points:['O 1','H 2','H 3']}) },
     { type:'answer',say:'done' },
     finish('incorrect number 37.7°'),
   ]),{correctKnownFailures:true})

@@ -1,3 +1,4 @@
+import { LessonLibrary } from '../ui2/shell/LessonLibrary'
 import { useEffect, useMemo, useState, type FormEvent } from 'react'
 import {
   ArrowLeft, ArrowRight, ArrowUp, Atom, BookOpen, Check, ChevronDown, CircleHelp,
@@ -13,6 +14,7 @@ import { AiServiceStatusBadge } from './AiServiceStatusBadge'
 
 type Concept = 'deep' | 'paper' | 'moss'
 type UI1HomeProps = {
+  onLibraryOpen?: (id: string) => Promise<void>
   onOpenAssistant: (prompt?: string) => void
   onOpenSettings: () => void
   onOpenClassic: () => void
@@ -20,6 +22,7 @@ type UI1HomeProps = {
   onStartTask: (prompt: string) => void
   /** Optional P2 lightweight continue/recent entries; absent keeps the original UI.1.5 homepage unchanged. */
   recentProjects?: Array<{ title: string; projectId: string; revision: number; lastOpenedAt: string; available: boolean }>
+  removeRecent?: (index:number)=>void
   onResumeRecent?: (index: number) => void
 }
 
@@ -64,12 +67,13 @@ async function loadWater(): Promise<MoleculeData> {
   }
 }
 
-export default function UI1Home({ onOpenAssistant, onOpenSettings, onOpenClassic, onOpenScience, onStartTask, recentProjects = [], onResumeRecent }: UI1HomeProps) {
+export default function UI1Home({ onLibraryOpen, onOpenAssistant, onOpenSettings, onOpenClassic, onOpenScience, onStartTask, recentProjects = [], removeRecent, onResumeRecent }: UI1HomeProps) {
   const [concept, setConcept] = useState<Concept>('moss')
   const [query, setQuery] = useState('')
   const [chatQuery, setChatQuery] = useState('')
   const [chat, setChat] = useState(false)
   const [showConcepts, setShowConcepts] = useState(false)
+  const [library, setLibrary] = useState<boolean>()
   const [showHistory, setShowHistory] = useState(false)
   const [showAttach, setShowAttach] = useState(false)
   const [showControls, setShowControls] = useState(false)
@@ -159,11 +163,16 @@ export default function UI1Home({ onOpenAssistant, onOpenSettings, onOpenClassic
       </div>
     </header>
 
+    {library !== undefined && onLibraryOpen && <LessonLibrary conversations={library} close={()=>setLibrary(undefined)} open={onLibraryOpen}/>}
     {showHistory && <aside className="ui1-history-drawer" aria-label="会话与资源入口">
       <div className="ui1-drawer-heading"><span>工作空间</span><button className="ui1-icon-button" aria-label="关闭侧边栏" onClick={() => setShowHistory(false)}><X size={16} /></button></div>
       <button className="ui1-drawer-action" onClick={() => { setChat(false); setChatQuery(''); setShowHistory(false) }}><Plus size={16} /> 新对话</button>
+      {onLibraryOpen && <>
+        <button className="ui1-history-row" onClick={()=>setLibrary(false)}><BookOpen size={15}/>我的课件</button>
+        <button className="ui1-history-row" onClick={()=>setLibrary(true)}><Clock3 size={15}/>最近对话</button>
+      </>}
       <p className="ui1-drawer-caption">{recentProjects.length ? '最近项目' : '最近查看'}</p>
-      {recentProjects.length ? recentProjects.slice(0, 5).map((project, index) => <button key={`${project.projectId}:${project.lastOpenedAt}`} className="ui1-history-row" disabled={!project.available || !onResumeRecent} onClick={() => { setShowHistory(false); onResumeRecent?.(index) }}><Clock3 size={15} /><span>{project.title || '未命名工程'}</span><small>修订 {project.revision}</small></button>)
+      {recentProjects.length ? recentProjects.slice(0, 5).map((project, index) => <div style={{display:"flex",alignItems:"center"}} key={`${project.projectId}:${project.lastOpenedAt}`}><button className="ui1-history-row" disabled={!project.available || !onResumeRecent} onClick={() => { setShowHistory(false); onResumeRecent?.(index) }}><Clock3 size={15} /><span>{project.title || '未命名工程'}</span><small>修订 {project.revision}</small></button>{removeRecent && <button title="移出最近列表，保留文件" aria-label={"移出最近列表 "+project.title} onClick={()=>removeRecent(index)}>×</button>}</div>)
         : chatQuery ? <button className="ui1-history-row" onClick={() => setShowHistory(false)}><Clock3 size={15} /><span>{chatQuery}</span></button>
           : <p className="ui1-empty-history">本次预览的对话会显示在这里。</p>}
       <div className="ui1-drawer-rule" />

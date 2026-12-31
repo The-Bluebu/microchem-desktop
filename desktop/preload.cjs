@@ -28,24 +28,27 @@ async function ui2P1Request(channel, ...args) {
 // no UI.1.5 surface calls these methods and no filesystem path/permission is exposed.
 contextBridge.exposeInMainWorld('microchemUi2P1', {
   status: () => ui2P1Request('status'),
+  library: (op,id,value) => ui2P1Request('library',op,id,value),
   openProject: () => ui2P1Request('open'),
-  createProject: (coreText, options = {}) => ui2P1Request('create', options.companion === undefined ? coreText : { coreText, companion: options.companion }),
+  createProject: (coreText, options = {}) => ui2P1Request('create', { coreText, companion: options.companion, thumbnail: options.thumbnail }),
   listRecentProjects: () => ui2P1Request('recent:list'),
   openRecentProject: index => ui2P1Request('recent:open', index),
   saveProject: (handle, coreText, options = {}) => ui2P1Request('save', {
-    handle, coreText,
+    handle, coreText, thumbnail: options.thumbnail,
     ...(options.companion === undefined ? {} : { companion: options.companion }),
     ...(options.expectedBaseDigest === undefined ? {} : { expectedBaseDigest: options.expectedBaseDigest }),
   }),
   closeProject: handle => ui2P1Request('close', handle),
   forkCopiedProject: handle => ui2P1Request('fork', handle),
-  saveProjectAs: handle => ui2P1Request('save-as', handle),
+  saveProjectAs: (handle, working) => ui2P1Request('save-as', handle, working),
   listDrafts: projectId => ui2P1Request('draft:list', projectId),
   readDraft: (draftId, revision) => ui2P1Request('draft:read', draftId, revision),
   saveDraft: (snapshot, expectedRevision) => ui2P1Request('draft:save', snapshot, expectedRevision),
   restoreDraftRevision: (draftId, revision) => ui2P1Request('draft:restore', draftId, revision),
   recoverDraftHead: draftId => ui2P1Request('draft:recover', draftId),
   pruneDraftHistory: (draftId, keep) => ui2P1Request('draft:prune', draftId, keep),
+  unsavedChats: () => ui2P1Request('chat:unsaved'),
+  chatPage: (project, scope, before) => ui2P1Request('chat:page', project, scope, before),
   listTasks: projectId => ui2P1Request('task:list', projectId),
   readTask: taskId => ui2P1Request('task:read', taskId),
   saveTask: (task, expectedRevision) => ui2P1Request('task:save', task, expectedRevision),
@@ -90,6 +93,16 @@ if (process.argv.includes('--mc-unified-bar') && process.isMainFrame) {
         cursor: pointer; border-radius: 11px; padding: 0; -webkit-app-region: no-drag; }
       body .ui1-shell .ui1-topbar { height: 64px; }
       body:has(.ui1-topbar) #mc-window-menu { top: 14px; }
+      body:has(.ui1-classic-bar) #mc-window-menu { top: 9px; }
+      body .ui1-classic-shell {
+        display: grid; height: 100dvh; grid-template-rows: auto minmax(0, 1fr);
+      }
+      body .ui1-classic-shell > .ui1-classic-content { min-height: 0; min-width: 0; overflow: auto; }
+      @media (forced-colors: none) {
+        :where(html, body, .ui1-app-root, .ui1-app-root *) {
+          scrollbar-width: thin; scrollbar-color: #91aa9f transparent;
+        }
+      }
       #mc-window-menu:hover { background: #e5eee6; }
       #mc-window-menu::after { content: ""; width: 16px; height: 2px; background: currentColor;
         border-radius: 2px; box-shadow: 0 -5px currentColor, 0 5px currentColor; }
@@ -149,14 +162,16 @@ if (process.argv.includes('--mc-unified-bar') && process.isMainFrame) {
     button.onclick = () => ipcRenderer.send('microchem:window-menu');
     document.head.append(style);
     document.body.append(button);
-    let home;
+    let captionHeight;
     const syncCaption = () => {
-      const visible = Boolean(document.querySelector('.ui1-topbar'));
-      if (visible === home) return;
-      home = visible;
-      ipcRenderer.send('microchem:home-caption', home);
+      const height = document.querySelector('.ui1-classic-bar') ? 54
+        : document.querySelector('.ui1-ui2-route-host:not([aria-hidden=true]) .ui2-workspace:not([data-presentation=true])') ? 84
+        : document.querySelector('.ui1-topbar') ? 64 : 36;
+      if (height === captionHeight) return;
+      captionHeight = height;
+      ipcRenderer.send('microchem:caption-height', height);
     };
-    new MutationObserver(syncCaption).observe(document.getElementById('root'), { childList: true, subtree: true });
+    new MutationObserver(syncCaption).observe(document.getElementById('root'), { childList: true, subtree: true, attributeFilter: ['aria-hidden', 'data-presentation'] });
     syncCaption();
     window.addEventListener('keydown', e => {
       if (e.altKey && e.code === 'KeyM' && !e.repeat && !document.querySelector('dialog[open]')) {

@@ -95,7 +95,7 @@ function matchesFilters(record: ReactionRecord, query: string, scope: string, to
   return (!scope || record.scope === scope) && (!topic || record.topics?.includes(topic)) && matchesReactionQuery(record, query)
 }
 
-function recordForClip(clip: SceneReactionClip): Flagship | undefined {
+export function recordForClip(clip: SceneReactionClip): Flagship | undefined {
   if (clip.reactionId.startsWith('rx-net-')) {
     if (clip.reactionRevision !== 1 || !clip.equation) return undefined
     return authoredScene(clip.equation, clip.title, clip.reactionId)

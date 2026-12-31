@@ -189,6 +189,17 @@
       padding:8px 12px;min-height:36px;border-radius:8px;background:white;color:#263f35;
       font:inherit;cursor:pointer;
     }
+    /* Muted group labels. Reset the inherited font on selectable rows. */
+    .ui1-app-root select:not([multiple]):is(:not([size]),[size="1"]) optgroup {
+      font:400 12px/1.5 "Segoe UI","Microsoft YaHei UI",sans-serif;
+      color:rgb(38 63 53 / 75%);padding-block-start:8px;
+    }
+    .ui1-app-root select:not([multiple]):is(:not([size]),[size="1"]) optgroup + optgroup {
+      border-top:1px solid #e5ece7;margin-block-start:4px;
+    }
+    .ui1-app-root select:not([multiple]):is(:not([size]),[size="1"]) optgroup option {
+      font:400 14px/1.5 "Segoe UI","Microsoft YaHei UI",sans-serif;
+    }
     .ui1-app-root select option::checkmark {order:1;margin-left:auto;color:#25634d}
     .ui1-app-root select:not([multiple]) option:enabled:hover {background:#f1f5f1}
     .ui1-app-root select:not([multiple]) option:checked:enabled {background:#e2efe7;color:#205743;font-weight:600}

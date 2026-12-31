@@ -1,3 +1,4 @@
+import { refreshFrame } from './lessonFrame'
 import {createScopedViewer,releaseViewer} from '../../viewerLifetime'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import * as mol from '3dmol'
@@ -133,7 +134,6 @@ export function SceneViewer(props: Props) {
     const element = host.current
     if (!model || !element) return
     let viewer: GLViewer | undefined
-    let observer: ResizeObserver | undefined
     setReady(false)
     try {
       viewer = createScopedViewer(()=>mol.createViewer(element, { antialias: true, backgroundColor: '#eaf1f1' }))
@@ -166,6 +166,7 @@ export function SceneViewer(props: Props) {
       })
       const saved = handlers.current.view.camera
       if (Array.isArray(saved)) current.setView(saved, true)
+      refreshFrame.set(element, () => current.render())
       rendered.current = { viewer: current, model: mesh, points, leaders: [] }
       handlers.current.onData({ points, bonds, structure })
       handlers.current.onControl({
@@ -194,15 +195,17 @@ export function SceneViewer(props: Props) {
           }
         },
       })
-      observer = new ResizeObserver(() => current.resize().render())
-      observer.observe(element)
+      // 3Dmol already observes its container and redraws on resize.
       setReady(true)
     } catch (cause) {
       setError(cause instanceof Error ? cause.message : '无法创建三维视图。')
     }
     return () => {
-      observer?.disconnect()
+      refreshFrame.delete(element)
       releaseViewer(viewer)
+      // Drop the retired view's bitmap without touching 3Dmol's shared GL context.
+      const canvas = element.querySelector('canvas')
+      if (canvas) canvas.width = 0
       element.replaceChildren()
       rendered.current = null
       lastFrame.current = undefined

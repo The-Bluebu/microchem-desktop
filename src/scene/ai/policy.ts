@@ -45,6 +45,7 @@ export function selectedContext(
 }
 
 export interface AiRequest {
+  recoverOutput?: boolean
   configurationRevision?: number
   id: string
   mode: AiMode

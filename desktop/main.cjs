@@ -294,7 +294,7 @@ async function ui2P1OpenPath(store, event, filePath) {
     const forkable = state.state === 'copy_detected' && state.forkable === true;
     const scopeId = ui2P1ScopeId(state, filePath);
     const summary = {
-      state: state.state, coreText: state.coreText ?? null, coreDigest: state.coreDigest ?? null,
+      inLibrary: await inLibrary(filePath), state: state.state, coreText: state.coreText ?? null, coreDigest: state.coreDigest ?? null,
       projectId: state.projectId ?? null, revision: state.revision ?? null, title: state.title ?? null,
       lineageId: state.lineageId ?? null, companion: state.companion ?? null,
       scopeId,
@@ -315,13 +315,75 @@ async function ui2P1OpenPath(store, event, filePath) {
     return { ...summary, handle };
   } finally { if (!keep) await store.releaseLease(lease).catch(() => {}); }
 }
+const lessons = require('./lesson-library.cjs').library({
+  profile, install: path.dirname(process.execPath), scopeOf: ui2P1ScopeId,
+  documents: testing ? path.join(process.env.CHEM_DESKTOP_TEST_DOWNLOADS, '隔离文档') : app.getPath('documents'),
+});
+const inLibrary = async file => {
+  const folder = await lessons.root().catch(() => null);
+  return !!folder && path.relative(folder, path.dirname(path.resolve(file))) === '';
+};
+ipcMain.handle('microchem:ui2:p1:library', ui2P1Request(async (store,event,op,id,value) => {
+  if(op==='removeRecent'){
+    const rows=ui2P1ReadRecent();
+    const index=Number(id);
+    if(!Number.isInteger(index)||rows[index]?.lastOpenedAt!==value||!value)throw Error('最近记录已变更。');
+    const tmp=ui2P1RecentFile()+'.'+randomBytes(8).toString('hex')+'.tmp';
+    fs.writeFileSync(tmp,JSON.stringify(rows.filter((_,i)=>i!==index)),{flag:'wx'});
+    fs.renameSync(tmp,ui2P1RecentFile());
+    return ui2P1PublicRecent();
+  }
+  if(['trash','forget','purge','share'].includes(op)){
+    if(projectDialogBusy||ui2P1DialogBusy)throw Error('请先结束当前文件操作。');
+    ui2P1DialogBusy=true;
+    try {
+      if(op==='share'){
+        const data=await lessons.action(store,op,id,value);
+        const result=await dialog.showSaveDialog(window,{title:'分享已保存版本 · 请核对标题及来源',defaultPath:path.join(app.getPath('documents'),'分享课件.microchem'),filters:projectFilters});
+        if(result.canceled||!isWorkbenchSender(event))return false;
+        const file=result.filePath;
+        if(!path.isAbsolute(file)||path.extname(file).toLowerCase()!=='.microchem'||path.basename(file).includes(':'))throw Error('请选择本机 .microchem 文件。');
+        if(file.startsWith('\\\\')||file.startsWith('//'))throw Error('请先导出到本机。');
+        const handle=await fs.promises.open(file,'wx',0o600).catch(error=>{
+          if(error.code==='EEXIST')throw Error('文件已存在，请选择新文件名。')
+          throw error
+        });
+        try {await handle.writeFile(data);await handle.sync()} finally {await handle.close()}
+        return true;
+      }
+      const [action,detail]={
+        trash:['移入回收站','可在我的课件中恢复。'],
+        purge:['永久删除','仅删除回收站中的课件，无法撤销。历史代次和备份可能仍有副本。'],
+        forget:['删除对话','从本机对话、摘要及检索中移除。保留课件，原始任务及历史备份仍可能包含记录。']
+      }[op];
+      const choice=await dialog.showMessageBox(window,{type:'warning',buttons:['取消',action],cancelId:0,defaultId:0,message:action+'？',detail});
+      if(choice.response!==1||!isWorkbenchSender(event))return false;
+      return await lessons.action(store,op,id,value);
+    } finally {ui2P1DialogBusy=false}
+  }
+  if(op === 'choose') {
+    const selection = await dialog.showOpenDialog(window, { title: '选择我的课件目录', properties: ['openDirectory','createDirectory'] });
+    if(selection.canceled || !isWorkbenchSender(event)) return false;
+    await lessons.choose(selection.filePaths[0]);
+    return true;
+  }
+  if(op === 'open') {
+    const filePath=await lessons.resolve(id);
+    if([...ui2P1Handles.values()].some(r=>r.owner===event.sender.id && r.corePath.toLowerCase()===filePath.toLowerCase())) return null;
+    return ui2P1OpenPath(store,event,filePath);
+  }
+  if(op === 'folder') return shell.openPath(await lessons.root());
+  return lessons.action(store,op,id,value);
+}));
 ipcMain.handle('microchem:ui2:p1:open', ui2P1Request(async (store, event) => {
   if (projectDialogBusy || ui2P1DialogBusy) throw Object.assign(new Error('请先结束当前文件操作。'), { code: 'busy' });
   projectDialogBusy = true; ui2P1DialogBusy = true;
   try {
     const choice = await dialog.showOpenDialog(window, { title: '打开 Microchem 工程（UI.2）', properties: ['openFile'], filters: projectFilters });
     if (choice.canceled || !isWorkbenchSender(event)) return null;
-    return await ui2P1OpenPath(store, event, choice.filePaths[0]);
+    const file=choice.filePaths[0];
+    if(!path.isAbsolute(file)||path.extname(file).toLowerCase()!=='.microchem'||path.basename(file).includes(':'))throw Error('请选择 .microchem 工程文件。');
+    return await ui2P1OpenPath(store, event, file);
   } finally { ui2P1DialogBusy = false; projectDialogBusy = false; }
 }));
 ipcMain.handle('microchem:ui2:p1:create', ui2P1Request(async (store, event, payload) => {
@@ -331,21 +393,22 @@ ipcMain.handle('microchem:ui2:p1:create', ui2P1Request(async (store, event, payl
   if (projectDialogBusy || ui2P1DialogBusy) throw Object.assign(new Error('请先结束当前文件操作。'), { code: 'busy' });
   projectDialogBusy = true; ui2P1DialogBusy = true;
   try {
-    const choice = await dialog.showSaveDialog(window, { title: '保存新的 Microchem 工程（UI.2）', defaultPath: path.join(profile, '未命名.microchem'), filters: projectFilters });
-    if (choice.canceled || !isWorkbenchSender(event)) return null;
-    const target = choice.filePath;
+    const doc = JSON.parse(coreText);
+    const subject = doc.structures?.[0]?.title || doc.reactionClips?.[0]?.title || doc.experimentClips?.[0]?.title;
+    const target = await lessons.target(doc.title && doc.title !== '未命名工程' ? doc.title : subject || doc.title);
     const lease = await store.acquireLease(target, { ownerId: `renderer:${event.sender.id}` });
     let keep = false;
     try {
       const saved = await store.saveProject(target, { lease, coreText, expectedBaseDigest: null, ...(companion === undefined ? {} : { companion }) });
       const state = await store.inspectProject(target);
+      const coverSaved = !!await lessons.thumbnail(target,payload.thumbnail,saved.coreDigest).catch(()=>false);
       const scopeId = ui2P1ScopeId(state, target);
       const handle = randomBytes(24).toString('hex');
       ui2P1Handles.set(handle, { owner: event.sender.id, lease, corePath: target });
       ui2P1RememberRecent(target, { title: state.title, projectId: state.projectId, revision: state.revision, lineageId: state.lineageId, scopeId });
       keep = true;
       return {
-        handle, ...saved, state: state.state, coreText: state.coreText, coreDigest: state.coreDigest,
+        inLibrary: true, coverSaved, handle, ...saved, state: state.state, coreText: state.coreText, coreDigest: state.coreDigest,
         projectId: state.projectId, revision: state.revision, title: state.title,
         lineageId: state.lineageId, scopeId, companion: state.companion, writable: true, readOnly: false, recovery: [],
       };
@@ -373,7 +436,9 @@ ipcMain.handle('microchem:ui2:p1:save', ui2P1Request(async (store, event, payloa
     const state = await store.inspectProject(record.corePath);
     ui2P1RememberRecent(record.corePath, { title: state.title, projectId: state.projectId, revision: state.revision, lineageId: state.lineageId, scopeId: ui2P1ScopeId(state, record.corePath) });
   } catch (error) { log(`ui2-p1 recent refresh: ${error.message}`); }
-  return { ...saved, scopeId: 'lineage-' + saved.lineageId };
+  const inside = await inLibrary(record.corePath);
+  const coverSaved = inside && !!await lessons.thumbnail(record.corePath,payload.thumbnail,saved.coreDigest).catch(()=>false);
+  return { ...saved, coverSaved, inLibrary: inside, scopeId: 'lineage-' + saved.lineageId };
 }));
 ipcMain.handle('microchem:ui2:p1:close', ui2P1Request(async (store, event, handle) => {
   const record = ui2P1Handle(store, event, handle);
@@ -387,18 +452,22 @@ ipcMain.handle('microchem:ui2:p1:fork', ui2P1Request(async (store, event, handle
   if (state.state === 'paired_clean') ui2P1RememberRecent(record.corePath, { title: state.title, projectId: state.projectId, revision: state.revision, lineageId: state.lineageId, scopeId: ui2P1ScopeId(state, record.corePath) });
   return { ...result, scopeId: 'lineage-' + result.lineageId, state: state.state, revision: state.revision, coreDigest: state.coreDigest, writable: state.state === 'paired_clean' };
 }));
-ipcMain.handle('microchem:ui2:p1:save-as', ui2P1Request(async (store, event, handle) => {
+ipcMain.handle('microchem:ui2:p1:save-as', ui2P1Request(async (store, event, handle, working) => {
   const record = ui2P1Handle(store, event, handle);
   if (projectDialogBusy || ui2P1DialogBusy) throw Object.assign(new Error('请先结束当前文件操作。'), { code: 'busy' });
   projectDialogBusy = true; ui2P1DialogBusy = true;
   try {
-    const choice = await dialog.showSaveDialog(window, { title: '另存为新的 UI.2 项目', defaultPath: path.join(profile, '未命名.microchem'), filters: projectFilters });
+    const choice = await dialog.showSaveDialog(window, { title: '另存为新的 UI.2 项目', defaultPath: path.join(app.getPath('documents'), '课件副本.microchem'), filters: projectFilters });
     if (choice.canceled || !isWorkbenchSender(event)) return null;
     const target = choice.filePath;
     const lease = await store.acquireLease(target, { ownerId: `renderer:${event.sender.id}` });
     let keep = false;
     try {
-      const saved = await store.saveAsFork(record.corePath, target, { lease });
+      if (fs.existsSync(target)) throw Error('另存目标已存在，请换一个名称。');
+      const saved = working?.coreText ? await store.saveProject(target, {
+        lease, coreText:working.coreText, expectedBaseDigest:null,
+        ...(working.companion === undefined ? {} : {companion:working.companion}),
+      }) : await store.saveAsFork(record.corePath, target, { lease });
       const nextScope = 'lineage-' + saved.lineageId;
       try {
         const state = await store.inspectProject(target);
@@ -407,7 +476,7 @@ ipcMain.handle('microchem:ui2:p1:save-as', ui2P1Request(async (store, event, han
       const nextHandle = randomBytes(24).toString('hex');
       ui2P1Handles.set(nextHandle, { owner: event.sender.id, lease, corePath: target });
       keep = true;
-      return { handle: nextHandle, ...saved, scopeId: nextScope };
+      return { handle: nextHandle, ...saved, scopeId: nextScope, inLibrary: await inLibrary(target) };
     } finally { if (!keep) await store.releaseLease(lease).catch(() => {}); }
   } finally { ui2P1DialogBusy = false; projectDialogBusy = false; }
 }));
@@ -417,10 +486,15 @@ ipcMain.handle('microchem:ui2:p1:draft:save', ui2P1Request((store, _event, snaps
 ipcMain.handle('microchem:ui2:p1:draft:restore', ui2P1Request((store, _event, draftId, revision) => store.restoreDraftRevision(draftId, revision)));
 ipcMain.handle('microchem:ui2:p1:draft:recover', ui2P1Request((store, _event, draftId) => store.recoverDraftHead(draftId)));
 ipcMain.handle('microchem:ui2:p1:draft:prune', ui2P1Request((store, _event, draftId, keep) => store.pruneDraftHistory(draftId, keep === undefined ? {} : { keep })));
+ipcMain.handle('microchem:ui2:p1:chat:unsaved', ui2P1Request(store => store.unsavedChats()));
+ipcMain.handle('microchem:ui2:p1:chat:page', ui2P1Request((store, _event, project, scope, before) => store.chatPage(project, scope, before)));
 ipcMain.handle('microchem:ui2:p1:task:list', ui2P1Request((store, _event, projectId) => store.listTasks(projectId ? { projectId } : {})));
 ipcMain.handle('microchem:ui2:p1:task:read', ui2P1Request((store, _event, taskId) => store.readTask(taskId)));
 ipcMain.handle('microchem:ui2:p1:task:save', ui2P1Request((store, _event, task, expectedRevision) => store.saveTask(task, { expectedRevision })));
-ipcMain.handle('microchem:ui2:p1:task:recover', ui2P1Request((store) => store.recoverTasksAfterRestart()));
+ipcMain.handle('microchem:ui2:p1:task:recover', ui2P1Request(async store => {
+  const { interrupted, automaticActions } = await store.recoverTasksAfterRestart();
+  return { interrupted, automaticActions };
+}));
 
 // P3/P4 active-execution lease. Only one window may run an Agent for the
 // same lineage/project scope. Different scopes stay independent; a dead
@@ -579,11 +653,11 @@ async function restore() {
 }
 function action(fn) { return () => Promise.resolve().then(fn).catch(err => { log(`menu error: ${err.message}`); dialog.showErrorBox('操作未完成', err.message); }); }
 const unifiedBar = ui2PreviewBuild && process.platform === 'win32';
-ipcMain.on('microchem:home-caption', (event, home) => {
+ipcMain.on('microchem:caption-height', (event, height) => {
   if (!unifiedBar || !window || window.isDestroyed() || event.sender !== window.webContents ||
       event.senderFrame !== window.webContents.mainFrame || !event.sender.getURL().startsWith(origin + '/') ||
-      typeof home !== 'boolean') return;
-  window.setTitleBarOverlay({ height: home ? 64 : 36 });
+      ![36, 54, 64, 84].includes(height)) return;
+  window.setTitleBarOverlay({ height });
 });
 ipcMain.on('microchem:window-menu', event => {
   if (!unifiedBar || !window || window.isDestroyed() || event.sender !== window.webContents ||

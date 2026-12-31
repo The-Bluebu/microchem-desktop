@@ -4,15 +4,17 @@
 
 ## 尽精微，见万象。
 
-**Public Preview　·　6.1.0-ui2.preview.5　·　Windows x64**
+**Public Preview　·　6.1.0-ui2.preview.5　·　Library 01　·　Windows x64**
 
 为化学课堂设计的智能科学工作台。用一句话提出问题，让教学助手调用科学工具，把结果放到可以旋转、暂停、测量的画布上。
 
-[☉ 产品官网](https://the-bluebu.github.io/microchem-desktop/)　·　[下载 Windows x64 压缩包](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5/Microchem-6.1.0-ui2.preview.5-win-x64.zip) · [Windows Guide](DOWNLOAD.md)　·　[GitHub Releases](https://github.com/The-Bluebu/microchem-desktop/releases/tag/v6.1.0-ui2.preview.5)
+[☉ 产品官网](https://the-bluebu.github.io/microchem-desktop/)　·　[下载 Windows x64 压缩包](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5-library.1/Microchem-6.1.0-ui2.preview.5-library.1-win-x64.zip) · [Windows Guide](DOWNLOAD.md)　·　[GitHub Releases](https://github.com/The-Bluebu/microchem-desktop/releases/tag/v6.1.0-ui2.preview.5-library.1)
 
 > Windows x64 · ZIP · Public Preview · 非商业使用免费，无需申请。商业使用须另获书面授权。经典工作区无需 API。教学助手、按需动画与智能结构生成需要自备 API，调用费用由服务商收取。
 
 ![Microchem UI.2](docs/home.png)
+
+**课件更新 01** · Ctrl+S 保存，按化学式找回课件，接着上次的对话备课。旧版本可恢复为副本，分享时不附带聊天记录。[查看更新](DOWNLOAD.md#library-01)
 
 ## Microchem 能做什么
 
@@ -122,4 +124,4 @@ DeepSeek Flash 已实测。自定义兼容端点使用 /chat/completions，要�
 
 “没有动画，很抽象。”这句教师反馈，让有计算机专业背景的 Bluebu 把注意力从积累模型，转向让老师在提问时就能组织演示。
 
-> 第三方科研数据适用各自的许可条款。对于聚合数据库中的部分资料，我们无法保证每位贡献者均已授权所有用途。再分发或商业使用前，请核对原始记录及适用授权。 [科研数据来源](https://github.com/The-Bluebu/microchem-desktop/blob/v6.1.0-ui2.preview.5/licenses/structure-sources.tsv)
+> 第三方科研数据适用各自的许可条款。对于聚合数据库中的部分资料，我们无法保证每位贡献者均已授权所有用途。再分发或商业使用前，请核对原始记录及适用授权。 [科研数据来源](https://github.com/The-Bluebu/microchem-desktop/blob/v6.1.0-ui2.preview.5-library.1/licenses/structure-sources.tsv)

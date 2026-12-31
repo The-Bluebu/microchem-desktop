@@ -2,6 +2,27 @@ import { describe, expect, it } from 'vitest'
 import { buildP3Prompt, parseP3Decision, type P3PromptState } from './model'
 import { P3_TOOL_DEFINITIONS } from '../draft-sandbox/tools'
 
+it('keeps periodic requests out of molecular fallback after a local miss', () => {
+  for (const goal of ['显示某种矿物的晶胞', 'show the crystal lattice', '按这个化学式绘制']) {
+    const prompt = buildP3Prompt(promptState({ goal, teacherAnswer: '按晶体结构展示',
+      recentResults: [{ nodeId: 's', tool: 'resource.search', ok: true, summary: '未找到', output: { results: [] } }] }))
+    expect(prompt).toContain('建议提供 CIF')
+    expect(prompt).not.toContain('molecule.create_from_pubchem')
+  }
+})
+
+it('checks typical ionic charge without asserting a structure from a formula', () => {
+  for (const goal of ['画一下K2NaAlF4的结构', '画一下Rb₂LiAlCl₄的结构']) {
+    const prompt = buildP3Prompt(promptState({ goal }))
+    expect(prompt).toContain('净电荷为 +2')
+    expect(prompt).not.toContain('molecule.create_from_pubchem')
+  }
+  expect(buildP3Prompt(promptState({goal: '画一下K2NaAlF6的结构'}))).toContain('疑似无机盐')
+  expect(buildP3Prompt(promptState({goal: '画一下乙醇分子结构', recentResults: [
+    { nodeId: 's', tool: 'resource.search', ok: true, summary: '未找到', output: { results: [] } },
+  ] }))).toContain('molecule.create_from_pubchem')
+})
+
 function promptState(overrides: Partial<P3PromptState> = {}): P3PromptState {
   return {
     goal: '解释氨和甲烷键角的差别', scopeId: 'scope-a', projectId: 'project-a',

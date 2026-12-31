@@ -1,3 +1,5 @@
+import { lessonFrame } from '../../scene/ui/lessonFrame'
+import { LessonLibrary } from './LessonLibrary'
 import {
   lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState,
   type CSSProperties, type KeyboardEvent, type PointerEvent,
@@ -103,11 +105,16 @@ async function setNativePanelButton(host: HTMLElement | null, label: '切换场�
 export function UI2ProjectWorkspace({ active = true, initialPrompt, initialProject = null, classicReturn = null, p3Enabled = false, p4Enabled = false, p5Enabled = false, onBackHome, onOpenClassic }: Props) {
   const [initialScope] = useState(() => initialProject ? scopeIdFromResult(initialProject) : newUnsavedScopeId())
   const initialCore = initialProject?.coreText ? canonicalProjectText(initialProject.coreText) : undefined
-  const initialSaved = initialProject?.writable ? initialCore ?? null : null
+  const initialSaved = initialProject?.writable && initialProject.state !== 'unsaved' ? initialCore ?? null : null
   const initialP4ProjectId = initialProject?.projectId ?? decodeSceneDocumentSafe(initialCore ?? '')?.id ?? ''
   const initialP4Inspection = p4Enabled ? normalizeCompanion(initialProject?.companion, initialP4ProjectId) : null
   const [sceneText, setSceneText] = useState<string | undefined>(initialCore)
   const [savedText, setSavedText] = useState<string | null>(initialSaved)
+  const [library, setLibrary] = useState<boolean>()
+  const [inside, setInside] = useState(initialProject?.inLibrary ?? false)
+  const savingRef = useRef(false)
+  const closing = useRef(false)
+  const exitDialog = useRef<HTMLDialogElement>(null)
   const [handle, setHandle] = useState<string | null>(initialProject?.handle ?? null)
   const [coreDigest, setCoreDigest] = useState<string | null>(initialProject?.coreDigest ?? null)
   const [projectId, setProjectId] = useState<string | null>(initialProject?.projectId ?? decodeSceneDocumentSafe(initialCore ?? '')?.id ?? null)
@@ -619,16 +626,22 @@ export function UI2ProjectWorkspace({ active = true, initialPrompt, initialProje
   const undo = async () => { await clickNativeTitle('撤销') }
   const redo = async () => { await clickNativeTitle('重做') }
 
-  const openProject = async () => {
+  const openProject = async (id?:string) => {
+    if (id?.startsWith('unsaved-')) {
+      const draft = (await ui2P1Bridge()?.unsavedChats?.())?.find(row=>row.scopeId===id)
+      if (!draft) throw new Error('对话已迁移，请重新打开课件库。')
+      return newProject(draft)
+    }
     const bridge = ui2P1Bridge()
     if (!bridge || busy) return
     if (blockP3Mutation()) return
-    if (dirty && savedText !== null && !window.confirm('当前画布有未保存修改，仍要打开另一个项目吗？本机草稿会保留。')) return
+    if (meaningful && !window.confirm('当前画布有未保存修改，仍要打开另一个项目吗？本机草稿会保留。')) return
     setBusy('open'); setMoreOpen(false)
     try {
       await controllerRef.current?.flushBeforeApply()
-      const result = await bridge.openProject()
+      const result = id ? await bridge.library?.('open',id) as Ui2P1ProjectResult : await bridge.openProject()
       if (!result) return
+      setInside(!!result.inLibrary)
       await applyProjectResult(result)
     } catch (error) { showFeedback({ kind: 'error', text: errorMessage(error) }) }
     finally { setBusy(null) }
@@ -667,18 +680,27 @@ export function UI2ProjectWorkspace({ active = true, initialPrompt, initialProje
     else showFeedback({ kind: 'error', text: result.reason || '工程处于只读保护，当前不会覆盖原文件。' })
   }
 
-  const newProject = async () => {
+  const [unsavedChats, setUnsavedChats] = useState<{ projectId: string; scopeId: string; updatedAt: string }[]>([])
+  useEffect(() => {
+    if (!moreOpen) return
+    let live = true
+    void ui2P1Bridge()?.unsavedChats?.().then(rows => {
+      if (live) setUnsavedChats(rows.filter(row => row.scopeId !== scopeId && isValidScopeId(row.scopeId)))
+    }).catch(() => { if (live) setUnsavedChats([]) })
+    return () => { live = false }
+  }, [moreOpen, scopeId])
+  const newProject = async (resume?: { projectId: string; scopeId: string }) => {
     if (busy) return
     if (blockP3Mutation()) return
-    if (dirty && savedText !== null && !window.confirm('当前画布有未保存修改，仍要新建空白项目吗？本机草稿会保留。')) return
+    if (meaningful && !window.confirm('当前画布有未保存修改，仍要新建空白项目吗？本机草稿会保留。')) return
     setBusy('new'); setMoreOpen(false)
     try {
       await controllerRef.current?.flushBeforeApply()
       const old = handleRef.current
       if (old) { await ui2P1Bridge()?.closeProject(old).catch(() => {}); handleRef.current = null; setHandle(null) }
-      const blank = encodeSceneDocument(createSceneDocument())
+      const blank = encodeSceneDocument({ ...createSceneDocument(), ...(resume ? { id: resume.projectId } : {}) })
       const decoded = decodeSceneDocument(blank)
-      const nextScope = newUnsavedScopeId()
+      const nextScope = resume?.scopeId ?? newUnsavedScopeId()
       lastSceneRef.current = blank; savedTextRef.current = null; coreDigestRef.current = null
       setSavedText(null); setCoreDigest(null); setReadOnlyMode(false); setForkable(false); setReason(null); setRecoveryNotice(null); setPendingDraft(null)
       setProjectId(decoded.id); setSceneText(blank); setSceneKey(value => value + 1); setSaveFailure(null)
@@ -689,33 +711,60 @@ export function UI2ProjectWorkspace({ active = true, initialPrompt, initialProje
       }
       changeScope(nextScope, { resetAssistant: true, migrateEditor: false })
       setProjectLifecycle(undefined)
-      showFeedback({ kind: 'info', text: '已新建空白科学项目', detail: '保存时将选择文件位置' })
+      showFeedback({ kind: 'info', text: resume ? '已切回未命名工程，若有画布草稿请确认恢复' : '已新建空白科学项目', detail: '保存时将选择文件位置' })
     } finally { setBusy(null) }
   }
 
-  const saveProject = async () => {
-    const bridge = ui2P1Bridge(); const text = sceneText
-    if (!bridge || !text || busy || saving) return
+  const saveProject = async (copy = false) => {
+    const bridge = ui2P1Bridge()
+    let text = sceneText
+    if (!bridge || !text || busy || saving || savingRef.current) return
     if (blockP3Mutation(true)) return
     if (!canWrite) { showFeedback({ kind: 'error', text: forkable ? '请先建立独立副本，再保存。' : '当前工程为只读保护，不会覆盖原文件。' }); return }
+    savingRef.current = true
     setSaving(true); setMoreOpen(false); setSaveFailure(null)
     try {
       await controllerRef.current?.flushBeforeApply()
-      const decodedForSave = decodeSceneDocumentSafe(text)
+      let decodedForSave = decodeSceneDocumentSafe(text)
+      if (!handleRef.current && decodedForSave?.title === '未命名工程') {
+        const name = decodedForSave.structures[0]?.title ||
+          (decodedForSave.reactionClips?.length ? '反应演示' : decodedForSave.experimentClips?.length ? '虚拟实验' : '')
+        if (name) {
+          decodedForSave = { ...decodedForSave, title: name.slice(0, 120), revision: decodedForSave.revision + 1 }
+          text = encodeSceneDocument(decodedForSave)
+        }
+      }
+      const thumbnail = previewActive ? undefined : await lessonFrame(canvasHost.current, decodedForSave)
       const companionToSave = p4Enabled && decodedForSave ? companionForSave(p4CompanionRef.current, decodedForSave) : undefined
       const savedOverlayDigest = p4Enabled ? overlayDigest(p4CompanionRef.current) : null
       let digest: string | null
       let generation: number
       let nextScope: string | undefined
-      if (!handleRef.current) {
-        const created = await bridge.createProject(text, companionToSave ? { companion: companionToSave } : undefined)
+      let coverSaved: boolean | undefined
+      let inLibrary = inside
+      if (!handleRef.current || copy) {
+        const created = await bridge.createProject(text, {thumbnail,companion:companionToSave})
         if (!created) return
+        if (copy) {
+          await bridge.closeProject(created.handle!)
+          showFeedback({kind:'success', text:'副本已加入我的课件，当前工程位置未变'})
+          return true
+        }
+        if (text !== sceneText && lastSceneRef.current === sceneText) {
+          lastSceneRef.current = text
+          setSceneText(text)
+          setSceneKey(value => value + 1)
+        }
+        coverSaved = created.coverSaved
+        inLibrary = !!created.inLibrary
         handleRef.current = created.handle; setHandle(created.handle)
         digest = created.coreDigest; generation = created.generation
         setProjectId(created.projectId)
         nextScope = created.scopeId ?? (created.lineageId ? scopeIdFromLineage(created.lineageId) : undefined)
       } else {
-        const saved = await bridge.saveProject(handleRef.current, text, { ...(coreDigestRef.current ? { expectedBaseDigest: coreDigestRef.current } : {}), ...(companionToSave ? { companion: companionToSave } : {}) })
+        const saved = await bridge.saveProject(handleRef.current, text, { thumbnail, ...(coreDigestRef.current ? { expectedBaseDigest: coreDigestRef.current } : {}), ...(companionToSave ? { companion: companionToSave } : {}) })
+        coverSaved = saved.coverSaved
+        inLibrary = !!saved.inLibrary
         digest = saved.coreDigest; generation = saved.generation
         nextScope = saved.scopeId ?? (saved.lineageId ? scopeIdFromLineage(saved.lineageId) : undefined)
       }
@@ -727,14 +776,16 @@ export function UI2ProjectWorkspace({ active = true, initialPrompt, initialProje
       // P1 committed the pair; tell the existing native assistant about that
       // exact event instead of letting its last "modified/unsaved" note stand.
       setProjectLifecycle({ id: crypto.randomUUID(), kind: 'saved', title: scene?.title || '未命名工程', revision: scene?.revision ?? 0 })
-      setFeedback({ kind: 'success', text: '已保存到文件并读回验证', detail: `成对版本 · 代 ${generation} · SHA-256 ${digest?.slice(0, 10)}…${p4Enabled ? ' · 已应用证据/已确认讲解随同一代提交' : ''}` })
+      setInside(inLibrary)
+      setFeedback({ kind: 'success', text: inLibrary ? '已保存至我的课件' : '已保存到文件并读回验证', detail: inLibrary && coverSaved === false ? '本次未取得画布封面。可在画面加载后再次保存。' : `成对版本 · 代 ${generation} · SHA-256 ${digest?.slice(0, 10)}…${p4Enabled ? ' · 已应用证据/已确认讲解随同一代提交' : ''}` })
       if (feedbackTimer.current) window.clearTimeout(feedbackTimer.current)
       feedbackTimer.current = window.setTimeout(() => setFeedback(null), 5200)
+      return true
     } catch (error) {
       const message = errorMessage(error)
       setSaveFailure(message)
-      showFeedback({ kind: 'error', text: '这次没有保存成功；原文件与工作副本未被覆盖。', detail: message }, false)
-    } finally { setSaving(false) }
+      setFeedback(null)
+    } finally { savingRef.current = false; setSaving(false) }
   }
 
   const saveAs = async () => {
@@ -743,12 +794,15 @@ export function UI2ProjectWorkspace({ active = true, initialPrompt, initialProje
     if (blockP3Mutation()) return
     setMoreOpen(false); setSaving(true); try {
       await controllerRef.current?.flushBeforeApply()
-      const result = await bridge.saveProjectAs(handleRef.current)
+      const doc = decodeSceneDocumentSafe(sceneText ?? '')
+      const result = await bridge.saveProjectAs(handleRef.current, {coreText:sceneText,
+        companion: p4Enabled && doc ? companionForSave(p4CompanionRef.current, doc) : undefined})
       if (!result) return
       if (handleRef.current && handleRef.current !== result.handle) await bridge.closeProject(handleRef.current).catch(() => {})
       handleRef.current = result.handle; setHandle(result.handle)
       const nextScope = result.scopeId ?? (result.lineageId ? scopeIdFromLineage(result.lineageId) : undefined)
-      if (nextScope && isValidScopeId(nextScope)) changeScope(nextScope, { migrateEditor: true, handoverTasks: true })
+      setInside(!!result.inLibrary)
+      if (nextScope && isValidScopeId(nextScope)) changeScope(nextScope, { migrateEditor: true, resetAssistant: true })
       coreDigestRef.current = result.coreDigest; setCoreDigest(result.coreDigest)
       savedTextRef.current = sceneText ?? null; setSavedText(sceneText ?? null)
       setPendingDraft(null)
@@ -775,7 +829,7 @@ export function UI2ProjectWorkspace({ active = true, initialPrompt, initialProje
     finally { setBusy(null) }
   }
 
-  const maybeDiscard = (message: string) => !dirty || savedText === null || window.confirm(message)
+  const maybeDiscard = (message: string) => !meaningful || window.confirm(message)
   const backHome = async () => {
     if (p3Running) { showFeedback({ kind: 'info', text: 'AI 任务正在执行；请先停止或等待完成后再返回首页。' }); return }
     if (previewActive && !window.confirm('AI 草稿尚未处理，仍保存在本机任务账本中。确定返回首页吗？')) return
@@ -946,6 +1000,29 @@ export function UI2ProjectWorkspace({ active = true, initialPrompt, initialProje
       setClassroomTemporaryMeasurements([])
     } catch (error) { showFeedback({ kind: 'error', text: '退出课堂展示失败', detail: errorMessage(error) }) }
   }
+  const meaningful = dirty && (savedText !== null || !!scene?.revision || !!scene?.structureCount || !!scene?.measurementCount || title !== '未命名工程' || p4Dirty)
+  useEffect(() => {
+    if (!active) return
+    const key = (e: globalThis.KeyboardEvent) => {
+      if (!(e.ctrlKey || e.metaKey) || e.key.toLowerCase() !== 's' || e.defaultPrevented) return
+      e.preventDefault()
+      e.stopPropagation()
+      if (classroomSessionRef.current || library !== undefined) return
+      if (document.activeElement?.classList.contains('ui2-title')) {
+        ;(document.activeElement as HTMLElement).blur()
+        window.setTimeout(() => root.current?.querySelector<HTMLButtonElement>('button[aria-label="保存"]')?.click(),0)
+      } else void (e.shiftKey ? saveAs() : saveProject())
+    }
+    const leave = (e: BeforeUnloadEvent) => {
+      if (closing.current || (!meaningful && !savingRef.current)) return
+      e.preventDefault()
+      e.returnValue = false
+      if (!exitDialog.current?.open) exitDialog.current?.showModal()
+    }
+    window.addEventListener('keydown',key,true)
+    window.addEventListener('beforeunload',leave)
+    return () => { window.removeEventListener('keydown',key,true); window.removeEventListener('beforeunload',leave) }
+  })
   const onRootKeyDown = (event: React.KeyboardEvent<HTMLElement>) => {
     if (classroomSessionRef.current) {
       if (event.key === 'Escape') { event.preventDefault(); event.stopPropagation(); void exitClassroom(); return }
@@ -997,7 +1074,13 @@ export function UI2ProjectWorkspace({ active = true, initialPrompt, initialProje
           <details ref={moreRef} className="ui2-more" data-open={moreOpen} onToggle={event => setMoreOpen((event.currentTarget as HTMLDetailsElement).open)}>
             <summary aria-label="更多项目操作" title="更多项目操作"><MoreHorizontal size={17} /></summary>
             <div className="ui2-more-menu" role="menu">
+              <button role="menuitem" onClick={()=>{setMoreOpen(false);setLibrary(false)}}>我的课件</button>
+              <button role="menuitem" onClick={()=>{setMoreOpen(false);setLibrary(true)}}>最近对话</button>
+              <button role="menuitem" onClick={()=>void saveProject()} disabled={saving || p3Running}>保存课件 · Ctrl+S</button>
+              {handle && <button role="menuitem" disabled={saving || p3Running} onClick={()=>void saveProject(true)}>{inside?'保存副本到我的课件':'加入我的课件'}</button>}
               <button role="menuitem" onClick={() => void newProject()} disabled={previewActive || p3Running}><Plus size={15} />新建空白项目</button>
+              {unsavedChats.map(row => <button key={row.scopeId} role="menuitem" disabled={previewActive || p3Running}
+                onClick={() => void newProject(row)}>继续未命名对话 · {new Date(row.updatedAt).toLocaleString()}</button>)}
               <button role="menuitem" onClick={() => void saveAs()} disabled={!handle || !canWrite || previewActive || p3Running}><Save size={15} />另存为新项目…</button>
               <button role="menuitem" onClick={() => void openClassic()}><Columns2 size={15} />在经典工作台中继续</button>
               <span className="ui2-menu-sep" />
@@ -1025,7 +1108,7 @@ export function UI2ProjectWorkspace({ active = true, initialPrompt, initialProje
         {classicImportCandidate && <div className="ui2-feedback ui2-feedback-info" data-p6="classic-import"><History size={15} /><div><strong>另一个经典工程已带回</strong><small>当前 UI.2 工程和 AI 会话保持不变。可另开为独立工作副本，之后由 UI.2 另存，不会覆盖经典工程。</small></div><button className="ui2-banner-action" onClick={() => void continueWithClassicImport()}>作为独立副本继续</button><button className="ui2-banner-link" onClick={() => setClassicImportCandidate(null)}>保留当前工程</button></div>}
         {pendingDraft && <div className="ui2-feedback ui2-feedback-draft"><History size={15} /><div><strong>发现上次未应用的本机草稿</strong><small>自动暂存于修订 {pendingDraft.revision}{pendingDraft.recovered ? '（从上一完整版本恢复）' : ''}。草稿不会自动覆盖已保存项目。</small></div><button className="ui2-banner-action" onClick={restoreDraft}>恢复草稿</button><button className="ui2-banner-link" onClick={() => setPendingDraft(null)}>保留已保存版本</button></div>}
         {adoptedUndo && <div className="ui2-feedback ui2-feedback-success"><Check size={15} /><div><strong>已采用 AI 科学成果到工作副本 · 尚未保存文件</strong><small>AI 讲解仍是独立待审草稿，未随采用进入。{adoptedUndo ? '可在继续操作前撤销本次采用。' : ''}</small></div><button className="ui2-banner-action" onClick={undoAdoptedScience}>撤销采用</button><button className="ui2-banner-link" onClick={() => setAdoptedUndo(null)}>知道了</button></div>}
-        {saveFailure && <div className="ui2-feedback ui2-feedback-error"><AlertTriangle size={15} /><div><strong>保存未提交，已保留上一完整版本</strong><small>{saveFailure}</small></div><button className="ui2-banner-action" onClick={() => void saveProject()}>重试保存</button><button className="ui2-banner-link" onClick={() => void openProject()}>重新打开工程</button></div>}
+        {saveFailure && <div className="ui2-feedback ui2-feedback-error"><AlertTriangle size={15} /><div><strong>保存未完成，当前工作副本仍保留</strong><small>{saveFailure}</small></div><button className="ui2-banner-action" onClick={() => void saveProject()}>重试保存</button><button className="ui2-banner-link" onClick={()=>setLibrary(false)}>选择课件目录</button><button className="ui2-banner-link" onClick={() => void openProject()}>重新打开工程</button></div>}
       </div>}
 
       <div ref={canvasHost} inert={Boolean(overlayFrame)} className="ui11-science-workspace ui2-canvas-host">
@@ -1113,13 +1196,13 @@ export function UI2ProjectWorkspace({ active = true, initialPrompt, initialProje
         </div>
       </header>
       {sceneContext && <div className="ui11-canvas-context ui2-canvas-context">
-        {p3Ready && !manualAssistant && <button type="button" className="ui2-new-chat" disabled={p3Running} onClick={() => p3Ref.current?.newChat()}>＋ 新对话</button>}
+        {p3Ready && !manualAssistant && <button type="button" className="ui2-new-chat" onClick={() => p3Ref.current?.newChat()}>＋ 新对话</button>}
         <span className="ui11-context-label">当前项目</span><strong title={sceneContext.title}>{sceneContext.title || '未命名工程'}</strong>
         {sceneContext.resources.length > 0 && <small>{sceneContext.resources.slice(0, 2).join(' · ')}{sceneContext.resources.length > 2 ? ` +${sceneContext.resources.length - 2}` : ''}</small>}
       </div>}
       <div className="ui11-assistant-content ui2-assistant-content">
         {p3Ready && !manualAssistant ? (p3Bridge && scene?.projectId ? <P3AssistantPanel key={assistantSessionKey} ref={p3Ref} bridge={p3Bridge}
-          identity={{ scopeId, projectId: scene.projectId, lineageId: p3LineageId }} initialGoal={initialPrompt} workingSceneText={sceneText}
+          identity={{ scopeId, projectId: scene.projectId, lineageId: p3LineageId }} initialGoal={assistantSessionKey === initialScope ? initialPrompt : ''} workingSceneText={sceneText}
           p4Enabled={p4Enabled} allowExternalChemistryResearch={externalChemistryResearch} ownerId={sessionId} workingCompanion={p4Enabled ? p4Companion : undefined} onP4Apply={applyP4WorkingChange} onP4CanvasState={setP4Canvas} reactionRuntime={reactionRuntimeRef.current ?? undefined} reactionRuntimeScopeId={agentRuntimeScopeId}
           onPreviewChange={preview => {
             const standalone = preview && !preview.artifacts.length ? preview.presentation.lessonFocus : undefined
@@ -1154,6 +1237,15 @@ export function UI2ProjectWorkspace({ active = true, initialPrompt, initialProje
       onToggleMeasurements={() => setClassroomMeasurementsOpen(value => !value)} onToggleTeaching={() => setClassroomTeachingOpen(value => !value)}
       onToggleMeasurementTool={() => setClassroomMeasurementToolOpen(value => !value)} onExit={() => void exitClassroom()} />}
   </main>
+    <dialog className="mc-lessons" style={{height:'auto',width:400}} ref={exitDialog}>
+      <strong>关闭前保存当前课件？</strong>
+      {saveFailure && <p role="alert">{saveFailure}</p>}
+      <section><button disabled={saving || p3Running} onClick={async()=>{if(await saveProject()){closing.current=true;window.close()}}}>保存并关闭</button>
+      <button disabled={saving} onClick={async()=>{await controllerRef.current?.flushBeforeClose();closing.current=true;window.close()}}>不保存关闭</button>
+      <button onClick={()=>exitDialog.current?.close()}>取消</button></section>
+    </dialog>
+    {library !== undefined && <LessonLibrary conversations={library} activeScope={scopeId} open={openProject} close={()=>setLibrary(undefined)}/>}
+
     <dialog ref={settingsDialog} className="ui2-model-settings" aria-label="AI 模型设置" onClose={() => setSettingsOpen(false)}>
       <header><strong>AI 模型设置</strong><button type="button" onClick={() => settingsDialog.current?.close()}>关闭设置</button></header>
       {settingsOpen && <Suspense fallback={<p>正在读取设置…</p>}><AiSettingsPanel /></Suspense>}

@@ -337,3 +337,6 @@ section p{line-height:1.8}
  #rx .rail::after{height:96vh;height:96svh}
 
 }
+
+#download .release-note{margin-bottom:24px;border-bottom:1px solid var(--line)}#download .release-note summary{display:flex;align-items:center;gap:12px}#download .release-note svg{color:var(--accent);flex:none}#download .release-note summary small{display:inline;margin:0;font:500 .8rem/1.4 system-ui;opacity:.8}#download .release-note p{font-size:1rem;line-height:1.75}
+#download .release-note summary{justify-content:flex-start}#download .release-note summary::after{margin-left:auto}

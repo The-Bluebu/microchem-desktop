@@ -2,6 +2,7 @@ import { isLessonStep, lessonTargets } from '../lessons/catalog'
 import { createSceneDocument, decodeSceneDocument, encodeSceneDocument } from '../../scene/core'
 import { advanceTask, isReviewOpenForTask, type TaskEvent } from '../lifecycle/taskMachine'
 import { DraftAutosaveController } from '../drafts/autosave'
+import { Conversation } from './conversation'
 import { P3_DEFAULT_LIMITS, type P3Attempt, type P3DraftEnvelope, type P3Execution, type P3Limits, type P3PlanNode, type P3Preview, type P3Snapshot, type P3TaskRecord } from './types'
 import { NativeDraftSandbox, emptyPresentation, type DraftSandboxState } from '../draft-sandbox/tools'
 import { EquationInputError, P3ToolError, type DraftArtifact, type DraftPresentation, type JsonObject, type P3ToolName } from '../draft-sandbox/types'
@@ -160,6 +161,11 @@ function toNode(step: { id: string; title: string; tool: string; dependsOn: stri
   }
 }
 
+function rejectCredentials(text: string) {
+  if (/(?:<think>|\bsk-[\w-]{10,}|authorization\s*:|bearer\s+\S+|api[_ -]?key\s*[:=])/i.test(text))
+    throw new Error('请移除密钥或请求头后再发送。')
+}
+
 export class P3Orchestrator {
   readonly limits: P3Limits
   private identity: Identity
@@ -184,7 +190,12 @@ export class P3Orchestrator {
 
   private now() { return (this.options.now ?? (() => new Date()))() }
   private stamp() { return this.now().toISOString() }
-  private emit() { this.options.onChange?.(this.snapshot()) }
+  readonly conversation = new Conversation()
+  private emit() {
+    const snapshot = this.snapshot()
+    this.conversation.update(snapshot)
+    this.options.onChange?.(snapshot)
+  }
   private get bridge() { return this.options.bridge }
 
   private async acquireExecutionLease(taskId: string) {
@@ -317,6 +328,9 @@ export class P3Orchestrator {
       ...(node.output && node.status === 'done' ? { output: node.output as JsonObject } : {}),
     }))
     return {
+      facts: this.conversation.summary(this.task!.taskId),
+      history: this.conversation.context(this.task!.taskId),
+      clarifications: this.execution!.clarifications,
       goal: this.execution!.goal, scopeId: this.execution!.scopeId, projectId: this.execution!.projectId, draftSummary,
       plan: this.execution!.plan.map(node => ({ id: node.id, title: node.title, tool: node.tool, dependsOn: node.dependsOn, status: node.status, ...(node.summary ? { summary: node.summary } : {}), ...(node.error ? { error: node.error } : {}) })),
       recentResults, ...(this.execution!.pendingQuestion ? { pendingQuestion: this.execution!.pendingQuestion } : {}),
@@ -329,6 +343,14 @@ export class P3Orchestrator {
   /** Loads durable state only. It never calls a model, tool, or apply function. */
   async loadLatestTask(): Promise<P3Snapshot> {
     if (this.running) return this.snapshot()
+    if (this.bridge.chatPage) {
+      const page = await this.bridge.chatPage(this.identity.projectId, this.identity.scopeId)
+      this.conversation.restore(page)
+      const latest = page.turns.at(-1)
+      if (latest && latest.scopeId === this.identity.scopeId) return this.loadTask(latest.taskId)
+      this.emit()
+      return this.snapshot()
+    }
     const tasks = await this.bridge.listTasks(this.identity.projectId) as unknown as P3TaskRecord[]
     const matching = tasks.filter(task => task && task.scopeId === this.identity.scopeId && task.execution)
       .sort((a, b) => String(b.execution?.startedAt ?? b.updatedAt ?? '').localeCompare(String(a.execution?.startedAt ?? a.updatedAt ?? '')))
@@ -338,11 +360,20 @@ export class P3Orchestrator {
     return this.snapshot()
   }
 
+  async olderMessages() {
+    if (!this.bridge.chatPage || !this.conversation.before) return
+    const { projectId, scopeId } = this.identity
+    const page = await this.bridge.chatPage(projectId, scopeId, this.conversation.before)
+    if (this.identity.scopeId !== scopeId) return
+    this.conversation.restore(page, true)
+    this.emit()
+  }
+
   async loadTask(taskId: string): Promise<P3Snapshot> {
     if (this.running) throw new Error('任务正在执行，不能同时加载另一个任务。')
     const record = await this.bridge.readTask(taskId) as unknown as P3TaskRecord | null
     if (!record || !record.execution) throw new Error('任务记录不存在或缺少执行账本。')
-    if (record.scopeId !== this.identity.scopeId) throw new Error('该任务属于另一个项目身份；不能在当前项目继续或查看。')
+    if (record.projectId !== this.identity.projectId || record.scopeId !== this.identity.scopeId || record.execution.projectId !== record.projectId || record.execution.scopeId !== record.scopeId) throw new Error('该任务属于另一个项目身份；不能在当前项目继续或查看。')
     const draftRead = await this.bridge.readDraft(record.draftId) as unknown as (Ui2DraftReaderResult & { snapshot: P3DraftEnvelope }) | null
     if (!draftRead) throw new Error('任务草稿账本缺失；不会重建或猜测草稿内容。')
     const draft = draftRead.snapshot
@@ -363,9 +394,11 @@ export class P3Orchestrator {
 
   async modelAvailability(): Promise<P3ModelAvailability> { return this.options.model.available() }
 
-  async startTask(goal: string, options: { baseSceneText?: string; parentTaskId?: string } = {}): Promise<P3Snapshot> {
+  async startTask(goal: string, options: { baseSceneText?: string; parentTaskId?: string; newThread?: boolean } = {}): Promise<P3Snapshot> {
     if (this.running) throw new Error('当前已有任务在执行；请先停止或等待。')
-    const cleanGoal = goal.trim().slice(0, 2000)
+    rejectCredentials(goal)
+    if (goal.trim().length > 2000) throw new Error('本轮需求超过 2000 字，请分开发送。')
+    const cleanGoal = goal.trim()
     if (!cleanGoal) throw new Error('请先描述具体教学目标。')
     if (!this.identity.scopeId) throw new Error('当前项目缺少作用域身份。')
     let baseDocument
@@ -391,6 +424,7 @@ export class P3Orchestrator {
       planVersion: 0, plan: [], attempts: [], completedNodeIds: [], modelTurns: 0, toolCalls: 0,
       startedAt, artifacts: [], presentation: emptyPresentation(),
     }
+    this.execution.threadId = this.conversation.begin(taskId, options.newThread ? undefined : this.task?.taskId)
     this.task = { taskId, projectId: this.identity.projectId, scopeId: this.identity.scopeId, goal: cleanGoal, status: 'created', draftId }
     this.thoughts = ['已收到目标，正在准备任务草稿。']
     this.emit()
@@ -414,6 +448,7 @@ export class P3Orchestrator {
 
   async resume(teacherAnswer?: string, currentWorkingText?: string): Promise<P3Snapshot> {
     if (this.running) throw new Error('任务正在执行。')
+    rejectCredentials(teacherAnswer ?? '')
     if (!this.task || !this.execution || !this.sandbox) throw new Error('没有可继续的任务。')
     const status = this.task.status
     if (status === 'succeeded' || status === 'closed') throw new Error('任务已完成；如需调整请在当前成果基础上发起新任务。')
@@ -534,6 +569,7 @@ export class P3Orchestrator {
     this.running = true
     const startedWall = Date.now()
     let answerForDecision: string | undefined = teacherAnswer
+    let recoverOutput = false
     let lastNoReadySignature = ''
     const completionRepairs = new Set<string>()
     let repeated = ''
@@ -553,9 +589,11 @@ export class P3Orchestrator {
           const state = this.promptState(teacherAnswerForDecision)
           if (teacherAnswer && !teacherAnswerForDecision) state.goal += '\n本任务已澄清的限定：' + teacherAnswer
           const prompt = buildP3Prompt(state)
-          const reply = await this.options.model.decide({ taskId: this.task!.taskId, turn: this.execution!.modelTurns, prompt, signal: controller.signal })
+          const reply = await this.options.model.decide({ taskId: this.task!.taskId, turn: this.execution!.modelTurns, prompt, recoverOutput, signal: controller.signal })
+          recoverOutput = false
           if (controller.signal.aborted || token !== this.runToken) throw new P3ModelError('cancelled', '教学模型响应迟到，已丢弃。')
           modelAttempt.status = 'succeeded'; modelAttempt.completedAt = this.stamp(); modelAttempt.usage = reply.usage; modelAttempt.modelRequestId = reply.requestId
+          rejectCredentials(reply.text)
           decision = parseP3Decision(reply.text)
           answerForDecision = undefined
           await this.saveTaskRecord(this.task!.status)
@@ -563,6 +601,8 @@ export class P3Orchestrator {
           if (error instanceof P3ModelError) {
             modelAttempt.status = error.code === 'cancelled' ? 'cancelled' : ['provider', 'timeout', 'truncated', 'budget'].includes(error.code) ? 'uncertain' : 'failed'
             modelAttempt.completedAt = this.stamp(); modelAttempt.errorCode = error.code; modelAttempt.error = error.message
+            if (recoverOutput && error.code === 'truncated') throw error
+            recoverOutput = error.code === 'truncated'
             if (this.options.model.correctKnownFailures && ((error.code === 'invalid-response' && modelAttempt.modelRequestId) || error.code === 'truncated') &&
                 this.execution!.attempts.filter(a => a.kind === 'model' && ['truncated','invalid-response'].includes(a.errorCode ?? '')).length <= 2) {
               this.execution!.lastError = { code: error.code, message: error.message + ' 只给下一步 call 和必要参数，不要输出计划、解释或串联对象。' }
@@ -913,6 +953,15 @@ export class P3Orchestrator {
   }
 
   private async finishTask(status: 'succeeded' | 'partially_completed' | 'failed', message: string, summary: string) {
+    const execution = this.execution!
+    const request = [execution.goal, ...(execution.clarifications ?? []).map(pair => pair.answer)].join(' ')
+    if (status === 'succeeded' && /构象|异构体|构型/.test(request) &&
+        /(?:已|成功).{0,8}(?:绘制|画出|创建|生成|添加|构建|显示|展示)/.test(message) &&
+        !execution.plan.some(node => node.status === 'done' && typeof node.output?.structureId === 'string' &&
+          ['molecule.create_from_pubchem', 'molecule.create_from_structure', 'scene.add_structure'].includes(node.tool))) {
+      status = 'failed'
+      message = summary = '本轮没有可核验的新结构候选，无法确认已生成所需结构。'
+    }
     if (status==='succeeded' && this.options.model.correctKnownFailures && this.sandbox) {
       const verified = nativeSummary(this.execution!.goal,this.execution!.plan,this.sandbox.snapshot.document,message)
       if (verified!==message) message = summary = verified

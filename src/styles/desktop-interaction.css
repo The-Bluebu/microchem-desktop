@@ -1,0 +1,45 @@
+/* Shell labels behave like desktop controls. Native editors keep their own selection. */
+body { user-select: none; }
+body :is(input, textarea, [contenteditable]:not([contenteditable="false"]),
+  .mc-chat-message-body, .ui1-user-message p, .ui2-p3-user-goal p,
+  .ui2-p3-clarification, .ui2-p3-status-card > p) {
+  user-select: text;
+  -webkit-app-region: no-drag;
+}
+@media (forced-colors: none) {
+  ::selection { background: #b9ded2; color: #123b32; text-shadow: none; }
+}
+
+/* Cover the unused caption space above the assistant, including its outer margin.
+   The native window buttons and the workspace controls retain their hit targets. */
+body:has(#mc-window-menu):not(:has(dialog[open], [aria-modal="true"], :fullscreen))
+  .ui2-workspace[data-presentation="false"][data-dragging="false"]::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: 0 var(--mc-caption) auto auto;
+  width: max(0px, calc(var(--ui11-assistant-width) - var(--mc-caption)));
+  height: env(titlebar-area-height, 36px);
+  -webkit-app-region: drag;
+}
+@media (max-width: 1080px) {
+  body:has(#mc-window-menu) .ui2-workspace::before { display: none; }
+}
+body:has(#mc-window-menu):not(:has(dialog[open], [aria-modal="true"], :fullscreen))
+  :is(.ui1-topbar, .ui1-classic-bar, .ui11-workspace-bar, .ui2-topbar, .ui2-assistant-head) {
+  -webkit-app-region: drag;
+}
+body:has(#mc-window-menu) :is(button, a, input, select, textarea, summary, details, label,
+  [contenteditable], [role="button"], [role="menu"], [role="slider"], [role="tab"], [draggable="true"]) {
+  -webkit-app-region: no-drag;
+}
+
+/* Keep rename available on the title itself, not across the empty header. */
+@supports (field-sizing: content) {
+  body .ui2-workspace .ui2-title-row input.ui2-title {
+    field-sizing: content;
+    width: auto;
+    min-width: 5em;
+    max-width: clamp(110px, 21vw, 330px);
+  }
+}
