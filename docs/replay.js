@@ -55,7 +55,12 @@ function render(p,keep=false){
  ask.classList.toggle('typing',k<6&&u>=0&&u<1&&!rm.matches)
  const key=ask.querySelector('kbd');key.hidden=k>=6;key.classList.toggle('pressed',u>=1&&u<1.13)
  ask.style.top=(50-35*cl((p-.92)/.32))+'%'
- const keys=q('.savekeys');keys.hidden=scene!==4||f>.84
+ const keys=q('.savekeys')
+ if(keys.parentElement!==ask)ask.append(keys)
+ keys.hidden=scene!==4
+ ask.classList.toggle('saving',scene===4)
+ ask.classList.toggle('saved',scene===4&&f>=.52)
+ if(scene===4)ask.querySelector('span').textContent=f>=.52?t('工程已保存','Project saved'):t('保存工程','Save project')
  Array.from(keys.children).forEach((e,i)=>e.classList.toggle('pressed',f>.14+i*.18&&f<.64+i*.1))
  const folder=q('.folder');folder.hidden=k!==8;folder.textContent=t('我的课件　/　乙酸滴定　·　18 mL','Lessons　/　Acetic acid　·　18 mL');folder.classList.toggle('chosen',f>.11)
  if(p<1||k===8)return
@@ -99,7 +104,7 @@ function render(p,keep=false){
  txt('CH₃COO⁻ '+(frac*100).toFixed(1)+'%',w*.55,h*.41,small?11:14,B)
  if(!volume.hidden){txt((override===null?t('拖动探索','Drag to explore'):t('自由探索','Exploring'))+'  ·  '+v.toFixed(2)+' mL',w*.5,h*.91,12,A,'center');return}
  let y=h*.95;line([[w*.06,y],[w*.95,y]],ink);line([[w*.06,y],[w*(.06+.89*v/40),y]],A,3);dot(w*(.06+.89*v/40),y,6,A)
- if(scene===4&&f>.52)txt(t('已保存','Saved'),w/2,h*.18,19,A,'center')
+
 }
 
 function sync(){

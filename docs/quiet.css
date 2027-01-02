@@ -2,14 +2,14 @@
 .studio{position:sticky;top:11svh;height:80svh;display:grid;grid-template-rows:1fr auto;align-content:center}
 .stage{position:relative;min-height:0}
 #agent .stage canvas{position:absolute;width:100%;height:68%;bottom:0;left:0;background:none;border:0;margin:0;max-height:none}
-.ask,.folder,.savekeys{position:absolute;left:50%;translate:-50% -50%;width:min(96%,710px);padding:20px 24px;background:var(--bg);border:1px solid var(--line);border-radius:22px;box-shadow:0 14px 44px #0001;font-size:clamp(16px,1.5vw,21px);line-height:1.6;z-index:1;text-align:left}
+.ask,.folder{position:absolute;left:50%;translate:-50% -50%;width:min(96%,710px);padding:20px 24px;background:var(--bg);border:1px solid var(--line);border-radius:22px;box-shadow:0 14px 44px #0001;font-size:clamp(16px,1.5vw,21px);line-height:1.6;z-index:1;text-align:left}
 .ask{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:6em}
 .ask.typing span:after{content:'';display:inline-block;height:1em;width:2px;vertical-align:middle;background:var(--green);animation:blink 1.1s steps(2) infinite}
 @keyframes blink{50%{opacity:.1}}
 kbd{font:inherit;display:inline-block;border:1px solid var(--line);padding:5px 13px;border-radius:9px;color:var(--green);box-shadow:0 4px var(--line);transition:.1s}
 kbd[hidden]{display:none}kbd.pressed{box-shadow:0 0 var(--line);transform:translateY(4px);background:var(--line)}
-.folder,.savekeys{top:55%;width:max-content;text-align:center;border:0;transition:.2s}
-.folder.chosen{box-shadow:0 0 0 2px var(--green)}.savekeys{font-size:26px}
+.folder{top:55%;width:max-content;text-align:center;border:0;transition:.2s}
+.folder.chosen{box-shadow:0 0 0 2px var(--green)}
 .transport{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 0;border-top:1px solid var(--line)}
 .transport input{flex:1;min-width:80px;accent-color:var(--green)}
 .transport button,.transport select{color:var(--green);border:0;background:transparent;font:inherit;font-size:14px;padding:9px;min-height:42px}
@@ -62,3 +62,12 @@ header.reading .reader{display:none}
 }
 #letter .memory p{color:inherit}#letter .signature p:last-child{white-space:nowrap}.stage canvas{pointer-events:none}#agent .ask span{text-wrap:pretty}#agent .ask{font-variant-numeric:tabular-nums}.ask kbd{flex-shrink:0}
 .helium{position:absolute;inset:27% 0 0;display:grid;grid-template-rows:minmax(0,1fr) auto auto;text-align:center;gap:8px}.helium[hidden],.dose[hidden]{display:none!important}.he-view{position:relative;overflow:hidden;cursor:grab;touch-action:pan-y;min-height:0}.he-view:active{cursor:grabbing}#agent .he-view canvas{inset:0!important;width:100%!important;height:100%!important}.he-info{font-size:14px;font-variant-numeric:tabular-nums}.he-tools{display:flex;justify-content:center;gap:10px;padding-bottom:10px}.he-tools button{font-size:14px;padding:6px 16px;min-height:38px}.stage .dose{position:absolute;left:6%;width:89%;bottom:0;height:5%;margin:0;accent-color:var(--green)}@media(max-width:650px){.he-info{font-size:12px}.he-tools button{padding:6px 12px}}
+#agent .ask.saving{width:min(94%,490px);min-height:0;padding:16px clamp(14px,3vw,24px);border-radius:16px;box-shadow:none;gap:6px;font-size:clamp(14px,2vw,17px)}
+.ask.saving span{display:flex;align-items:center;gap:9px}
+.ask.saving span:before{content:'';width:17px;height:17px;flex:none;background:var(--green);mask:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='M4 3h11l5 5v13H4zM8 3v6h7V3M8 21v-7h8v7'/%3E%3C/svg%3E")}
+.ask.saved span{color:var(--green)}
+.ask.saved span:before{mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12l5 5L20 6'/%3E%3C/svg%3E")}
+.savekeys:not([hidden]){display:flex;align-items:center;gap:7px;font-size:13px;color:var(--sub);white-space:nowrap}
+.savekeys kbd{font:600 14px/1.2 system-ui;color:var(--ink);padding:6px 9px;border-radius:7px;box-shadow:0 2px var(--line)}
+.savekeys kbd.pressed{box-shadow:none;transform:translateY(2px);background:var(--line)}
+@media(prefers-reduced-motion:no-preference){.ask.saved span:before{animation:check-in .28s var(--enter)}@keyframes check-in{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}}
