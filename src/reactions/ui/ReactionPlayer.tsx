@@ -1,3 +1,4 @@
+import { useStageFullscreen } from '../useStageFullscreen'
 import { amines, amineCsv, isAmine, hasAmine } from '../simulation/amineSweep'
 import { displacementCsv, displacementInventory, displacementPair } from '../simulation/displacement'
 import { HydrationLedger } from './HydrationLedger'
@@ -136,6 +137,7 @@ interface Props {
 }
 
 export function ReactionPlayer({ autoPlay, flagship, clip, onSaveClip, onExit, secondary, readOnly = false, runtime, runtimeScopeId }: Props) {
+  const stageFull = useStageFullscreen()
   const runtimeClipId = clip?.id ?? `initial:${flagship.reaction.id}`
   // The runtime can issue a seek before the first animation frame. A
   // queued autoplay must never supersede that more recent explicit command.
@@ -382,7 +384,7 @@ export function ReactionPlayer({ autoPlay, flagship, clip, onSaveClip, onExit, s
           <h1>{reaction.titleZh}</h1>
         </div>
         <div className="rx-actions">
-          <button onClick={fullscreen}><Maximize size={16} /> 课堂全屏</button>
+          <button ref={stageFull.control} aria-pressed={stageFull.active} onClick={fullscreen}><Maximize size={16} /> {stageFull.active?'退出全屏':'课堂全屏'}</button>
           <button onClick={exportImage}><Download size={16} /> PNG</button>
           <button disabled={!supported} title={supported ? '录制正在显示的画布' : '当前设备没有 WebM VP9 编码器'} onClick={toggleRecording}>{recording ? '停止录制' : 'WebM'}</button>
         </div>

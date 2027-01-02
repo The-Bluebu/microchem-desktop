@@ -16,3 +16,7 @@ The manifest entries retain individual identifiers, source URLs, attribution and
 - [COD](https://www.crystallography.net/cod/) and [wwPDB](https://www.rcsb.org/pages/policies) archive data, CC0 1.0. Credit the original depositors. This does not grant rights to unrelated editorial content.
 - PubChem, National Library of Medicine. Individual structural facts and computed coordinates only. [NCBI policy](https://www.ncbi.nlm.nih.gov/home/about/policies/). No blanket rights are asserted over depositor annotations.
 - Kemp, Lewis & Rushton (2022), Applied Geochemistry 146, 105465, fig. 2a, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://doi.org/10.1016/j.apgeochem.2022.105465). Digitised and redrawn, 34 points. See AUTHORITY_DATA_SOURCES.md for the original context and the bilingual drug-name lookup references.
+
+## Optional scientific runtime / 可选科学运行环境
+
+The desktop ZIP includes the optional installer and Microchem worker, not the third-party Python quantum environment. The installer retrieves [Python](https://www.python.org/psf/license/), [xTB 6.8.0](https://github.com/grimme-lab/xtb/tree/v6.8.0) (LGPL-3.0), [PySCF](https://pyscf.org/), RDKit, NumPy, SciPy, h5py, Pillow, psutil, PyMCubes and setuptools. See the installer for pinned versions and installed packages for upstream notices. Microchem's noncommercial conditions do not apply to these upstream works.

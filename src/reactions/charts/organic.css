@@ -1,0 +1,51 @@
+.org-lab{padding:16px clamp(12px,2vw,32px);background:#f5f7f4;color:#203933;font:14px/1.65 system-ui;min-width:0;overflow:auto;max-height:calc(100dvh - 64px);accent-color:#315c51}
+.org-lab>header,.org-options,.org-lab>article>div:first-child{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.org-lab>header strong{font-size:18px;margin-right:12px}
+.org-lab>header input{flex:1;min-width:145px}
+.org-lab :is(header,article)>:is(button,input,select),.org-lab>article div :is(button,input,select),.org-editor>div:first-child button{border:1px solid #ccdbd3;border-radius:9px;background:white;color:#23463b;min-height:36px;padding:5px 12px;font:inherit}
+.org-lab>article button{margin:3px}
+.org-lab button{cursor:pointer}
+.org-lab>header button.org-primary,.org-lab>article button[aria-pressed=true],.org-lab>article div button[aria-pressed=true]{background:#315c51;color:white}
+.org-lab>article button:disabled{color:#805843;background:#f8f3eb;opacity:1;cursor:default}
+.org-lab input[type=number]{width:78px}
+.org-lab>article,.org-grid>div,.org-lab>details{padding:16px;border:1px solid #dce6df;border-radius:14px;background:white;margin-top:12px;overflow-wrap:anywhere}
+.org-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.org-grid>div{min-width:0}
+.org-grid img,.org-space{display:block;width:100%;height:clamp(210px,32vh,382px);object-fit:contain;position:relative;isolation:isolate;margin-top:8px;border-radius:10px;overflow:hidden}
+.org-options{margin-block:8px}
+.org-lab>article p,.org-summary{margin:10px 0;color:#415c52}
+.org-lab small{font-size:13px;color:#5b665e}
+.org-lab>p[role=alert]{color:#943f21}
+.org-editor{margin-top:12px}
+.org-editor .ketcher-frame{height:calc(100vh - 232px);min-height:400px}
+@media(max-width:920px){.org-grid{grid-template-columns:1fr}}
+.org-ids{float:right;font-size:13px;color:#315c51}
+.org-lab input:focus-visible,.org-lab button:focus-visible,.org-space:focus-visible{outline:2px solid #397563;outline-offset:2px}
+.org-lab button:disabled{cursor:default}
+.org-lab>header button:enabled:hover,.org-lab>article button:enabled:hover{border-color:#387963}
+
+.org-lab .org-grid{gap:0;background:white;border:1px solid #dce6df;border-radius:16px;overflow:hidden}
+.org-lab .org-grid>div{border:none;border-radius:0;margin:0;padding:16px 20px}
+.org-lab .org-grid>div+div{background:#edf4f1}
+.org-lab .org-grid small{margin-left:8px}
+.org-lab .org-summary strong{font-size:21px;font-variant-numeric:tabular-nums}
+.org-lab .org-results{display:grid;gap:12px;padding:14px 20px}
+.org-lab .org-results>div{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.org-lab .org-results>div>b{min-width:78px}
+.org-lab .org-results>div button{margin:0;border-radius:9px;font-variant-numeric:tabular-nums}
+.org-lab .org-results>div button[aria-pressed=true]{background:#deeee7;color:#194c40;border-color:#94bcaf;font-weight:600}
+.org-results button span{margin-left:8px;font-size:13px;font-weight:400}
+.org-lab .org-results small{margin-left:auto}
+.org-lab>details{border:0;background:transparent;margin:0;padding:10px 4px;color:#50645e}
+.org-space:focus-visible{outline:2px solid #6e9d90;outline-offset:-2px}
+.org-lab .org-grid img,.org-grid .org-space{height:clamp(235px,38vh,460px)}
+.org-lab>header button:first-child:not(.org-primary){background:transparent;border-color:transparent}
+
+.org-lab .iso input{width:105px}.org-lab .iso input[type=number]{width:70px}
+.iso .iso-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:6px}
+.org-lab .iso-list button{display:grid;gap:6px;min-width:0;background:white}
+.org-lab .iso-list button[aria-pressed=true]{background:#e3f1ea;color:#144536;border-color:#267560}
+.iso-list span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.iso svg{width:100%;height:92px}.iso-focus{display:grid;grid-template-columns:minmax(150px,35%) 1fr;gap:20px;padding:16px;background:#f6f9f7;border-radius:14px;margin-top:10px;align-items:center}
+.iso-focus svg{height:170px}.iso-focus p{margin:6px 0}.iso:fullscreen{overflow:auto;background:#fff;padding:32px}.iso:fullscreen .iso-focus svg{height:40vh}
+@media(prefers-reduced-motion:no-preference){.iso-focus svg line{animation:iso-draw .45s ease-out}@keyframes iso-draw{from{stroke-dasharray:0 2}to{stroke-dasharray:2 0}}}

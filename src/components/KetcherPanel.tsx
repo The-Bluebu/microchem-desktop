@@ -6,6 +6,8 @@ import 'ketcher-react/dist/index.css'
 
 export interface KetcherPanelHandle {
   getMolfile: () => Promise<string>
+  setStructure: (s:string)=>Promise<void>
+  getReaction: ()=>Promise<string>
 }
 
 interface KetcherPanelProps { advanced: boolean; onDraftChange?: () => void }
@@ -25,6 +27,8 @@ const KetcherPanel = forwardRef<KetcherPanelHandle, KetcherPanelProps>(function 
   const [error, setError] = useState('')
   useEffect(() => () => unsubscribe.current?.(), [])
   useImperativeHandle(ref, () => ({
+    setStructure: async s=>{if(!ketcher.current)throw Error('编辑器正在初始化');await ketcher.current.setMolecule(s)},
+    getReaction: async ()=>{if(!ketcher.current)throw Error('编辑器正在初始化');return ketcher.current.getRxn()},
     getMolfile: async () => {
       if (!ketcher.current) throw new Error('二维编辑器仍在初始化，请稍候。')
       return ketcher.current.getMolfile()

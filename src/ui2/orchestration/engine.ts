@@ -1,3 +1,7 @@
+import { requestedOrbital, orbitalTargets } from './orbitalIntent'
+import {names as orbitalNames} from '../../reactions/charts/orbital'
+import {dose,solutionSeries} from '../../reactions/charts/solution'
+import {readSpec,plotInput} from '../../reactions/charts/plots'
 import { isLessonStep, lessonTargets } from '../lessons/catalog'
 import { createSceneDocument, decodeSceneDocument, encodeSceneDocument } from '../../scene/core'
 import { advanceTask, isReviewOpenForTask, type TaskEvent } from '../lifecycle/taskMachine'
@@ -302,7 +306,10 @@ export class P3Orchestrator {
   private promptState(teacherAnswer?: string): P3PromptState {
     const state = this.sandbox!.snapshot
     const document = state.document
+    const currentPlot=readSpec(document.notes)
+    const recall=recallPlot(this.execution!.goal,this.execution!.plotMemory)
     const draftSummary: JsonObject = {
+      ...(recall?{recall}:{}),
       revision: document.revision,
       structures: document.structures.slice(0, 8).map(item => ({
         id: item.id, sourceId: item.sourceId, title: item.title, kind: item.kind,
@@ -312,6 +319,7 @@ export class P3Orchestrator {
       synchronizeViews: document.synchronizeViews,
       measurements: document.measurements.slice(-8).map(item => ({ id: item.id, structureId: item.structureId, kind: item.kind, value: item.value, unit: item.unit, pointIds: item.pointIds })) as unknown as JsonObject[],
       lessonSteps: document.steps.filter(isLessonStep).slice(-48).map(step => lessonTargets(document, step)),
+      ...(currentPlot ? {currentPlotId:'plot-main',plotModel:currentPlot.model??null,currentSeries:currentPlot.mix&&!currentPlot.link?solutionSeries(currentPlot.mix.doses):null,hidden:currentPlot.hidden??[],currentLab:currentPlot.lab??null,currentQuantum:JSON.parse(JSON.stringify(currentPlot.quantum??null,(k,v)=>k==='receipts'?undefined:v)),currentSpectrum:currentPlot.spectrum?.mode??null,currentOrganic:JSON.parse(JSON.stringify(currentPlot.org??null,(k,v)=>k==='text'&&typeof v==='string'&&v.length>180?undefined:v)),currentOrb:JSON.parse(JSON.stringify(currentPlot.orb??null,(k,v)=>k==="hash"?undefined:v)),currentRates:JSON.parse(JSON.stringify(currentPlot.kinetics??null)),currentLink:JSON.parse(JSON.stringify(currentPlot.link??null)),solutionMix:JSON.parse(JSON.stringify(currentPlot.mix??null))} : {}),
       notes: document.notes.slice(-4).map(item => ({ id: item.id })),
       reactionClips: (document.reactionClips ?? []).map(clip => ({ id: clip.id, reactionId: clip.reactionId })) as unknown as JsonObject[],
       experimentClips: (document.experimentClips ?? []).slice().reverse().sort((a,b)=> Number(b.id === state.presentation.experimentClipId)-Number(a.id === state.presentation.experimentClipId)).slice(0,4).map(clip => ({ id: clip.id, modelId: clip.modelId, active: clip.id === state.presentation.experimentClipId, progress: clip.progress, parameters: Object.fromEntries(Object.entries(clip.parameters ?? {}).filter(([,v])=>typeof v==='number'||typeof v==='boolean')) })) as unknown as JsonObject[],
@@ -416,6 +424,7 @@ export class P3Orchestrator {
     try {
     this.taskRevision = 0
     this.draft = null; this.draftRevision = 0; this.controller = null; this.sandbox = null
+    const preceding=this.execution
     this.execution = {
       version: 1, taskId, goal: cleanGoal, projectId: this.identity.projectId, scopeId: this.identity.scopeId,
       ...(this.identity.lineageId ? { lineageId: this.identity.lineageId } : {}), draftId,
@@ -425,6 +434,9 @@ export class P3Orchestrator {
       startedAt, artifacts: [], presentation: emptyPresentation(),
     }
     this.execution.threadId = this.conversation.begin(taskId, options.newThread ? undefined : this.task?.taskId)
+    if(!options.newThread && preceding?.threadId===this.execution.threadId && preceding?.projectId===this.identity.projectId && preceding.scopeId===this.identity.scopeId){
+      this.execution.plotMemory=rememberPlots(preceding.plotMemory,readSpec(baseDocument.notes))
+    }
     this.task = { taskId, projectId: this.identity.projectId, scopeId: this.identity.scopeId, goal: cleanGoal, status: 'created', draftId }
     this.thoughts = ['已收到目标，正在准备任务草稿。']
     this.emit()
@@ -633,8 +645,15 @@ export class P3Orchestrator {
             this.execution!.lastError = {code:'no-ready-step',message:'该结果已创建。直接复用，若已满足所有要求请立即finish。'}
             continue
           }
-          if (previous && previous.tool === step.tool && canonicalJson(previous.input) === canonicalJson(step.input)
-            && (previous.status === 'failed' || /\.(search|find|catalog|inspect|add_structure|create_from_pubchem|compose|compare|run)$/.test(step.tool))) {
+          // A repeated edit may restate the current model. Only normalize the
+          // tag for edits on the same existing plot, never for a replacement.
+          const currentModel = step.tool==='chart.plot' && previous?.tool===step.tool &&
+            previous.status==='done' && previous.input.id==='plot-main' && step.input.id==='plot-main'
+              ? readSpec(this.sandbox!.snapshot.document.notes)?.model : undefined
+          const fingerprint=(input:unknown)=>currentModel&&input&&typeof input==='object'
+            ? canonicalJson({model:currentModel,...input}) : canonicalJson(input)
+          if (previous && previous.tool === step.tool && fingerprint(previous.input) === fingerprint(step.input)
+            && (previous.status === 'failed' || /\.(search|find|catalog|inspect|add_structure|create_from_pubchem|compose|compare|run|plot)$/.test(step.tool))) {
             if (repeated === previous.id) throw new P3ModelError('invalid-response','重复请求没有产生新进展，已停止并保留当前结果。')
             repeated = previous.id
             this.execution!.lastError = {code:'no-ready-step',message:'相同参数已执行，不会重放。请使用最新结果，修改参数或如实结束。'}
@@ -701,7 +720,23 @@ export class P3Orchestrator {
             existing.title = step.title; existing.tool = step.tool; existing.dependsOn = [...step.dependsOn]; existing.input = clone(step.input); existing.status = 'pending'; existing.error = undefined; existing.errorCode = undefined
           } else {
             if (this.execution!.plan.length >= this.limits.maxNodes) throw new P3ModelError('invalid-response', `计划节点数量超过上限 ${this.limits.maxNodes}。`)
-            this.execution!.plan.push(toNode(step, this.task!.taskId))
+            // A corrected orbital request may arrive as a new action ID after clarification.
+            const plan = this.execution!.plan
+            const pending = plan.filter(n => n.status !== 'done' && n.status !== 'skipped')
+            const old = pending[0]
+            const corrected = teacherAnswer && requestedOrbital(teacherAnswer)
+            const previousKind = (old?.input.orbEdit as JsonObject | undefined)?.kind
+            if (corrected && Object.hasOwn(orbitalNames, corrected) && pending.length === 1 &&
+                old?.status === 'pending' && typeof previousKind === 'string' &&
+                !Object.hasOwn(orbitalNames, previousKind) &&
+                this.execution!.attempts.some(a => a.nodeId === old.id && a.status === 'waiting_teacher') &&
+                old.tool === 'chart.plot' && step.tool === old.tool && !step.dependsOn.includes(old.id) &&
+                old.input.model === 'orbital' && step.input.model === 'orbital' &&
+                (old.input.id ?? 'plot-main') === (step.input.id ?? 'plot-main')) {
+              old.status = 'skipped'
+              old.summary = '教师已更正轨道要求，旧步骤未执行。'
+            }
+            plan.push(toNode(step, this.task!.taskId))
           }
           if (decision.say) this.thoughts = [decision.say]
           await this.saveTaskRecord(this.task!.status)
@@ -739,6 +774,14 @@ export class P3Orchestrator {
           if (status === 'failed' && !plan.length && wantsAnimation(this.execution!.goal) && /已.{0,8}(播放|打开|创建|展示)/.test(decision.say)) {
             const reason='未收到原生动画执行记录，无法确认已播放。'
             await this.finishTask(status, reason, reason)
+            return
+          }
+          if(unfinished.length&&decision.status==='succeeded'){
+            const done=plan.filter(n=>n.status==='done').map(n=>n.title)
+            const missing=unfinished.map(n=>n.title).join('、')
+            const issue=unfinished.find(n=>n.error)?.error??'助手提前结束，未收到全部执行回执。'
+            const report=(done.length?'已执行：'+done.join('、')+'。':'')+'未完成：'+missing+'。'+issue+'请核对当前结果，再继续未完成的步骤。'
+            await this.finishTask(status,report,report)
             return
           }
           await this.finishTask(status, decision.say, decision.summary ?? decision.say)
@@ -866,8 +909,102 @@ export class P3Orchestrator {
         if (triplets.length && !triplets.some(row => row.slice(1).every(n => Number(n) === resolved.supercellSize)))
           throw new P3ToolError('unsupported', '拟用超胞与要求的尺寸不一致，未调整。仅支持原生晶格允许的 1–3 倍均匀超胞。')
       }
+      if(node.tool==='chart.plot' && !this.execution!.clarifications?.length){
+        const recall=recallPlot(this.execution!.goal,this.execution!.plotMemory)
+        if(recall){
+          for(const k of Object.keys(resolved))delete resolved[k]
+          Object.assign(resolved,recall)
+        }
+      }
+      if(node.tool==='chart.plot'&&!resolved.append){
+        const current=readSpec(previousState.document.notes)
+        const goal=this.execution!.goal.normalize('NFKC')
+        const answer=this.execution!.clarifications?.at(-1)?.answer.trim()
+        if(current?.spectrum?.mode==='cal'&&/反查|反算|原曲线|同一条曲线|待测吸光度/.test(goal)&&
+          !/新建|重新绘制|换成|改为函数|另画/.test(goal)){
+          if(resolved.model&&resolved.model!=='spectrum'||!resolved.spectrumEdit||resolved.id!=='plot-main')
+            throw new P3ToolError('unsupported','当前标准曲线已保留。请给出一个待测吸光度，不能改用其他模型。')
+          const edit=resolved.spectrumEdit as JsonObject
+          if(/反查|反算|待测吸光度/.test(goal)&&edit.unknown===undefined)
+            throw new P3ToolError('unsupported','请指定唯一的待测吸光度。')
+        }
+        if(current?.kinetics&&resolved.rateEdit){
+          const patch=resolved.rateEdit as JsonObject
+          const priorGoal=this.conversation.previousGoal(this.task!.taskId)
+          const correction=/^(?:那就|请|再)?(?:改为|改成|换成|调到|设为)?\s*\d+(?:\.\d+)?\s*(?:秒|s\b)/i
+          const text=answer&&correction.test(answer)?answer:goal
+          const clock=/观察时刻|检查时间|定位|停在|观察时间/.test(text)||
+            correction.test(text)&&/观察时刻|检查时间|定位|停在|观察时间/.test(answer?goal:priorGoal)
+          const times=[...text.matchAll(/(?<![\d.])(-?\d+(?:\.\d+)?)\s*(?:秒|s\b)/gi)]
+          if(clock&&times.length===1&&!/(?:总时长|时长改|区间改)/.test(text)){
+            const time=Number(times[0]![1])
+            if(resolved.id!=='plot-main'||Object.entries(patch).some(([k,v])=>k!=='time'&&k!=='duration'&&Reflect.get(current.kinetics!,k)!==v))
+              throw new P3ToolError('unsupported','请确认仅调整观察时刻，原动力学条件已保留。')
+            if(patch.duration===time&&patch.time===undefined){
+              delete patch.duration
+              patch.time=time
+            }
+            if(patch.time!==time||patch.duration!==undefined&&patch.duration!==current.kinetics.duration)
+              throw new P3ToolError('unsupported','观察时刻与总时长不一致，请确认观察时刻。')
+          }
+        }
+        const only=goal.match(/(?:只|仅)(?:需|要)?(?:修改|改动|改|调节|调整|切换|变更)\s*(温度|切面|截面|切片|阈值|等值阈值|透明度)/)
+        if(only&&current){
+          const heat=only[1]==='温度'
+          const field=heat?'T':only[1]==='透明度'?'opacity':only[1]!.includes('阈值')?'level':'plane'
+          const prior=heat?current.kinetics:current.orb
+          const patch=resolved[heat?'rateEdit':'orbEdit'] as JsonObject|undefined
+          if(prior&&(!patch||resolved.id!=='plot-main'||patch[field]===undefined||
+            Object.entries(patch).some(([k,v])=>k!==field&&v!==Reflect.get(prior,k))))
+            throw new P3ToolError('unsupported','要求仅修改'+only[1]+'，拟执行操作会遗漏目标或改变其他条件。已保留原设置。')
+        }
+        if(resolved.model==='orbital'||resolved.orbEdit||resolved.orb){
+          const patch=(resolved.orbEdit??resolved.orb) as JsonObject|undefined
+          const prior=resolved.id==='plot-main'?readSpec(previousState.document.notes)?.orb:undefined
+          const charge=ionRequest(this.execution!.goal)
+          if(charge!==undefined){
+            if(!charge||!patch||patch.nuclearCharge!==undefined&&patch.nuclearCharge!==charge)
+              throw new P3ToolError('unsupported','请核对核电荷和离子电荷。仅支持 H 到 Ne⁹⁺ 的单电子体系。')
+            patch.nuclearCharge=charge
+          }
+          const problem=orbitalMismatch(clarification&&requestedOrbital(clarification)?clarification:goal,patch?.kind??prior?.kind)
+          if(problem)throw new P3ToolError('unsupported',problem)
+        }
+        const changed=resolved.changeM
+        if(changed&&typeof changed==='object'&&!Array.isArray(changed)&&this.execution!.plan.some(old=>{
+          const earlier=old.input.changeM
+          return old.tool==='chart.plot'&&old.status==='done'&&earlier&&typeof earlier==='object'&&!Array.isArray(earlier)&&(earlier as JsonObject).reagent===(changed as JsonObject).reagent
+        }))throw new P3ToolError('unsupported','本轮已经修改该试剂的浓度，未重复改动。请核对结果后再继续。')
+        const prior=current?.link
+        // A view-only edit belongs to the live document. A model may echo stale
+        // concentrations from the original prompt even after a manual change.
+        if(prior && current?.mix && !answer && (!resolved.id || resolved.id==='plot-main')){
+          const view=linkedViewEdit(goal)
+          if(view){
+            for(const key of Object.keys(resolved))delete resolved[key]
+            Object.assign(resolved,{id:'plot-main',link:view})
+          }
+        }
+        if(resolved.link&&typeof resolved.link==='object'&&!Array.isArray(resolved.link)){
+          const link={...(resolved.id==='plot-main'?prior:{}),...resolved.link} as Record<string,unknown>
+          const goal=this.execution!.goal.normalize('NFKC')
+          const axis=/分布(?:图|曲线)?(?:随|(?:的)?横轴(?:切换为|改成|改为|换为|为|用))\s*(pH|(?:滴加)?体积)/i.exec(goal)
+          if(axis&&!/不要|不再|别用|不要用|不随/.test(goal))link.axis=axis[1]!.toLowerCase()==='ph'?'ph':'volume'
+          resolved.link=link
+          if(resolved.titration&&(resolved.model==='titration'||!resolved.model))resolved.model='solution'
+        }
+      }
+      if(node.tool==='chart.plot'&&resolved.append){
+        const next=dose.safeParse(resolved.append)
+        if(next.success&&this.execution!.plan.some(old=>{
+          if(old.tool!=='chart.plot'||old.status!=='done')return false
+          const prior=dose.safeParse(old.input.append)
+          return prior.success&&prior.data.reagent===next.data.reagent&&prior.data.ml===next.data.ml&&prior.data.mmol===next.data.mmol
+        }))throw new P3ToolError('unsupported','本轮已追加同一份试剂，未重复加入。若需再加一份，请另发指令。')
+      }
       const outcome = await this.sandbox!.execute(node.tool, resolved, {
-        taskId: this.task!.taskId, nodeId: node.id, scopeId: this.execution!.scopeId, projectId: this.execution!.projectId,
+        teacherGoal:resolved.spectrumEdit&&readSpec(previousState.document.notes)?.spectrum
+          ?this.execution!.clarifications?.at(-1)?.answer||this.execution!.goal:this.execution!.goal, taskId: this.task!.taskId, nodeId: node.id, scopeId: this.execution!.scopeId, projectId: this.execution!.projectId,
         signal: controller.signal,
       })
       if (controller.signal.aborted || token !== this.runToken) throw new P3ModelError('cancelled', '本机工具返回迟到，结果已丢弃；未写入草稿。')
@@ -955,6 +1092,11 @@ export class P3Orchestrator {
   private async finishTask(status: 'succeeded' | 'partially_completed' | 'failed', message: string, summary: string) {
     const execution = this.execution!
     const request = [execution.goal, ...(execution.clarifications ?? []).map(pair => pair.answer)].join(' ')
+    const organicNode=execution.plan.filter(n=>n.status==='done').at(-1)
+    if(organicNode?.tool==='chart.plot'&&organicNode.output?.organicResult===true&&
+        typeof organicNode.output.nativeReport==='string'&&this.sandbox&&readSpec(this.sandbox.snapshot.document.notes)?.model==='organic'){
+      message=summary=organicNode.output.nativeReport
+    }
     if (status === 'succeeded' && /构象|异构体|构型/.test(request) &&
         /(?:已|成功).{0,8}(?:绘制|画出|创建|生成|添加|构建|显示|展示)/.test(message) &&
         !execution.plan.some(node => node.status === 'done' && typeof node.output?.structureId === 'string' &&
@@ -965,6 +1107,10 @@ export class P3Orchestrator {
     if (status==='succeeded' && this.options.model.correctKnownFailures && this.sandbox) {
       const verified = nativeSummary(this.execution!.goal,this.execution!.plan,this.sandbox.snapshot.document,message)
       if (verified!==message) message = summary = verified
+    }
+    const latestPlot=execution.plan.filter(n=>n.status==='done').at(-1)
+    if((status==='succeeded'||status==='partially_completed')&&latestPlot?.tool==='chart.plot'&&typeof latestPlot.output?.nativeReport==='string'){
+      message=summary=(status==='partially_completed'?'任务未完全完成，以下仅列出已核验的图表结果。'+(execution.lastError?.message??'')+'\n':'')+latestPlot.output.nativeReport+(latestPlot.output.warning?'\n'+String(latestPlot.output.warning):'')
     }
     const event: TaskEvent = status === 'succeeded' ? 'succeed' : status === 'partially_completed' ? 'partial' : 'fail'
     const next = this.nextStatus(event)
@@ -1139,3 +1285,70 @@ export class P3Orchestrator {
 // Re-export small helpers used by the assistant UI/tests.
 export { P3ModelError } from './model'
 export type { P3ModelPort, P3Decision } from './model'
+
+// Reject substitution of a single explicitly requested atomic orbital.
+type PlotMemory = NonNullable<P3Execution['plotMemory']>
+// Only keep typed parameters observed on the working canvas, never a model proposal.
+export function rememberPlots(memory:PlotMemory={}, live?:ReturnType<typeof readSpec>){
+  const result:PlotMemory={}
+  for(const model of ['solution','rates','orbital'] as const){
+    const parsed=plotInput.safeParse(live?.model===model?live:memory[model])
+    if(!parsed.success || parsed.data.model!==model)continue
+    const {orb,kinetics,link,mix}=parsed.data
+    if(model==='orbital'&&orb&&orb.kind!=='cube'&&!orb.hash&&!orb.field)result.orbital={model,orb}
+    if(model==='rates'&&kinetics)result.rates={model,kinetics}
+    if(model==='solution'&&link&&mix)result.solution={model,link,mix}
+  }
+  return result
+}
+
+export function recallPlot(goal:string,memory?:PlotMemory):JsonObject|undefined{
+  if(!memory||!/^请?(?:回到|恢复|重新显示|切回|重画)(?:刚才|之前|上次|原来|最后|前面)?的?(?:单电子轨道|轨道|电子云|动力学|串联反应|滴定)(?:模型|图|联动|曲线)?(?:[，,]?(?:用|沿用|保持|按)(?:最后|之前|上次|原来)?的?(?:参数|条件|设置|离子|轨道|切面|阈值|、|和)+(?:重新画图|重画|不变)?)?[。！!]?$/.test(goal.trim()))return
+  const targets=[/轨道|电子云/,/动力学|串联反应/,/滴定/].map(re=>re.test(goal))
+  if(targets.filter(Boolean).length!==1)return
+  const key=targets[0]?'orbital':targets[1]?'rates':'solution'
+  const stored=plotInput.safeParse(rememberPlots(memory)[key])
+  if(!stored.success)return
+  const {orb,kinetics,link,mix}=stored.data
+  if(orb||kinetics){
+    const patch:Record<string,unknown>={...(orb??kinetics)}
+    delete patch.revision
+    return JSON.parse(JSON.stringify({model:key,[orb?'orbEdit':'rateEdit']:patch}))
+  }
+  if(link&&mix)return JSON.parse(JSON.stringify({model:key,link,mix}))
+}
+
+export function linkedViewEdit(text:string){
+  const request=text.normalize('NFKC').replace(/[\s,。!！]/g,'')
+    .replace(/^(?:请|现在|仍用这组条件|沿用当前条件|保持其他条件不变|保留当前参数|继续|只|仅|再)+/,'')
+    .replace(/(?:不改其余参数|其他条件不变|其余不变|投料和位置不变|沿用画布上的投料)$/,'')
+  const volume=/^(?:把|将)?(?:观察位置|滴加体积|当前位置|位置)?(?:改到|调到|定位到?|停在|停到|设为|改为)(-?\d+(?:\.\d+)?)(?:ml|毫升)$/i.exec(request)
+  if(volume)return {ml:Number(volume[1])}
+  const axis=/^(?:把|将)?(?:刚才的)?(?:物种)?(?:分布图?|分布曲线)?(?:的)?横轴(?:切到|改回|改为|切换为|切换到|换成)(ph|滴加体积|体积)$/i.exec(request)
+  if(axis)return {axis:axis[1]!.toLowerCase()==='ph'?'ph':'volume'}
+}
+
+export function orbitalMismatch(goal:string, actual:unknown) {
+  const {wanted,excluded}=orbitalTargets(goal)
+  if(excluded.some(name=>name===actual))return '不能使用明确排除的轨道，请确认目标。'
+  if(wanted.length>1&&/比较|对比|同时|并排|区别|分别/.test(goal))return '当前单轨道画布不能同时比较多个轨道，请选择先展示哪一个。'
+  const label=requestedOrbital(goal)
+  if(!label)return
+  if(!Object.hasOwn(orbitalNames,label))return '当前本机解析轨道不支持 '+label+'，不能用其他轨道替代。要改为展示支持的 n = 1 至 8 且方向明确的实轨道吗？'
+  if(label!==actual)return '指定轨道为 '+label+'，请核对轨道名称，不能用其他轨道替代。'
+}
+
+export function ionRequest(goal:string){
+ const text=goal.normalize('NFKC')
+ const species=Array.from(text.matchAll(/(?<![a-zA-Z])([A-Z][a-z]?)\^?(\d*)\+/g))
+ if(species.length>1)return 0
+ const explicit=/(?:核电荷数?|\bZ)\s*(?:=|为|改为|设为)\s*(\d+)/i.exec(text)
+ if(species.length){
+  const [,symbol,digits]=species[0]!
+  const z=['','H','He','Li','Be','B','C','N','O','F','Ne'].indexOf(symbol!)
+  return z===Number(digits||1)+1&&(!explicit||Number(explicit[1])===z)?z:0
+ }
+ if(/(?:氦|锂|铍|硼|碳|氮|氧|氟|氖)原子|中性[氦锂铍硼碳氮氧氟氖]|多电子原子/.test(text))return 0
+ if(explicit)return Number(explicit[1])
+ if(/(?<!类)氢原子/.test(text))return 1
+}

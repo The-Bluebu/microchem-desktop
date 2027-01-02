@@ -44,6 +44,7 @@ export type P3ToolName =
   | 'measurement.angle'
   | 'measurement.distance'
   | 'measurement.dihedral'
+  | 'chart.plot'
   | 'view.update'
   | 'annotation.add'
   | 'lesson.search' | 'lesson.read' | 'lesson.open' | 'lesson.compose' | 'lesson.revise'
@@ -65,7 +66,7 @@ export const P3_TOOL_NAMES: readonly P3ToolName[] = [
   'resource.search', 'scene.add_structure', 'molecule.create_from_structure', 'molecule.create_from_pubchem', 'molecule.edit_structure',
   'measurement.angle', 'measurement.distance', 'measurement.dihedral',
   'lesson.search', 'lesson.read', 'lesson.open', 'lesson.compose', 'lesson.revise',
-  'view.update', 'annotation.add', 'teaching.explain', 'reaction.find', 'reaction.play', 'reaction.compare', 'reaction.control', 'reaction.status',
+  'chart.plot', 'view.update', 'annotation.add', 'teaching.explain', 'reaction.find', 'reaction.play', 'reaction.compare', 'reaction.control', 'reaction.status',
   'experiment.catalog', 'experiment.inspect', 'experiment.open', 'experiment.prepare', 'experiment.run', 'experiment.control', 'experiment.compare',
 ]
 
@@ -84,6 +85,7 @@ export class EquationInputError extends P3ToolError {
 }
 
 export interface P3ToolContext {
+  teacherGoal?: string
   taskId: string
   nodeId: string
   scopeId: string

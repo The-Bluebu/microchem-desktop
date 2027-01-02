@@ -62,6 +62,7 @@ export const P3AssistantPanel = forwardRef<P3AssistantHandle, P3AssistantPanelPr
   const [goal, setGoal] = useState(initialGoal ?? '')
   const [loaded, setLoaded] = useState(false)
   const [actionError, setActionError] = useState('')
+  const [reviewBusy,setReviewBusy]=useState(false)
   const [busy, setBusy] = useState<'start' | 'resume' | 'accept' | 'reject' | 'handoff' | 'stop' | 'load' | null>(null)
   const engineRef = useRef<P3Orchestrator | null>(null)
   const startedRef = useRef(false)
@@ -191,7 +192,6 @@ export const P3AssistantPanel = forwardRef<P3AssistantHandle, P3AssistantPanelPr
       setActionError(availabilityNow.reason ?? 'AI 暂不可用；未开始任务，也不会用离线结果冒充成功。')
       return
     }
-    setGoal('')
     await runAction('start', async () => {
       const base = fresh || p4Enabled ? workingRef.current : snapshot.preview?.sceneText ?? workingRef.current
       await engine.startTask(clean, {
@@ -199,19 +199,22 @@ export const P3AssistantPanel = forwardRef<P3AssistantHandle, P3AssistantPanelPr
         ...(base ? { baseSceneText: base } : {}),
         ...(fresh ? {} : p4Enabled ? (snapshot.task?.taskId ? { parentTaskId: snapshot.task.taskId } : {}) : snapshot.preview ? { parentTaskId: snapshot.task?.taskId } : {}),
       })
+      setGoal(value=>value.trim()===clean?'':value)
     })
   }
 
   async function handleSubmit(event: FormEvent) {
     event.preventDefault()
-    if (busy || snapshot.running) return
+    if (reviewBusy || busy || snapshot.running) return
     const engine = engineRef.current
     if (!engine) return
     const text = goal.trim()
     if (!text) return
     if (composingTeacherAnswer) {
-      setGoal('')
-      await runAction('resume', async () => { await engine.resume(text, workingRef.current) })
+      await runAction('resume', async () => {
+        await engine.resume(text, workingRef.current)
+        setGoal(value=>value.trim()===text?'':value)
+      })
       return
     }
     await submitGoal(text)
@@ -271,6 +274,7 @@ export const P3AssistantPanel = forwardRef<P3AssistantHandle, P3AssistantPanelPr
   const tStatus = task?.status
   const running = snapshot.running
   const planned = task?.execution?.plan ?? []
+  const activeCount = planned.filter(node => node.status !== 'skipped').length
   const doneCount = planned.filter(node => node.status === 'done').length
   const openForReview = Boolean(preview && preview.reviewAccess === 'open_for_review' && tStatus && isReviewOpenForTask(tStatus))
   const pendingQuestion = task?.execution?.pendingQuestion
@@ -322,11 +326,11 @@ export const P3AssistantPanel = forwardRef<P3AssistantHandle, P3AssistantPanelPr
             ? <div key={item.id} data-message-id={item.id} className="ui2-p3-user-goal"><span>你</span><p>{item.text}</p></div>
             : <p key={item.id} data-message-id={item.id} className="ui2-p3-clarification">{item.text}</p>)}
         {(!pendingQuestion || running) && <div data-message-id={task.taskId + ":reply"} className={`ui2-p3-status-card ui2-p3-status-${tStatus}`}>
-          <div className="ui2-p3-status-top"><span className="ui2-p3-status-dot" /><strong>{tStatus === 'succeeded' && !artifacts.length && !planned.length ? '已回答' : statusText[tStatus ?? ''] ?? '准备中'}</strong>{planned.length > 0 && <small>{doneCount}/{planned.length} 项已准备</small>}</div>
+          <div className="ui2-p3-status-top"><span className="ui2-p3-status-dot" /><strong>{tStatus === 'succeeded' && !artifacts.length && !planned.length ? '已回答' : statusText[tStatus ?? ''] ?? '准备中'}</strong>{activeCount > 0 && <small>{doneCount}/{activeCount} 项已准备</small>}</div>
           {(!pendingQuestion || message !== pendingQuestion.question) && <p>{message}</p>}
           {recovery && reason && !message.includes(reason) && !reason.includes(message) && <p className="ui2-p3-result-message">{reason}</p>}
           {recovery && <small>{doneCount ? '已保留完成的步骤。' : ''}未自动保存文件。</small>}
-          {running && <div className="ui2-p3-progress" role="progressbar" aria-valuemin={0} aria-valuemax={Math.max(1, planned.length)} aria-valuenow={doneCount}><span style={{ width: `${planned.length ? Math.max(6, (doneCount / planned.length) * 100) : 8}%` }} /></div>}
+          {running && <div className="ui2-p3-progress" role="progressbar" aria-valuemin={0} aria-valuemax={Math.max(1, activeCount)} aria-valuenow={doneCount}><span style={{ width: `${activeCount ? Math.max(6, (doneCount / activeCount) * 100) : 8}%` }} /></div>}
         </div>}
 
         {pendingQuestion && <div data-message-id={task.taskId + ":q" + (task.execution?.clarifications?.length ?? 0)} className="ui2-p3-question" role="alert">
@@ -337,7 +341,7 @@ export const P3AssistantPanel = forwardRef<P3AssistantHandle, P3AssistantPanelPr
 
         {p4Enabled && !openForReview && !running && !pendingQuestion &&
           <TaskInbox key={task.taskId} bridge={bridge} identity={identity} task={task} busy={busy} onOpenTask={openReviewTask} />}
-        {openForReview && p4Enabled && workingCompanion && onP4Apply && onP4CanvasState && task && preview ? <P4ReviewSection
+        {openForReview && p4Enabled && workingCompanion && onP4Apply && onP4CanvasState && task && preview ? <P4ReviewSection onReviewBusy={setReviewBusy}
           bridge={bridge} identity={{ scopeId: identity.scopeId, projectId: identity.projectId, lineageId: identity.lineageId }} ownerId={ownerId ?? 'local-window'}
           task={task} preview={preview} workingSceneText={workingSceneText ?? ''} workingCompanion={workingCompanion}
           onOpenTask={openReviewTask} onP4Apply={onP4Apply} onCanvasState={onP4CanvasState} />
@@ -386,7 +390,7 @@ export const P3AssistantPanel = forwardRef<P3AssistantHandle, P3AssistantPanelPr
         disabled={running || busy === 'load'} />
       <div className="ui2-p3-composer-row">
         <span className="ui2-p3-scope-chip"><ShieldCheck size={12} /> {composingTeacherAnswer ? '正在回答上面的问题' : running ? '正在处理' : p4Enabled ? '可撤销 · 文件由你保存' : '仅在草稿中操作'}</span>
-        <button className="ui2-p3-send" type="submit" aria-label={composingTeacherAnswer ? '提交回答并继续' : running ? '任务执行中' : '发送教学目标'} disabled={!goal.trim() || running || busy !== null}>
+        <button className="ui2-p3-send" type="submit" aria-label={composingTeacherAnswer ? '提交回答并继续' : running ? '任务执行中' : '发送教学目标'} title={reviewBusy?'正在同步课件，请稍候':undefined} disabled={reviewBusy || !goal.trim() || running || busy !== null}>
           {running ? <span className="ui2-p3-send-wait"><span />执行中</span> : <ArrowUp size={16} />}
         </button>
       </div>

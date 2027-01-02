@@ -107,3 +107,13 @@ it('keeps teacher intent and recent output within the actual route envelope', ()
   expect(prompt).toContain('lesson.revise')
   expect(() => buildP3Prompt(promptState({goal:'x'.repeat(4050)}))).toThrow()
 })
+
+it('reserves room for the native result after visibility edits even with prior exchanges',()=>{
+ for(let n=10;n<=1000;n+=10){
+  const prompt=buildP3Prompt(promptState({goal:'仅显示 pH 曲线',history:[[['轮次','缓'.repeat(n)]]],
+   draftSummary:{currentPlotId:'plot-main',plotModel:'solution',currentSeries:['pH'],solutionMix:{temperature:25,doses:[{reagent:'NaCl',mmol:.1,ml:20}]}},
+   recentResults:[{nodeId:'s',tool:'chart.plot',ok:true,summary:'已完成',output:{nativeReport:'本机 pH 7'}}]}))
+  expect(prompt).toContain('本机 pH 7')
+  expect(prompt.length).toBeLessThanOrEqual(4000)
+ }
+})

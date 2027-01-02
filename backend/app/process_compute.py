@@ -24,6 +24,9 @@ def compute_child(connection, operation, arguments):
             output = generate_conformers(smiles, ConformerParameters(**params), threading.Event(),
                                         lambda p, m: connection.send(("progress", (p, m))),
                                         ValidateRequest.model_validate(source) if source is not None else None)
+        elif operation == "organic":
+            from .organic import run
+            output = run(*arguments)
         elif operation == "validate":
             output = validate_structure(*arguments)
         elif operation == "edit":

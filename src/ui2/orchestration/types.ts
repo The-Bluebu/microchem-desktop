@@ -49,6 +49,7 @@ export interface P3PendingQuestion {
 
 export interface P3Execution {
   threadId?: string
+  plotMemory?: Partial<Record<'orbital'|'solution'|'rates',unknown>>
   version: 1
   taskId: string
   goal: string

@@ -1,3 +1,4 @@
+import { requestedOrbital } from './orbitalIntent'
 import { parseFormula } from '../../reactions/core/formula'
 import { playableScenes } from '../../reactions/data/playable-scenes'
 import { z } from 'zod'
@@ -183,6 +184,7 @@ const wireGuides: Record<P3ToolName, string> = {
   'measurement.angle': 'structureId,points[3]取真实pointLabels，第二点为顶点',
   'measurement.distance': 'structureId,points[2]或晶体最近邻用nearestElements:[元素符号,元素符号],periodic?,viewId?',
   'measurement.dihedral': 'structureId,points[4]',
+  'chart.plot':'绘图 model=phosphate(磷酸四形态按质子递减，自动标等量点)|speciation|titration|weak-titration|common-ion|solution(投料反求平衡)|expression。函数必用formula字符串，多线英文分号分隔如"x^2;sqrt(x)"，不用params。新建省略id。追问只传id:"plot-main"与修改字段：min,max横轴，hidden:[0]隐藏首线(从0编号)，logX,logY布尔。',
   'view.update': '必填 viewRef=left|right|both,display? ball-and-stick|space-filling,labels?,supercellSize?1-3,cameraAction? fit|front|top|side|isometric|rotate-left|rotate-right|zoom-in|zoom-out,synchronize?',
   'annotation.add': 'structureRef,text',
   'teaching.explain': 'text,title?,structureRefs?[],lessonStepId?，审核后改编步骤提问；讲解实验须依赖实际计算节点',
@@ -244,6 +246,8 @@ function fitSummary(value: unknown, limit: number): string {
 function wireResult(latest: P3PromptState['recentResults'][number]) {
   const { nodeId, tool, ok, output, summary } = latest
   if (!output) return latest
+  if(tool==='chart.plot'&&typeof output.nativeReport==='string')
+    return {nodeId,tool,ok,nativeReport:output.nativeReport,warning:output.warning}
   if (tool === 'lesson.compose' && Array.isArray(output.steps)) {
     const steps = output.steps.map(s=>s && typeof s==='object' && !Array.isArray(s)? {asset:s.assetId, position:s.position, objects:s.structureIds, stepId:s.stepId}:null)
     return { nodeId, tool, ok, output:{appended:steps.length,steps}, summary }
@@ -308,10 +312,20 @@ export function buildP3Prompt(state: P3PromptState): string {
   const saltHint = saltStructureHint(request)
   const crystalOnly = (Boolean(saltHint) || /晶体|晶胞|晶格|晶型|晶相|冰晶石|矿物|周期结构|\b(?:crystal|lattice|cif|unit cell)\b/i.test(request))
     && !/分子|molecule|同时|分别|另画/i.test(request)
+  const labGoal=/组合实验|组合虚拟实验|转移至容器/.test(state.goal)||Boolean(state.draftSummary.currentLab)
+  const quantumGoal=/量子化学|静电势|电子密度|偶极矩|HOMO|LUMO|分子轨道|自洽场/i.test(state.goal)||Boolean(state.draftSummary.currentQuantum)
+  const specGoal=/标准曲线|校准曲线|光谱|质谱|氢谱|红外谱|残差|吸光度/.test(state.goal)||Boolean(state.draftSummary.currentSpectrum)&&/反算|反查|原曲线|同一条曲线|平滑|积分|基线|未知样/.test(state.goal)
+  const orgGoal=/官能团|异构|结构推断|构象对齐|溴加成|SMILES.{0,60}构象/.test(state.goal)||Boolean(state.draftSummary.currentOrganic)&&/条件|证据|筛选|保留|候选|构象|羟基|醇|酯|醚|结构/.test(state.goal)
+  const orbGoal=/轨道|电子云|孤电子对|类氢|[1-8][pdfghik][xyzc0s]/i.test(state.goal)||Boolean(state.draftSummary.currentOrb)&&/阈值|反号|切片|截面|相位|透明度|电子域|切面|密度|核电荷|类氢|离子|He|Li|Z=/.test(state.goal)
   const available = (state.availableTools ?? P3_TOOL_DEFINITIONS)
+    .filter(t=>t.name!=='chart.plot'||labGoal||quantumGoal||specGoal||orgGoal||orbGoal||state.draftSummary.currentPlotId==='plot-main'||/动力学|速率|催化|热力学|半衰期|滴定|联动|滴加|绘|图|曲线|函数|轴|分布|隐藏|等量|积分|投料|溶液|平衡|沉淀量|离子|缓冲|络合|pH/i.test(state.goal)||state.recentResults.some(r=>r.tool==='chart.plot'))
     .filter(t => !crystalOnly || !t.name.startsWith('molecule.create_'))
   // Scope discovery, not permissions. Mixed teaching tasks retain the full catalog.
-  const tools = animationOnly && available.some(t => t.name === 'reaction.play')
+  const rateGoal=/动力学|半衰期|热力学|催化剂?对照/.test(state.goal)||Boolean(state.draftSummary.currentRates)&&/速率|浓度|升温|降温|升高|降低|开尔文|[0-9]\s*[K℃]|对照|催化|能垒|温度|观察时刻|定位|\d\s*(?:秒|s\b)|支路/.test(state.goal)
+  const chartOnly=available.some(t=>t.name==='chart.plot')&&
+    (labGoal||quantumGoal||specGoal||orgGoal||orbGoal||rateGoal||/四视图|滴定联动/.test(state.goal)||Boolean(state.draftSummary.currentLink)&&/滴加|反查|横轴|分布|浓度|滴定液/.test(state.goal))&&
+    !/动画|测量|标注|结构|分子|晶|实验|课程|教学素材|课件|相机|视角|双视图|另画|另加|同时|比较/.test(state.goal)
+  const tools = chartOnly ? available.filter(t=>t.name==='chart.plot') : animationOnly && available.some(t => t.name === 'reaction.play')
     ? available.filter(t => t.name.startsWith('reaction.')) : available
   const noLocal = state.recentResults.some(r => r.tool === 'resource.search' && Array.isArray(r.output?.results) && !r.output.results.length) ||
     state.lastError?.code === 'not-found'
@@ -330,9 +344,13 @@ export function buildP3Prompt(state: P3PromptState): string {
     animationOnly ? '只需动画，反应物不是单独的结构任务。完全匹配的专用动画优先，否则用reaction.play创作，明确各物种相态，气体标(g)、沉淀标(s)。若需检索，只有完全相符才用库内编号。条件不足先澄清。暂停在指定比例用seek。可选focus=both|macro|micro，默认both。溶液离子必须逐个标(aq)。强酸强碱中和含独立酚酞滴定参照。回复省略内部编号，键级降低不等于整键断裂。' :
     '只执行要求的操作，无需额外测量或添加标注。比较形状可用VSEPR直接说明。明确物质直接scene.add_structure传query=单个短名称，自动检索。测量points取pointLabels。structureId和structureIds可用left或right指代已有对象。仅调整显示用view.update，打开元素用labels:true。动画优先reaction.find，缺少匹配别停在检索，条件明确用reaction.play传已配平方程式equation自行创作；不确定产物先澄清。实验先catalog短词再inspect；续改优先当前实验，两个条件比较后追加新读数可用run保留原两组。教学素材分类型查lesson.search，推演场景用scenario，练习用exercise。查不到就省略query列该类，不反复改写关键词，按序一次lesson.compose，先展示后练习用parts:[{structureIds:["left"]},{assetId:"练习的完整ID"}]。',
     '只在关键歧义时 {"type":"ask","reason":"ambiguity","say":"具体问题"}。无需询问内部ID或可逆操作。全部执行后 {"type":"finish","status":"succeeded","say":"简要报告实际结果"}，未完成用partially_completed或failed。不能因检索节点完成就声称展示已完成。_partial为摘要，缺失勿猜，超范围勿自行降格。',
+    state.draftSummary.recall && !state.plan.length ? '同一对话保存的目标模型参数，非当前画布。恢复时调用 chart.plot，input 直接采用：'+JSON.stringify(state.draftSummary.recall):'',
     assetMatches.length ? '教学素材已找到，按实际需求lesson.compose追加一次即完成，禁止重复追加。' + assetMatches.join('；') : '',
     state.plan.some(n=>n.tool==='lesson.compose'&&n.status==='done') ? '已追加教学步骤，若所需均已添加，立即finish。禁止再加相同素材。':'',
     '任务原话：' + JSON.stringify(state.goal),
+    state.recentResults.at(-1)?.ok&&state.recentResults.at(-1)?.tool==='chart.plot'
+      ? '本轮绘图已成功。草稿是执行后状态，任何相对变化已经计算在内。若无尚未执行的独立要求，只返回 {"type":"finish","status":"succeeded","say":"图表已更新","summary":"图表已更新"}，不得再次修改。':'',
+    Array.isArray(state.draftSummary.currentSeries)?'当前曲线依次为'+JSON.stringify(state.draftSummary.currentSeries)+'。只能隐藏已有下标。教师指定显示已有系列时必须调用一次chart.plot设置hidden确认，只有一条线时保留它用 {id:"plot-main",hidden:[]}，不得用answer替代或传假设的系列。':'',
     crystalOnly ? saltHint : '',
     crystalOnly ? '周期结构用 resource.search(kind=crystal)，按化学式、别名查本机晶体。无匹配时说明缺少晶体数据，建议提供 CIF；不得用分子构象代替晶胞，不重复询问或重复空检索。' :
       noLocal ? '先判断物质类型。无机盐、矿物或晶体优先查晶体库，不能用分子构象替代晶体。检查电荷守恒，不擅改化学式。' : '',
@@ -359,12 +377,14 @@ export function buildP3Prompt(state: P3PromptState): string {
   const context = () => prefix + JSON.stringify({ history, facts })
   while (facts.length && JSON.stringify(facts).length > Math.min(540, roomForHistory - prefix.length - 32)) facts.pop()
   while (history.length && context().length > roomForHistory) history.shift()
-  if ((history.length || facts.length) && context().length <= roomForHistory) lines.push(context())
-  const base = lines.join('\n')
+  const withHistory = () => (history.length || facts.length) && context().length <= roomForHistory
+    ? [...lines,context()].join('\n') : lines.join('\n')
+  let base = withHistory()
   const budget = 4000 - base.length
   const full = tools.map(t => t.name + '：' + wireGuides[t.name]).join('\n')
   const latest = state.recentResults.at(-1)
   const priority = new Set([latest?.tool, ...state.plan.filter(n => n.status !== 'done').map(n => n.tool)])
+  if(state.draftSummary.currentPlotId==='plot-main'||/绘图|图像|曲线|分布|函数|坐标轴|图表|横轴/.test(state.goal))priority.add('chart.plot')
   if (latest) for (const t of tools) if (t.name.split('.')[0] === latest.tool.split('.')[0]) priority.add(t.name)
   if (latest && ['scene.add_structure', 'view.update'].includes(latest.tool)) {
     priority.add('measurement.angle'); priority.add('measurement.distance'); priority.add('view.update')
@@ -379,13 +399,56 @@ export function buildP3Prompt(state: P3PromptState): string {
   let catalog = !largeContext && full.length + (latest ? 730 : 410) <= budget ? full : short
   const plan = state.plan.map(n => n.id + ':' + n.tool + '/' + n.status).join(' ')
   if (budget - catalog.length < 550) catalog = tools.map(t=>t.name).join(' ')
+  const kinetic=rateGoal||(!state.draftSummary.currentLink&&/速率|催化/.test(state.goal))
+  const linked=Boolean(state.draftSummary.currentLink)||/滴定联动|四视图/.test(state.goal)
+  if(linked&&budget-catalog.length<1700)catalog=tools.map(t=>t.name).join(' ')
+  if(labGoal)catalog+='\n组合实验 chart.plot {model:"lab",labEdit:{kind:"titration",append:[{op:"add",to:"A",reagent:"HCl",mmol:0.25,ml:25}]}}。kind可选phase沉淀、rate独立恒温对照{op:"trial",T:300,cat:false}。追加用{id:"plot-main",labEdit:{append:[{op:"transfer",from:"A",ml:5},{op:"measure",from:"B"}]}}。sample取样移出。追问必须带id，勿重复kind。cursor为步骤号，0回到初态，固定当前对照仅传pin等于currentLab.cursor。仅虚拟教学。'
+  if(quantumGoal&&tools.some(t=>t.name==='chart.plot')){
+    catalog+='\n量子化学 chart.plot {model:"quantum",quantumEdit:{molecules:[{smiles:"O",charge:0,spin:1}],level:"standard",opt:false,view:"esp"}}。1–3种明确结构，核对质子化和多重度 spin，歧义须问。高自旋显式自由基且 opt:true。quick HF/STO-3G，standard HF/6-31G*，fine PBE0/def2-SVP。view esp/density/HOMO/LUMO/pair/slice/difference。追问 {id:"plot-main",quantumEdit:{range:0.06,opacity:0.8}}。仅据计算返回解释，不推测轨道成键。'
+  }
+  if(specGoal&&tools.some(t=>t.name==='chart.plot')){
+    if(budget-catalog.length<1200)catalog=tools.map(t=>t.name).join(' ')
+    catalog+='\n标准曲线与谱图用chart.plot {model:"spectrum",spectrumEdit:{mode:"cal",unknown:0.35}}。一个待测值对应一次反算，有多个候选且只要一个结果先澄清，禁止改用函数图。有currentSpectrum时修改、反算或切换视图必须带id:"plot-main"，不要重新建立数据。仅使用教师明确写出的 x,y 数对，工具自动读取，禁止生成数据。cal mmol/L与吸光度，unknown仅教师给出的未知吸光度。ir波数吸光度 trans波数%T nmr ppm ms m/z uv nm。steps完整顺序baseline或smooth，region区间数组。cal的residualOnly布尔控制是否只画残差。追问只传id:"plot-main"和spectrumEdit变更字段。无谱请索要。'
+  }
+  if(orgGoal&&tools.some(t=>t.name==='chart.plot')){
+    if(budget-catalog.length<1200)catalog=tools.map(t=>t.name).join(' ')
+    catalog+='\n已给SMILES并要求构象或官能团分析时用chart.plot的structure模式而非资源库同名推断。有机结构推断 chart.plot {model:"organic",orgEdit:{mode:"formula",text:"C3H8O",constraints:{"醇羟基":1}}}。formula 为中性固定价态 CHNO F Cl Br I 构造枚举，最多13重原子，资源超限不报总数。constraints完整精确计数如{酯:1,环:0,叔醇:0}。filters是条件组二维数组，组间与、组内或，例如[[{name:"水解后银镜",op:"=",value:1}]]，op限 = ≠ ≥ ≤，name含伯醇、氧化成醛、氢组、手性中心、钠放氢、碱耗、消去。ratio传图等价氢整数比，product传规范产物SMILES。compare为并排保留项下标。追问保留已有条件，清空全部用原text及mode。证据不足必须单列。mode为structure时text传单分子SMILES，addition为烯烃溴加成。追问只传id:"plot-main"和orgEdit变更字段，index保留项、hit官能团、frame构象均从0开始。不可声称唯一产物。'
+  }
+  const explicitBasis=requestedOrbital(state.goal)
+  if(orbGoal&&budget-catalog.length<1250)catalog=tools.map(t=>t.name).join(' ')
+  if(orbGoal&&explicitBasis)catalog+='\n教师给出的实球谐标记必须逐字传入 orbEdit.kind="'+explicitBasis+'"，禁止互换余弦 c 和正弦 s。'
+  if(orbGoal&&tools.some(t=>t.name==='chart.plot'))catalog+='\n电子结构用chart.plot 传 model:"orbital" 和 orbEdit。新建按教师要求填写 kind、level、plane。续改指定原图 id，orbEdit 仅传变化项，保留手动设置的核电荷和轨道。切回波函数并反号同时传 density:false,flip:true。kind 单电子体系 n=1..8，orbEdit.nuclearCharge为整数核电荷1至10，H=1、He+=2、Li2+=3，切换离子保持轨道，不支持多电子，ℓ<n，kind=数字n拼接 s 或 px py pz 或 dxy dxz dyz dx2-y2 dz2 或 f0 fc1 fs1 fc2 fs2 fc3 fs3 或 g0 gc1 gs1 gc2 gs2 gc3 gs3 gc4 gs4 或 h i k 同规则（ℓ=5,6,7，0或c/s拼接1至ℓ，实球谐 c余弦 s正弦）。必须保持主量子数与方向。指定轨道未列出时必须澄清不支持，禁止替换为其他轨道。sigma sigmaStar pi piStar 为重叠示意。level峰值比例0.01到0.95，plane xy/xz/yz，offset -1到1，flip整体反号 density平方场 opacity 0.15到1。分子几何须用{model:"orbital",orbEdit:{kind:"H2O",domains:true,pairs:true}}，kind可选NH3 H2O methanol glycine。domains与pairs布尔仅放在orbEdit内，禁止molecule、氢原子参数或解析轨道kind。追问只传id:"plot-main"与orbEdit变更项。明确切换切片时即使相同也先调用一次设置plane再finish，不能用answer代替画布操作。文件由教师绑定。'
+  if(kinetic&&tools.some(t=>t.name==='chart.plot')){
+    if(budget-catalog.length<1400)catalog=tools.map(t=>t.name).join(' ')
+    catalog+='\n教学动力学用一次chart.plot {model:"rates",rateEdit:{kind:"reverse",initial:0.4,k:0.05,k2:0.02,T:300,compare:315,duration:100,time:5,H:-10,S:-25,barrier:75}}，只写变更项。观察时刻用time，总时长用duration。追问改为几秒默认修改time，不得擅改模拟区间。改变基准温度仅改rateEdit.T，不要传series或title。kind 零级zero 一级first 二级second 可逆reverse 串联chain 并联split。k和k2为300K常数，initial mol/L，T为基准温度；仅可逆有变温对照compare和同温催化附加能垒barrier(65到75 kJ/mol)，T和compare单位K。duration总时长、time观察时刻单位秒。H kJ/mol，S J/mol/K。可逆自动联动三组，勿调用其他工具。追问只传id:"plot-main"和rateEdit。仅理想教学参数，不拟合真实反应。成功后finish。'
+  }
+  if(!labGoal&&!quantumGoal&&!specGoal&&!orgGoal&&!orbGoal&&!kinetic&&!linked&&priority.has('chart.plot')&&tools.some(t=>t.name==='chart.plot')&&!catalog.includes('formula字符串')&&budget-catalog.length>700)
+    catalog+='\nchart.plot 新建传model，函数用model:expression和formula字符串，多线英文分号分隔。修改只传id:plot-main与变更字段min,max,hidden(下标数组),logX,logY。'
+  if(!linked&&tools.some(t=>t.name==='chart.plot')&&(/滴定|联动|滴加|投料|溶液|平衡|沉淀量|离子|缓冲|络合|pH/i.test(state.goal)||state.draftSummary.solutionMix)){
+    catalog+='\n按投料求平衡用chart.plot {model:"solution",mix:{temperature:25,doses:[{reagent:"HCl",mmol:0.1,ml:20}]}}，体积相加，M×mL=mmol。仅H2O(水mmol填0),HCl,NaOH,NaCl,CH3COOH,CH3COONa,H3PO4,NaH2PO4,Na2HPO4,Na3PO4,NH3,NH4Cl,MgCl2,Mg(OH)2,AgNO3,AgCl。追加仅传{id:"plot-main",append:{reagent,mmol,ml}}，勿猜缺失投料。每轮同一份只追加一次。成功后直接finish，本机会显示已核验数值，不要自行推算。'
+  }
+  if(tools.some(t=>t.name==='chart.plot')&&!kinetic&&(linked||/滴定|联动|滴加/.test(state.goal)))
+    catalog+=latest?.tool==='chart.plot'&&latest.ok&&state.plan.some(n=>n.id===latest.nodeId&&n.status==='done')?'\nchart.plot 成功已建立滴定联动，layout=all表示四图共享同一批次。views与synchronizeViews仅属于3D相机，与此无关。末行ml是全程体积上限，mmol是全程物质的量，link.ml才是当前滴加体积。仅要求此图时立即finish succeeded，本机提供数值，禁止重复绘制或推算。':'\n酸碱四视图联动只调用一次chart.plot，成功后立刻finish。必须model:solution，不能用旧单图titration模型，25℃浓度题优先用 titration:{initial:[{reagent:被滴定物,ml:起始毫升,M:摩尔每升}],titrant:{reagent:滴定液,maxMl:全程毫升,M:摩尔每升}} 代替mix。「用A滴定B」指滴定液A、起始B。全程上限绝不能填当前体积！若使用mix，滴定液必须放末行且填全程总量。另传link:{revision:1,ml:当前已滴加毫升,layout:"all"}。试剂限HCl,NaOH,NaCl,CH3COOH,CH3COONa,H3PO4,NaH2PO4,Na2HPO4,Na3PO4,NH3,NH4Cl,H2O。分布图横轴 link.axis 可为 "volume"（滴加体积）或 "ph"（pH，默认）。修改用 id:"plot-main"，保留当前 link.ml、layout、axis，不用append。追问只改某试剂浓度必须仅传 {id:"plot-main",changeM:{reagent:试剂化学式,M:新浓度}}，不传mix、link或model。按pH反查体积必须仅传 {id:"plot-main",seekPh:目标数值}，本机自动定位，不可猜体积。'
   if (animationOnly && !latest && tools.some(t=>t.name==='reaction.play')) {
     // Send complete records only. Leave space for the draft and continuation context.
     const library = playableScenes.map(({reaction:r})=>r.titleZh+'='+r.id).join('；')
     const hint = '\n内置可播放目录（仅完全匹配才用对应 ID，必须先 call，目录不是执行记录）：'+library
     if (catalog.length + hint.length + 850 < budget) catalog += hint
   }
-  const room = budget - catalog.length - 58
+  if(tools.some(t=>t.name==='chart.plot')&&budget-catalog.length>920){
+    catalog+='\n图表操作成功后如无其他独立步骤，立即finish。重复同一参数不会得到新数据。显式要求设置视图时，即使当前相同也仅调用一次幂等显示设置以确认，不重复追加投料。函数图自动报告可见前两线交点和首线积分，hidden:[]恢复全部曲线。'
+    if(state.draftSummary.solutionMix&&!linked)catalog+='投料平衡图各物种数值表不是可隐藏的曲线。'
+  }
+  // Tool guides can grow after the initial history estimate. Evict only complete old
+  // exchanges, never the current goal, safety instructions or a fragment of a result.
+  const space = () => 4000 - base.length - catalog.length - 58
+  while(space()<(latest?720:420)&&(history.length||facts.length)){
+    if(history.length)history.shift()
+    else facts.pop()
+    base=withHistory()
+  }
+  if(space()<300&&latest?.ok)catalog=tools.map(t=>t.name).join(' ')
+  const room = space()
   if (room < 300) throw new P3ModelError('invalid-response','任务与澄清内容过长，请精简后继续。未截断教师指令。')
   const compactPlan = state.plan.map(n => n.id + ':' + n.status).join(' ')
   const steps = plan.length <= Math.min(Math.floor(room * .32), 540) ? plan : compactPlan
@@ -393,7 +456,7 @@ export function buildP3Prompt(state: P3PromptState): string {
   const rest = room - steps.length
   const { structures, views, measurements, experimentClips, reactionClips, ...other } = state.draftSummary
   const lessons = Array.isArray(other.lessonSteps) && other.lessonSteps.length ? other.lessonSteps.map(row=>row && typeof row==='object' && !Array.isArray(row)?row.assetId:null):undefined
-  const draft = fitSummary({ lessons, currentPoints: other.currentPoints, ...(/实验|条件|重新运行/.test(state.goal) ? {experimentClips}:{}), views, structures, experimentClips, reactionClips, measurements, ...other }, latest ? Math.floor(rest * .32) : rest)
+  const draft = fitSummary({ ...(other.currentPlotId?{currentPlotId:other.currentPlotId,plotModel:other.plotModel,hidden:other.hidden}:{}), ...(labGoal?{currentLab:other.currentLab}:{}), ...(quantumGoal?{currentQuantum:other.currentQuantum}:{}), ...(specGoal?{currentSpectrum:other.currentSpectrum}:{}), ...(orgGoal?{currentOrganic:other.currentOrganic}:{}), ...(orbGoal?{currentOrb:other.currentOrb}:{}), ...(kinetic?{currentRates:other.currentRates}:{}), ...(linked?{currentPlotId:other.currentPlotId,currentLink:other.currentLink,solutionMix:other.solutionMix}:{}), lessons, currentPoints: other.currentPoints, ...(/实验|条件|重新运行/.test(state.goal) ? {experimentClips}:{}), ...(chartOnly?{}:{views, structures, experimentClips, reactionClips, measurements}), ...other }, latest ? Math.floor(rest * .32) : rest)
   const result = latest ? fitSummary(wireResult(latest), rest - draft.length) : ''
   return [base, '可用工具：', catalog, '计划：' + steps, '草稿：' + draft, '最新结果：' + result].join('\n')
 }

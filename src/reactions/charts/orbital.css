@@ -1,0 +1,26 @@
+.orb-lab{display:grid;grid-template-columns:minmax(0,1fr) 232px;grid-template-rows:auto minmax(320px,1fr) auto;height:min(72vh,780px);min-height:496px;background:#fafbf8;color:#203834;font:14px/1.55 system-ui;accent-color:#306858;min-width:0}
+.orb-lab.course{grid-template-columns:156px minmax(0,1fr) 248px;height:calc(100dvh - 52px)}
+.orb-lab:fullscreen{height:100dvh}
+.orb-lab :is(header,footer){grid-column:1/-1;display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:8px 16px;border-block:1px solid #dbe5dd}
+.orb-lab :is(button,select){border-radius:10px;background:white;border:1px solid #ccdad3;min-height:34px;padding:4px 12px;color:#24463c;font:inherit;cursor:pointer;max-width:100%}
+.orb-lab button:hover{background:#e7f1ec}
+.orb-lab button[aria-pressed=true]{background:#325e52;color:white}
+.orb-lab :focus-visible{outline:2px solid #307463;outline-offset:-2px}
+.orb-stage{position:relative;isolation:isolate;min-width:0;overflow:hidden;background:#edf3ef}
+.orb-lab :is(aside,nav){display:flex;flex-direction:column;gap:12px;overflow:auto;padding:16px;overflow-wrap:anywhere}
+.orb-lab nav{gap:4px;padding:12px}
+.orb-lab nav button{text-align:left;border-color:transparent}
+.orb-lab aside>*{flex:none;max-width:100%;margin:0}
+.orb-lab aside canvas{width:100%;height:auto;border:1px solid #dae6e1;border-radius:10px}
+.orb-lab aside b{font-size:16px}
+.orb-lab small{font-size:13px;color:#486058}
+.orb-lab label,.orb-key b{display:inline-flex;align-items:center;gap:6px;margin-right:8px}
+.orb-lab input{min-width:0;max-width:100%}
+.orb-key{display:flex;flex-wrap:wrap;gap:8px}
+.orb-key i{width:14px;height:14px;border-radius:50%;border:1px solid #879a94}
+.orb-lab [role=alert]{color:#933613}
+@media(max-width:1100px){.orb-lab.course{grid-template-columns:minmax(0,1fr) 214px}.orb-lab.course nav{display:none}.orb-lab footer input{width:90px}}
+
+.orb-lab.course nav button {flex:none;height:auto;white-space:normal;line-height:1.5;padding:6px 8px;text-wrap:pretty}
+.orb-lab.course nav {scrollbar-width:thin}
+.orb-lab :is(button,select):focus-visible {outline:2px solid #2f705d;outline-offset:2px}

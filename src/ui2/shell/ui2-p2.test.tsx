@@ -10,6 +10,8 @@ const mocks = vi.hoisted(() => ({
   workspaceProps: [] as Array<Record<string, unknown>>,
 }))
 
+// Shell tests replace WebGL views. Avoid starting 3Dmol's blob worker in jsdom.
+vi.mock('3dmol', () => ({}))
 vi.mock('../../scene/ui/ScientificWorkbench', () => ({
   ScientificWorkbench: (props: Record<string, unknown>) => {
     mocks.workbenchProps.push(props)

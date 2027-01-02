@@ -106,6 +106,18 @@ export class Conversation {
     return { thread: current?.thread, past, current: current?.messages ?? [], archives }
   }
 
+  // Use the immediately preceding instruction as intent only, never as evidence
+  // of a successful edit. Never cross a conversation boundary.
+  previousGoal(id:string){
+    const thread=this.turns.get(id)?.thread
+    let goal=''
+    for(const [key,turn] of this.turns){
+      if(key===id)break
+      if(thread&&turn.thread===thread)goal=turn.messages.find(m=>m.role==='user')?.text??''
+    }
+    return goal
+  }
+
   context(id: string) {
     const thread = this.turns.get(id)?.thread
     const turns: ChatMessage[][] = []

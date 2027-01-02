@@ -98,7 +98,11 @@ export function LessonLibrary({ conversations, close, open, activeScope }: {
       <section><button onClick={()=>setHistory(undefined)}>← 返回</button><strong>{history.title}</strong></section>
       <section className="mc-history-actions"><button disabled={busy} onClick={()=>void run('share',history.id)}>导出分享课件</button>
       <button disabled={busy || (!!activeScope && rows.some(r=>r.id===history.id && r.scope===activeScope))} onClick={()=>void run('trash',history.id)}>移入回收站</button></section>
-      <small>分享最近保存的科学对象和显示设置。省略聊天、笔记、标注和步骤，请先检查标题及来源。请选择新文件名。</small>
+      <div className="mc-export-scope">
+        <strong>只分享最近保存的科学对象和显示设置</strong>
+        <p>不含聊天、笔记、标注、教学步骤和科学图表。请核对标题与来源，另选新文件名。</p>
+        <details><summary>哪些图表不会分享？</summary>组合实验步骤、溶液、动力学、热力学、量子化学、光谱与实验表格、有机推断、轨道及本地网格。</details>
+      </div>
       <div className="mc-shelf mc-history-list">
         <strong>自动恢复草稿</strong>
         {history.draft?<article><button disabled={busy} onClick={()=>void run('restore',history.id,'draft')}>草稿恢复为副本</button></article>:<p>暂无可用草稿</p>}

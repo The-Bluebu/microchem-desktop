@@ -4,15 +4,50 @@
 
 ## 尽精微，见万象。
 
-**Public Preview　·　6.1.0-ui2.preview.5　·　Library 01　·　Windows x64**
+**Science 01　·　6.1.0-ui2.preview.5　·　Windows x64**
 
 为化学课堂设计的智能科学工作台。用一句话提出问题，让教学助手调用科学工具，把结果放到可以旋转、暂停、测量的画布上。
 
-[☉ 产品官网](https://the-bluebu.github.io/microchem-desktop/)　·　[下载 Windows x64 压缩包](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5-library.1/Microchem-6.1.0-ui2.preview.5-library.1-win-x64.zip) · [Windows Guide](DOWNLOAD.md)　·　[GitHub Releases](https://github.com/The-Bluebu/microchem-desktop/releases/tag/v6.1.0-ui2.preview.5-library.1)
+[☉ 产品官网](https://the-bluebu.github.io/microchem-desktop/)　·　[下载 Windows x64 压缩包](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5-science.1/Microchem-6.1.0-ui2.preview.5-science.1-win-x64.zip) · [Windows Guide](DOWNLOAD.md)　·　[GitHub Releases](https://github.com/The-Bluebu/microchem-desktop/releases/tag/v6.1.0-ui2.preview.5-science.1)
 
-> Windows x64 · ZIP · Public Preview · 非商业使用免费，无需申请。商业使用须另获书面授权。经典工作区无需 API。教学助手、按需动画与智能结构生成需要自备 API，调用费用由服务商收取。
+> Windows x64 · ZIP · Science 01 · 非商业使用免费，无需申请。商业使用须另获书面授权。经典工作区无需 API。教学助手、按需动画与智能结构生成需要自备 API，调用费用由服务商收取。
 
 ![Microchem UI.2](docs/home.png)
+
+## Science 01 · 把一个课堂问题讲到底
+
+**往乙酸里滴入氢氧化钠，哪一滴会让 pH 突然升高？** 先让学生预测，再把滴定管停在曲线最陡的地方。移动一个体积读数，学生可以同时看到装置、粒子比例、pH 和物种分布发生了什么变化。
+
+[在网页上操作这节课](https://the-bluebu.github.io/microchem-desktop/#agent)　·　[查看本次发行说明](https://github.com/The-Bluebu/microchem-desktop/releases/tag/v6.1.0-ui2.preview.5-science.1)
+
+![在工作台中联动观察滴定装置、微观组成、pH 和分布曲线](docs/0.webp)
+
+### 复现一次课堂演示
+
+1. **建立模型。** 在教学助手中输入「取 32 mL 0.010 mol/L 乙酸，用 0.016 mol/L NaOH 滴定，最多加入 40 mL，25 °C，四视图联动，停在 6 mL」。使用助手需要配置 API。
+2. **先算再看。** 初始乙酸 0.320 mmol，等当体积为 20 mL。按本例理想稀溶液模型，6 mL 处 pH 约为 4.387，等当点约为 8.268。请学生解释为什么等当点不在 pH 7。
+3. **换一个问题。** 把分布图横轴从 pH 切到滴加体积。前者描述不同酸度下的组成，后者沿本次滴定路径取值。拖动游标，检查同一体积下的两个视图。
+4. **改参后继续。** 调整投料，追问「现在画布上的条件是什么？」。按 Ctrl+S 保存工程，重开课件后再核对。官网节选中乙酸投料曾改为 0.384、0.480 mmol，不能用最初的 20 mL 等当体积解释整段演示。
+
+### 科学工作台里还能做什么
+
+| 课堂问题 | 操作与可观察结果 |
+|---|---|
+| 怎样从数据读出趋势？ | 用科学绘图工具建立函数或数据曲线，检查坐标、单位与取值范围。改变参数后比较读数。 |
+| 多个平衡会互相影响吗？ | 在溶液模型中指定投料与体积，追加试剂后检查平衡组成、物种分布与残差。适用体系以工具提示为准。 |
+| 升温与加催化剂有何区别？ | 在动力学与热力学工具中比较浓度随时间的变化，区分到达平衡的速度与平衡位置。 |
+| 轨道的颜色表示什么？ | 旋转氢原子或类氢离子等值面，对照截面和径向概率。两种颜色表示波函数相位，概率密度始终非负。 |
+| 分子式能否唯一确定结构？ | 枚举支持范围内的连接异构体，再用官能团、谱峰与实验约束筛选。候选集受搜索范围限制。 |
+| 怎样核对实验判断？ | 对照光谱与实验数据，观察峰位、记录依据；组合虚拟实验步骤，逐步核对模型输出。 |
+| 分子表面哪里更富电子？ | 安装可选量子组件后，检查计算构象、方法与收敛情况，再解释静电势表面。静电势与电子密度是不同物理量。 |
+
+| 动力学对照 | 光谱与实验数据 |
+|---|---|
+| ![动力学界面](docs/rates.webp) | ![光谱分析界面](docs/sp.webp) |
+
+**安装与费用。** Windows x64 便携 ZIP，未签名。完整解压到新目录，运行 `Microchem 6.1 UI.2 Preview.exe`。Science 01 是本次 GitHub 正式发行名，程序内部标识仍为 `6.1.0-ui2.preview.5`。旧课件请先备份。经典工作台和本地计算无需 AI 密钥。分子量子计算及静电势需要[另装科学计算组件](DOWNLOAD.md)，氢原子与类氢离子轨道无需另装。使用教学助手需自备 API，费用由服务商收取。
+
+**验证边界。** 官网把真实桌面验收步骤重演为可操作示例，不会向模型提交请求。桌面版中，模型响应取决于服务商与上下文。输入条件、单位、模型假设与科学结论请由教师复核。
 
 ### Library 01 · 对话上下文与我的课件
 
@@ -130,4 +165,4 @@ DeepSeek Flash 已实测。自定义兼容端点使用 /chat/completions，要�
 
 “没有动画，很抽象。”这句教师反馈，让有计算机专业背景的 Bluebu 把注意力从积累模型，转向让老师在提问时就能组织演示。
 
-> 第三方科研数据适用各自的许可条款。对于聚合数据库中的部分资料，我们无法保证每位贡献者均已授权所有用途。再分发或商业使用前，请核对原始记录及适用授权。 [科研数据来源](https://github.com/The-Bluebu/microchem-desktop/blob/v6.1.0-ui2.preview.5-library.1/licenses/structure-sources.tsv)
+> 第三方科研数据适用各自的许可条款。对于聚合数据库中的部分资料，我们无法保证每位贡献者均已授权所有用途。再分发或商业使用前，请核对原始记录及适用授权。 [科研数据来源](https://github.com/The-Bluebu/microchem-desktop/blob/v6.1.0-ui2.preview.5-science.1/licenses/structure-sources.tsv)

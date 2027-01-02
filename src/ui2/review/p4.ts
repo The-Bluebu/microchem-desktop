@@ -143,6 +143,13 @@ export function deriveP4Review(task: P3TaskRecord, preview: P3Preview): DerivedP
       })
       continue
     }
+    if(node.tool==='chart.plot'){
+      const note=doc.notes.find(n=>n.id==='plot-main')
+      if(note)items.push({id:'item-'+node.id,taskId,tool:node.tool,nodeId:node.id,category:'view',type:'viewLayoutChange',state:'pending',
+        title:note.title,summary:String(output.summary),detail:'本机模型或表达式采样，参数保存在课件中。',dependsOn:[],
+        changes:[{...change('notes',note.id,note),replaceExisting:true}],evidenceIds:[],targetIds:[note.id],nodeCompletedAt:node.completedAt})
+      continue
+    }
     if (node.tool === 'view.update') {
       const ref = asString(input.viewRef) ?? 'left'
       const targets = ref === 'both' ? doc.views : doc.views.filter(view => view.id === ref)

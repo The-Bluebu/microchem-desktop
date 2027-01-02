@@ -10,6 +10,7 @@ export interface ModelState {
   planar?: 'guaranteed' | 'current-only' | 'unknown'; collinear?: 'guaranteed' | 'current-only' | 'unknown';
 }
 
+import {vseprCoords} from './vseprCoords'
 type Vec3 = [number, number, number]
 function useSpatialView(initialYaw = -35, initialPitch = 24) {
   const [yaw, setYaw] = useState(initialYaw); const [pitch, setPitch] = useState(initialPitch); const [zoom, setZoom] = useState(1); const drag = useRef<{ x: number; y: number; yaw: number; pitch: number } | null>(null)
@@ -27,13 +28,6 @@ function project(point: Vec3, yaw: number, pitch: number, zoom: number, perspect
   return { x: 210 + x1 * 215 * zoom * depth, y: 155 - y1 * 215 * zoom * depth, z: z2, scale: perspective ? .72 + (z2 + 1) * .16 : .9 }
 }
 
-const vseprCoords: Record<number, Vec3[]> = {
-  2: [[-1, 0, 0], [1, 0, 0]],
-  3: [[1, 0, 0], [-.5, .866, 0], [-.5, -.866, 0]],
-  4: ([[1, 1, 1], [1, -1, -1], [-1, 1, -1], [-1, -1, 1]] as Vec3[]).map((point) => [point[0] * .62, point[1] * .62, point[2] * .62]),
-  5: [[0, 1, 0], [0, -1, 0], [1, 0, 0], [-.5, 0, .866], [-.5, 0, -.866]],
-  6: [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]],
-}
 export function VseprStage({ scenario, state, sandbox }: { scenario: Extract<TeachingScenario, { type: 'vsepr' }>; state: ModelState; sandbox: boolean }) {
   const view = useSpatialView(); const total = scenario.bondingDomains + scenario.lonePairs; const coords = vseprCoords[total] ?? vseprCoords[4]!
   const center = { x: 210, y: 155, z: 0, scale: 1 }; const points = coords.map((coord) => project([coord[0] + .5, coord[1] + .5, coord[2] + .5], view.yaw, view.pitch, view.zoom, true))

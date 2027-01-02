@@ -90,8 +90,9 @@ export default function ReactionReviewQueue() {
               <span>{record.titleZh}</span>
               <span className="rx-review-equation">{equationText(record).split(/( [→⇌+] )/u).map((part, i) =>
                 i % 2 ? part : <span className="rx-formula-unit" key={i}>{part}</span>)}</span>
+              <span className="rx-review-state">{reactionReviewText(record.reviewState)}</span>
             </summary>
-            <p>{reactionReviewText(record.reviewState)} · {validation.valid ? '守恒校验通过' : '守恒校验待处理'}</p>
+            <p>{validation.valid ? '守恒校验通过' : '守恒校验待处理'}</p>
             {(record.conditions ?? []).map((item) => <p key={item}>{item}</p>)}
             {(record.limitations ?? []).map((item) => <p key={item}>{item}</p>)}
             {(record.sources ?? []).map(({ id, title, url, locator }) => <p key={id}>

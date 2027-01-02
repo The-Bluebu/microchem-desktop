@@ -22,3 +22,9 @@ node_modules/.bin/vitest.cmd run src/ui2/orchestration/engine.test.ts src/scene/
 Run the EXE under `.desktop-build/public/release/win-unpacked`. Check every command for errors. Test in a disposable Windows account without real student data. Before redistribution keep LICENSE, NOTICE.md, licenses, data attributions, backend licenses and the bundled Electron/Chromium notices. See [download](DOWNLOAD.md).
 
 从 release/win-unpacked 打开程序。每一步失败时停止。用独立测试用户验证。分发时保留上述许可和署名文件。网站从 docs 目录静态提供，不需要 API。
+
+## Science 01
+
+Run the additional regression suites with `node_modules/.bin/vitest.cmd run src/reactions/charts src/ui2/orchestration` and, from backend with pytest installed, `python -m pytest tests -q`. The optional runtime is built separately following [DOWNLOAD.md](DOWNLOAD.md) with the output program's resources directory. The embedded version selects the existing 6.1 user profile. Keep it unchanged.
+
+额外测试覆盖绘图、平衡、轨道、对话编排和有机结构计算。量子组件按下载指南独立安装。官网为 docs 下的静态文件，使用 HTTP 服务预览。旧站保留在 docs/2026。

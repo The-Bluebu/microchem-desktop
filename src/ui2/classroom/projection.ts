@@ -1,3 +1,4 @@
+import {readSpec} from '../../reactions/charts/plots'
 import { decodeSceneDocument, encodeSceneDocument, type SceneDocument } from '../../scene/core'
 import { classroomSequence, type ClassroomFrame } from './sequence'
 import { measurementValidityById } from '../review/p4'
@@ -158,7 +159,7 @@ export function createP5ClassroomProjection(sceneText: string, companion: P4Comp
   const hasSequence = frames.length > 0 || skipped > 0
   const reactionClips = hasSequence ? frames.filter(f => f.kind === 'reaction').length : document.reactionClips?.length ?? 0
   const experimentClips = hasSequence ? frames.filter(f => f.kind === 'experiment').length : document.experimentClips?.length ?? 0
-  const canPresent = frames.length > 0 || hasVisibleStructures || reactionClips > 0 || experimentClips > 0 ||
+  const canPresent = !!readSpec(document.notes) || frames.length > 0 || hasVisibleStructures || reactionClips > 0 || experimentClips > 0 ||
     validMeasurements.length > 0 || confirmedTeaching.length > 0
 
   return deepFreeze({

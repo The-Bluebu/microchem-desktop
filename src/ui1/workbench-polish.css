@@ -207,3 +207,38 @@
     .ui1-app-root select:not([multiple]) option:disabled {opacity:.55;cursor:default}
   }
 }
+
+@supports (appearance:base-select) {
+ @media (forced-colors:none) {
+  .ui1-app-root .optional-ai-settings select:not([multiple]),
+  .ui1-app-root .rx-review-queue select:not([multiple]),
+  .ui1-app-root .workbench-nav select:not([multiple]) {
+    display:inline-flex;align-items:center;justify-content:space-between;
+    flex-wrap:nowrap;gap:8px;min-width:0;max-width:100%;min-height:36px;
+    padding:6px 10px;line-height:1.45
+  }
+  .ui1-app-root :is(.optional-ai-settings,.rx-review-queue,.workbench-nav) select::picker-icon {
+    flex:none;align-self:center;line-height:1;margin-left:auto
+  }
+ }
+}
+
+/* Secondary copy on light studio and classic surfaces. */
+.ui1-app-root :is(.ui1-brand-version,.ui1-drawer-caption,.ui1-empty-history),
+.ui1-classic-content .workbench :is(.panel-label,.cer-chain article>span,.workbench-author header small),
+.ui1-classic-content .workbench-module-section :is(.section-heading>p,.workbench-module-grid article>span),
+.ui1-classic-content .catalog-browser :is(.catalog-section-heading>p,.catalog-grid article>small,.catalog-grid article>p[lang=en]),
+.ui2-workspace :is(.ui2-project-heading>small,.ui11-context-label,.ui2-p3-boundary,.ui2-p3-scope-chip,.ui2-feedback-success small),
+.ui2-p5-preflight-backdrop :is(.ui2-p5-kicker,footer>span) {color:#465f56}
+.ui2-p3-panel .ui2-p3-send:disabled:has(.ui2-p3-send-wait) {
+  width:auto;min-width:72px;padding:0 8px;opacity:1;background:#335c50;color:white;cursor:progress
+}
+.ui2-p3-panel .ui2-p3-send-wait {white-space:nowrap;font-size:13px;line-height:1.4;gap:6px;color:white}
+@media(prefers-reduced-motion:reduce) {
+ .ui2-p3-panel .ui2-p3-send-wait > span {animation:none}
+}
+
+.ui2-workspace .ui2-p3-composer .ui2-p3-scope-chip {font-size:12px}
+.ui2-workspace .ui2-p3-composer textarea::placeholder {color:#596f65}
+
+.ui1-app-root .catalog-modal-card :is(.catalog-english, small) { color: #465f56; }

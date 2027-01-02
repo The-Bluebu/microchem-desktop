@@ -9,7 +9,7 @@
 .ui2-p3-examples { display: grid; gap: 6px; margin-top: 4px; }
 .ui2-p3-examples button { width: 100%; padding: 9px 11px; border: 1px solid #dce6d9; border-radius: 11px; color: #365a4d; background: #fff; font: inherit; font-size: 11px; text-align: left; line-height: 1.5; cursor: pointer; transition: border-color 140ms ease, background-color 140ms ease, box-shadow 140ms ease; }
 .ui2-p3-examples button:hover { border-color: #acc5b4; background: #f5faf3; box-shadow: 0 5px 14px rgb(36 70 54 / 6%); }
-.ui2-p3-boundary { display: flex; align-items: flex-start; gap: 6px; margin-top: 8px !important; padding: 9px 10px; border: 1px solid #e2e7d6; border-radius: 11px; color: #6e7a5d !important; background: #faf9ef; font-size: 10px; line-height: 1.55; }
+.ui2-p3-boundary { display: flex; align-items: flex-start; gap: 6px; margin-top: 8px !important; padding: 9px 10px; border: 1px solid #e2e7d6; border-radius: 11px; color: #4b6050 !important; background: #faf9ef; font-size: 10px; line-height: 1.55; }
 .ui2-p3-boundary svg { flex: 0 0 auto; margin-top: 2px; }
 .ui2-p3-task { display: flex; flex-direction: column; gap: 10px; }
 .ui2-p3-clarification { margin: 0; padding: 4px 10px; max-width: 94%; color: inherit; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.55; }

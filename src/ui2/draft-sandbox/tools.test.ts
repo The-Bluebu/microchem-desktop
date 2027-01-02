@@ -316,3 +316,41 @@ describe('P3 native draft sandbox — real coordinates, not hardcoded values', (
     expect(sandbox.snapshot.presentation).toEqual(emptyPresentation())
   })
 })
+
+it('creates a named plot and preserves earlier edits through partial chart requests', async()=>{
+  const sandbox=makeSandbox()
+  const id='plot-main'
+  await expect(sandbox.execute('chart.plot',{id,max:3},ctx)).rejects.toThrow()
+  const inferred=await sandbox.execute('chart.plot',{formula:'x;2*x',max:4},ctx)
+  expect(inferred.output.series).toEqual(['x','2*x'])
+  for(const input of [{id,model:'expression',params:['x','x^2'],min:1,max:5},{id,hidden:[1]},{id,max:8}] as const){
+    await commit(sandbox,await sandbox.execute('chart.plot',JSON.parse(JSON.stringify(input)),ctx))
+  }
+  const notes=sandbox.snapshot.document.notes
+  expect(notes).toHaveLength(1)
+  expect(JSON.parse(notes[0]!.text)).toMatchObject({id,formula:'x;x^2',min:1,max:8,hidden:[1]})
+})
+
+it('persists the same phosphate input, axis, unrounded state and inverse across tool edits',async()=>{
+ const {readSpec,makePlot}=await import('../../reactions/charts/plots')
+ const {series}=await import('../../reactions/charts/linked')
+ const sandbox=makeSandbox(),id='plot-main'
+ const mix={temperature:25 as const,doses:[{reagent:'H3PO4' as const,mmol:.18,ml:30},{reagent:'NaOH' as const,mmol:.6,ml:50}]}
+ for(const step of [{model:'solution',mix,link:{revision:1,ml:15}},{id,changeM:{reagent:'H3PO4',M:.003}},{id,link:{revision:1,ml:15,axis:'volume'}},{id,seekPh:7}]){
+  const result=await sandbox.execute('chart.plot',step,ctx)
+  await commit(sandbox,result)
+  const spec=readSpec(sandbox.snapshot.document.notes)!
+  const plot=makePlot(spec)
+  const direct=series({...mix,doses:mix.doses.map((d,i)=>i||'mix' in step?d:{...d,mmol:.09})})
+  const p=direct.at(spec.link!.ml)
+  expect(plot.snapshot).toEqual(p.s)
+  expect(plot.x).toContain('mL')
+  expect(spec.link!.revision).toBe(1)
+  if(!('seekPh' in step))expect(p.ml).toBe(15)
+  else {
+   expect(p.pH).toBeCloseTo(7,8)
+   expect(spec.link!.axis).toBe('volume')
+   expect(result.output.nativeReport).toContain('10.3703')
+  }
+ }
+})

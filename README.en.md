@@ -4,15 +4,50 @@
 
 ## A closer look at a world of matter.
 
-**Public Preview　·　6.1.0-ui2.preview.5　·　Library 01　·　Windows x64**
+**Science 01　·　6.1.0-ui2.preview.5　·　Windows x64**
 
 A chemistry workbench for teachers. Ask a question in plain language. The teaching agent calls scientific tools to build a demonstration you can rotate, pause and measure.
 
-[☉ Website](https://the-bluebu.github.io/microchem-desktop/en.html)　·　[Download Windows x64 ZIP](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5-library.1/Microchem-6.1.0-ui2.preview.5-library.1-win-x64.zip) · [Windows Guide](DOWNLOAD.md)　·　[GitHub Releases](https://github.com/The-Bluebu/microchem-desktop/releases/tag/v6.1.0-ui2.preview.5-library.1)
+[☉ Website](https://the-bluebu.github.io/microchem-desktop/en.html)　·　[Download Windows x64 ZIP](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5-science.1/Microchem-6.1.0-ui2.preview.5-science.1-win-x64.zip) · [Windows Guide](DOWNLOAD.md)　·　[GitHub Releases](https://github.com/The-Bluebu/microchem-desktop/releases/tag/v6.1.0-ui2.preview.5-science.1)
 
-> Windows x64 · ZIP · Public Preview · Free for noncommercial use without application. Commercial use requires separate written permission. Classic tools work without an API. Bring your own API key for the agent, on-demand animations and assisted structure generation. Provider fees apply.
+> Windows x64 · ZIP · Science 01 · Free for noncommercial use without application. Commercial use requires separate written permission. Classic tools work without an API. Bring your own API key for the agent, on-demand animations and assisted structure generation. Provider fees apply.
 
 ![Microchem UI.2](docs/home.png)
+
+## Science 01 · Follow a classroom question through
+
+**When sodium hydroxide is added to acetic acid, which drop changes the pH most?** Ask students to predict the answer. Pause at the steep part of the curve and move the volume control. The apparatus, particle proportions, pH and species fractions all refer to the same point.
+
+[Explore the lesson in a browser](https://the-bluebu.github.io/microchem-desktop/en.html#agent) · [Release notes](https://github.com/The-Bluebu/microchem-desktop/releases/tag/v6.1.0-ui2.preview.5-science.1)
+
+![Titration apparatus, composition, pH and species fractions on one canvas](docs/0.webp)
+
+### Reproduce the lesson
+
+1. **Build the model.** Ask the assistant to titrate 32 mL of 0.010 mol/L acetic acid with 0.016 mol/L NaOH at 25 °C, up to 40 mL. Link four views and stop at 6 mL. The assistant requires an API key.
+2. **Predict and check.** The initial 0.320 mmol of acid gives an equivalence volume of 20 mL. In this ideal dilute model, pH is about 4.387 at 6 mL and 8.268 at equivalence. Why is the latter above 7?
+3. **Change the question.** Switch the fraction plot from pH to added volume. One axis describes composition across acidity levels. The other follows this titration. Compare readings at the same volume.
+4. **Continue after editing.** Change the amount and ask for the conditions currently on the canvas. Save with Ctrl+S, reopen and check again. The website sequence includes acid amounts of 0.384 and 0.480 mmol. The original equivalence volume no longer applies.
+
+### More classroom investigations
+
+| Question | What to do and check |
+|---|---|
+| What does a trend mean? | Plot functions or data. Check units, domains and readings as parameters change. |
+| How do equilibria interact? | Set amounts and volumes, add reagents, then inspect composition, fractions and residuals within the supported systems. |
+| Does heating do the same thing as a catalyst? | Compare concentration traces and distinguish the rate of approach from the equilibrium position. |
+| What do orbital colors represent? | Rotate hydrogen and hydrogen-like isosurfaces. Compare sections and radial probability. Color encodes phase. Density is nonnegative. |
+| Does a formula determine a structure? | Enumerate supported constitutional isomers and narrow the candidates with functional groups, spectral peaks and experimental constraints. Search bounds apply. |
+| How can a class check a hypothesis? | Inspect spectra, record evidence and combine virtual experiment steps to check predictions. |
+| How does potential vary across a molecule? | Install the optional quantum runtime and inspect the conformer, method and convergence before interpreting electrostatic potential. Potential and density are different quantities. |
+
+| Kinetic comparison | Spectra and data |
+|---|---|
+| ![Kinetics](docs/rates.webp) | ![Spectra](docs/sp.webp) |
+
+**Installation and cost.** Extract the unsigned Windows x64 ZIP into a fresh folder and run `Microchem 6.1 UI.2 Preview.exe`. Science 01 is the GitHub release name. The application retains its internal version `6.1.0-ui2.preview.5`. Back up lessons before upgrading. Classic tools and local calculations require no AI credentials. Molecular quantum calculations and electrostatic potential require the [optional runtime](DOWNLOAD.md). Hydrogen-like orbitals work out of the box. Bring your own API key for the assistant. Provider charges apply.
+
+**Evidence.** The website reconstructs desktop acceptance cases without calling a model. Desktop responses depend on the provider and context. Teachers should check assumptions, units and conclusions.
 
 ### Library 01 · Conversation context & My Lessons
 
@@ -130,4 +165,4 @@ Original work is source available for noncommercial teaching, study, research, m
 
 “Without animation, it feels abstract.” That teacher feedback led Bluebu, a creator with a computer science background, from collecting models to building tools teachers can direct in the moment.
 
-> Third-party scientific data retain their own terms. We cannot guarantee that every contributor to an aggregated database has authorised every form of reuse. Check the original records and applicable permissions before redistribution or commercial use. [Data sources](https://github.com/The-Bluebu/microchem-desktop/blob/v6.1.0-ui2.preview.5-library.1/licenses/structure-sources.tsv)
+> Third-party scientific data retain their own terms. We cannot guarantee that every contributor to an aggregated database has authorised every form of reuse. Check the original records and applicable permissions before redistribution or commercial use. [Data sources](https://github.com/The-Bluebu/microchem-desktop/blob/v6.1.0-ui2.preview.5-science.1/licenses/structure-sources.tsv)

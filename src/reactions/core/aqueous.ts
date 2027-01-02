@@ -145,6 +145,11 @@ function protonationStates(family: AcidBaseFamily, logConstants: number[], logHy
 }
 
 /** Enforces family mass balance, electroneutrality, and the specified Kw. */
+export function fractionsAtPh(family: AcidBaseFamily, pH: number) {
+  if (!Number.isFinite(pH)) throw Error('Invalid pH')
+  return protonationStates(family, protonationWeights(family.ka), -pH).map(s => s.fraction)
+}
+
 export function solveAqueousAcidBase({ kw, families, spectators }: AqueousAcidBaseInput) {
   assertConstant(kw)
   if (!Array.isArray(families) || families.length > maxFamilies) {

@@ -42,5 +42,12 @@ def main():
     uvicorn.Server(uvicorn.Config(app, host="127.0.0.1", log_level="warning", access_log=False, loop="asyncio", ws="none")).run(sockets=[listener])
 
 if __name__ == "__main__":
+    if sys.argv[1:] == ['--organic-worker']:
+        from app.organic import run
+        from rdkit import rdBase
+        rdBase.DisableLog('rdApp.*')
+        payload=json.loads(sys.stdin.buffer.read(160000))
+        sys.stdout.buffer.write(json.dumps(run(payload)).encode())
+        sys.exit(0)
     multiprocessing.freeze_support()
     main()

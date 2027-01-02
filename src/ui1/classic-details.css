@@ -296,3 +296,61 @@
   .rx-review-queue .rx-candidate-list summary {grid-template-columns:12px minmax(0,1fr);gap:4px 12px}
   .rx-review-equation {grid-column:2}
 }
+
+/* Keep individual tool names intact across desktop DPI scales. */
+.ui1-classic-content .workbench-header {
+  display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;
+  gap:8px 16px;padding:8px 16px
+}
+.ui1-classic-content .workbench-header-actions {
+  flex:1 1 auto;display:flex;justify-content:flex-end;gap:8px;
+  flex-wrap:wrap;min-width:0;margin:0
+}
+.ui1-classic-content .workbench-header :is(button,label,b) {white-space:nowrap;flex-shrink:0}
+.ui1-classic-content .workbench-header .workbench-header-actions button:not(.export-button) {padding:6px 10px}
+.ui1-classic-content .workbench-header-actions label {display:inline-flex;align-items:center;gap:6px}
+.ui1-classic-content .workbench-author :is(input,textarea) {max-width:100%;line-height:1.6}
+.ui1-classic-content .workbench-author p {line-height:1.7;text-wrap:pretty}
+.rx-review-queue .rx-candidate-list summary {
+  grid-template-columns:16px minmax(164px,23%) minmax(0,1fr) minmax(192px,auto);
+  padding-block:12px;gap:8px 16px
+}
+.rx-review-state {color:#405f54;font:500 13px/1.6 var(--bench-face);text-align:right}
+.rx-review-equation {font-variant-numeric:tabular-nums;line-height:1.8}
+@media(max-width:1100px) {
+ .rx-review-queue .rx-candidate-list summary {grid-template-columns:12px minmax(0,1fr) auto;gap:4px 12px}
+ .rx-review-state {grid-column:3;grid-row:1}
+ .rx-review-equation {grid-row:2;grid-column:2/-1}
+ .ui1-classic-content .workbench-header-actions {justify-content:flex-start}
+}
+@media(max-width:1050px),(max-height:620px) {
+ .ui1-classic-content > .workbench {height:auto;min-height:100%;overflow:visible;grid-template-rows:auto minmax(530px,1fr) auto}
+ .ui1-classic-content .workbench-header-actions {flex-basis:100%}
+ .ui1-classic-content .workbench .model-column {min-height:530px}
+}
+@media(max-width:620px){
+ .rx-review-queue .rx-candidate-list summary {grid-template-columns:12px minmax(0,1fr)}
+ .rx-review-state {grid-row:3;grid-column:2;text-align:left}
+}
+@media(prefers-reduced-motion:no-preference){
+ .workbench-header button,.rx-review-queue summary {transition:background-color 110ms ease,border-color 110ms ease}
+}
+
+@media (forced-colors:none) {
+ .ui1-classic-content .workbench-header-actions input[role=switch] {
+  appearance:none;margin:0;width:34px;height:20px;border-radius:16px;
+  border:1px solid #5e766d;background:#edf2ef;cursor:pointer;padding:2px;
+ }
+ .workbench-header-actions input[role=switch]::before {
+  content:"";display:block;width:14px;height:14px;border-radius:50%;background:#536c62
+ }
+ .ui1-classic-content .workbench-header-actions input[role=switch]:checked {background:#335c50;border-color:#335c50}
+ .workbench-header-actions input[role=switch]:checked::before {transform:translateX(14px);background:white}
+}
+@media (prefers-reduced-motion:no-preference) {
+ .workbench-header-actions input[role=switch]::before {transition:transform 140ms ease}
+}
+@media(max-height:620px){
+ .ui1-classic-content .workbench .workbench-controls {position:static}
+ .ui1-classic-content .workbench .model-column {scroll-margin-top:8px}
+}

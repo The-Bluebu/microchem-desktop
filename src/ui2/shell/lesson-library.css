@@ -33,3 +33,12 @@ dialog.mc-lessons{width:min(880px,92vw);height:min(720px,84vh);padding:20px;bord
 .mc-lessons button:disabled {opacity:.6;cursor:default}
 .mc-lessons [role=status] {color:#245746;background:#e8f1eb;border-radius:8px;padding:8px 12px}
 .mc-lessons article>span {overflow-wrap:anywhere;min-width:0}
+
+.mc-lessons .mc-export-scope {margin:8px 20px 12px;padding:12px 16px;border-radius:12px;background:#edf4ef;color:#28483e;line-height:1.6;font-size:14px}
+.mc-export-scope p {margin:4px 0;text-wrap:pretty}
+.mc-export-scope summary {cursor:pointer;color:#285747;font-weight:600;padding:4px 0}
+.mc-export-scope details {max-height:120px;overflow:auto}
+.mc-lessons .mc-find {min-width:0}
+.mc-lessons .mc-find input:focus-visible {outline:none;box-shadow:none}
+.mc-lessons .mc-find:focus-within {outline:2px solid #397662}
+@media(forced-colors:active){.mc-lessons .mc-find:focus-within{outline-color:Highlight}}

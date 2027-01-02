@@ -1,3 +1,9 @@
+import {sample} from './spectra'
+import {startOrg} from './organic'
+import {initialOrb} from './orbital'
+import {base} from './rates'
+import {presets} from './linked'
+import {example} from './solution'
 import { useEffect, useId, useMemo, useRef, useState } from 'react'
 import { downloadBlob } from '../../export/exportUtils'
 import { chartColours, chartPointAt, drawChemistryChart, formatPlotValue } from './chartCanvas'
@@ -10,7 +16,13 @@ function initialFields(kind: ChartKind) {
   return Object.fromEntries(Object.entries(defaultChartParameters(kind)).map(([id, value]) => [id, String(value)]))
 }
 
+import {seed} from './quantum'
+import {PlotPanel} from './PlotPanel'
 export function ChemistryChartPanel() {
+ const [advanced,set]=useState<'quantum'|'spectrum'|'organic'|'orbital'|'rates'|'linked'|'solution'|'plot'|null>(null)
+ return <><button className="plot-launch" onClick={()=>set(advanced?null:'plot')}>{advanced?'返回预设图像':'科学绘图 · 磷酸、函数与表格'}</button>{!advanced&&<button className="plot-launch" onClick={()=>set('solution')}>溶液与多重平衡</button>}{!advanced&&<button className="plot-launch" onClick={()=>set('linked')}>多视图滴定联动</button>}{!advanced&&<button className="plot-launch" onClick={()=>set('rates')}>动力学与热力学</button>}{!advanced&&<button className="plot-launch" onClick={()=>set('orbital')}>电子结构与轨道</button>}{!advanced&&<button className="plot-launch" onClick={()=>set('organic')}>有机结构推断</button>}{!advanced&&<button className="plot-launch" onClick={()=>set('spectrum')}>光谱与实验数据</button>} { !advanced&&<button className="plot-launch" onClick={()=>set('quantum')}>量子化学与静电势</button>}{advanced?<PlotPanel initial={advanced==='quantum'?{model:'quantum',quantum:seed}:advanced==='spectrum'?{model:'spectrum',spectrum:sample}:advanced==='organic'?{model:'organic',org:startOrg}:advanced==='orbital'?{model:'orbital',orb:initialOrb}:advanced==='rates'?{model:'rates',kinetics:base}:advanced==='linked'?{model:'solution',mix:presets['磷酸滴定'],link:{revision:1,ml:0}}:advanced==='solution'?{model:'solution',mix:example}:undefined}/>:<PresetChart/>}</>
+}
+function PresetChart() {
   const [kind, setKind] = useState<ChartKind>('titration')
   const [fieldsByModel, setFieldsByModel] = useState(() => ({
     titration: initialFields('titration'),

@@ -1,3 +1,5 @@
+import {PlotPanel} from '../../reactions/charts/PlotPanel'
+import {readSpec} from '../../reactions/charts/plots'
 import { lessonFrame } from '../../scene/ui/lessonFrame'
 import { LessonLibrary } from './LessonLibrary'
 import {
@@ -174,6 +176,13 @@ export function UI2ProjectWorkspace({ active = true, initialPrompt, initialProje
   if (!reactionRuntimeRef.current) reactionRuntimeRef.current = new ReactionPlaybackRuntime()
   const viewTool = useRef<import('../../native61/agentCanvasContext').ViewTool | null>(null)
   const root = useRef<HTMLElement>(null)
+  const [plotClosed,closePlot]=useState('')
+  const plotDoc=useMemo(()=>decodeSceneDocumentSafe(sceneText??''),[sceneText])
+  const plotSpec=readSpec(plotDoc?.notes??[])
+  const plotKey=JSON.stringify(plotSpec)
+  // Keep local editor state and focus on our own writes. External changes re-seed it.
+  const [echo,setEcho]=useState<{text:string;seed:typeof plotSpec;key:string}>()
+  const editor=echo&&echo.text===sceneText?echo:{seed:plotSpec,key:sceneKey+':'+plotKey}
   const canvasHost = useRef<HTMLDivElement>(null)
   const moreRef = useRef<HTMLDetailsElement>(null)
   const settingsDialog = useRef<HTMLDialogElement>(null)
@@ -1129,6 +1138,16 @@ export function UI2ProjectWorkspace({ active = true, initialPrompt, initialProje
             classroomMeasurementToolOpen={classroomMeasurementToolOpen}
             onClassroomTemporaryMeasurement={(measurement) => setClassroomTemporaryMeasurements(current => [...current, measurement])} />
         </Suspense>}
+        {plotSpec&&plotDoc&&!overlayFrame&&(classroomSession||plotKey!==plotClosed?<div className="plot-overlay">
+          {!classroomSession&&<button className="plot-launch" onClick={()=>closePlot(plotKey)}>返回画布</button>}
+          <PlotPanel key={editor.key} initial={editor.seed} save={classroomSession||previewActive?undefined:spec=>{
+            const next=readSpec([{id:'plot-main',text:JSON.stringify(spec)}])
+            if(!next||JSON.stringify(next)===plotKey)return
+            const updated=encodeSceneDocument({...plotDoc,revision:plotDoc.revision+1,notes:plotDoc.notes.map(n=>n.id==='plot-main'?{...n,text:JSON.stringify(spec)}:n)})
+            setEcho({text:updated,key:editor.key,seed:editor.seed})
+            lastSceneRef.current=updated;setSceneText(updated);setSceneKey(v=>v+1);scheduleDraft(updated)
+          }}/>
+        </div>:<button style={{position:'absolute',left:20,bottom:80,zIndex:10}} className="plot-launch" onClick={()=>closePlot('')}>打开图表</button>)}
         {!sceneText && !p3Preview && !p4ActiveCanvas && <div className="ui2-canvas-loading" role="status"><span className="ui2-mini-spinner" />正在读取本机科学资源…</div>}
 
         {p4ActiveCanvas && p4ActiveCanvas.previewActive && <div className="ui2-draft-ribbon" role="status" data-review-access="open_for_review" data-p4="true">

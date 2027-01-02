@@ -1,3 +1,12 @@
+import {revise,replay,report as labReport} from '../../reactions/charts/lab'
+import {quantum,seed,compute,receipt,summary as qSummary} from '../../reactions/charts/quantum'
+import {fresh,report as spectralReport,teacherRows,teacherUnknown,spectral} from '../../reactions/charts/spectra'
+import {organic,startOrg,inferOrganic,orgSummary} from '../../reactions/charts/organic'
+import {orbital,initialOrb,describe,geometry,names} from '../../reactions/charts/orbital'
+import {equilibrium,equilibriumReport} from '../../reactions/charts/solution'
+import {base as rateDefaults,units as rateUnits} from '../../reactions/charts/rates'
+import {series,candidates} from '../../reactions/charts/linked'
+import {chartRequest,readSpec,makePlot,expressionReport} from '../../reactions/charts/plots'
 import { story, hasIndicatorReference } from '../../reactions/simulation/story'
 import { isLessonStep } from '../lessons/catalog'
 import { lessonTools, executeLesson } from '../lessons/tools'
@@ -391,6 +400,7 @@ export const P3_TOOL_DEFINITIONS: readonly P3ToolDefinition[] = [
   { name: 'measurement.angle', title: '本机键角测量', description: '对分子三点测量夹角；structureRef 可用结构 ID/sourceId/标题，points 按原生界面标签如 "H 2","N 1","H 3"，第二点为顶点。', modelGuide: '输入 structureId 或 structureRef、points（恰好三个真实原子标签；第二点是角顶点）、label?。输出含 measurementId、value、unit、method、pointLabels 与坐标；value 只来自本机结构坐标计算，不得自行填写。', schema: angleSchema },
   { name: 'measurement.distance', title: '本机距离/周期距离测量', description: '两点距离；晶体需要 periodic=true 时使用最小镜像周期距离。points 如 "Na 1","Cl 2"。', modelGuide: '输入 structureId 或 structureRef、points（恰好两个真实原子/位点标签）、periodic?、viewId?、label?。晶体默认做周期最小镜像距离，若明确测量当前超胞中的具体实例则可设 periodic=false。输出含 measurementId、value、unit、method、coordinateMode 和实际点坐标。', schema: distanceSchema },
   { name: 'measurement.dihedral', title: '本机二面角测量', description: '对分子四个真实原子按顺序测量二面角；数值来自本机原生几何引擎。', modelGuide: '输入 structureId 或 structureRef、points（恰好四个真实原子标签，顺序即定义二面角）、label?。输出 signed value（-180° 到 180°）、原子身份、坐标、方法和结构 revision。几何退化时返回错误，不生成结果。', schema: z.strictObject({ structureId: z.string().trim().min(1).max(160).optional(), structureRef: z.string().trim().min(1).max(200).optional(), points: z.array(z.string().trim().min(1).max(40)).length(4), label: z.string().trim().max(120).optional() }).refine(value => value.structureId || value.structureRef, { message: '需要 structureId 或 structureRef。' }) },
+  {name:'chart.plot',title:'科学绘图',description:'使用本机模型生成图表或调整已有图表。',modelGuide:'指定 model 或传 id=plot-main 修改。',schema:chartRequest},
   { name: 'view.update', title: '调整视图、晶胞、显示及视角', description: '调整真实现有视图的显示方式、元素标记、晶体均匀超胞和相机预设/旋转/缩放/适应窗口；不改分子化学连接。', modelGuide: '必填 viewRef（真实视图 ID 或 both）。display=ball-and-stick|space-filling，background=light|dark，labels/synchronize 为布尔。supercellSize 为 1–3 的均匀晶体超胞，非晶体拒绝，超出原生 allowedSupercells 上限拒绝。cameraAction 可为 fit/front/top/side/isometric/rotate-left/rotate-right/zoom-in/zoom-out。相机/显示变化不会使测量证据失效。', schema: viewUpdateSchema },
   { name: 'annotation.add', title: '添加画布标注', description: '在指定结构上添加 origin=ai 的草稿标注（不覆盖已有测量）。', modelGuide: '输入 structureRef（真实 structureId/sourceId/标题）和 text。输出含 annotationId、structureId 和 origin。', schema: annotationSchema },
   { name: 'teaching.explain', title: '生成讲解草稿', description: '把模型撰写的教学讲解保存为独立 pending 讲解笔记；可引用本机测量作为证据。', modelGuide: '输入 text，title?，lessonStepId?（审核后替换教学副本提问），structureRefs?（真实结构引用数组）。输出含 noteId、evidenceMeasurementIds、evidenceCount、pending；这是待审核讲解草稿，不等于教师已确认。', schema: teachingSchema },
@@ -524,6 +534,170 @@ export class NativeDraftSandbox {
       case 'measurement.angle': return this.measureAngle(args, ctx)
       case 'measurement.distance': return this.measureDistance(args, ctx)
       case 'measurement.dihedral': return this.measureDihedral(args, ctx)
+      case 'chart.plot': {
+        const {seekPh,changeM,rateEdit,orbEdit,orgEdit,spectrumEdit,labEdit,quantumEdit,...request}=chartRequest.parse(args)
+        const input=request.formula!==undefined&&!request.model?{...request,model:'expression' as const}:request
+        const state=this.state
+        const previous=readSpec(state.document.notes)
+        if(!previous&&!input.model)throw new P3ToolError('not-found','没有当前图表')
+        if(!previous&&state.document.notes.some(n=>n.id==='plot-main'))throw new P3ToolError('not-found','已有同名笔记，无法覆盖')
+        if(input.append&&(!previous?.mix||input.mix||input.model&&input.model!=='solution'))throw new P3ToolError('not-found','需要已有的溶液图表才能追加投料')
+        const spec={...(!input.model||input.id&&input.model===previous?.model?previous:{}),...input,version:1 as const,id:'plot-main' as const}
+        if(previous?.link&&input.link&&input.id)spec.link={...previous.link,...input.link}
+        if(spec.model==='lab'){
+          if(!labEdit||quantumEdit||spectrumEdit||orgEdit||orbEdit||rateEdit||seekPh!==undefined||changeM||Object.keys(request).some(k=>!['id','version','model'].includes(k)))throw new P3ToolError('unsupported','需要组合实验步骤')
+          let summary:string
+          try{
+            if(spec.lab&&labEdit.kind&&labEdit.append===undefined&&labEdit.cursor===undefined&&labEdit.pin===undefined)
+              throw Error('已有实验请用游标回到初态，或单独新建实验。')
+            const q=revise(spec.lab,labEdit)
+            spec.lab=q
+            const frames=replay(q)
+            summary='步骤 '+q.cursor+' · '+labReport(frames[q.cursor]!)+'。本机教学模型。'
+            if(q.pin!==undefined)summary+=' 固定对照 #'+q.pin+' · '+labReport(frames[q.pin]!)
+          }catch(e){throw new P3ToolError('unsupported',e instanceof Error?e.message:'步骤无效')}
+          if(ctx.signal.aborted)throw new P3ToolError('permission','已取消')
+          const title='组合实验'
+          const note={id:spec.id,title,kind:'observation' as const,text:JSON.stringify(spec),references:[],evidence:[],revisions:[]}
+          const document=executeSceneCommands(createSceneHistory(state.document),[{type:'note.upsert',note}]).document
+          const output:JsonObject={noteId:note.id,title,summary,nativeReport:summary}
+          const evidence:EvidenceItem[]=[{id:'plot-'+ctx.nodeId,kind:'view',title,summary,data:output}]
+          return {tool:'chart.plot',title,summary,output,evidence,reviewItems:[reviewItem('item-'+ctx.nodeId,'viewLayoutChange',[])],
+            artifact:artifact(ctx.nodeId,'chart.plot','view',title,summary,evidence),document,presentation:state.presentation}
+        }
+        if(labEdit)throw new P3ToolError('unsupported','需要组合实验画布')
+        if(spec.model==='quantum'){
+          if(!quantumEdit||spectrumEdit||orgEdit||orbEdit||rateEdit||seekPh!==undefined||changeM||Object.keys(request).some(k=>!['id','version','model'].includes(k))||(!spec.quantum&&!quantumEdit.molecules))
+            throw new P3ToolError('unsupported','请明确 SMILES、电荷与自旋多重度')
+          let summary:string
+          try{
+            const q=quantum.parse({...spec.quantum??seed,...(quantumEdit.view||quantumEdit.molecules?{index:undefined,channel:0}:{}),...quantumEdit})
+            const data=await compute(q,ctx.signal)
+            spec.quantum={...q,receipts:data.map(receipt)}
+            summary=data.map(qSummary).join('；')+'。气相单构象计算，非实测。'
+          }catch(e){throw new P3ToolError('unsupported',e instanceof Error?e.message:'量化计算未完成')}
+          if(ctx.signal.aborted)throw new P3ToolError('permission','计算已停止')
+          const title='量子化学与静电势'
+          const note={id:spec.id,title,kind:'observation' as const,text:JSON.stringify(spec),references:[],evidence:[],revisions:[]}
+          const document=executeSceneCommands(createSceneHistory(state.document),[{type:'note.upsert',note}]).document
+          const output:JsonObject={noteId:note.id,title,summary,nativeReport:summary}
+          const evidence:EvidenceItem[]=[{id:'plot-'+ctx.nodeId,kind:'view',title,summary,data:output}]
+          return {tool:'chart.plot',title,summary,output,evidence,reviewItems:[reviewItem('item-'+ctx.nodeId,'viewLayoutChange',[])],
+            artifact:artifact(ctx.nodeId,'chart.plot','view',title,summary,evidence),document,presentation:state.presentation}
+        }
+        if(quantumEdit)throw new P3ToolError('unsupported','需要量子化学画布')
+        if(spec.model==='spectrum'){
+          if(!spectrumEdit||orbEdit||orgEdit||rateEdit||seekPh!==undefined||changeM||Object.keys(request).some(k=>!['id','version','model'].includes(k)))
+            throw new P3ToolError('unsupported','请使用光谱数据参数')
+          let summary:string
+          try{
+            const base=spec.spectrum
+            if(!base&&!spectrumEdit.mode)throw Error('请指定谱种与单位')
+            if(base&&spectrumEdit.mode&&base.mode!==spectrumEdit.mode)throw Error('不能更改已有数据的量纲')
+            if(spectrumEdit.unknown!==undefined&&(spectrumEdit.unknown!==base?.unknown||/反查|反算|待测吸光度/.test(ctx.teacherGoal??'')))teacherUnknown(ctx.teacherGoal??'',spectrumEdit.unknown)
+            const q=spectral.parse({...base??fresh(spectrumEdit.mode!,teacherRows(ctx.teacherGoal??''),'教师给定数据'),...spectrumEdit})
+            spec.spectrum=q
+            if(JSON.stringify(spec).length>16000)throw Error('数据过长，请改在本地光谱面板查看')
+            summary=spectralReport(q)
+          }catch(e){throw new P3ToolError('unsupported',e instanceof Error?e.message:'请检查数据')}
+          const title='光谱与实验数据'
+          const note={id:spec.id,title,kind:'observation' as const,text:JSON.stringify(spec),references:[],evidence:[],revisions:[]}
+          const document=executeSceneCommands(createSceneHistory(state.document),[{type:'note.upsert',note}]).document
+          const output:JsonObject={noteId:note.id,title,summary,nativeReport:summary}
+          const evidence:EvidenceItem[]=[{id:'plot-'+ctx.nodeId,kind:'view',title,summary,data:output}]
+          return {tool:'chart.plot',title,summary,output,evidence,reviewItems:[reviewItem('item-'+ctx.nodeId,'viewLayoutChange',[])],
+            artifact:artifact(ctx.nodeId,'chart.plot','view',title,summary,evidence),document,presentation:state.presentation}
+        }
+        if(spectrumEdit||request.spectrum)throw new P3ToolError('unsupported','需要光谱数据画布')
+        if(spec.model==='organic'){
+          if(!orgEdit||orbEdit||rateEdit||seekPh!==undefined||changeM||Object.keys(request).some(k=>!['id','version','model'].includes(k))||(!spec.org&&!orgEdit.text))
+            throw new P3ToolError('unsupported','请指定分子式或 SMILES 结构')
+          if(orgEdit.mode&&orgEdit.mode!==spec.org?.mode&&!orgEdit.text)throw new P3ToolError('unsupported','切换推断方式时请给出结构或分子式')
+          const reset=orgEdit.text!==undefined
+          const q=organic.parse({...startOrg,...(reset?{}:spec.org),...(orgEdit.constraints||orgEdit.filters||orgEdit.ratio||orgEdit.product||orgEdit.index!==undefined?{index:0,hit:0,frame:0,candidate:undefined,compare:undefined}:{}),...orgEdit})
+          if(q.mode==='paths'||q.mode==='rxn'||q.text.includes('M  END')||q.mode!=='formula'&&(Object.keys(q.constraints).length||q.filters||q.product||q.ratio||q.compare!==undefined))throw new P3ToolError('unsupported','请使用限定分子式筛选或单分子 SMILES')
+          const data=await inferOrganic(q,ctx.signal)
+          if(ctx.signal.aborted)throw new P3ToolError('permission','计算已停止')
+          if(q.compare!==undefined&&q.compare>=data.rows.filter(x=>x.keep).length||q.index&&q.index>=(data.rows?.filter(x=>x.keep).length??0)||orgEdit.hit!==undefined&&q.hit>=0&&!data.hits?.[q.hit]||q.frame&&!data.frames?.[q.frame])throw new P3ToolError('unsupported','所选构造、官能团或构象不存在')
+          spec.org=q
+          const title='有机结构推断'
+          const summary=orgSummary(data)
+          const note={id:spec.id,title,kind:'observation' as const,text:JSON.stringify(spec),references:[],evidence:[],revisions:[]}
+          const document=executeSceneCommands(createSceneHistory(state.document),[{type:'note.upsert',note}]).document
+          const output:JsonObject={noteId:note.id,title,summary,nativeReport:summary,organicResult:true}
+          const evidence:EvidenceItem[]=[{id:'plot-'+ctx.nodeId,kind:'view',title,summary,data:output}]
+          return {tool:'chart.plot',title,summary,output,evidence,reviewItems:[reviewItem('item-'+ctx.nodeId,'viewLayoutChange',[])],
+            artifact:artifact(ctx.nodeId,'chart.plot','view',title,summary,evidence),document,presentation:state.presentation}
+        }
+        if(orgEdit||request.org)throw new P3ToolError('unsupported','需要有机结构推断画布')
+        if(spec.model==='orbital'){
+          if(!orbEdit||request.orb||rateEdit||seekPh!==undefined||changeM||Object.keys(request).some(k=>!['id','version','model'].includes(k))||(!orbEdit.kind&&!spec.orb))
+            throw new P3ToolError('unsupported','请指定轨道或教学几何。')
+          const q=orbital.parse({...initialOrb,...spec.orb,...orbEdit})
+          if(orbEdit.kind&&/^[3-8]s$/.test(q.kind)&&orbEdit.level===undefined&&spec.orb?.kind!==q.kind)q.level=.01
+          if(q.nuclearCharge!==undefined&&!/^\d/.test(q.kind)){
+            if(orbEdit.nuclearCharge!==undefined)throw new P3ToolError('unsupported','核电荷仅适用于单电子解析轨道')
+            delete q.nuclearCharge
+          }
+          if(q.kind==='cube'||q.hash||q.field)throw new P3ToolError('unsupported','计算文件需教师本地绑定')
+          if(geometry(q.kind)&&['level','flip','density','offset','plane','nodes'].some(k=>k in orbEdit))throw new P3ToolError('unsupported','几何示意没有量化场')
+          spec.orb=q
+          const title='电子结构 · '+names[q.kind]
+          const summary=describe(q)+(geometry(q.kind)?'':' · '+q.plane+' 切片 · 峰值的 '+Math.round(q.level*100)+'% · '+(q.density?'平方场':q.flip?'整体反号':'原相位'))
+          const note={id:spec.id,title,kind:'observation' as const,text:JSON.stringify(spec),references:[],evidence:[],revisions:[]}
+          const document=executeSceneCommands(createSceneHistory(state.document),[{type:'note.upsert',note}]).document
+          const output:JsonObject={noteId:note.id,title,summary,nativeReport:summary}
+          const evidence:EvidenceItem[]=[{id:'plot-'+ctx.nodeId,kind:'view',title,summary,data:output}]
+          return {tool:'chart.plot',title,summary,output,evidence,reviewItems:[reviewItem('item-'+ctx.nodeId,'viewLayoutChange',[])],
+            artifact:artifact(ctx.nodeId,'chart.plot','view',title,summary,evidence),document,presentation:state.presentation}
+        }
+        if(orbEdit||request.orb)throw new P3ToolError('unsupported','需要电子结构画布')
+        if(rateEdit){
+          if(spec.model!=='rates'||input.kinetics||seekPh!==undefined||changeM||(!input.model&&!previous?.kinetics))throw new P3ToolError('unsupported','请先建立动力学模型')
+          spec.kinetics={...rateDefaults,...spec.kinetics,...rateEdit}
+          if(rateEdit.duration!==undefined&&rateEdit.time===undefined)spec.kinetics.time=Math.min(spec.kinetics.time,rateEdit.duration)
+          if(rateEdit.kind&&!rateEdit.unit)spec.kinetics.unit=rateUnits[rateEdit.kind]
+        }
+        if(changeM){
+          const mix=previous?.mix
+          if(!previous?.link||!mix||!input.id||input.mix||input.append||input.model||seekPh!==undefined||
+             mix.doses.filter(d=>d.reagent===changeM.reagent&&d.ml>0).length!==1||
+             mix.doses.some(d=>d.reagent===changeM.reagent&&!d.ml))
+            throw new P3ToolError('unsupported','修改浓度需要唯一的已知体积试剂，请核对当前图中投料。')
+          spec.mix={...mix,doses:mix.doses.map(d=>d.reagent===changeM.reagent?{...d,mmol:d.ml*changeM.M}:d)}
+        }
+        if(seekPh!==undefined){
+          if(!spec.mix||!spec.link||spec.model!=='solution'||input.append)throw new P3ToolError('unsupported','请先建立滴定联动图。')
+          const hits=candidates(series(spec.mix),seekPh)
+          if(hits.length!==1||hits[0]!.end!==undefined)throw new P3ToolError('unsupported',hits.length?'反查不唯一，请指定体积':'滴定范围内达不到该 pH')
+          spec.link={...spec.link,ml:hits[0]!.ml}
+        }
+        if(input.append&&spec.link)throw new P3ToolError('unsupported','联动中请指定滴加体积，或重新给出完整投料。')
+        if(input.append&&previous?.mix){
+          spec.mix={...previous.mix,doses:[...previous.mix.doses,input.append]}
+          delete spec.append
+          spec.logX=false;spec.logY=false;spec.hidden=[]
+        }
+        const p=makePlot(spec,ctx.signal)
+        const note={id:spec.id,title:p.title,kind:'observation' as const,text:JSON.stringify(spec),references:[],evidence:[],revisions:[]}
+        const document=executeSceneCommands(createSceneHistory(state.document),[{type:'note.upsert',note}]).document
+        const visible=p.names.filter((_,i)=>!spec.hidden?.includes(i))
+        const hiddenNames=p.names.filter((_,i)=>spec.hidden?.includes(i))
+        const result=p.snapshot
+        const priorMix=input.append?previous?.mix:undefined
+        const original=priorMix&&result?equilibrium(priorMix):undefined
+        const compareComplex=!!(original?.totals.Ag&&!original.totals.N&&result?.totals.N)
+        const report=result?(changeM?('已设置 '+changeM.reagent+' 投料浓度 '+changeM.M+' mol/L。\n'):'')+(spec.link?'滴定联动 · 分布横轴 '+(spec.link.axis==='volume'?'滴加体积':'pH')+' · 已滴加 '+Number(spec.link.ml.toPrecision(7))+' mL。\n':'')+equilibriumReport(result,compareComplex&&priorMix?equilibrium(priorMix,90,true):original,compareComplex?original:undefined):undefined
+        const summary=(result?(p.difference??'')+' · 本机联立平衡 · pH '+result.pH.toPrecision(6)+'，主导 '+result.ions.slice(0,4).map(v=>v.name+' '+v.c.toPrecision(4)+' M').join('、')+
+          (result.solidName?'，剩余 '+result.solidName+' '+result.solidMol.toPrecision(5)+' mol':'')+'，归一残差 '+result.residual.toExponential(2)+'。'+(p.warning??''):'')+p.title+' · 本机已生成图表草稿，显示 '+visible.join('、')+
+          (hiddenNames.length?'，已隐藏 '+hiddenNames.join('、')+'（保留数据，不重新归一化）':'')+
+          ' · 横轴 '+p.rows[0]!.x+'–'+p.rows.at(-1)!.x+(spec.logX?' 对数':' 线性')+
+          ' · 纵轴'+(spec.logY?'对数':'线性')+' · '+p.rows.length+' 点 · '+p.source
+        const output:JsonObject={...(p.expression?{nativeReport:summary+'\n'+expressionReport(p,spec.hidden)}:{}),...(spec.kinetics?{nativeReport:p.source}:{}),...(result?{nativeReport:(report??'')+(spec.link?'':'\n可见曲线：'+visible.join('、')),equilibrium:JSON.parse(JSON.stringify(result)),warning:p.warning??''}:{}),noteId:note.id,title:p.title,summary,markers:p.markers,series:[...p.names],visible,hiddenNames,hidden:spec.hidden??[]}
+        const evidence:EvidenceItem[]=[{id:'plot-'+ctx.nodeId,kind:'view',title:p.title,summary,data:output}]
+        return {tool:'chart.plot',title:p.title,summary,output,evidence,reviewItems:[reviewItem('item-'+ctx.nodeId,'viewLayoutChange',[])],
+         artifact:artifact(ctx.nodeId,'chart.plot','view',p.title,summary,evidence),document,presentation:state.presentation}
+      }
       case 'view.update': return this.updateView(args, ctx)
       case 'annotation.add': return this.addAnnotation(args, ctx)
       case 'teaching.explain': return this.explain(args, ctx)

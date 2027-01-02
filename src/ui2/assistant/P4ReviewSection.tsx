@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useLayoutEffect, useEffect, useMemo, useRef, useState } from 'react'
 import { AlertTriangle, Check, ChevronDown, Edit3, FileText, Inbox, RotateCcw, ShieldCheck, Undo2, X } from 'lucide-react'
 import type { Ui2P2Bridge } from '../shell/p1Bridge'
 import type { P3Preview, P3TaskRecord } from '../orchestration/types'
@@ -16,6 +16,7 @@ import {
 import './p4-review.css'
 
 interface Props {
+  onReviewBusy?: (value:boolean)=>void
   bridge: Ui2P2Bridge
   identity: { scopeId: string; projectId: string; lineageId?: string | null }
   ownerId: string
@@ -52,12 +53,16 @@ function evidenceLabel(record: EvidenceRecord, document: SceneDocument): string 
   return record.resultKind
 }
 
-export function P4ReviewSection({ bridge, identity, ownerId, task, preview, workingSceneText, workingCompanion, onOpenTask, onP4Apply, onCanvasState }: Props) {
+export function P4ReviewSection({ onReviewBusy, bridge, identity, ownerId, task, preview, workingSceneText, workingCompanion, onOpenTask, onP4Apply, onCanvasState }: Props) {
   const [draft, setDraft] = useState<P4ReviewDraft | null>(null)
   const [selected, setSelected] = useState<string[]>([])
   const [recomputeDraft, setRecomputeDraft] = useState<P4ReviewDraft | null>(null)
   const [recomputeSelected, setRecomputeSelected] = useState<string[]>([])
   const [busy, setBusy] = useState<Busy>(null)
+  useLayoutEffect(()=>{
+    onReviewBusy?.(busy!==null)
+    return ()=>onReviewBusy?.(false)
+  },[busy,onReviewBusy])
   const [error, setError] = useState('')
   const [notice, setNotice] = useState<{ kind: 'success' | 'info' | 'error'; text: string } | null>(null)
   const [editingId, setEditingId] = useState<string | null>(null)
@@ -106,7 +111,8 @@ export function P4ReviewSection({ bridge, identity, ownerId, task, preview, work
         setDraft(next)
         const science = defaultScienceSelection(next.items)
         const allowed = new Set(evaluateP4Review(next.items, science, workingDocRef.current!, { draftEvidence: next.evidence }).selectable)
-        setSelected(science.filter(id => allowed.has(id)))
+        const undone = workingCompanion.layers.review.batches.filter(b => b.taskId === task.taskId && b.status === 'undone')
+        setSelected(science.filter(id => allowed.has(id) && !undone.some(b => b.itemIds.includes(id))))
       } catch (failure) {
         if (!cancelled && token === loadToken.current) { setError(failure instanceof Error ? failure.message : '无法读取审核草稿；未自动覆盖。'); setDraft(null) }
       } finally { if (!cancelled && token === loadToken.current) setBusy(null) }
@@ -241,11 +247,13 @@ export function P4ReviewSection({ bridge, identity, ownerId, task, preview, work
     if (!draft || !workingDoc || busy !== null || !['succeeded', 'partially_completed'].includes(task.status)) return
     const eligible = automaticScienceSelection(draft.items, workingDoc, draft.evidence)
     if (!eligible.length) return
+    // Restoring history must never replay a batch the teacher already undid.
+    if (workingCompanion.layers.review.batches.some(b=>b.taskId===task.taskId&&b.status==='undone'&&b.itemIds.some(id=>eligible.includes(id))))return
     const key = `${identity.scopeId}:${task.taskId}:${draft.draftId}:${eligible.slice().sort().join(',')}`
     if (autoAppliedTaskKeys.current.has(key)) return
     autoAppliedTaskKeys.current.add(key)
     void applyItemsRef.current('task', eligible, 'system')
-  }, [busy, draft, identity.scopeId, task.status, task.taskId, workingDoc])
+  }, [busy, draft, identity.scopeId, task.status, task.taskId, workingDoc, workingCompanion])
 
   async function applyAllIncludingTeaching() {
     if (!draft || !workingDoc || busy) return

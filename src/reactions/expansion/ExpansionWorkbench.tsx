@@ -1,5 +1,7 @@
 import { ExperimentRuntimeContext } from './experimentRuntime'
 import type { ReactionPlaybackRuntime } from '../agent/runtime'
+import {LabPanel} from '../charts/LabPanel'
+import {revise} from '../charts/lab'
 import { useLayoutEffect, useRef, useState, Suspense } from 'react'
 import { experiments } from './registry'
 import type { SceneExperimentClip } from '../../scene/core'
@@ -42,6 +44,13 @@ export default function ExpansionWorkbench({ initial = 'electrolytes', checkpoin
       ...(reading?{reading}:{}), ...(halfReactions === undefined ? {} : { halfReactions }) })
   } : undefined
   return <section aria-label="反应专题实验">
+    {(['kinetics','ammoniaBuffer','silverComplexation','indicatorError'] as string[]).includes(active)&&<details key={active}>
+      <summary>组合实验 · 从同类教学条件开始（独立步骤，不导入专题参数）</summary>
+      <LabPanel initial={revise(undefined,active==='kinetics'?{kind:'rate',append:[{op:'trial',T:300,cat:false}]}:
+       active==='silverComplexation'?{kind:'phase',append:[{op:'add',to:'A',reagent:'AgNO3',ml:25,mmol:0.01},{op:'add',to:'A',reagent:'NaCl',ml:25,mmol:0.01}]}:
+       active==='ammoniaBuffer'?{kind:'titration',append:[{op:'add',to:'A',reagent:'NH3',ml:25,mmol:0.1},{op:'add',to:'A',reagent:'NH4Cl',ml:25,mmol:0.1}]}:
+       {kind:'titration',append:[{op:'add',to:'A',reagent:'HCl',ml:25,mmol:0.25}]})}/>
+    </details>}
     <div className="rx-topic-tools">
       <label className="rx-topic-filter">筛选专题 <input type="search" placeholder="搜索实验名称" value={query}
         onChange={(event) => setQuery(event.currentTarget.value)} /></label>

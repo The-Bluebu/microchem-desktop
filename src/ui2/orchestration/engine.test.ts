@@ -939,3 +939,143 @@ it('repairs truncated decisions without replaying the structure, and verifies th
   expect(result.task?.execution?.resultMessage).toContain('104.51')
   expect(model.calls).toBe(5)
 })
+
+it.each([false,true])('keeps units and protects a single addition from replay (duplicate=%s)',async duplicate=>{
+  const base=createSceneDocument('溶液')
+  const add={id:'plot-main',append:{reagent:'NaCl',mmol:.12,ml:10}}
+  const model=new ScriptedModel([{type:'plan',runReady:true,steps:[
+    {id:'mix',title:'投料',tool:'chart.plot',dependsOn:[],input:{model:'solution',mix:{temperature:25,doses:[{reagent:'AgNO3',mmol:.0008,ml:40},{reagent:'NaCl',mmol:.12,ml:60}]}}},
+    {id:'dose',title:'追加',tool:'chart.plot',dependsOn:['mix'],input:add},
+    ...(duplicate?[{id:'repeat',title:'追加',tool:'chart.plot' as const,dependsOn:['dose'],input:add}]:[]),
+  ]},next(),...(duplicate?[next()]:[]),finish('总银 8 mol')])
+  const {engine}=makeEngine(createBridge(),model,{scopeId:'lineage-a',projectId:base.id,lineageId:'a'})
+  const state=await engine.startTask('平衡图，追加一份氯化钠',{baseSceneText:encodeSceneDocument(base)})
+  const e=state.task!.execution!
+  expect(e.plan[1]?.output?.nativeReport).toContain('总银 0.8 μmol')
+  if(duplicate)expect(e.plan[2]?.error).toContain('未重复加入')
+  else expect(e.resultMessage).toContain('0.791907 μmol')
+})
+
+it('does not execute a repeated display patch with a redundant model tag',async()=>{
+ const base=createSceneDocument('轨道')
+ const call=(input:unknown)=>parseP3Decision(JSON.stringify({type:'call',tool:'chart.plot',input}))
+ const patch={id:'plot-main',orbEdit:{plane:'yz'}}
+ const model=new ScriptedModel([call({model:'orbital',orbEdit:{kind:'2px'}}),call({...patch,model:'orbital'}),call(patch),finish('完成')])
+ const {engine}=makeEngine(createBridge(),model,{scopeId:'lineage-a',projectId:base.id,lineageId:'a'})
+ const result=await engine.startTask('创建轨道并切换切片',{baseSceneText:encodeSceneDocument(base)})
+ const done=result.task!.execution!.plan.filter(n=>n.status==='done')
+ expect(done).toHaveLength(2)
+ expect(done.at(-1)?.output?.nativeReport).toContain('yz')
+})
+
+it('keeps requested atomic orbital identity',async()=>{
+  const {orbitalMismatch}=await import('./engine')
+  const {requestedOrbital}=await import('./orbitalIntent')
+  expect(requestedOrbital('展示氢原子7dxz轨道，xz切片，阈值12%')).toBe('7dxz')
+  expect(requestedOrbital('比较 6dyz 和 8dxz')).toBeUndefined()
+  expect(orbitalMismatch('展示氢原子7dxz轨道','3dxz')).toContain('7dxz')
+  expect(orbitalMismatch('展示氢原子4pz轨道','2pz')).toContain('指定轨道')
+  expect(orbitalMismatch('3dₓz轨道','3dxy')).toContain('指定轨道')
+  expect(orbitalMismatch('氢原子 2p(z)','2pz')).toBeUndefined()
+  expect(orbitalMismatch('改为yz切片','2py')).toBeUndefined()
+})
+
+it('checks ion identity separately from orbital notation',async()=>{
+ const {ionRequest,orbitalMismatch}=await import('./engine')
+ expect(ionRequest('展示 He⁺ 的6s轨道')).toBe(2)
+ expect(ionRequest('Li²⁺ 的轨道')).toBe(3)
+ expect(ionRequest('Li+ 的轨道')).toBe(0)
+ expect(ionRequest('中性氦原子')).toBe(0)
+ expect(orbitalMismatch('8kc7轨道','8kc7')).toBeUndefined()
+})
+
+it.each([
+ ['展示 2dxz','2dxz','2pz'],
+ ['只展示 5fs2，不要 5fc2','5fs2','5fc2'],
+ ['同时对比 4pz 与 6px','4pz','4pz'],
+])('R02 refuses misleading single orbital %s',async(goal,label,actual)=>{
+ const {orbitalMismatch}=await import('./engine')
+ expect(orbitalMismatch(goal,actual)).toBeTruthy()
+ if(goal.includes('不要'))expect(orbitalMismatch(goal,label)).toBeUndefined()
+})
+it('R02 neutral lithium is not a one-electron ion',async()=>{
+ expect((await import('./engine')).ionRequest('请画中性锂的氢样解析轨道')).toBe(0)
+})
+it.each([
+ ['仅改截面为 xy',{model:'orbital',orbEdit:{kind:'4pz',nuclearCharge:2}},{orbEdit:{kind:'2pz',plane:'xy',nuclearCharge:1}}],
+ ['只改温度至327K',{model:'rates',rateEdit:{kind:'first',initial:.4}},{rateEdit:{T:327,initial:.2}}],
+] as const)('R02 protects current conditions %s',async(goal,start,edit)=>{
+ const base=createSceneDocument('回归')
+ const model=new ScriptedModel([{type:'plan',runReady:true,steps:[
+ {id:'setup',title:'创建',tool:'chart.plot',dependsOn:[],input:start},
+ {id:'edit',title:'修改',tool:'chart.plot',dependsOn:['setup'],input:{id:'plot-main',...edit}},
+ ]},next(),finish('修改完毕')])
+ const {engine}=makeEngine(createBridge(),model,{scopeId:'lineage-a',projectId:base.id,lineageId:'a'})
+ const state=await engine.startTask(goal,{baseSceneText:encodeSceneDocument(base)})
+ const plan=state.task!.execution!.plan
+ expect(plan[0]?.status).toBe('done')
+ expect(plan[1]?.error).toBeTruthy()
+})
+
+it('R02 does not echo premature success after only a resource search',async()=>{
+ const base=createSceneDocument('测量')
+ const model=new ScriptedModel([{type:'plan',runReady:true,steps:[
+  {id:'search',title:'检索',tool:'resource.search',dependsOn:[],input:{query:'NaCl'}},
+  {id:'add',title:'加载',tool:'scene.add_structure',dependsOn:['search'],input:{sourceId:{$ref:'search.results.0.sourceId'}}},
+  {id:'measure',title:'测距',tool:'measurement.distance',dependsOn:['add'],input:{structureId:{$ref:'add.structureId'},nearestElements:['Na','Cl'],periodic:true}},
+ ]},finish('已执行测量')])
+ const {engine}=makeEngine(createBridge(),model,{scopeId:'lineage-a',projectId:base.id,lineageId:'a'})
+ const state=await engine.startTask('检索NaCl晶体并测周期最近邻Na-Cl距离',{baseSceneText:encodeSceneDocument(base)})
+ expect(state.task?.execution?.resultMessage).not.toContain('已执行测量')
+ expect(state.task?.execution?.resultMessage).toContain('未完成：加载、测距')
+})
+
+it('binds an observation correction to the clock rather than the duration',async()=>{
+ const base=createSceneDocument('时间')
+ const model=new ScriptedModel([{type:'plan',runReady:true,steps:[
+ {id:'setup',title:'创建',tool:'chart.plot',dependsOn:[],input:{model:'rates',rateEdit:{kind:'second',initial:.48,k:.125,duration:75,time:15}}},
+ {id:'edit',title:'修改',tool:'chart.plot',dependsOn:['setup'],input:{id:'plot-main',rateEdit:{duration:25}}},
+ ]},next(),finish('修改完毕')])
+ const {engine}=makeEngine(createBridge(),model,{scopeId:'lineage-a',projectId:base.id,lineageId:'a'})
+ const state=await engine.startTask('只改观察时刻到25秒',{baseSceneText:encodeSceneDocument(base)})
+ expect(state.task?.execution?.resultMessage).toContain('0.192')
+})
+
+it('retires an impossible orbital when the corrected action has a new ID',async()=>{
+ const base=createSceneDocument('轨道')
+ const model=new ScriptedModel([
+  {type:'plan',runReady:true,steps:[{id:'invalid',title:'轨道',tool:'chart.plot',dependsOn:[],input:{model:'orbital',orbEdit:{kind:'3fc2'}}}]},
+  {type:'action',say:'按更正绘制',step:{id:'corrected',title:'轨道',tool:'chart.plot',dependsOn:[],input:{model:'orbital',orbEdit:{kind:'6fc2'}}}},
+  finish('完成')])
+ const {engine}=makeEngine(createBridge(),model,{scopeId:'lineage-a',projectId:base.id,lineageId:'a'})
+ await engine.startTask('展示3fc2轨道',{baseSceneText:encodeSceneDocument(base)})
+ const result=await engine.resume('改画6fc2轨道')
+ expect(result.task!.execution!.plan.map(n=>n.status)).toEqual(['skipped','done'])
+})
+
+it('preserves the live titration after an obsolete full model is echoed for a position change',async()=>{
+ const {linkedViewEdit}=await import('./engine')
+ expect(linkedViewEdit('请把横轴切换为滴加体积')).toEqual({axis:'volume'})
+ expect(linkedViewEdit('停在15 mL，乙酸改为0.02 M')).toBeUndefined()
+ const base=createSceneDocument('滴定')
+ const plot=(M:number)=>({model:'solution',titration:{initial:[{reagent:'CH3COOH',ml:32,M}],titrant:{reagent:'NaOH',maxMl:40,M:.016}},link:{revision:1,ml:18,axis:'ph'}})
+ const model=new ScriptedModel([{type:'plan',runReady:true,steps:[
+ {id:'setup',title:'投料',tool:'chart.plot',dependsOn:[],input:plot(.015)},
+ {id:'edit',title:'定位',tool:'chart.plot',dependsOn:['setup'],input:{...plot(.01),id:'plot-main'}},
+ ]},next(),finish('完成')])
+ const {engine}=makeEngine(createBridge(),model,{scopeId:'lineage-a',projectId:base.id,lineageId:'a'})
+ const state=await engine.startTask('仍用这组条件，停在15 mL。',{baseSceneText:encodeSceneDocument(base)})
+ expect(state.task!.execution!.resultMessage).toContain('4.74777')
+})
+
+it('recalls only validated same-thread snapshots for an unmodified model return',async()=>{
+ const {rememberPlots,recallPlot}=await import('./engine')
+ const {initialOrb}=await import('../../reactions/charts/orbital')
+ const {base}=await import('../../reactions/charts/rates')
+ const m=rememberPlots(rememberPlots({}, {model:'orbital',orb:{...initialOrb,nuclearCharge:3}}),{model:'rates',kinetics:base})
+ expect(recallPlot('回到刚才的轨道',JSON.parse(JSON.stringify(m)))?.orbEdit).toMatchObject({nuclearCharge:3})
+ expect(recallPlot('恢复动力学',m)?.rateEdit).toMatchObject({initial:base.initial})
+ expect(recallPlot('恢复轨道，改成 5s',m)).toBeUndefined()
+ expect(recallPlot('恢复轨道',{orbital:{model:'orbital',orb:{kind:'3f'}}})).toBeUndefined()
+ expect(recallPlot('恢复轨道',{})).toBeUndefined()
+})

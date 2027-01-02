@@ -87,6 +87,42 @@ def health() -> dict[str, str]:
     return {"status": "ok", "api_version": API_VERSION, "engine": f"RDKit {rdBase.rdkitVersion}"}
 
 
+from .process_compute import ComputeGate
+from .quantum_api import quantum, stop_quantum
+app.post('/api/chem/quantum/stop')(stop_quantum)
+app.post('/api/chem/quantum')(quantum)
+organic_gate = ComputeGate(2)
+
+@app.post("/api/chem/organic")
+def organic(request: dict):
+    from .organic import RULES
+    constraints = request.get("constraints", {})
+    if (set(request) - {"mode","text","constraints","index","hit","frames"} or
+            request.get("mode") not in ("formula","structure","rxn","addition","catalog") or
+            not isinstance(request.get("text"),str) or not 1 <= len(request["text"]) <= 24000 or
+            not isinstance(constraints,dict) or any(k not in RULES or type(v)!=int or not 0<=v<=32 for k,v in constraints.items()) or
+            type(request.get("frames"))!=bool or any(type(request.get(k))!=int or not -1<=request[k]<=128 for k in ("hit","index"))):
+        return {"problem":"有机推断参数超出支持范围"}
+    try:
+        import sys
+        if not compute_gate and getattr(sys,'frozen',False):
+            import subprocess,json
+            if not organic_gate.slots.acquire(blocking=False):
+                raise RuntimeError('COMPUTE_BUSY')
+            try:
+                child=subprocess.run([sys.executable,'--organic-worker'],input=json.dumps(request).encode(),
+                    stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,timeout=14,check=True,
+                    creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+                return json.loads(child.stdout)
+            except (ValueError,OSError,subprocess.SubprocessError):
+                raise RuntimeError('GENERATION_TIMEOUT') from None
+            finally:
+                organic_gate.slots.release()
+        return (compute_gate or organic_gate).run("organic",(request,),timeout=14)
+    except RuntimeError as exc:
+        return {"problem":"计算繁忙，请稍后再试" if str(exc)=="COMPUTE_BUSY" else "计算超时或结构无法处理，请缩小范围"}
+
+
 @app.post("/api/chem/validate", response_model=ValidateResponse)
 def validate(request: ValidateRequest) -> ValidateResponse | JSONResponse:
     if compute_gate:

@@ -10,3 +10,4 @@ export function lessonMatch(text: string, query: string) {
     return new RegExp('(?:^|[^A-Za-z0-9])' + escaped + '(?![A-Za-z0-9+-])').test(hay)
   })
 }
+
