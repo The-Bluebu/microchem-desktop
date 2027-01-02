@@ -14,6 +14,47 @@ A chemistry workbench for teachers. Ask a question in plain language. The teachi
 
 ![Microchem UI.2](docs/home.png)
 
+**Where to start** · Open the classic workspace to work directly with a model. Configure an API key if you want the assistant to coordinate several steps.
+
+**Manual · No AI key**　[Lessons and structures](#classic) · [Calculations and experiments](#science) · [Save and share](#lessons)
+
+**Assistant · API required**　[Multi-step tasks](#assistant) · [Redox in acidic solution](#redox) · [Paclitaxel in 3D](#taxol)
+
+<a id="classic"></a>
+
+## What Microchem Can Do
+
+**Manual · No AI API required**　Choose lessons, structures or experiments in the classic workspace. Local resources work offline. External database searches require a connection.
+
+| Classroom question | Try this | What students can inspect |
+| --- | --- | --- |
+| Where can a lesson start? | Browse textbook chapters, Jiangsu topics or concepts. Search for water and open a guided demonstration. | Step through geometry, lone pairs and bond angles, then try a building exercise. |
+| Why do water and ammonia look different? | Load H₂O and NH₃ side by side. Switch between ball-and-stick and space filling. Select three atoms. | Compare shapes and read 104.5° in the teaching model of water. |
+| How many particles belong to a unit cell? | Check the source of NaCl coordinates, repeat the cell and measure across a boundary. Explore cell sharing and packing. | Distinguish periodic neighbors, fractional contributions and gaps between layers. |
+| How does structure inform properties? | Explore electron domains in NH₃ or compare coplanarity in ethene and ethyne. | Follow observations, reasoning and conclusions, or switch to student mode. |
+| Can I prepare my own structure? | Inspect sources and review status in the library, or draw in 2D and generate a conformer. | Rotate, annotate and measure. Displayable structures can enter a lesson draft. Auto-grading has separate review requirements. |
+
+| Browse teaching resources | From electron domains to ammonia geometry |
+| --- | --- |
+| ![Browse teaching resources](docs/resource.webp) | ![From electron domains to ammonia geometry](docs/course.webp) |
+
+![Windows preview showing a periodic distance in sodium chloride beside diamond](docs/crystal.webp)
+
+### Reactions, virtual experiments and classroom presentation
+
+| Classroom question | Try this | What students can inspect |
+| --- | --- | --- |
+| Which bonds change? | Pause ethene hydrogenation, step forward and switch between particle and symbolic layers. | Trace the double bond becoming single and new C—H bonds. Balance and charge checks on custom equations cannot establish feasibility. |
+| What transformations can one element undergo? | Explore the periodic table or filter a conversion network by conditions and open a branch. | Compare equations, conditions and sources. Filter and export review records. Only entries marked playable have scenes. |
+| Where does a plotted value come from? | Adjust model parameters in the chart workspace and select a sample on the curve. | Inspect calculations and conservation residuals at that point and export the data. |
+| Does a different path change the enthalpy difference? | Compare direct and stepwise paths in the Hess’s law model. Reverse or scale an equation. | Compare relative enthalpy and the change per equation as written. Discuss direction and stoichiometry. |
+| How does the dose affect the curve? | Change CO₂ input in limewater, switch between calcium distribution and pH, and export CSV. | Compare simulated solid CaCO₃ and dissolved Ca²⁺. Explore stepwise phosphoric acid dissociation, salt hydrolysis and equilibrium as well. |
+| How can I teach this again? | Arrange steps and exercises, preview as a student, save and reopen the project in presentation mode. | Keep editing the lesson. Supported canvases offer PNG export or WebM recording. |
+
+| Particles and quantities in a precipitation reaction | Review reaction records by status |
+| --- | --- |
+| ![Particles and quantities in a precipitation reaction](docs/player.webp) | ![Review reaction records by status](docs/review.webp) |
+
 ## Science 01 · Follow a classroom question through
 
 **When sodium hydroxide is added to acetic acid, which drop changes the pH most?** Ask students to predict the answer. Pause at the steep part of the curve and move the volume control. The apparatus, particle proportions, pH and species fractions all refer to the same point.
@@ -29,27 +70,59 @@ A chemistry workbench for teachers. Ask a question in plain language. The teachi
 3. **Change the question.** Switch the fraction plot from pH to added volume. One axis describes composition across acidity levels. The other follows this titration. Compare readings at the same volume.
 4. **Continue after editing.** Change the amount and ask for the conditions currently on the canvas. Save with Ctrl+S, reopen and check again. The website sequence includes acid amounts of 0.384 and 0.480 mmol. The original equivalence volume no longer applies.
 
-### More classroom investigations
+<a id="science"></a>
 
-| Question | What to do and check |
-|---|---|
-| What does a trend mean? | Plot functions or data. Check units, domains and readings as parameters change. |
-| How do equilibria interact? | Set amounts and volumes, add reagents, then inspect composition, fractions and residuals within the supported systems. |
-| Does heating do the same thing as a catalyst? | Compare concentration traces and distinguish the rate of approach from the equilibrium position. |
-| What do orbital colors represent? | Rotate hydrogen and hydrogen-like isosurfaces. Compare sections and radial probability. Color encodes phase. Density is nonnegative. |
-| Does a formula determine a structure? | Enumerate supported constitutional isomers and narrow the candidates with functional groups, spectral peaks and experimental constraints. Search bounds apply. |
-| How can a class check a hypothesis? | Inspect spectra, record evidence and combine virtual experiment steps to check predictions. |
-| How does potential vary across a molecule? | Install the optional quantum runtime and inspect the conformer, method and convergence before interpreting electrostatic potential. Potential and density are different quantities. |
+## Science workspace · Check the evidence behind a reading
 
-| Kinetic comparison | Spectra and data |
-|---|---|
-| ![Kinetics](docs/rates.webp) | ![Spectra](docs/sp.webp) |
+These investigations can be run manually without an AI key. Open any screenshot for a closer look.
+
+### Plotting and solution equilibria · What does a point represent?
+
+Plot a function or a data series, set the range and inspect a point. For a buffer, mix acetic acid and sodium acetate in the solution model. Check total volume, pH and species concentrations. After adding a reagent, inspect mass and charge balance residuals before interpreting the curve.
+
+| Titration curve and selected point | Acetic acid and sodium acetate at equilibrium |
+| --- | --- |
+| ![Titration curve and selected point](docs/chart.webp) | ![Acetic acid and sodium acetate at equilibrium](docs/mix.webp) |
+
+### Kinetics and thermodynamics · Does faster mean more product?
+
+Keep starting concentrations fixed and compare concentration curves and barriers with and without a catalyst. Then vary temperature separately. A catalyst leaves the equilibrium constant unchanged at a given temperature. In the consecutive model A → B → C, find when intermediate B peaks.
+
+| Catalysis and energy profiles | Intermediate peak in a consecutive reaction |
+| --- | --- |
+| ![Catalysis and energy profiles](docs/rates.webp) | ![Intermediate peak in a consecutive reaction](docs/reload3.webp) |
+
+### Orbitals and electrostatic potential · Do the colours mean the same thing?
+
+Rotate a hydrogen or hydrogen-like orbital, move the slice and compare radial probability. The two colours encode wavefunction phase. Probability density is nonnegative. On the right, read the potential on the water molecule’s surface against its scale and check geometry, method and convergence. Molecular calculations require the [optional runtime](DOWNLOAD.md). One-electron orbitals work out of the box.
+
+| Orbital surface, section and radial probability | Electrostatic potential on water |
+| --- | --- |
+| ![Orbital surface, section and radial probability](docs/orb.webp) | ![Electrostatic potential on water](docs/potential.webp) |
+
+### Organic structures · How many possibilities fit a formula?
+
+Enter C₅H₁₂O, inspect the 14 constitutional isomers, require one alcoholic hydroxyl group and exclude tertiary alcohols. Seven candidates remain. Step back to see which structures each constraint removed. For a molecule with two functional groups, enter `NCCO`, select the amine and match the numbered atoms to the 3D conformer. Results depend on supported elements, valences and search limits.
+
+| Candidate structures for C₅H₁₂O | Ethanolamine in 2D and 3D |
+| --- | --- |
+| ![Candidate structures for C₅H₁₂O](docs/candidates.webp) | ![Ethanolamine in 2D and 3D](docs/org.webp) |
+
+### Spectra and experimental data · What can one observation establish?
+
+Inspect an infrared peak and compare its wavenumber with the functional groups in each candidate. For a quantitative exercise, enter standard concentrations and absorbances, fit a calibration line and estimate an unknown concentration. Check that the reading falls within the calibrated range.
+
+| Infrared peak inspection | Calibration and an unknown sample |
+| --- | --- |
+| ![Infrared peak inspection](docs/infrared.webp) | ![Calibration and an unknown sample](docs/sp.webp) |
 
 **Installation and cost.** Extract the unsigned Windows x64 ZIP into a fresh folder and run `Microchem 6.1 UI.2 Preview.exe`. Science 01 is the GitHub release name. The application retains its internal version `6.1.0-ui2.preview.5`. Back up lessons before upgrading. Classic tools and local calculations require no AI credentials. Molecular quantum calculations and electrostatic potential require the [optional runtime](DOWNLOAD.md). Hydrogen-like orbitals work out of the box. Bring your own API key for the assistant. Provider charges apply.
 
 **Evidence.** The website reconstructs desktop acceptance cases without calling a model. Desktop responses depend on the provider and context. Teachers should check assumptions, units and conclusions.
 
-### Library 01 · Conversation context & My Lessons
+<a id="lessons"></a>
+
+## Library 01 · Conversation context & My Lessons
 
 **Conversation context**　Correct a concentration from 0.10 to 0.05 mol/L, then ask about it after reopening the lesson. The assistant uses recent turns, key corrections from longer chats and the current canvas. A new chat keeps the canvas but starts a separate conversation.
 
@@ -57,27 +130,13 @@ A chemistry workbench for teachers. Ask a question in plain language. The teachi
 
 Local tests used a simulated model. The assistant can retry a truncated response. Check critical values and conditions before class. [Updates](https://the-bluebu.github.io/microchem-desktop/en.html#updates)
 
-## What Microchem Can Do
+| Adjusting dose and volume | Checking the reopened titration |
+| --- | --- |
+| ![Adjusting dose and volume](docs/manual3.webp) | ![Checking the reopened titration](docs/reload1.webp) |
 
-**Manual · No AI API required**　Choose lessons, structures or experiments in the classic workspace. Local resources work offline. External database searches require a connection.
+<a id="assistant"></a>
 
-| Classroom question | Try this | What students can inspect |
-| --- | --- | --- |
-| Where can a lesson start? | Browse textbook chapters, Jiangsu topics or concepts. Search for water and open a guided demonstration. | Step through geometry, lone pairs and bond angles, then try a building exercise. |
-| Why do water and ammonia look different? | Load H₂O and NH₃ side by side. Switch between ball-and-stick and space filling. Select three atoms. | Compare shapes and read 104.5° in the teaching model of water. |
-| How many particles belong to a unit cell? | Check the source of NaCl coordinates, repeat the cell and measure across a boundary. Explore cell sharing and packing. | Distinguish periodic neighbors, fractional contributions and gaps between layers. |
-| How does structure inform properties? | Explore electron domains in NH₃ or compare coplanarity in ethene and ethyne. | Follow observations, reasoning and conclusions, or switch to student mode. |
-| Can I prepare my own structure? | Inspect sources and review status in the library, or draw in 2D and generate a conformer. | Rotate, annotate and measure. Displayable structures can enter a lesson draft. Auto-grading has separate review requirements. |
-| Which bonds change? | Pause ethene hydrogenation, step forward and switch between particle and symbolic layers. | Trace the double bond becoming single and new C—H bonds. Balance and charge checks on custom equations cannot establish feasibility. |
-| What transformations can one element undergo? | Explore the periodic table or filter a conversion network by conditions and open a branch. | Compare equations, conditions and sources. Filter and export review records. Only entries marked playable have scenes. |
-| Where does a plotted value come from? | Adjust model parameters in the chart workspace and select a sample on the curve. | Inspect calculations and conservation residuals at that point and export the data. |
-| Does a different path change the enthalpy difference? | Compare direct and stepwise paths in the Hess’s law model. Reverse or scale an equation. | Compare relative enthalpy and the change per equation as written. Discuss direction and stoichiometry. |
-| How does the dose affect the curve? | Change CO₂ input in limewater, switch between calcium distribution and pH, and export CSV. | Compare simulated solid CaCO₃ and dissolved Ca²⁺. Explore stepwise phosphoric acid dissociation, salt hydrolysis and equilibrium as well. |
-| How can I teach this again? | Arrange steps and exercises, preview as a student, save and reopen the project in presentation mode. | Keep editing the lesson. Supported canvases offer PNG export or WebM recording. |
-
-![Windows preview showing a periodic distance in sodium chloride beside diamond](docs/crystal.webp)
-
-### Continue with the teaching assistant
+## Continue with the teaching assistant
 
 **Requires your own AI API**　These examples summarize Preview 5 acceptance runs. Screenshots show saved projects reopened in the Windows release, including the assistant state at reopening.
 
@@ -94,6 +153,8 @@ Local tests used a simulated model. The assistant can retry a truncated response
 
 **Teacher review**　These examples were exercised in actual runs. Arbitrary combinations across tools, complex mechanisms and unrestricted experimental conditions remain insufficiently tested. Clarify the medium when needed and check sources, assumptions and results before saving.
 
+<a id="redox"></a>
+
 ## As the purple fades, what gains electrons?
 
 A prepared clip covers the planned lesson. When a student asks about peroxide and permanganate in acid, the class needs a way to pause and account for each coefficient. Move between the solution, the particles and the balanced net ionic equation.
@@ -103,6 +164,8 @@ A prepared clip covers the planned lesson. When a student asks about peroxide an
 **2 MnO₄⁻ + 5 H₂O₂ + 6 H⁺ → 2 Mn²⁺ + 5 O₂ + 8 H₂O**
 
 In acid, two Mn centres go from +7 to +2 and gain ten electrons in total. Oxygen in five peroxide molecules goes from −1 to 0, losing ten. Both sides carry +4. Colour and bubbles are illustrative. Playback does not measure kinetics or establish a mechanism.
+
+<a id="taxol"></a>
 
 ## Paclitaxel from another angle
 
