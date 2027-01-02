@@ -1,8 +1,14 @@
 # Microchem 6.1 · Science 01
 
-[简体中文指南 / Windows guide](https://github.com/The-Bluebu/microchem-desktop/blob/v6.1.0-ui2.preview.5-science.1/DOWNLOAD.md) · [官网 / Website](https://the-bluebu.github.io/microchem-desktop/)
+[简体中文指南 / Windows guide](https://github.com/The-Bluebu/microchem-desktop/blob/codex/public-release/DOWNLOAD.md) · [官网 / Website](https://the-bluebu.github.io/microchem-desktop/)
 
-**Windows x64 用户请下载附件中的 win-x64.zip**，完整解压至新目录后运行 `Microchem 6.1 UI.2 Preview.exe`。请保留原目录并备份课件。程序未签名，解压前核对 SHA256SUMS.txt。GitHub 的 Source code 是开发者源码，不是可直接运行的软件。
+[Windows x64 安装版 / Installer](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5-science.1/Microchem-6.1-Science01-Setup-x64.exe) · [SHA-256](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5-science.1/Microchem-6.1-Science01-Setup-x64.exe.sha256.txt)
+
+运行安装向导，选择新目录，可取消勾选「创建桌面快捷方式」。仅为当前用户安装，从开始菜单启动，从 Windows 设置卸载。请先备份课件。安装包未签名，请先核对 SHA-256。
+
+Choose a new folder and an optional desktop shortcut. This unsigned per-user installer adds a Start menu entry. Verify the EXE checksum before running. Uninstall from Windows Settings. Back up lessons first.
+
+**便携版用户请下载附件中的 win-x64.zip**，完整解压至新目录后运行 `Microchem 6.1 UI.2 Preview.exe`。请保留原目录并备份课件。程序未签名，解压前核对 SHA256SUMS.txt。GitHub 的 Source code 是开发者源码，不是可直接运行的软件。
 
 ## 从 Library 01 到 Science 01
 
@@ -16,7 +22,7 @@ Science 01 为本次正式发行名。程序内部仍标识为 6.1.0-ui2.preview
 
 ## English
 
-Download the **win-x64.zip** asset, verify SHA256SUMS.txt and extract into a fresh folder. Run `Microchem 6.1 UI.2 Preview.exe`. Keep the previous folder and back up lessons. The unsigned Windows x64 app retains the internal version 6.1.0-ui2.preview.5 and the existing profile convention. The desktop UI is in Chinese.
+For portable use, download the **win-x64.zip** asset, verify SHA256SUMS.txt and extract into a fresh folder. Run `Microchem 6.1 UI.2 Preview.exe`. Keep the previous folder and back up lessons. The unsigned Windows x64 app retains the internal version 6.1.0-ui2.preview.5 and the existing profile convention. The desktop UI is in Chinese.
 
 Science 01 adds linked titration views, numerical plotting, solution equilibria, kinetics and thermodynamics, hydrogen-like orbitals, organic candidate filtering, spectra and composable virtual experiments. Edit a parameter, continue the conversation and save the project with Ctrl+S. Molecular quantum calculations require a separate optional runtime. Classic tools need no API. Assistant requests and relevant context go to your configured provider and may incur charges.
 

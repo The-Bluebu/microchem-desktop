@@ -8,9 +8,9 @@
 
 为化学课堂设计的智能科学工作台。用一句话提出问题，让教学助手调用科学工具，把结果放到可以旋转、暂停、测量的画布上。
 
-[☉ 产品官网](https://the-bluebu.github.io/microchem-desktop/)　·　[下载 Windows x64 压缩包](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5-science.1/Microchem-6.1.0-ui2.preview.5-science.1-win-x64.zip) · [Windows Guide](DOWNLOAD.md)　·　[GitHub Releases](https://github.com/The-Bluebu/microchem-desktop/releases/tag/v6.1.0-ui2.preview.5-science.1)
+[☉ 产品官网](https://the-bluebu.github.io/microchem-desktop/)　·　[Windows x64 安装版](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5-science.1/Microchem-6.1-Science01-Setup-x64.exe) · [便携 ZIP](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5-science.1/Microchem-6.1.0-ui2.preview.5-science.1-win-x64.zip) · [Windows Guide](DOWNLOAD.md)　·　[GitHub Releases](https://github.com/The-Bluebu/microchem-desktop/releases/tag/v6.1.0-ui2.preview.5-science.1)
 
-> Windows x64 · ZIP · Science 01 · 非商业使用免费，无需申请。商业使用须另获书面授权。经典工作区无需 API。教学助手、按需动画与智能结构生成需要自备 API，调用费用由服务商收取。
+> Windows x64 · EXE / ZIP · Science 01 · 非商业使用免费，无需申请。商业使用须另获书面授权。经典工作区无需 API。教学助手、按需动画与智能结构生成需要自备 API，调用费用由服务商收取。
 
 ![Microchem UI.2](docs/home.png)
 
@@ -116,7 +116,7 @@
 | --- | --- |
 | ![红外谱峰与读数](docs/infrared.webp) | ![标准曲线与未知样反查](docs/sp.webp) |
 
-**安装与费用。** Windows x64 便携 ZIP，未签名。完整解压到新目录，运行 `Microchem 6.1 UI.2 Preview.exe`。Science 01 是本次 GitHub 正式发行名，程序内部标识仍为 `6.1.0-ui2.preview.5`。旧课件请先备份。经典工作台和本地计算无需 AI 密钥。分子量子计算及静电势需要[另装科学计算组件](DOWNLOAD.md)，氢原子与类氢离子轨道无需另装。使用教学助手需自备 API，费用由服务商收取。
+**安装与费用。** 安装版可选择新目录及是否创建桌面快捷方式。两版均未签名。使用便携 ZIP 时，完整解压到新目录，运行 `Microchem 6.1 UI.2 Preview.exe`。Science 01 是本次 GitHub 正式发行名，程序内部标识仍为 `6.1.0-ui2.preview.5`。旧课件请先备份。经典工作台和本地计算无需 AI 密钥。分子量子计算及静电势需要[另装科学计算组件](DOWNLOAD.md)，氢原子与类氢离子轨道无需另装。使用教学助手需自备 API，费用由服务商收取。
 
 **验证边界。** 官网把真实桌面验收步骤重演为可操作示例，不会向模型提交请求。桌面版中，模型响应取决于服务商与上下文。输入条件、单位、模型假设与科学结论请由教师复核。
 
@@ -181,7 +181,7 @@
 
 ## 快速开始
 
-解压完整 ZIP，运行 Microchem 6.1 UI.2 Preview.exe。先从经典工作台打开结构资料库。使用助手时，点首页右上角 AI 设置，启用 AI，选择 DeepSeek，填写模型与自己的 API Key，保存。试问“展示水分子并测量 H—O—H 键角”。首次检索外部结构可能需要单独启用公共化学查询。
+安装后从开始菜单打开程序。便携版请解压完整 ZIP，运行 Microchem 6.1 UI.2 Preview.exe。先从经典工作台打开结构资料库。使用助手时，点首页右上角 AI 设置，启用 AI，选择 DeepSeek，填写模型与自己的 API Key，保存。试问“展示水分子并测量 H—O—H 键角”。首次检索外部结构可能需要单独启用公共化学查询。
 
 DeepSeek Flash 已实测。自定义兼容端点使用 /chat/completions，要求 HTTPS，本机回环可用 HTTP。未逐家验证其他服务商。软件界面为中文。
 

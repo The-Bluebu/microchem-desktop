@@ -8,9 +8,9 @@
 
 A chemistry workbench for teachers. Ask a question in plain language. The teaching agent calls scientific tools to build a demonstration you can rotate, pause and measure.
 
-[☉ Website](https://the-bluebu.github.io/microchem-desktop/en.html)　·　[Download Windows x64 ZIP](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5-science.1/Microchem-6.1.0-ui2.preview.5-science.1-win-x64.zip) · [Windows Guide](DOWNLOAD.md)　·　[GitHub Releases](https://github.com/The-Bluebu/microchem-desktop/releases/tag/v6.1.0-ui2.preview.5-science.1)
+[☉ Website](https://the-bluebu.github.io/microchem-desktop/en.html)　·　[Windows x64 installer](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5-science.1/Microchem-6.1-Science01-Setup-x64.exe) · [Portable ZIP](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5-science.1/Microchem-6.1.0-ui2.preview.5-science.1-win-x64.zip) · [Windows Guide](DOWNLOAD.md)　·　[GitHub Releases](https://github.com/The-Bluebu/microchem-desktop/releases/tag/v6.1.0-ui2.preview.5-science.1)
 
-> Windows x64 · ZIP · Science 01 · Free for noncommercial use without application. Commercial use requires separate written permission. Classic tools work without an API. Bring your own API key for the agent, on-demand animations and assisted structure generation. Provider fees apply.
+> Windows x64 · EXE / ZIP · Science 01 · Free for noncommercial use without application. Commercial use requires separate written permission. Classic tools work without an API. Bring your own API key for the agent, on-demand animations and assisted structure generation. Provider fees apply.
 
 ![Microchem UI.2](docs/home.png)
 
@@ -116,7 +116,7 @@ Inspect an infrared peak and compare its wavenumber with the functional groups i
 | --- | --- |
 | ![Infrared peak inspection](docs/infrared.webp) | ![Calibration and an unknown sample](docs/sp.webp) |
 
-**Installation and cost.** Extract the unsigned Windows x64 ZIP into a fresh folder and run `Microchem 6.1 UI.2 Preview.exe`. Science 01 is the GitHub release name. The application retains its internal version `6.1.0-ui2.preview.5`. Back up lessons before upgrading. Classic tools and local calculations require no AI credentials. Molecular quantum calculations and electrostatic potential require the [optional runtime](DOWNLOAD.md). Hydrogen-like orbitals work out of the box. Bring your own API key for the assistant. Provider charges apply.
+**Installation and cost.** Choose a new install folder and an optional desktop shortcut. Both packages are unsigned. Alternatively, extract the Windows x64 ZIP into a fresh folder and run `Microchem 6.1 UI.2 Preview.exe`. Science 01 is the GitHub release name. The application retains its internal version `6.1.0-ui2.preview.5`. Back up lessons before upgrading. Classic tools and local calculations require no AI credentials. Molecular quantum calculations and electrostatic potential require the [optional runtime](DOWNLOAD.md). Hydrogen-like orbitals work out of the box. Bring your own API key for the assistant. Provider charges apply.
 
 **Evidence.** The website reconstructs desktop acceptance cases without calling a model. Desktop responses depend on the provider and context. Teachers should check assumptions, units and conclusions.
 
@@ -181,7 +181,7 @@ Compare molecular geometry and unit cells before class. Pause reactions, switch 
 
 ## Start
 
-Extract the entire ZIP and run Microchem 6.1 UI.2 Preview.exe. Try the structure library in Classic first. For assisted work, open AI settings at top right, enable AI, select DeepSeek, enter your model and API key, then save. Try “展示水分子并测量 H—O—H 键角” (show water and measure its bond angle). External lookup may require enabling public chemistry queries separately.
+Launch from Start after installation. For portable use, extract the entire ZIP and run Microchem 6.1 UI.2 Preview.exe. Try the structure library in Classic first. For assisted work, open AI settings at top right, enable AI, select DeepSeek, enter your model and API key, then save. Try “展示水分子并测量 H—O—H 键角” (show water and measure its bond angle). External lookup may require enabling public chemistry queries separately.
 
 DeepSeek Flash tested. Custom compatible endpoints use /chat/completions over HTTPS, with HTTP allowed on loopback. Other providers have not been individually validated. The app UI is Chinese.
 

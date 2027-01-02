@@ -1,4 +1,12 @@
-# Windows x64 · ZIP · Science 01
+# Microchem · Science 01
+
+[Windows x64 安装版 / Installer](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5-science.1/Microchem-6.1-Science01-Setup-x64.exe) · [SHA-256](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5-science.1/Microchem-6.1-Science01-Setup-x64.exe.sha256.txt)
+
+运行安装向导，选择新目录，可取消勾选「创建桌面快捷方式」。仅为当前用户安装，从开始菜单启动，从 Windows 设置卸载。请先备份课件。安装包未签名，请先核对 SHA-256。
+
+Choose a new folder and an optional desktop shortcut. This unsigned per-user installer adds a Start menu entry. Verify the EXE checksum before running. Uninstall from Windows Settings. Back up lessons first.
+
+## Windows x64 · ZIP · Science 01
 
 [下载 Windows x64 压缩包](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5-science.1/Microchem-6.1.0-ui2.preview.5-science.1-win-x64.zip) · [SHA-256](https://github.com/The-Bluebu/microchem-desktop/releases/download/v6.1.0-ui2.preview.5-science.1/SHA256SUMS.txt)
 
@@ -16,7 +24,7 @@ DeepSeek Flash 已实测。自定义兼容端点使用 /chat/completions，要�
 Get-FileHash .\Microchem-6.1.0-ui2.preview.5-science.1-win-x64.zip -Algorithm SHA256
 ```
 
-# Windows x64 · ZIP · Science 01
+## Windows x64 · ZIP · Science 01
 
 Free for noncommercial use without application. Commercial use requires separate written permission. Classic tools work without an API. Bring your own API key for the agent, on-demand animations and assisted structure generation. Provider fees apply.
 
