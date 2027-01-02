@@ -3,7 +3,12 @@ const nav=$('nav'),header=$('header'),letter=$('article'),links=all('nav a[href^
 const add=(el,pos,html)=>el.insertAdjacentHTML(pos,html)
 add(nav,'beforeend','<i></i><button id="menu" aria-expanded="false">'+t('菜单','Menu')+'</button>')
 let menu=$('#menu')
-function toggle(on){nav.classList.toggle('expanded',on);menu.ariaExpanded=String(on);if(on)links[0].focus()}
+const tray=document.createElement('div')
+tray.id='sections';menu.after(tray);tray.append(...links)
+menu.setAttribute('aria-controls',tray.id)
+nav.addEventListener('focusout',e=>{if(e.relatedTarget&&!nav.contains(e.relatedTarget))toggle(false)})
+matchMedia('(max-width:850px)').addEventListener('change',()=>toggle(false))
+function toggle(on){nav.classList.toggle('expanded',on);menu.ariaExpanded=String(on);if(on)links[0].focus({preventScroll:true})}
 menu.onclick=()=>toggle(menu.ariaExpanded==='false')
 document.addEventListener('click',e=>{if(e.target!==menu)toggle(false)})
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.ariaExpanded==='true'){toggle(false);menu.focus()}})

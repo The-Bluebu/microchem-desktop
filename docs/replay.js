@@ -54,7 +54,8 @@ function render(p,keep=false){
  ask.querySelector('span').textContent=(p>=2&&p<2.24?t('画布投料 · 乙酸 0.384 mmol','Canvas amount · 0.384 mmol acid'):typed)||[t('手动调整乙酸投料','Adjust acid amount'),t('保存当前工程','Save project'),t('重新打开课件','Reopen project')][k-6]||''
  ask.classList.toggle('typing',k<6&&u>=0&&u<1&&!rm.matches)
  const key=ask.querySelector('kbd');key.hidden=k>=6;key.classList.toggle('pressed',u>=1&&u<1.13)
- ask.style.top=(50-35*cl((p-.92)/.32))+'%'
+ const lift=cl((p-.87)/.26)
+ ask.style.top=(50-35*lift*lift*(3-2*lift))+'%'
  const keys=q('.savekeys')
  if(keys.parentElement!==ask)ask.append(keys)
  keys.hidden=scene!==4
@@ -62,8 +63,11 @@ function render(p,keep=false){
  ask.classList.toggle('saved',scene===4&&f>=.52)
  if(scene===4)ask.querySelector('span').textContent=f>=.52?t('工程已保存','Project saved'):t('保存工程','Save project')
  Array.from(keys.children).forEach((e,i)=>e.classList.toggle('pressed',f>.14+i*.18&&f<.64+i*.1))
- const folder=q('.folder');folder.hidden=k!==8;folder.textContent=t('我的课件　/　乙酸滴定　·　18 mL','Lessons　/　Acetic acid　·　18 mL');folder.classList.toggle('chosen',f>.11)
- if(p<1||k===8)return
+ const handoff=cl((p-4.86)/.14)-cl((p-5.28)/.14)
+ cv.style.opacity=String(1-handoff)
+ cv.style.transform='scale('+(1-.06*handoff)+')'
+ const folder=q('.folder');folder.hidden=handoff===0;folder.style.opacity=String(handoff);folder.textContent=t('我的课件　/　乙酸滴定　·　18 mL','Lessons　/　Acetic acid　·　18 mL');folder.classList.toggle('chosen',f>.11)
+ if(p<1.13||handoff===1)return
  if(p>=6.49){
  if(!q(".helium").dataset.fallback)return
  let a=Math.min(h*.72,w*.83)*cl((p-6.49)*6);g.drawImage(orbital(),(w-a)/2,0,a,a)
@@ -71,9 +75,9 @@ function render(p,keep=false){
  txt(t('解析截面 · 青正橙负 · 4 个径向节点','Wavefunction · teal +, amber − · 4 radial nodes'),w/2,h*.94,small?11:15,A,'center');return
  }
  if(!engine)return
- const v=override??(6+6*cl((p-3.18)/.09)+6*cl((p-3.48)/.14)),n=p<2?.32:p<3.62?.384:p<3.82?.384:.48
- volume.value=v;const series=engine.titration(n),point=series.at(v),ph=point.pH,frac=point.values[1];volume.setAttribute("aria-valuetext",v.toFixed(2)+" mL · pH "+ph.toFixed(5));let ml=p>=2.79&&p<5.7,arr=series.points,draw=cl((p-1.13)/.72)
- g.globalAlpha=cl((p-1)*5)*(1-cl((p-6.4)/.09))
+ const v=override??(6+6*cl((p-3.18)/.09)+6*cl((p-3.48)/.14)),n=p<2?.32:p<3.82?.384:.48
+ volume.value=v;const series=engine.titration(n),point=series.at(v),ph=point.pH,frac=point.values[1];volume.setAttribute("aria-valuetext",v.toFixed(2)+" mL · pH "+ph.toFixed(5));let ml=p>=2.79&&p<5.7,arr=series.points,draw=cl((p-1.19)/.68)
+ g.globalAlpha=cl((p-1.13)*6)*(1-cl((p-6.4)/.09))
  const top=h*.34
  txt(v.toFixed(1)+' mL',w*.04,top*.32,small?17:26,A)
  txt('pH '+ph.toFixed(5),w*.04,top*.66,small?15:22)
@@ -122,5 +126,7 @@ link.onclick=()=>{let was=manual;stop();manual=!was;sync();scroll()}
 new ResizeObserver(()=>{render(pos,true);scroll()}).observe(cv)
 new IntersectionObserver(([r])=>{visible=r.isIntersecting;if(visible)scroll();else if(playing)stop()}).observe(studio)
 addEventListener('scroll',scroll,{passive:true});document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)stop()})
-function mode(){stop();manual=rm.matches;render(manual?1.96:pos);link.hidden=rm.matches;sync();scroll()}
+const compact=matchMedia("(max-height:640px)")
+compact.addEventListener("change",mode)
+function mode(){stop();manual=rm.matches||compact.matches;render(manual?1.96:pos);link.hidden=manual;sync();scroll()}
 rm.addEventListener('change',mode);mode()

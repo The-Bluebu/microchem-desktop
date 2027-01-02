@@ -86,15 +86,16 @@ function draw(){
 function schedule(){if(!frame)frame=requestAnimationFrame(draw)}
 addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);new ResizeObserver(schedule).observe(document.body);schedule()
 for(let d of all('details')){
- const head=d.querySelector('summary');let anim
+ const head=d.querySelector('summary');let anim,target
  head.onclick=e=>{
  if(rm.matches)return
  e.preventDefault()
- let a=d.offsetHeight,was=d.open
+ const a=d.getBoundingClientRect().height
+ target=anim?!target:!d.open
  anim?.cancel();d.open=true
- const b=was?head.offsetHeight+9:d.offsetHeight
+ const b=target?d.offsetHeight:head.offsetHeight+parseFloat(getComputedStyle(d).borderTopWidth)
  anim=d.animate([{height:a+'px',overflow:'hidden'},{height:b+'px',overflow:'hidden'}],{duration:350,easing:'cubic-bezier(.22,.78,.28,1)'})
- anim.onfinish=()=>{d.open=!was;anim=null}
+ anim.onfinish=()=>{d.open=target;anim=null}
  }
 }
 
